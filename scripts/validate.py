@@ -31,7 +31,7 @@ BG = {"living", "breakfast", "door", "door_night", "office",
 FX = {"hearts", "shock", "sparkle", "shake", "stamp"}
 STATS = {"favor", "xiuluo", "hot", "lu", "asset", "wall"}
 QTE = {"tap", "hold", "swipe", "touch"}
-CHAPTER_STARTS = ["p01", "c101", "c201", "c301", "c401", "c501", "c601", "c701", "c801"]
+CHAPTER_STARTS = ["p01", "c101", "c201", "c301", "c401", "c501", "c601", "c701", "c801", "c901"]
 ENDING_IDS = {"shen", "lin", "jiang", "su", "gu", "tang", "xu", "all"}
 KNOWN_FIELDS = {"bg", "chapter", "choices", "dm", "double", "ending", "expr", "fx",
                 "next", "qte", "sp", "stats", "tone", "tx", "who",

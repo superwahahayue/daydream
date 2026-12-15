@@ -1,0 +1,4740 @@
+{
+ "ep1": [
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "清晨八点，晨会提前了。",
+   "bg": "office",
+   "expr": "normal",
+   "chapterCard": {
+    "title": "第一集《辞职那天》",
+    "sub": "月薪4800，余额50亿",
+    "goal": "目标：辞职躺平，先爽为敬"
+   }
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "会议室里，气氛像要开庭。",
+   "bg": "office",
+   "expr": "normal"
+  },
+  {
+   "who": "boss",
+   "sp": "老板",
+   "tx": "项目黄了，谁负责？",
+   "bg": "office",
+   "expr": "angry"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "所有人的目光，齐刷刷落过来。",
+   "bg": "office",
+   "expr": "normal",
+   "dm": [
+    "又是他背锅",
+    "4800的命也是命"
+   ]
+  },
+  {
+   "who": "boss",
+   "sp": "老板",
+   "tx": "章韦碣，你解释一下。",
+   "bg": "office",
+   "expr": "angry"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我？方案我没碰过。",
+   "bg": "office",
+   "expr": "normal"
+  },
+  {
+   "who": "boss",
+   "sp": "老板",
+   "tx": "客户投诉点名你了。",
+   "bg": "office",
+   "expr": "smug"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "投诉的是你改的报价。",
+   "bg": "office",
+   "expr": "cool"
+  },
+  {
+   "who": "boss",
+   "sp": "老板",
+   "tx": "月薪4800，还敢顶嘴？",
+   "bg": "office",
+   "expr": "angry"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "三年了，锅锅有他，奖金没他。",
+   "bg": "office",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "（内心）今天，不忍了。",
+   "bg": "office",
+   "expr": "cool"
+  },
+  {
+   "who": "boss",
+   "sp": "老板",
+   "tx": "认了，扣你半年奖金。",
+   "bg": "office",
+   "expr": "smug"
+  },
+  {
+   "choice_tx": "老板把锅扣死，怎么吊他？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "office",
+   "expr": "normal",
+   "options": [
+    {
+     "label": "拍桌站起",
+     "hint": "全场起立看戏",
+     "memory": "ep1_slam_table",
+     "style": "cold",
+     "stats": {
+      "hot": 6
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "这锅，我不背了。",
+       "bg": "office",
+       "expr": "cool",
+       "fx": "shake"
+      },
+      {
+       "who": "boss",
+       "sp": "老板",
+       "tx": "你拍谁的桌子？",
+       "bg": "office",
+       "expr": "shock"
+      }
+     ]
+    },
+    {
+     "label": "笑着反问",
+     "hint": "阴阳怪气拉满",
+     "memory": "ep1_smile_back",
+     "style": "tease",
+     "stats": {
+      "hot": 5
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "4800，还配背锅？",
+       "bg": "office",
+       "expr": "smug"
+      },
+      {
+       "who": "boss",
+       "sp": "老板",
+       "tx": "你什么意思？",
+       "bg": "office",
+       "expr": "shock"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "意思就是，不干了。",
+       "bg": "office",
+       "expr": "cool",
+       "dm": [
+        "阴阳大师",
+        "爽"
+       ]
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "同事们憋笑憋出内伤。",
+       "bg": "office",
+       "expr": "normal"
+      }
+     ]
+    },
+    {
+     "label": "直接投屏",
+     "hint": "不废话，上证据",
+     "memory": "ep1_project_first",
+     "style": "flirt",
+     "stats": {
+      "hot": 8
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "先看证据，再看余额。",
+       "bg": "office",
+       "expr": "cool"
+      },
+      {
+       "who": "sys",
+       "sp": "",
+       "tx": "报价单原件，投上了大屏。",
+       "bg": "office",
+       "expr": "normal"
+      },
+      {
+       "who": "boss",
+       "sp": "老板",
+       "tx": "这、这谁让你调的？",
+       "bg": "office",
+       "expr": "shock"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "系统自己，不会撒谎。",
+       "bg": "office",
+       "expr": "smug"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "会议室，鸦雀无声。",
+       "bg": "office",
+       "expr": "normal",
+       "dm": [
+        "证据流打脸",
+        "老板汗流浃背"
+       ]
+      },
+      {
+       "who": "boss",
+       "sp": "老板",
+       "tx": "误会，都是误会……",
+       "bg": "office",
+       "expr": "cry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "顺便，看看我的余额。",
+   "bg": "office",
+   "expr": "cool"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "投屏亮起：余额 5,000,000,000 元。",
+   "bg": "office",
+   "expr": "normal",
+   "fx": "stamp"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "会议室，死一样的安静。",
+   "bg": "office",
+   "expr": "normal",
+   "dm": [
+    "五十亿？！",
+    "我瞎了还是他疯了"
+   ]
+  },
+  {
+   "who": "boss",
+   "sp": "老板",
+   "tx": "这、这是P的图吧？",
+   "bg": "office",
+   "expr": "shock"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "银行短信，念给你听？",
+   "bg": "office",
+   "expr": "smug"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "到账提醒一条接一条弹出。",
+   "bg": "office",
+   "expr": "normal"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "刚才点名的人，腿先软了。",
+   "bg": "office",
+   "expr": "normal"
+  },
+  {
+   "who": "boss",
+   "sp": "老板",
+   "tx": "韦碣哥，先坐下说。",
+   "bg": "office",
+   "expr": "shy"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "刚才还叫我背锅的。",
+   "bg": "office",
+   "expr": "cool"
+  },
+  {
+   "who": "boss",
+   "sp": "老板",
+   "tx": "升职！工资翻十倍！",
+   "bg": "office",
+   "expr": "shock"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "四万八，侮辱谁呢？",
+   "bg": "office",
+   "expr": "smug",
+   "dm": [
+    "四万八侮辱谁呢",
+    "名场面"
+   ]
+  },
+  {
+   "choice_tx": "辞职台词，怎么说最爽？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "office",
+   "expr": "normal",
+   "options": [
+    {
+     "label": "工牌拍桌上",
+     "hint": "干脆利落",
+     "memory": "ep1_badge_slam",
+     "style": "cold",
+     "stats": {
+      "hot": 6
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "辞职。工牌，还你。",
+       "bg": "office",
+       "expr": "cool",
+       "fx": "shake"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "工牌在桌上转了三圈。",
+       "bg": "office",
+       "expr": "normal"
+      },
+      {
+       "who": "boss",
+       "sp": "老板",
+       "tx": "韦碣哥，别冲动啊！",
+       "bg": "office",
+       "expr": "cry"
+      }
+     ]
+    },
+    {
+     "label": "请全场喝奶茶",
+     "hint": "格局打开",
+     "memory": "ep1_milk_tea",
+     "style": "tease",
+     "stats": {
+      "hot": 7
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "全场奶茶，我请。",
+       "bg": "office",
+       "expr": "smug"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "老板那杯，不加糖。",
+       "bg": "office",
+       "expr": "cool"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "同事们欢呼，老板脸绿。",
+       "bg": "office",
+       "expr": "normal",
+       "dm": [
+        "格局！",
+        "不加糖哈哈哈"
+       ]
+      },
+      {
+       "who": "boss",
+       "sp": "老板",
+       "tx": "我、我也想喝甜的……",
+       "bg": "office",
+       "expr": "cry"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "苦日子，适合你。",
+       "bg": "office",
+       "expr": "smug"
+      }
+     ]
+    },
+    {
+     "label": "让老板送我",
+     "hint": "杀人诛心",
+     "memory": "ep1_boss_escort",
+     "style": "flirt",
+     "stats": {
+      "hot": 8
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "送我到电梯，行吗？",
+       "bg": "office",
+       "expr": "cool"
+      },
+      {
+       "who": "boss",
+       "sp": "老板",
+       "tx": "行行行，我送我送！",
+       "bg": "office",
+       "expr": "shock"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "老板一路小跑按电梯。",
+       "bg": "office",
+       "expr": "normal"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "以后开会，别提前了。",
+       "bg": "office",
+       "expr": "smug"
+      },
+      {
+       "who": "boss",
+       "sp": "老板",
+       "tx": "听您的，都听您的！",
+       "bg": "office",
+       "expr": "cry"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "电梯门关上，全场沸腾。",
+       "bg": "office",
+       "expr": "normal",
+       "dm": [
+        "爽文照进现实"
+       ]
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "（内心）三年，值了。",
+       "bg": "office",
+       "expr": "cool"
+      },
+      {
+       "who": "sys",
+       "sp": "",
+       "tx": "辞职生效。自由到账。",
+       "bg": "office",
+       "expr": "normal",
+       "fx": "stamp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "他走出大楼，阳光正好。",
+   "bg": "door",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "先睡三天，再说别的。",
+   "bg": "door",
+   "expr": "smug"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "手机响了，私人银行专线。",
+   "bg": "door",
+   "expr": "normal"
+  },
+  {
+   "who": "elder",
+   "sp": "客户经理",
+   "tx": "章先生，我是您的客户经理。",
+   "bg": "door",
+   "expr": "normal"
+  },
+  {
+   "who": "elder",
+   "sp": "客户经理",
+   "tx": "家族信托的季报，已送达。",
+   "bg": "door",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "放着吧，我在辞职。",
+   "bg": "door",
+   "expr": "cool"
+  },
+  {
+   "who": "elder",
+   "sp": "客户经理",
+   "tx": "需要安排专机散心吗？",
+   "bg": "door",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "不用，我想吃泡面。",
+   "bg": "door",
+   "expr": "smug",
+   "dm": [
+    "专机不如泡面",
+    "这就是境界"
+   ]
+  },
+  {
+   "who": "elder",
+   "sp": "客户经理",
+   "tx": "……好的，祝您躺平愉快。",
+   "bg": "door",
+   "expr": "gap"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "路边摊的豆浆，热气腾腾。",
+   "bg": "breakfast",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "老板，一碗豆浆，两个包子。",
+   "bg": "breakfast",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "这才是人过的日子。",
+   "bg": "breakfast",
+   "expr": "smug"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "喂！听说你辞职了？",
+   "bg": "living",
+   "expr": "shock"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "消息比我本人还快。",
+   "bg": "living",
+   "expr": "normal"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "失业别硬撑，我懂。",
+   "bg": "living",
+   "expr": "cry"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "大炮，我真有钱。",
+   "bg": "living",
+   "expr": "cool"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "少装，我拎啤酒过去。",
+   "bg": "living",
+   "expr": "angry"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "半小时后，门被拍得山响。",
+   "bg": "door",
+   "expr": "normal"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "啤酒泡面，先吃饱再哭。",
+   "bg": "living",
+   "expr": "shock"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "谁哭了？我笑还来不及。",
+   "bg": "living",
+   "expr": "smug"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "房租我先给你垫上。",
+   "bg": "living",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "你这兄弟，没白交。",
+   "bg": "living",
+   "expr": "cool"
+  },
+  {
+   "choice_tx": "死党以为你失业，怎么摊牌？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "living",
+   "expr": "normal",
+   "options": [
+    {
+     "label": "亮出余额",
+     "hint": "简单粗暴",
+     "memory": "ep1_show_buddy",
+     "style": "cold",
+     "stats": {
+      "hot": 4
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "自己看，别喊。",
+       "bg": "living",
+       "expr": "cool"
+      },
+      {
+       "who": "buddy",
+       "sp": "陈大炮",
+       "tx": "五十……五十亿？！",
+       "bg": "living",
+       "expr": "shock",
+       "fx": "shake"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "说了别喊。",
+       "bg": "living",
+       "expr": "smug"
+      },
+      {
+       "who": "buddy",
+       "sp": "陈大炮",
+       "tx": "我兄弟，是个神。",
+       "bg": "living",
+       "expr": "shock"
+      }
+     ]
+    },
+    {
+     "label": "先请火锅",
+     "hint": "吃饱再说",
+     "memory": "ep1_hotpot_first",
+     "style": "tease",
+     "stats": {
+      "hot": 5
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "走，火锅，毛肚自由。",
+       "bg": "living",
+       "expr": "smug"
+      },
+      {
+       "who": "buddy",
+       "sp": "陈大炮",
+       "tx": "你失业还请我？",
+       "bg": "living",
+       "expr": "shock"
+      }
+     ]
+    },
+    {
+     "label": "继续装穷",
+     "hint": "逗他一晚上",
+     "memory": "ep1_fake_poor",
+     "style": "flirt",
+     "stats": {
+      "hot": 6
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "唉，以后靠你养了。",
+       "bg": "living",
+       "expr": "cry"
+      },
+      {
+       "who": "buddy",
+       "sp": "陈大炮",
+       "tx": "放心，有我一口吃的。",
+       "bg": "living",
+       "expr": "cool"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "他把最后一块肉夹给他。",
+       "bg": "living",
+       "expr": "normal"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "（内心）这兄弟，真能处。",
+       "bg": "living",
+       "expr": "normal"
+      },
+      {
+       "who": "buddy",
+       "sp": "陈大炮",
+       "tx": "明天我帮你投简历。",
+       "bg": "living",
+       "expr": "normal"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "简历先放放，看这个。",
+       "bg": "living",
+       "expr": "smug"
+      },
+      {
+       "who": "buddy",
+       "sp": "陈大炮",
+       "tx": "五十亿？你藏了三年？",
+       "bg": "living",
+       "expr": "shock",
+       "fx": "shake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "五十亿？你藏了三年？",
+   "bg": "living",
+   "expr": "shock"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "小声点，我想躺平。",
+   "bg": "living",
+   "expr": "cool"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "火锅翻滚，毛肚自由了。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "以前加班到半夜啊。",
+   "bg": "restaurant",
+   "expr": "cry"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "以后，半夜只有游戏。",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "会员制的，今晚包场。",
+   "bg": "restaurant",
+   "expr": "cool"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "包场吃火锅，你是真逆天。",
+   "bg": "restaurant",
+   "expr": "smug",
+   "dm": [
+    "包场火锅",
+    "逆天兄弟局"
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "回家开黑，连胜到凌晨。",
+   "bg": "living",
+   "expr": "normal"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "你躺平，我带你飞。",
+   "bg": "living",
+   "expr": "smug"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "你先别送人头就行。",
+   "bg": "living",
+   "expr": "cool"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "五连胜。快乐翻倍。",
+   "bg": "living",
+   "expr": "normal",
+   "fx": "sparkle"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "这按摩椅，啥时候买的？",
+   "bg": "living",
+   "expr": "shock"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "刚下单，明天到货。",
+   "bg": "living",
+   "expr": "normal"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "这叫失业生活？",
+   "bg": "living",
+   "expr": "gap"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "酒店套房订好了，周末去。",
+   "bg": "living",
+   "expr": "smug"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "五星？两间房？",
+   "bg": "living",
+   "expr": "shock"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "兄弟局，必须排面。",
+   "bg": "living",
+   "expr": "cool"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "朋友圈弹出一条阴阳怪气。",
+   "bg": "living",
+   "expr": "normal"
+  },
+  {
+   "who": "boss",
+   "sp": "老板",
+   "tx": "4800的人，也敢辞职？",
+   "bg": "living",
+   "expr": "smug"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "他还敢嘲讽你？",
+   "bg": "living",
+   "expr": "angry"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "让他再多蹦一天。",
+   "bg": "living",
+   "expr": "cool"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "你有后手？说来听听。",
+   "bg": "living",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "躺平之前，先清资产。",
+   "bg": "living",
+   "expr": "cool"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "资产清单，越查越厚。",
+   "bg": "living",
+   "expr": "normal"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "这清单，比我命还长。",
+   "bg": "living",
+   "expr": "shock"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "股份、房产、基金，全在。",
+   "bg": "living",
+   "expr": "cool"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "先从前公司，查起。",
+   "bg": "living",
+   "expr": "cool"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "你要回去报仇？",
+   "bg": "living",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "不报仇，清账而已。",
+   "bg": "living",
+   "expr": "cool"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "深夜，手机突然震动。",
+   "bg": "door_night",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "谁半夜发短信？",
+   "bg": "door_night",
+   "expr": "normal"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "短信：收购方沈清晏，明日交割。",
+   "bg": "door_night",
+   "expr": "normal",
+   "fx": "sparkle"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "收购我前公司的人？",
+   "bg": "door_night",
+   "expr": "shock"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "新老板要来了啊。",
+   "bg": "door_night",
+   "expr": "smug"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "有意思，明天去看看。",
+   "bg": "door_night",
+   "expr": "cool"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "先睡个懒觉，再说。",
+   "bg": "door_night",
+   "expr": "smug"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "他关灯躺平，故事才刚开始。",
+   "bg": "door_night",
+   "expr": "normal",
+   "dm": [
+    "沈清晏要来了",
+    "钩子拉满"
+   ]
+  }
+ ],
+ "ep2": [
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "辞职第一天，前公司大门口。",
+   "bg": "door",
+   "expr": "normal",
+   "chapterCard": {
+    "title": "第二集《交割周》",
+    "sub": "收购交割 · 恩人慢慢查",
+    "goal": "陪沈清晏核完这一周的账"
+   }
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "一辆黑车停下，气场先到。",
+   "bg": "door",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "章先生，请留步。",
+   "bg": "door",
+   "expr": "cool",
+   "tone": "cold",
+   "card": {
+    "who": "shen",
+    "name": "沈清晏",
+    "age": 28,
+    "identity": "沈氏集团总裁，收购方代表",
+    "relation": "前公司的收购者，似乎认得他"
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "找我？我们认识吗？",
+   "bg": "door",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "收购交割，需要你签字。",
+   "bg": "door",
+   "expr": "cool",
+   "tone": "cold"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我昨天刚辞职。",
+   "bg": "door",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "竞业合同，还在你名下。",
+   "bg": "door",
+   "expr": "cool"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "你的声音……很耳熟。",
+   "bg": "door",
+   "expr": "gap",
+   "tone": "soft"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "大众嗓子，批发款的。",
+   "bg": "door",
+   "expr": "smug"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "4800的人，也配谈判？",
+   "bg": "door",
+   "expr": "smug"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "你又是谁？",
+   "bg": "door",
+   "expr": "normal"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "她未婚夫，陆天骄。",
+   "bg": "door",
+   "expr": "smug"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "还不是。别乱说。",
+   "bg": "door",
+   "expr": "cool",
+   "tone": "cold"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "一句话，未婚夫当场没面子。",
+   "bg": "door",
+   "expr": "normal",
+   "dm": [
+    "还不是！",
+    "陆天骄破防"
+   ]
+  },
+  {
+   "choice_tx": "陆天骄拱火，怎么回？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "door",
+   "expr": "normal",
+   "options": [
+    {
+     "label": "冷眼无视",
+     "hint": "当他是空气",
+     "memory": "ep2_ignore_lu",
+     "style": "cold",
+     "stats": {
+      "favor": 3,
+      "hot": 2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "沈总，合同在哪签？",
+       "bg": "door",
+       "expr": "cool"
+      },
+      {
+       "who": "lu",
+       "sp": "陆天骄",
+       "tx": "你敢无视我？",
+       "bg": "door",
+       "expr": "angry"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "会议室，请。",
+       "bg": "door",
+       "expr": "cool",
+       "tone": "soft",
+       "stats": {
+        "favor": 2
+       }
+      }
+     ]
+    },
+    {
+     "label": "笑着扎心",
+     "hint": "专挑痛处",
+     "memory": "ep2_sting_lu",
+     "style": "tease",
+     "stats": {
+      "favor": 4,
+      "hot": 4
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "还不是未婚夫，记住了。",
+       "bg": "door",
+       "expr": "smug"
+      },
+      {
+       "who": "lu",
+       "sp": "陆天骄",
+       "tx": "你……你算什么东西！",
+       "bg": "door",
+       "expr": "angry",
+       "fx": "shake"
+      }
+     ]
+    },
+    {
+     "label": "反撩沈总",
+     "hint": "只看她一个",
+     "memory": "ep2_tease_shen1",
+     "style": "flirt",
+     "stats": {
+      "favor": 5,
+      "hot": 3
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "沈总亲自来堵门？",
+       "bg": "door",
+       "expr": "smug"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "公事。别多想。",
+       "bg": "door",
+       "expr": "shy",
+       "tone": "flustered"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "耳根红了，也是公事？",
+       "bg": "door",
+       "expr": "smug"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "……进会议室。",
+       "bg": "door",
+       "expr": "gap",
+       "tone": "flustered",
+       "stats": {
+        "favor": 3
+       }
+      },
+      {
+       "who": "lu",
+       "sp": "陆天骄",
+       "tx": "你们当我不存在？",
+       "bg": "door",
+       "expr": "angry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "会议室，合同堆成小山。",
+   "bg": "office",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "条款看清，再签字。",
+   "bg": "office",
+   "expr": "cool"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "三年竞业，也太狠了。",
+   "bg": "office",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "可以谈，说条件。",
+   "bg": "office",
+   "expr": "cool"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "他懂什么合同？",
+   "bg": "office",
+   "expr": "smug"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "这条，是个坑吧？",
+   "bg": "office",
+   "expr": "cool"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "她抬眼，第一次认真看他。",
+   "bg": "office",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "你看出来了？",
+   "bg": "office",
+   "expr": "shock"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "前公司老套路了。",
+   "bg": "office",
+   "expr": "smug"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "合同落款：法务顾问顾令仪。",
+   "bg": "office",
+   "expr": "normal"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "合同当场，重新修订。",
+   "bg": "office",
+   "expr": "normal",
+   "fx": "stamp"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "交割周，陪我核账。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我是顾问，价钱另算。",
+   "bg": "office",
+   "expr": "smug"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "按小时，你开价。",
+   "bg": "office",
+   "expr": "cool"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "他这是坐地起价！",
+   "bg": "office",
+   "expr": "angry"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "要不你来核账？",
+   "bg": "office",
+   "expr": "smug"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "我、我还有事。",
+   "bg": "office",
+   "expr": "shock"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "陆天骄，你先出去。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "你就这么护着他？",
+   "bg": "office",
+   "expr": "angry"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "公事公办，别闹。",
+   "bg": "office",
+   "expr": "cool"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "辞职第二天，清晨早餐店。",
+   "bg": "breakfast",
+   "expr": "normal"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "她抱着合同，站在豆浆摊前。",
+   "bg": "breakfast",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "附件漏了，送来补签。",
+   "bg": "breakfast",
+   "expr": "cool",
+   "tone": "cold"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "沈总亲自送合同？",
+   "bg": "breakfast",
+   "expr": "smug"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "顺路而已。",
+   "bg": "breakfast",
+   "expr": "gap",
+   "tone": "flustered"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "豆浆，喝一口？",
+   "bg": "breakfast",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "……甜的，还行。",
+   "bg": "breakfast",
+   "expr": "shy",
+   "tone": "soft",
+   "stats": {
+    "favor": 3
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "还行就是好喝。",
+   "bg": "breakfast",
+   "expr": "smug"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "早餐钱，记我账上。",
+   "bg": "breakfast",
+   "expr": "cool"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "核账到中午，漏洞浮出来。",
+   "bg": "office",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "这里，少了三百万。",
+   "bg": "office",
+   "expr": "cool"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "查，一查到底。",
+   "bg": "office",
+   "expr": "angry",
+   "tone": "cold"
+  },
+  {
+   "who": "boss",
+   "sp": "老板",
+   "tx": "误会！都是误会啊！",
+   "bg": "office",
+   "expr": "cry"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我背的锅，账都在这。",
+   "bg": "office",
+   "expr": "cool"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "向章先生，道歉。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold"
+  },
+  {
+   "who": "boss",
+   "sp": "老板",
+   "tx": "章哥，我对不起你！",
+   "bg": "office",
+   "expr": "cry"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "听见了，退下吧。",
+   "bg": "office",
+   "expr": "smug",
+   "dm": [
+    "道歉了！",
+    "三年锅洗清"
+   ]
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "辞职第三天，沈总要买菜。",
+   "bg": "door",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "今晚加班，我做工作餐。",
+   "bg": "door",
+   "expr": "cool"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "你？下厨？",
+   "bg": "door",
+   "expr": "shock"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "菜市场，带路。",
+   "bg": "door",
+   "expr": "cool",
+   "tone": "cold"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "这青菜，多少钱？",
+   "bg": "door",
+   "expr": "cool"
+  },
+  {
+   "who": "elder",
+   "sp": "菜摊大妈",
+   "tx": "三块一把，姑娘。",
+   "bg": "door",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "三毛。不能再多了。",
+   "bg": "door",
+   "expr": "cool",
+   "tone": "cold"
+  },
+  {
+   "who": "elder",
+   "sp": "菜摊大妈",
+   "tx": "你这砍价，砍到根了！",
+   "bg": "door",
+   "expr": "shock"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "沈总，这是菜市场。",
+   "bg": "door",
+   "expr": "gap"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "谈判，不分场合。",
+   "bg": "door",
+   "expr": "cool"
+  },
+  {
+   "choice_tx": "沈总砍价翻车，怎么救场？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "door",
+   "expr": "normal",
+   "options": [
+    {
+     "label": "默默付钱",
+     "hint": "三块而已",
+     "memory": "ep2_pay_veg",
+     "style": "cold",
+     "stats": {
+      "favor": 3
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "大妈，我扫码。",
+       "bg": "door",
+       "expr": "cool"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "我谈判，你付钱？",
+       "bg": "door",
+       "expr": "gap"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "三块钱，别谈崩了。",
+       "bg": "door",
+       "expr": "smug"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "……记账上。",
+       "bg": "door",
+       "expr": "shy",
+       "tone": "soft",
+       "stats": {
+        "favor": 2
+       }
+      }
+     ]
+    },
+    {
+     "label": "教她砍价",
+     "hint": "授人以渔",
+     "memory": "ep2_teach_bargain",
+     "style": "tease",
+     "stats": {
+      "favor": 5,
+      "hot": 2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "砍价先夸，再还价。",
+       "bg": "door",
+       "expr": "cool"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "大妈，菜真新鲜。",
+       "bg": "door",
+       "expr": "shy",
+       "tone": "soft"
+      },
+      {
+       "who": "elder",
+       "sp": "菜摊大妈",
+       "tx": "哎哟，姑娘嘴真甜。",
+       "bg": "door",
+       "expr": "smug"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "两块五，成交吗？",
+       "bg": "door",
+       "expr": "cool"
+      },
+      {
+       "who": "elder",
+       "sp": "菜摊大妈",
+       "tx": "成交！再送你把葱。",
+       "bg": "door",
+       "expr": "normal"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "谈判，我赢了。",
+       "bg": "door",
+       "expr": "smug",
+       "tone": "gap",
+       "stats": {
+        "favor": 4
+       },
+       "dm": [
+        "沈总赢了",
+        "葱是战利品"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "反撩：我养你",
+     "hint": "三块的浪漫",
+     "memory": "ep2_feed_her",
+     "style": "flirt",
+     "stats": {
+      "favor": 4
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "以后买菜，我来。",
+       "bg": "door",
+       "expr": "cool"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "为什么？",
+       "bg": "door",
+       "expr": "gap"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "怕大妈被你谈哭。",
+       "bg": "door",
+       "expr": "smug"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "她对着青菜，沉思良久。",
+   "bg": "office",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "要不，还是泡面吧。",
+   "bg": "office",
+   "expr": "smug"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "我不吃垃圾食品。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "十分钟后，她端着泡面。",
+   "bg": "office",
+   "expr": "normal",
+   "dm": [
+    "真香预警",
+    "沈总蹭泡面"
+   ]
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "……加个蛋，更好。",
+   "bg": "office",
+   "expr": "shy",
+   "tone": "soft",
+   "stats": {
+    "favor": 3
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "沈总，行家啊。",
+   "bg": "office",
+   "expr": "smug"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "三年前雨夜，你在哪？",
+   "bg": "office",
+   "expr": "gap",
+   "tone": "soft"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "在家，躺平。",
+   "bg": "office",
+   "expr": "cool"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "好，我慢慢查。",
+   "bg": "office",
+   "expr": "cool"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "微信，加一下。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "方便发合同附件。",
+   "bg": "office",
+   "expr": "gap",
+   "tone": "flustered",
+   "stats": {
+    "favor": 2
+   }
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "当晚，沈清晏发来微信。",
+   "bg": "living",
+   "expr": "normal",
+   "chat": {
+    "group": false,
+    "members": [
+     "shen"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "当晚 22:03",
+      "type": "system"
+     },
+     {
+      "from": "shen",
+      "tx": "附件二。已发邮箱。",
+      "type": "text"
+     },
+     {
+      "from": "shen",
+      "tx": "青菜。两块五。",
+      "type": "text"
+     },
+     {
+      "from": "shen",
+      "tx": "泡面。加蛋。",
+      "type": "text"
+     },
+     {
+      "from": "shen",
+      "tx": "（语音）明天。九点。别迟到。",
+      "type": "voice",
+      "voice": "SELF",
+      "dur": 4
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "label": "冷处理",
+         "tx": "收到。",
+         "favor": 2,
+         "after": [
+          {
+           "from": "shen",
+           "tx": "嗯。",
+           "type": "text"
+          }
+         ]
+        },
+        {
+         "label": "挑逗",
+         "tx": "沈总汇报工作呢？",
+         "favor": 4,
+         "after": [
+          {
+           "from": "shen",
+           "tx": "公事。",
+           "type": "text"
+          },
+          {
+           "from": "shen",
+           "tx": "……葱。很好吃。",
+           "type": "text"
+          }
+         ]
+        },
+        {
+         "label": "反撩",
+         "tx": "明天泡面，我煮。",
+         "favor": 5,
+         "after": [
+          {
+           "from": "shen",
+           "tx": "加蛋。",
+           "type": "text"
+          },
+          {
+           "from": "shen",
+           "tx": "晚安。",
+           "type": "text"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "辞职第四天，她又来了。",
+   "bg": "breakfast",
+   "expr": "normal"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "早餐店门口，她端着豆浆。",
+   "bg": "breakfast",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "顺路，蹭一口豆浆。",
+   "bg": "breakfast",
+   "expr": "gap",
+   "tone": "flustered"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "沈总顺路顺到这？",
+   "bg": "breakfast",
+   "expr": "smug"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "你话太多了。",
+   "bg": "breakfast",
+   "expr": "shy",
+   "tone": "soft",
+   "stats": {
+    "favor": 3
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "油条分你一半。",
+   "bg": "breakfast",
+   "expr": "normal"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "她接过油条，小口小口吃。",
+   "bg": "breakfast",
+   "expr": "normal",
+   "dm": [
+    "蹭豆浆成瘾",
+    "沈总变味了"
+   ]
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "今晚，沈家私人晚宴。",
+   "bg": "breakfast",
+   "expr": "cool"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "陆家也会来，谈注资。",
+   "bg": "breakfast",
+   "expr": "cool",
+   "tone": "cold"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "跟我有关吗？",
+   "bg": "breakfast",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "你来，镇场子。",
+   "bg": "breakfast",
+   "expr": "gap",
+   "tone": "soft"
+  },
+  {
+   "choice_tx": "沈家私人晚宴，去不去？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "banquet",
+   "expr": "normal",
+   "options": [
+    {
+     "label": "正装赴宴",
+     "hint": "圈层博弈局",
+     "memory": "ep2_banquet_suit",
+     "style": "cold",
+     "stats": {
+      "favor": 5,
+      "hot": 5,
+      "wall": 3
+     },
+     "branch": [
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "沈家老宅，灯火通明。",
+       "bg": "banquet",
+       "expr": "normal"
+      },
+      {
+       "who": "elder",
+       "sp": "沈伯父",
+       "tx": "清晏，这位是？",
+       "bg": "banquet",
+       "expr": "cool"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "交割顾问，章韦碣。",
+       "bg": "banquet",
+       "expr": "cool"
+      },
+      {
+       "who": "lu",
+       "sp": "陆天骄",
+       "tx": "4800的顾问，也上桌？",
+       "bg": "banquet",
+       "expr": "smug"
+      },
+      {
+       "who": "elder",
+       "sp": "沈伯父",
+       "tx": "陆家注资，条件是婚约。",
+       "bg": "banquet",
+       "expr": "cool"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "婚约，我没答应。",
+       "bg": "banquet",
+       "expr": "angry",
+       "tone": "cold"
+      },
+      {
+       "who": "elder",
+       "sp": "沈伯父",
+       "tx": "资金链，你扛得住？",
+       "bg": "banquet",
+       "expr": "cool"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "满桌人，等她低头。",
+       "bg": "banquet",
+       "expr": "normal"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "陆家现金流，也紧吧。",
+       "bg": "banquet",
+       "expr": "cool"
+      },
+      {
+       "who": "lu",
+       "sp": "陆天骄",
+       "tx": "你胡说什么？",
+       "bg": "banquet",
+       "expr": "shock"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "上季财报，我看过。",
+       "bg": "banquet",
+       "expr": "smug"
+      },
+      {
+       "who": "elder",
+       "sp": "沈伯父",
+       "tx": "章先生，消息灵通啊。",
+       "bg": "banquet",
+       "expr": "gap"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "私人银行行长，起身敬酒。",
+       "bg": "banquet",
+       "expr": "normal"
+      },
+      {
+       "who": "elder",
+       "sp": "银行行长",
+       "tx": "章先生，久仰久仰。",
+       "bg": "banquet",
+       "expr": "smug"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "满桌目光，重新打量他。",
+       "bg": "banquet",
+       "expr": "normal",
+       "dm": [
+        "行长亲自敬酒",
+        "这顾问不简单"
+       ]
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "你到底，是谁？",
+       "bg": "banquet",
+       "expr": "gap",
+       "tone": "soft",
+       "stats": {
+        "favor": 4
+       }
+      }
+     ]
+    },
+    {
+     "label": "带泡面去",
+     "hint": "逆天反差",
+     "memory": "ep2_banquet_noodles",
+     "style": "tease",
+     "stats": {
+      "favor": 7,
+      "hot": 8,
+      "wall": 4
+     },
+     "branch": [
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "沈家老宅，名流云集。",
+       "bg": "banquet",
+       "expr": "normal"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "沈总，我自带干粮。",
+       "bg": "banquet",
+       "expr": "smug"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "他掏出一桶泡面。",
+       "bg": "banquet",
+       "expr": "normal",
+       "fx": "shake",
+       "dm": [
+        "带泡面赴宴",
+        "逆天！"
+       ]
+      },
+      {
+       "who": "lu",
+       "sp": "陆天骄",
+       "tx": "你疯了？这是沈家！",
+       "bg": "banquet",
+       "expr": "angry"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "……加蛋了吗？",
+       "bg": "banquet",
+       "expr": "gap",
+       "tone": "gap"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "加了，你那份。",
+       "bg": "banquet",
+       "expr": "smug"
+      },
+      {
+       "who": "elder",
+       "sp": "沈伯父",
+       "tx": "清晏，这位是？",
+       "bg": "banquet",
+       "expr": "cool"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "我的人，章韦碣。",
+       "bg": "banquet",
+       "expr": "cool",
+       "tone": "cold",
+       "stats": {
+        "favor": 5
+       }
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "全场安静，陆天骄脸绿。",
+       "bg": "banquet",
+       "expr": "normal"
+      },
+      {
+       "who": "elder",
+       "sp": "沈伯父",
+       "tx": "陆家注资，条件是婚约。",
+       "bg": "banquet",
+       "expr": "cool"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "注资谈生意，别绑人。",
+       "bg": "banquet",
+       "expr": "cool"
+      },
+      {
+       "who": "lu",
+       "sp": "陆天骄",
+       "tx": "你懂什么家族博弈？",
+       "bg": "banquet",
+       "expr": "angry"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "懂一点，钱的事。",
+       "bg": "banquet",
+       "expr": "smug"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "私人银行行长，起身敬酒。",
+       "bg": "banquet",
+       "expr": "normal"
+      },
+      {
+       "who": "elder",
+       "sp": "银行行长",
+       "tx": "章先生，信托季报送到了。",
+       "bg": "banquet",
+       "expr": "smug"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "满桌人，倒吸一口凉气。",
+       "bg": "banquet",
+       "expr": "normal"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "泡面，分我一半。",
+       "bg": "banquet",
+       "expr": "shy",
+       "tone": "soft",
+       "stats": {
+        "favor": 5
+       }
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "名流晚宴，两人分泡面。",
+       "bg": "banquet",
+       "expr": "normal",
+       "dm": [
+        "名场面",
+        "沈总只吃他的泡面"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "拒绝，在家躺平",
+     "hint": "她亲自上门",
+     "memory": "ep2_banquet_refuse",
+     "style": "flirt",
+     "stats": {
+      "favor": 6,
+      "hot": 2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "不去，我要躺平。",
+       "bg": "living",
+       "expr": "cool"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "晚上九点，门铃响了。",
+       "bg": "door_night",
+       "expr": "normal"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "晚宴提前结束了。",
+       "bg": "door_night",
+       "expr": "gap",
+       "tone": "soft"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "沈总逃席了？",
+       "bg": "door_night",
+       "expr": "smug"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "陆家逼婚，我走了。",
+       "bg": "door_night",
+       "expr": "cool"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "她礼服未换，站在门口。",
+       "bg": "door_night",
+       "expr": "normal"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "进来，泡面刚煮好。",
+       "bg": "living",
+       "expr": "cool"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "……加蛋。",
+       "bg": "living",
+       "expr": "shy",
+       "tone": "soft",
+       "stats": {
+        "favor": 4
+       }
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "礼服配泡面，画面逆天。",
+       "bg": "living",
+       "expr": "normal",
+       "dm": [
+        "礼服吃泡面",
+        "逃席来找他"
+       ]
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "家里人，都站陆家。",
+       "bg": "living",
+       "expr": "cry",
+       "tone": "soft"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "你站自己，就够了。",
+       "bg": "living",
+       "expr": "cool"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "嗯。记住了。",
+       "bg": "living",
+       "expr": "shy",
+       "tone": "soft",
+       "stats": {
+        "favor": 4
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "辞职第五天，竞业谈判桌。",
+   "bg": "office",
+   "expr": "normal"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "签了竞业，滚出行业！",
+   "bg": "office",
+   "expr": "angry"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "五十亿，需要行业？",
+   "bg": "office",
+   "expr": "smug"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "竞业，取消。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "你疯了？为他？",
+   "bg": "office",
+   "expr": "shock"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "我收购，我做主。",
+   "bg": "office",
+   "expr": "cool"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "竞业解除，盖章生效。",
+   "bg": "office",
+   "expr": "normal",
+   "fx": "stamp"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "谢了，沈总。",
+   "bg": "office",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "欠我一顿饭，记着。",
+   "bg": "office",
+   "expr": "gap",
+   "tone": "soft"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "散场时，她对着单车发呆。",
+   "bg": "door_night",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "这锁，怎么开？",
+   "bg": "door_night",
+   "expr": "gap"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "扫码啊，沈总。",
+   "bg": "door_night",
+   "expr": "smug"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "我没骑过这个。",
+   "bg": "door_night",
+   "expr": "shy"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "上来，我教你骑。",
+   "bg": "door_night",
+   "expr": "cool"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "裙子，不太方便。",
+   "bg": "door_night",
+   "expr": "shy",
+   "tone": "flustered"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "扶稳，我推着你。",
+   "bg": "door_night",
+   "expr": "cool",
+   "touch": {
+    "who": "shen",
+    "label": "扶稳她，轻拍头安抚",
+    "need": 5,
+    "zones": [
+     "head",
+     "face"
+    ]
+   },
+   "qte": {
+    "kind": "swipe",
+    "label": "滑动扶稳车把，别让她摔"
+   }
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "你别松手。",
+   "bg": "door_night",
+   "expr": "shy",
+   "tone": "flustered"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "怕了？刚才还高冷。",
+   "bg": "door_night",
+   "expr": "smug"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "没有。专心推车。",
+   "bg": "door_night",
+   "expr": "gap"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "单车摇摇晃晃，骑出十米。",
+   "bg": "door_night",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "哈，真的动了。",
+   "bg": "door_night",
+   "expr": "smug",
+   "tone": "gap",
+   "stats": {
+    "favor": 4
+   },
+   "dm": [
+    "沈总笑了",
+    "反差萌"
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "她忽然回头，看着他。",
+   "bg": "door_night",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "三年前，雨夜车祸。",
+   "bg": "door_night",
+   "expr": "gap",
+   "tone": "soft"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "是你，把我拉出车外。",
+   "bg": "door_night",
+   "expr": "gap",
+   "tone": "soft"
+  },
+  {
+   "choice_tx": "恩人身份被确认，怎么接？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "door_night",
+   "expr": "normal",
+   "options": [
+    {
+     "label": "装到底",
+     "hint": "大众脸警告",
+     "memory": "ep2_deny_hero",
+     "style": "cold",
+     "stats": {
+      "favor": 3
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "认错人了，我大众脸。",
+       "bg": "door_night",
+       "expr": "smug"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "声音，我不会记错。",
+       "bg": "door_night",
+       "expr": "cool"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "我这嗓子，批发款的。",
+       "bg": "door_night",
+       "expr": "smug"
+      }
+     ]
+    },
+    {
+     "label": "半认半逗",
+     "hint": "给她留个念想",
+     "memory": "ep2_half_admit",
+     "style": "tease",
+     "stats": {
+      "favor": 6
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "也许吧，记不清了。",
+       "bg": "door_night",
+       "expr": "cool"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "我记了三年。",
+       "bg": "door_night",
+       "expr": "cry",
+       "tone": "soft"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "那以后，慢慢还。",
+       "bg": "door_night",
+       "expr": "smug"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "还什么？",
+       "bg": "door_night",
+       "expr": "gap"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "泡面，加蛋的那种。",
+       "bg": "door_night",
+       "expr": "smug"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "……好。",
+       "bg": "door_night",
+       "expr": "shy",
+       "tone": "soft",
+       "stats": {
+        "favor": 5
+       },
+       "fx": "hearts"
+      }
+     ]
+    },
+    {
+     "label": "反问她",
+     "hint": "把球踢回去",
+     "memory": "ep2_ask_back",
+     "style": "flirt",
+     "stats": {
+      "favor": 5
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "找到恩人，想怎样？",
+       "bg": "door_night",
+       "expr": "cool"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "想……当面说谢谢。",
+       "bg": "door_night",
+       "expr": "shy",
+       "tone": "flustered"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "现在说，我听着。",
+       "bg": "door_night",
+       "expr": "smug"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "谢谢你，章韦碣。",
+       "bg": "door_night",
+       "expr": "shy",
+       "tone": "soft",
+       "stats": {
+        "favor": 5
+       },
+       "fx": "hearts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "辞职第六天，她带了早餐。",
+   "bg": "breakfast",
+   "expr": "normal"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "私厨餐盒，手冲咖啡。",
+   "bg": "breakfast",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "会员制早餐，尝尝。",
+   "bg": "breakfast",
+   "expr": "cool",
+   "tone": "cold"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "没油条，差点意思。",
+   "bg": "breakfast",
+   "expr": "smug"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "……下次带油条。",
+   "bg": "breakfast",
+   "expr": "gap",
+   "tone": "flustered",
+   "stats": {
+    "favor": 3
+   },
+   "dm": [
+    "她记下了",
+    "沈总变了"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "手冲不错，你冲的？",
+   "bg": "breakfast",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "学了三天。",
+   "bg": "breakfast",
+   "expr": "shy",
+   "tone": "soft"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "喂，新老板漂亮吗？",
+   "bg": "breakfast",
+   "expr": "smug"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "谈工作呢，挂了。",
+   "bg": "breakfast",
+   "expr": "cool"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "懂了，漂亮。",
+   "bg": "breakfast",
+   "expr": "smug"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "辞职第七天，交割庆功宴。",
+   "bg": "banquet",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "交割完成，谢谢各位。",
+   "bg": "banquet",
+   "expr": "cool"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "今晚，我宣布婚期。",
+   "bg": "banquet",
+   "expr": "smug"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "全场哗然，镜头齐刷刷。",
+   "bg": "banquet",
+   "expr": "normal",
+   "fx": "shake"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "我没答应过你。",
+   "bg": "banquet",
+   "expr": "angry",
+   "tone": "cold"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "家族需要，你懂的。",
+   "bg": "banquet",
+   "expr": "smug"
+  },
+  {
+   "who": "elder",
+   "sp": "沈伯父",
+   "tx": "清晏，大局为重。",
+   "bg": "banquet",
+   "expr": "cool"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "没陆家注资，你完了。",
+   "bg": "banquet",
+   "expr": "angry"
+  },
+  {
+   "choice_tx": "陆天骄当众逼婚，怎么站队？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "banquet",
+   "expr": "normal",
+   "options": [
+    {
+     "label": "站她身前",
+     "hint": "无声表态",
+     "memory": "ep2_stand_front",
+     "style": "cold",
+     "stats": {
+      "favor": 6,
+      "hot": 5,
+      "xiuluo": 2
+     },
+     "branch": [
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "他上前一步，挡在她身前。",
+       "bg": "banquet",
+       "expr": "normal"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "她说了，不。",
+       "bg": "banquet",
+       "expr": "cool"
+      },
+      {
+       "who": "lu",
+       "sp": "陆天骄",
+       "tx": "你算什么东西？",
+       "bg": "banquet",
+       "expr": "angry"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "他是我请的顾问。",
+       "bg": "banquet",
+       "expr": "cool",
+       "tone": "cold"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "她站在他身后，没退。",
+       "bg": "banquet",
+       "expr": "normal",
+       "stats": {
+        "favor": 4
+       }
+      }
+     ]
+    },
+    {
+     "label": "笑着拆台",
+     "hint": "专扎痛处",
+     "memory": "ep2_mock_lu",
+     "style": "tease",
+     "stats": {
+      "favor": 5,
+      "hot": 7,
+      "xiuluo": 2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "婚期你定，她同意了吗？",
+       "bg": "banquet",
+       "expr": "smug"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "宾客们憋笑出声。",
+       "bg": "banquet",
+       "expr": "normal",
+       "dm": [
+        "拆台大师"
+       ]
+      },
+      {
+       "who": "lu",
+       "sp": "陆天骄",
+       "tx": "你给我闭嘴！",
+       "bg": "banquet",
+       "expr": "angry",
+       "fx": "shake"
+      }
+     ]
+    },
+    {
+     "label": "牵她离场",
+     "hint": "直接带走",
+     "memory": "ep2_lead_away",
+     "style": "flirt",
+     "stats": {
+      "favor": 8,
+      "hot": 6,
+      "xiuluo": 3
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "沈总，宴会结束了。",
+       "bg": "banquet",
+       "expr": "cool"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "他伸手，她迟疑一秒。",
+       "bg": "banquet",
+       "expr": "normal"
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "……走。",
+       "bg": "banquet",
+       "expr": "shy",
+       "tone": "flustered"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "她把手，放进他掌心。",
+       "bg": "banquet",
+       "expr": "normal",
+       "fx": "hearts"
+      },
+      {
+       "who": "lu",
+       "sp": "陆天骄",
+       "tx": "沈清晏！你敢走？",
+       "bg": "banquet",
+       "expr": "angry"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "两人穿过人群，没回头。",
+       "bg": "banquet",
+       "expr": "normal",
+       "dm": [
+        "牵手离场！",
+        "陆天骄气炸"
+       ]
+      },
+      {
+       "who": "shen",
+       "sp": "沈清晏",
+       "tx": "手，可以松了。",
+       "bg": "banquet",
+       "expr": "shy",
+       "tone": "flustered",
+       "stats": {
+        "favor": 5
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "这婚约，我退了。",
+   "bg": "banquet",
+   "expr": "cool",
+   "tone": "cold"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "你敢退我的婚？",
+   "bg": "banquet",
+   "expr": "angry",
+   "fx": "shake"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "注资取消，你等着瞧！",
+   "bg": "banquet",
+   "expr": "angry"
+  },
+  {
+   "who": "elder",
+   "sp": "沈伯父",
+   "tx": "清晏，你太冲动了。",
+   "bg": "banquet",
+   "expr": "angry"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "我的事，我做主。",
+   "bg": "banquet",
+   "expr": "cool"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "散场时，雨下得正急。",
+   "bg": "door_night",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "我没带伞。",
+   "bg": "door_night",
+   "expr": "gap",
+   "tone": "soft"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我家近，先吹干头发。",
+   "bg": "door_night",
+   "expr": "cool"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "客厅里，她披着毛巾。",
+   "bg": "living",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "没人见过我这样。",
+   "bg": "living",
+   "expr": "shy",
+   "tone": "soft"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "现在，我见过了。",
+   "bg": "living",
+   "expr": "cool"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "不许说出去。",
+   "bg": "living",
+   "expr": "gap",
+   "tone": "flustered",
+   "stats": {
+    "favor": 3
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "退婚，想好了？",
+   "bg": "living",
+   "expr": "normal"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "想好了，不后悔。",
+   "bg": "living",
+   "expr": "cool"
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "不是因为你。",
+   "bg": "living",
+   "expr": "gap",
+   "tone": "flustered"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我可没问这个。",
+   "bg": "living",
+   "expr": "smug",
+   "dm": [
+    "不是因为你",
+    "此地无银"
+   ]
+  },
+  {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "明天，还来公司吗？",
+   "bg": "living",
+   "expr": "gap",
+   "tone": "soft"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "看心情，也看你。",
+   "bg": "living",
+   "expr": "cool"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "她记住他了，这才刚开始。",
+   "bg": "living",
+   "expr": "normal"
+  }
+ ],
+ "ep3": [
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "辞职第十天，老街清晨。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "chapterCard": {
+    "title": "第三集《老街的茶》",
+    "sub": "青梅重逢 · 茶香日常",
+    "goal": "陪唐小棠守住老街茶馆"
+   }
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "茶香飘出半条巷子。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "温杯、醒茶，水声清亮。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "elder",
+   "sp": "老茶客",
+   "tx": "小棠这手艺，绝了。",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "陈老，您慢用。",
+   "bg": "restaurant",
+   "expr": "shy"
+  },
+  {
+   "who": "elder",
+   "sp": "老茶客",
+   "tx": "会员制的老茶，就这味。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "章韦碣？真是你啊！",
+   "bg": "restaurant",
+   "expr": "shock",
+   "card": {
+    "who": "tang",
+    "name": "唐小棠",
+    "age": 26,
+    "identity": "老街茶馆老板",
+    "relation": "青梅竹马 · 老同学"
+   },
+   "stats": {
+    "favor": 2
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "小棠，好久不见。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "八年了，你一点没变。",
+   "bg": "restaurant",
+   "expr": "shy",
+   "tone": "soft"
+  },
+  {
+   "choice_tx": "青梅重逢，怎么打招呼？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "restaurant",
+   "expr": "normal",
+   "options": [
+    {
+     "label": "老实交代",
+     "hint": "辞职躺平中",
+     "memory": "ep3_honest_tang",
+     "style": "cold",
+     "stats": {
+      "favor": 3
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "辞职了，回来躺平。",
+       "bg": "restaurant",
+       "expr": "cool"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "躺平好，先喝茶。",
+       "bg": "restaurant",
+       "expr": "shy",
+       "tone": "soft"
+      }
+     ]
+    },
+    {
+     "label": "逗她",
+     "hint": "童年阴影梗",
+     "memory": "ep3_tease_tang1",
+     "style": "tease",
+     "stats": {
+      "favor": 4
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "那叫……童年阴影。",
+       "bg": "restaurant",
+       "expr": "smug"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "谁让你偷吃我的糖。",
+       "bg": "restaurant",
+       "expr": "angry"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "你练字，我挨罚站。",
+       "bg": "restaurant",
+       "expr": "smug"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "少贫，脸都红了。",
+       "bg": "restaurant",
+       "expr": "shy",
+       "tone": "flustered",
+       "stats": {
+        "favor": 2
+       }
+      }
+     ]
+    },
+    {
+     "label": "夸她",
+     "hint": "茶香人更香",
+     "memory": "ep3_praise_tang",
+     "style": "flirt",
+     "stats": {
+      "favor": 5
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "你变了，更好看了。",
+       "bg": "restaurant",
+       "expr": "cool"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "八年不见，嘴变甜了？",
+       "bg": "restaurant",
+       "expr": "shy",
+       "tone": "flustered"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "她耳根，悄悄红了。",
+       "bg": "restaurant",
+       "expr": "normal",
+       "fx": "hearts"
+      },
+      {
+       "who": "elder",
+       "sp": "老茶客",
+       "tx": "小棠，这小伙子不错。",
+       "bg": "restaurant",
+       "expr": "smug"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "陈老！您喝您的茶！",
+       "bg": "restaurant",
+       "expr": "shock",
+       "tone": "flustered",
+       "dm": [
+        "老茶客助攻",
+        "青梅脸红"
+       ]
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "招牌字，是你写的？",
+       "bg": "restaurant",
+       "expr": "normal"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "嗯，写了整整三天。",
+       "bg": "restaurant",
+       "expr": "shy",
+       "tone": "soft",
+       "stats": {
+        "favor": 3
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "这是我攒钱开的茶馆。",
+   "bg": "restaurant",
+   "expr": "cool"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "好看，有小时候那味。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "新茶，第一杯给你。",
+   "bg": "restaurant",
+   "expr": "shy",
+   "tone": "soft"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "茶香清冽，回甘绵长。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "好喝，像小时候的味道。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "你还记得那个味道？",
+   "bg": "restaurant",
+   "expr": "gap",
+   "tone": "soft"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "你偷茶被罚站那次。",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我陪你站的，忘了？",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "没忘……一直没忘。",
+   "bg": "restaurant",
+   "expr": "shy",
+   "tone": "soft",
+   "stats": {
+    "favor": 3
+   }
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "老章！今晚同学聚会！",
+   "bg": "restaurant",
+   "expr": "shock",
+   "fx": "shake"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "不去，沙发离不开我。",
+   "bg": "restaurant",
+   "expr": "cool"
+  },
+  {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "唐小棠组织的，你真不去？",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "……地址发我。",
+   "bg": "restaurant",
+   "expr": "gap"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "就在我店里，晚上七点。",
+   "bg": "restaurant",
+   "expr": "shy"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "沙发说，它批准了。",
+   "bg": "restaurant",
+   "expr": "smug",
+   "dm": [
+    "沙发批准了",
+    "口嫌体正直"
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "傍晚，茶馆换上暖灯。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "mate",
+   "sp": "赵天豪",
+   "tx": "哟，这不是章韦碣吗？",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "who": "mate",
+   "sp": "赵天豪",
+   "tx": "一般，年薪八十个。",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "who": "mate",
+   "sp": "赵天豪",
+   "tx": "听说你辞职了？月薪四千八？",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "who": "mate",
+   "sp": "赵天豪",
+   "tx": "没工作还来聚会，装什么？",
+   "bg": "restaurant",
+   "expr": "angry"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "赵天豪，说话放尊重点。",
+   "bg": "restaurant",
+   "expr": "angry"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "关心就闭嘴，茶凉了。",
+   "bg": "restaurant",
+   "expr": "cool"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "她真以为我落魄了。",
+   "bg": "restaurant",
+   "expr": "gap"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "韦碣，没事，慢慢找工作。",
+   "bg": "restaurant",
+   "expr": "shy",
+   "tone": "soft"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "茶馆缺人，你随时来。",
+   "bg": "restaurant",
+   "expr": "shy",
+   "tone": "soft",
+   "stats": {
+    "favor": 2
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "包吃包住吗，老板？",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "choice_tx": "赵天豪还在阴阳怪气，你怎么回？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "restaurant",
+   "expr": "normal",
+   "options": [
+    {
+     "label": "冷处理：喝茶不理他",
+     "hint": "气死他不偿命",
+     "memory": "ep3_ignore_zhao",
+     "style": "cold",
+     "stats": {
+      "favor": 3,
+      "hot": 2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "茶不错，再来一杯。",
+       "bg": "restaurant",
+       "expr": "cool"
+      },
+      {
+       "who": "mate",
+       "sp": "赵天豪",
+       "tx": "你……你装什么淡定？",
+       "bg": "restaurant",
+       "expr": "angry"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "还是你沉得住气。",
+       "bg": "restaurant",
+       "expr": "shy",
+       "tone": "soft",
+       "stats": {
+        "favor": 2
+       }
+      }
+     ]
+    },
+    {
+     "label": "挑逗：四千八的快乐你不懂",
+     "hint": "抽象反击",
+     "memory": "ep3_tease_zhao",
+     "style": "tease",
+     "stats": {
+      "favor": 4,
+      "hot": 4
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "四千八的快乐，你不懂。",
+       "bg": "restaurant",
+       "expr": "smug"
+      },
+      {
+       "who": "buddy",
+       "sp": "陈大炮",
+       "tx": "哈哈哈，杀人诛心！",
+       "bg": "restaurant",
+       "expr": "smug"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "你这张嘴，还是损。",
+       "bg": "restaurant",
+       "expr": "shy",
+       "tone": "soft"
+      },
+      {
+       "who": "mate",
+       "sp": "赵天豪",
+       "tx": "你、你给我等着！",
+       "bg": "restaurant",
+       "expr": "angry"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "满桌人，笑作一团。",
+       "bg": "restaurant",
+       "expr": "normal",
+       "dm": [
+        "四千八的快乐",
+        "名场面"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "反撩：只看小棠",
+     "hint": "当他不存在",
+     "memory": "ep3_only_tang",
+     "style": "flirt",
+     "stats": {
+      "favor": 5,
+      "hot": 2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "小棠，茶艺再露一手？",
+       "bg": "restaurant",
+       "expr": "cool"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "看好了，凤凰三点头。",
+       "bg": "restaurant",
+       "expr": "shy",
+       "tone": "soft",
+       "stats": {
+        "favor": 3
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "mate",
+   "sp": "赵天豪",
+   "tx": "来，敬章总一杯白的！",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "who": "mate",
+   "sp": "赵天豪",
+   "tx": "不喝，就是不给面子。",
+   "bg": "restaurant",
+   "expr": "angry"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "够了，聚会不是灌酒局。",
+   "bg": "restaurant",
+   "expr": "angry"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "这杯我替他喝。",
+   "bg": "restaurant",
+   "expr": "cool"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "小棠，放下。",
+   "bg": "restaurant",
+   "expr": "cool"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "他换上茶水，举杯。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "以茶代酒，敬老同学。",
+   "bg": "restaurant",
+   "expr": "cool"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "酒过三巡，账单来了。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "mate",
+   "sp": "赵天豪",
+   "tx": "这顿我请，谁也别抢。",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "服务员递上账单：八千六。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "mate",
+   "sp": "赵天豪",
+   "tx": "八、八千六？茶这么贵？",
+   "bg": "restaurant",
+   "expr": "shock"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "你们点的是镇店老茶。",
+   "bg": "restaurant",
+   "expr": "cool"
+  },
+  {
+   "who": "mate",
+   "sp": "赵天豪",
+   "tx": "那……大家 AA 吧？",
+   "bg": "restaurant",
+   "expr": "gap"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "记我账上，刷卡。",
+   "bg": "restaurant",
+   "expr": "cool"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "滴——付款成功，八千六。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "fx": "stamp"
+  },
+  {
+   "who": "mate",
+   "sp": "赵天豪",
+   "tx": "你不是月薪四千八吗？！",
+   "bg": "restaurant",
+   "expr": "shock",
+   "fx": "shake"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "花呗分期，快乐无价。",
+   "bg": "restaurant",
+   "expr": "smug",
+   "dm": [
+    "分期快乐",
+    "赵天豪傻眼"
+   ]
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "韦碣，你疯啦？",
+   "bg": "restaurant",
+   "expr": "shock"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "你的店，不能让你亏。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "stats": {
+    "favor": 3
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "转我一杯茶就行。",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "who": "mate",
+   "sp": "赵天豪",
+   "tx": "我、我去个洗手间。",
+   "bg": "restaurant",
+   "expr": "cry"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "聚会散场，老街安静下来。",
+   "bg": "door_night",
+   "expr": "normal"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "今天，谢谢你撑场。",
+   "bg": "door_night",
+   "expr": "shy",
+   "tone": "soft"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "青梅的场，必须撑。",
+   "bg": "door_night",
+   "expr": "cool"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "当晚，唐小棠微信轰炸。",
+   "bg": "living",
+   "expr": "normal",
+   "chat": {
+    "group": false,
+    "members": [
+     "tang"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "当晚 22:47",
+      "type": "system"
+     },
+     {
+      "from": "tang",
+      "tx": "（语音）章韦碣！！八千六！！",
+      "type": "voice",
+      "voice": "SELF",
+      "dur": 3
+     },
+     {
+      "from": "tang",
+      "tx": "（语音）镇店老茶你也敢刷！你是不是傻！",
+      "type": "voice",
+      "voice": "SELF",
+      "dur": 5
+     },
+     {
+      "from": "tang",
+      "tx": "赵天豪在洗手间躲了十分钟哈哈哈",
+      "type": "text"
+     },
+     {
+      "from": "tang",
+      "tx": "[表情包：茶杯砸头]",
+      "type": "text"
+     },
+     {
+      "from": "tang",
+      "tx": "（语音）明天来店里！我给你泡最好的！",
+      "type": "voice",
+      "voice": "SELF",
+      "dur": 4
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "label": "冷处理：装睡",
+         "tx": "装睡中，勿扰。",
+         "favor": 2,
+         "after": [
+          {
+           "from": "tang",
+           "tx": "（语音）装睡？我看见你在线了！",
+           "type": "voice",
+           "voice": "SELF",
+           "dur": 3
+          }
+         ]
+        },
+        {
+         "label": "挑逗：一辈子茶",
+         "tx": "转我一辈子茶就行。",
+         "favor": 4,
+         "after": [
+          {
+           "from": "tang",
+           "tx": "一辈子？你想得美！",
+           "type": "text"
+          },
+          {
+           "from": "tang",
+           "tx": "[表情包：脸红茶壶]",
+           "type": "text"
+          }
+         ]
+        },
+        {
+         "label": "反撩：明天讨债",
+         "tx": "明天准时讨债，老板。",
+         "favor": 5,
+         "after": [
+          {
+           "from": "tang",
+           "tx": "（语音）来就来！谁怕谁！",
+           "type": "voice",
+           "voice": "SELF",
+           "dur": 3
+          },
+          {
+           "from": "tang",
+           "tx": "……路上慢点。",
+           "type": "text"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "辞职第十一天，茶馆日常。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "这家糖水，我从小吃到大。",
+   "bg": "restaurant",
+   "expr": "shy"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "老板，两碗，多加芋圆。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "你还记得我爱吃芋圆？",
+   "bg": "restaurant",
+   "expr": "gap",
+   "tone": "soft"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "你的事，我都记得。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "stats": {
+    "favor": 3
+   }
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "少来，吃你的糖水。",
+   "bg": "restaurant",
+   "expr": "shy",
+   "tone": "flustered"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "回店，后厨传来水声。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "糟了，水管又爆了！",
+   "bg": "restaurant",
+   "expr": "shock",
+   "fx": "shake"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "水柱喷起，茶具遭殃。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "总阀在哪？带路。",
+   "bg": "restaurant",
+   "expr": "cool"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "墙角！快，茶要泡坏了！",
+   "bg": "restaurant",
+   "expr": "shock"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "扶稳梯子，我来关。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "qte": {
+    "kind": "tap",
+    "label": "连点拧紧总阀，止住水柱！"
+   }
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "咔哒——水柱停了。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "fx": "sparkle"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "你还会修水管？",
+   "bg": "restaurant",
+   "expr": "shock"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "四千八的男人，啥都会。",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "换垫圈、缠生料带。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "动作挺熟练嘛。",
+   "bg": "restaurant",
+   "expr": "gap"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "以前出租屋，练出来的。",
+   "bg": "restaurant",
+   "expr": "cool"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "水管修好，一滴不漏。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "喏，毛巾，擦擦脸。",
+   "bg": "restaurant",
+   "expr": "shy",
+   "tone": "soft"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "她踮脚，替他擦水珠。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "fx": "hearts"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "唐老板，服务真好。",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "修水管的报酬，就这一杯茶。",
+   "bg": "restaurant",
+   "expr": "shy",
+   "tone": "flustered",
+   "stats": {
+    "favor": 3
+   },
+   "dm": [
+    "擦脸杀",
+    "心动萌芽"
+   ]
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "手机震了，沈清晏的微信。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "沈清晏学砍价，翻车了。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "chat": {
+    "group": false,
+    "members": [
+     "shen"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "下午 15:20",
+      "type": "system"
+     },
+     {
+      "from": "shen",
+      "tx": "菜市场。",
+      "type": "text"
+     },
+     {
+      "from": "shen",
+      "tx": "三块。砍成五块。",
+      "type": "text"
+     },
+     {
+      "from": "shen",
+      "tx": "大妈。送葱。",
+      "type": "text"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "label": "冷处理",
+         "tx": "嗯。",
+         "favor": 2,
+         "after": [
+          {
+           "from": "shen",
+           "tx": "你敷衍。",
+           "type": "text"
+          }
+         ]
+        },
+        {
+         "label": "挑逗",
+         "tx": "反向砍价，沈总厉害。",
+         "favor": 4,
+         "after": [
+          {
+           "from": "shen",
+           "tx": "大妈夸我嘴甜。",
+           "type": "text"
+          },
+          {
+           "from": "shen",
+           "tx": "葱。分你。",
+           "type": "text"
+          }
+         ]
+        },
+        {
+         "label": "反撩",
+         "tx": "葱留着，明天煮面。",
+         "favor": 5,
+         "after": [
+          {
+           "from": "shen",
+           "tx": "加蛋。",
+           "type": "text"
+          },
+          {
+           "from": "shen",
+           "tx": "明天见。",
+           "type": "text"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "谁的微信，笑成这样？",
+   "bg": "restaurant",
+   "expr": "gap"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "一个学砍价的，翻车了。",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "哦……女的吧？",
+   "bg": "restaurant",
+   "expr": "gap",
+   "tone": "soft"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "吃醋了？",
+   "bg": "restaurant",
+   "expr": "smug"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "谁吃醋了！喝你的茶！",
+   "bg": "restaurant",
+   "expr": "shock",
+   "tone": "flustered",
+   "stats": {
+    "favor": 2
+   },
+   "dm": [
+    "小棠吃醋",
+    "修罗场预热"
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "傍晚，茶馆打烊前。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "还记得我们的约定吗？",
+   "bg": "restaurant",
+   "expr": "shy",
+   "tone": "soft"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "长大开店，你当老板。",
+   "bg": "restaurant",
+   "expr": "normal"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "你当……免费打工的。",
+   "bg": "restaurant",
+   "expr": "shy",
+   "tone": "soft"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "不许反悔，听见没？",
+   "bg": "restaurant",
+   "expr": "gap",
+   "tone": "soft",
+   "stats": {
+    "favor": 3
+   }
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "门外，房东拎着合同来了。",
+   "bg": "door",
+   "expr": "normal"
+  },
+  {
+   "who": "elder",
+   "sp": "房东",
+   "tx": "小棠，下月房租翻倍。",
+   "bg": "door",
+   "expr": "cool"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "翻倍？合同还没到期！",
+   "bg": "door",
+   "expr": "shock"
+  },
+  {
+   "who": "elder",
+   "sp": "房东",
+   "tx": "有人出高价，整租老街。",
+   "bg": "door",
+   "expr": "smug"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "交不起，就得关门了……",
+   "bg": "door",
+   "expr": "cry"
+  },
+  {
+   "who": "elder",
+   "sp": "房东",
+   "tx": "三天，给我答复。",
+   "bg": "door",
+   "expr": "cool"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "房东走后，她站在招牌下。",
+   "bg": "door_night",
+   "expr": "normal"
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "这店，我攒了八年。",
+   "bg": "door_night",
+   "expr": "cry",
+   "tone": "soft"
+  },
+  {
+   "choice_tx": "房东涨租未决，你怎么表态？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "door_night",
+   "expr": "normal",
+   "options": [
+    {
+     "label": "冷处理：陪她算账",
+     "hint": "先摸清底细",
+     "memory": "ep3_calc_rent",
+     "style": "cold",
+     "stats": {
+      "favor": 4
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "账本拿来，我陪你算。",
+       "bg": "door_night",
+       "expr": "cool"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "你还会算账？",
+       "bg": "door_night",
+       "expr": "gap"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "四千八的男人，啥都会。",
+       "bg": "door_night",
+       "expr": "smug"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "……那，拜托你了。",
+       "bg": "door_night",
+       "expr": "shy",
+       "tone": "soft",
+       "stats": {
+        "favor": 3
+       }
+      }
+     ]
+    },
+    {
+     "label": "挑逗：租金我包了",
+     "hint": "被她拒绝",
+     "memory": "ep3_pay_rent",
+     "style": "tease",
+     "stats": {
+      "favor": 3,
+      "hot": 2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "租金，我先垫上。",
+       "bg": "door_night",
+       "expr": "cool"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "不要，我自己想办法。",
+       "bg": "door_night",
+       "expr": "angry"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "行，听唐老板的。",
+       "bg": "door_night",
+       "expr": "smug"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "但你得陪我想办法。",
+       "bg": "door_night",
+       "expr": "shy",
+       "tone": "soft",
+       "stats": {
+        "favor": 3
+       }
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "遵命，老板。",
+       "bg": "door_night",
+       "expr": "cool"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "她破涕为笑。",
+       "bg": "door_night",
+       "expr": "normal",
+       "fx": "sparkle"
+      }
+     ]
+    },
+    {
+     "label": "反撩：这条街我陪你守",
+     "hint": "把话说满",
+     "memory": "ep3_guard_street",
+     "style": "flirt",
+     "stats": {
+      "favor": 6,
+      "hot": 3
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "这条街，我陪你守着。",
+       "bg": "door_night",
+       "expr": "cool"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "你拿什么守？四千八？",
+       "bg": "door_night",
+       "expr": "cry",
+       "tone": "soft"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "拿命守，够不够？",
+       "bg": "door_night",
+       "expr": "smug"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "她愣住，眼圈红了。",
+       "bg": "door_night",
+       "expr": "normal",
+       "fx": "hearts"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "章韦碣，你别招我哭。",
+       "bg": "door_night",
+       "expr": "cry",
+       "tone": "soft",
+       "stats": {
+        "favor": 4
+       }
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "哭完，明天想办法。",
+       "bg": "door_night",
+       "expr": "cool"
+      },
+      {
+       "who": "tang",
+       "sp": "唐小棠",
+       "tx": "嗯。明天见。",
+       "bg": "door_night",
+       "expr": "shy",
+       "tone": "soft"
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "老街的灯，一盏盏亮起。",
+       "bg": "door_night",
+       "expr": "normal",
+       "dm": [
+        "守街宣言",
+        "心动了"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "明天见，章韦碣。",
+   "bg": "door_night",
+   "expr": "shy",
+   "tone": "soft"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "明天见，小棠。",
+   "bg": "door_night",
+   "expr": "cool"
+  },
+  {
+   "who": "sys",
+   "sp": "",
+   "tx": "房租的事，还没完。",
+   "bg": "door_night",
+   "expr": "normal"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "茶香里，心动悄悄萌芽。",
+   "bg": "door_night",
+   "expr": "normal"
+  }
+ ]
+}

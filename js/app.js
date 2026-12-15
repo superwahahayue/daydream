@@ -8,15 +8,16 @@ const $ = (id) => document.getElementById(id);
 const SAVE_MAIN = "meinv.save.main", SAVE_BAK = "meinv.save.bak", SAVE_MANUAL = "meinv.save.manual", PREFS = "meinv.prefs", GALLERY_KEY = "meinv.gallery", ALBUM_KEY = "meinv.album";
 
 const CHAPTERS = [
-{ id: "p01", no: "序", short: "序章", title: "序章《辞职那天》"},
-{ id: "c101", no: "一", short: "第一章", title: "第一章《收购他的前公司》"},
-{ id: "c201", no: "二", short: "第二章", title: "第二章《同学聚会》"},
-{ id: "c301", no: "三", short: "第三章", title: "第三章《复查通知》"},
-{ id: "c401", no: "四", short: "第四章", title: "第四章《只谈生意》"},
-{ id: "c501", no: "五", short: "第五章", title: "第五章《误入卡座》"},
-{ id: "c601", no: "六", short: "第六章", title: "第六章《榜一掉马》"},
-{ id: "c701", no: "七", short: "第七章", title: "第七章《隔壁民宿》"},
-{ id: "c801", no: "终", short: "终章", title: "终章《慢慢来的人》"},
+{ id: "p01", no: "一", short: "第一集", title: "第一集《辞职那天》"},
+{ id: "c101", no: "二", short: "第二集", title: "第二集《交割周》"},
+{ id: "c201", no: "三", short: "第三集", title: "第三集《老街的茶》"},
+{ id: "c301", no: "四", short: "第四集", title: "第四集《一碗丝瓜汤》"},
+{ id: "c401", no: "五", short: "第五集", title: "第五集《拍卖行里没有爱情》"},
+{ id: "c501", no: "六", short: "第六集", title: "第六集《躺平创业》"},
+{ id: "c601", no: "七", short: "第七集", title: "第七集《误入卡座》"},
+{ id: "c701", no: "八", short: "第八集", title: "第八集《榜一掉马》"},
+{ id: "c801", no: "九", short: "第九集", title: "第九集《海岛来信》"},
+{ id: "c901", no: "终", short: "终集", title: "终集《慢慢来的人》"},
 ];
 const ENDINGS = [
 { id: "shen", title: "沈清晏结局"}, { id: "lin", title: "林晚晴结局"},
@@ -74,9 +75,9 @@ for (const mid of seen) { const nd = NODES[mid];
   if (nd && nd.chat && nd.chat.group) ib.groupUnlocked = true; }
 /* v11: readSet推断已移除，联系人只随聊天节点解锁 */
 /* v10旧存档迁移:按章节推断已认识联系人(序沈+死党/一唐林/二顾/三姜苏/四许+群聊) */
-const MIGRATE = [["buddy"],["shen"],["tang"],["lin"],["gu"],["jiang"],["su"],["xu"]];
-for (let ci = 0; ci <= Math.min(chapterIdx || 0, 7); ci++) for (const m of MIGRATE[ci]) if (!ib.contacts.includes(m)) ib.contacts.push(m);
-if ((chapterIdx || 0) >= 8) ib.groupUnlocked = true;
+const MIGRATE = [["buddy"],["shen"],["tang"],["lin"],["gu"],[],[],[],[],[]]; /* v12:姜/苏/许靠地点选择认识,不按集推断 */
+for (let ci = 0; ci <= Math.min(chapterIdx || 0, 9); ci++) for (const m of MIGRATE[ci]) if (!ib.contacts.includes(m)) ib.contacts.push(m);
+if ((chapterIdx || 0) >= 9) ib.groupUnlocked = true;
 ib.contacts = CONTACT_ORDER.filter((x) => ib.contacts.includes(x));
 return ib;
 }
@@ -138,7 +139,7 @@ return null;
 function chapterIdxFor(id, node) {
 const exact = CHAPTERS.findIndex((ch) => ch.id === id);
 if (exact >= 0) return exact;
-const m = /^c([1-8])\d+$/.exec(id || ""); // c1xx..c8xx v11九章
+const m = /^c([1-9])\d+$/.exec(id || ""); // c1xx..c9xx v12十集
 if (m) return Number(m[1]);
 const name = chapterNameOf(node);
 if (name) {
@@ -810,6 +811,7 @@ if (c.onlyIf && !condMet(c.onlyIf)) return false;
 if (c.hideIf && condMet(c.hideIf)) return false;
 return true;
 });
+if (!list.length) list = (node.choices || []).map((c) => Object.assign({}, c)); /* 章节直达无旗标兜底 */
 for (const c of list) {
 if (c.labelByFlag) c.label = flagText(c.labelByFlag, c.label);
 c.label = String(c.label).replace("{firstReplyName}", state.inbox.firstReplyWho ? charInfo(state.inbox.firstReplyWho).name : "她");
@@ -1234,14 +1236,15 @@ document.addEventListener("pointerup", () => { clearTimeout(holdTimer); start = 
    点击继续 / 跳过按钮 / Esc 跳过；MEINV.introCards=false 可关自动章节卡（QA 用）。 */
 const CHAPTER_GOALS = {
 p01: "目标：辞职躺平，先过好自己的日子",
-c101: "目标：陪沈清晏交割完，慢慢来",
-c201: "目标：同学聚会撑场，青梅重逢",
+c101: "目标：交割周，慢慢来",
+c201: "目标：守住老街茶馆",
 c301: "目标：复查别迟到，汤要喝完",
 c401: "目标：只谈生意，条款见真章",
-c501: "目标：酒吧救场，守住她的巡演",
-c601: "目标：直播翻车救场，谈成合作",
-c701: "目标：海岛民宿，陪她自立",
-c801: "目标：慢慢来的人，今天有答案",
+c501: "目标：躺平创业，今晚去哪玩",
+c601: "目标：去哪里，遇见谁",
+c701: "目标：错过的人，还会回来吗",
+c801: "目标：旅行去哪，遇见谁",
+c901: "目标：慢慢来的人，今天有答案",
 };
 let introDoneCb = null, introTypeTimer = null;
 function showIntro(spec, done) {
@@ -1736,7 +1739,7 @@ return '<div class="gallery-card' + (has ? "" : " locked") + '" data-ending="' +
 ? '<span class="g-heart">💞</span><span class="g-note">结局 CG · 素材待接入</span>'
 : '<span class="g-heart">?</span><span class="g-note">未解锁</span>') + "</div>" +
 '<div class="gallery-title">' + (has ? (meta.title || e.title) : "???") + "</div>" +
-'<div class="gallery-sub">' + (has ? (meta.sub || "") : "尚未到达的结局") + "</div></div>";
+'<div class="gallery-sub">' + (has ? (meta.sub || "") : (["jiang","su","xu","all"].includes(e.id) ? "换个地点，也许会遇见她" : "尚未到达的结局")) + "</div></div>";
 }).join("");
 const albumPhoto = state.flags.photo || (() => { try { return localStorage.getItem(ALBUM_KEY); } catch (err) { return null; } })();
 const albumEl = $("albumCard");
@@ -2079,4 +2082,4 @@ toggleAuto, setAuto, isAuto: () => autoPlaying, setHideUI, openLightbox, closeLi
 charCandidates, costumeExpr, playVoice, playVoiceFile, playPop, applyStats, voiceStats, fxStats,
 showChoices, resolveChoices, resolveNext, condMet, save, loadSave, touchReact, updateHUD, openInboxLater, rescueAvailable, showSysTip, touchStats, touchSpecOf, endTouch, showIntro, closeIntro,
 setIntroCards: (v) => { window.MEINV_INTRO_CARDS = !!v; },
-overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "zwj-v10-visual"};
+overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "zwj-v12-organic"};
