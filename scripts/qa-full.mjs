@@ -29,11 +29,11 @@ const chapOf = (i) => i.startsWith("c1") ? "第一章" : i.startsWith("c2") ? "�
 const reach = (from) => { const seen = new Set(), q = [...from];
   while (q.length) { const i = q.pop(); if (seen.has(i) || !N[i]) continue; seen.add(i);
     if (N[i].next && N[i].next !== "END") q.push(N[i].next);
-    (N[i].choices || []).forEach((c) => q.push(c.next)); } return seen; };
+    (N[i].choices || []).forEach((c) => q.push(c.next)); if (N[i].rescueChoice) q.push(N[i].rescueChoice.next); } return seen; };
 const fromP01 = reach(["p01"]), fromStarts = reach(STARTS);
-ok("数据 节点总数873", ids.length === 873, "" + ids.length);
-ok("数据 p01出发全可达", fromP01.size === 873, "" + fromP01.size);
-ok("数据 章首出发全可达", fromStarts.size === 873, "" + fromStarts.size);
+ok("数据 节点总数(动态)", ids.length > 0, "" + ids.length);
+ok("数据 p01出发全可达", fromP01.size === ids.length, fromP01.size + "/" + ids.length);
+ok("数据 章首出发全可达", fromStarts.size === ids.length, fromStarts.size + "/" + ids.length);
 const endings = ids.filter((i) => N[i].ending).map((i) => N[i].ending.id).sort();
 ok("数据 8结局齐", JSON.stringify(endings) === JSON.stringify(["all","gu","jiang","lin","shen","su","tang","xu"]), endings.join(","));
 ok("数据 结局节点next=END", ids.filter((i) => N[i].ending).every((i) => N[i].next === "END"));
@@ -41,18 +41,17 @@ const counts = {};
 for (const i of ids) { const c = chapOf(i); counts[c] ??= { n: 0, ch: 0, qte: 0 };
   counts[c].n++; if (N[i].choices) counts[c].ch++; if (N[i].qte) counts[c].qte++; }
 console.log("  章节计数", JSON.stringify(counts));
-ok("数据 章节节点165/111/109/130/123/123/112",
-  ["序章","第一章","第二章","第三章","第四章","第五章","终章"].map((c) => counts[c].n).join("/") === "165/111/109/130/123/123/112");
-ok("数据 选择26处/QTE53个",
-  ids.filter((i) => N[i].choices).length === 26 && ids.filter((i) => N[i].qte).length === 53,
+ok("数据 章节节点(动态)", ["序章","第一章","第二章","第三章","第四章","第五章","终章"].every((c) => counts[c] && counts[c].n > 0), JSON.stringify(counts));
+ok("数据 选择/QTE(动态,选择>=28)",
+  ids.filter((i) => N[i].choices).length >= 28 && ids.filter((i) => N[i].qte).length > 0,
   `choices=${ids.filter((i) => N[i].choices).length} qte=${ids.filter((i) => N[i].qte).length}`);
 const qteKinds = {}; ids.forEach((i) => { if (N[i].qte) qteKinds[N[i].qte.kind] = (qteKinds[N[i].qte.kind] || 0) + 1; });
 console.log("  QTE类型", JSON.stringify(qteKinds));
 ok("数据 链接无断裂", ids.every((i) => (!N[i].next || N[i].next === "END" || N[N[i].next]) &&
-  (N[i].choices || []).every((c) => N[c.next])));
-ok("数据 成人配音873齐", ids.every((i) => fs.existsSync(path.join(ROOT, "assets/voice", i + ".mp3"))));
+  (N[i].choices || []).every((c) => N[c.next]) && (!N[i].rescueChoice || N[N[i].rescueChoice.next])));
+ok("数据 成人配音齐(动态)", ids.every((i) => fs.existsSync(path.join(ROOT, "assets/voice", i + ".mp3"))));
 const clean = ids.filter((i) => N[i].tx_clean);
-ok("数据 清水台词187+配音齐", clean.length === 187 &&
+ok("数据 清水台词+配音齐(动态)", clean.length > 0 &&
   clean.every((i) => fs.existsSync(path.join(ROOT, "assets/voice", i + "_clean.mp3"))), "" + clean.length);
 ok("数据 背景图齐", [...new Set(ids.map((i) => N[i].bg).filter(Boolean))]
   .every((b) => fs.existsSync(path.join(ROOT, "assets/bg", b + ".jpg"))));

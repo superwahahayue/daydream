@@ -412,20 +412,29 @@
    "bg": "restaurant",
    "choices": [
     {
-     "label": "严肃拒绝",
-     "next": "c1a01"
+     "label": "另一双给相亲对象，严肃拒绝贵菜",
+     "next": "c1a01",
+     "set": {
+      "chop": "gold"
+     }
     },
     {
-     "label": "装穷到底",
-     "next": "c1b01"
+     "label": "另一双先摆着，等她干哥哥",
+     "next": "c1b01",
+     "set": {
+      "chop": "bro"
+     }
     },
     {
-     "label": "点最便宜的",
-     "next": "c1c01"
+     "label": "两双都自己用，白饭左右开弓",
+     "next": "c1c01",
+     "set": {
+      "chop": "self"
+     }
     }
    ],
    "sp": "章韦碣",
-   "tx": "她把菜单推过来，下巴抬得老高。如何呢，又能怎？",
+   "tx": "服务员端上白饭，两双筷子。另一双，给谁？如何呢，又能怎？",
    "who": "zhang"
   },
   "c118": {
@@ -908,7 +917,7 @@
     "干哥哥嘴硬"
    ],
    "expr": "smug",
-   "next": "c156",
+   "next": "r03",
    "sp": "干哥哥",
    "tx": "妹妹别慌。肯定是他花钱雇的演员！预制修罗场，懂不懂？",
    "who": "bro"
@@ -929,6 +938,11 @@
      "next": "c1f01"
     }
    ],
+   "rescueChoice": {
+    "label": "✦ 救场：喊{firstReplyName}转移话题",
+    "next": "r03b",
+    "rescue": true
+   },
    "sp": "章韦碣",
    "tx": "七个人围着我。餐厅所有人都在看。怎么办？",
    "who": "zhang"
@@ -1276,7 +1290,7 @@
    "expr": "normal",
    "next": "c1b02",
    "sp": "章韦碣",
-   "tx": "要不……咱俩AA？我这个月花呗还没还完。",
+   "tx": "另一双筷子先摆着。你干哥哥来了，正好用。AA的事，也顺便谈谈。",
    "who": "zhang"
   },
   "c1b02": {
@@ -1923,16 +1937,25 @@
    "bg": "auction",
    "choices": [
     {
-     "label": "严肃拒绝",
-     "next": "c2a01"
+     "label": "喊停：都别拍了",
+     "next": "c2a01",
+     "set": {
+      "auction": "stop"
+     }
     },
     {
-     "label": "装死躺平",
-     "next": "c2b01"
+     "label": "加码：我自己加一千万",
+     "next": "c2b01",
+     "set": {
+      "auction": "raise"
+     }
     },
     {
-     "label": "曼波咒语",
-     "next": "c2c01"
+     "label": "捐晚饭：成交的钱全捐了",
+     "next": "c2c01",
+     "set": {
+      "auction": "donate"
+     }
     }
    ],
    "sp": "章韦碣",
@@ -2153,7 +2176,7 @@
     "一个亿！"
    ],
    "expr": "angry",
-   "next": "c249",
+   "next": "r04",
    "sp": "陆天骄",
    "tx": "我不服！一个亿，我拍下他的晚饭，看你们还怎么抢！",
    "who": "lu"
@@ -2163,6 +2186,14 @@
    "choices": [
     {
      "label": "严肃品鉴",
+     "labelByFlag": {
+      "flag": "auction",
+      "map": {
+       "donate": "严肃品鉴（慈善晚饭）",
+       "raise": "严肃品鉴（我加过码的晚饭）",
+       "stop": "严肃品鉴（凭证上写着喊停）"
+      }
+     },
      "next": "c2d01"
     },
     {
@@ -2663,7 +2694,7 @@
    "fx": "shake",
    "next": "c2b02",
    "sp": "",
-   "tx": "章韦碣往椅子上一倒，严肃装死，不吃压力。",
+   "tx": "加码。我自己出一千万，买我自己的晚饭。谁都别抢。",
    "who": "none"
   },
   "c2b02": {
@@ -2675,7 +2706,7 @@
     "favor": 9999
    },
    "tone": "soft",
-   "tx": "他装死的样子也好可爱。四千万，晚饭我陪他吃，汤我喂。",
+   "tx": "自己买自己？那我出四千万。晚饭我陪他吃，汤我喂。",
    "tx_clean": "四千万。晚饭我陪他吃。",
    "who": "lin"
   },
@@ -2698,7 +2729,7 @@
    "expr": "cool",
    "next": "c2c02",
    "sp": "章韦碣",
-   "tx": "哈基米南北绿豆，曼波曼波。",
+   "tx": "拍归拍，成交的钱，全部捐了。晚饭，还是十五块盖浇饭。",
    "who": "zhang"
   },
   "c2c02": {
@@ -2710,7 +2741,7 @@
    "fx": "sparkle",
    "next": "c2c03",
    "sp": "",
-   "tx": "全场安静三秒。然后拍卖师跟着唱了起来，锤子都忘了落。",
+   "tx": "全场安静三秒。捐一个亿的晚饭？拍卖师锤子都忘了落。",
    "who": "none"
   },
   "c2c03": {
@@ -2722,7 +2753,7 @@
     "favor": 9999,
     "hot": 50
    },
-   "tx": "One day how kind sin yeah！……四千万！我出四千万！",
+   "tx": "捐、捐了？！那我出四千万！做慈善，我也要陪他！",
    "who": "jiang"
   },
   "c2d01": {
@@ -3176,7 +3207,7 @@
   "c3112": {
    "bg": "door_night",
    "expr": "normal",
-   "next": "c3113",
+   "next": "r05",
    "sp": "",
    "tx": "夜深了。微醺的六位大小姐，排队等着扶他回家。",
    "who": "none"
@@ -3189,12 +3220,24 @@
      "next": "c3114"
     },
     {
-     "label": "自己走，躺平",
+     "label": "婉拒：自己走，躺平",
      "next": "c3116"
     },
     {
      "label": "让许曼柔扶",
      "next": "c3118"
+    },
+    {
+     "label": "让递杯的人扶回家",
+     "labelByFlag": {
+      "flag": "drink",
+      "map": {
+       "all": "让递酒的六个人轮流扶",
+       "cola": "让递可乐的林晚晴扶回家",
+       "feed": "让喂酒的人轮流扶回家"
+      }
+     },
+     "next": "r06"
     }
    ],
    "dm": [
@@ -3780,15 +3823,24 @@
    "choices": [
     {
      "label": "全部喝光",
-     "next": "c351"
+     "next": "c351",
+     "set": {
+      "drink": "all"
+     }
     },
     {
      "label": "只喝可乐",
-     "next": "c353"
+     "next": "c353",
+     "set": {
+      "drink": "cola"
+     }
     },
     {
      "label": "让她们喂",
-     "next": "c355"
+     "next": "c355",
+     "set": {
+      "drink": "feed"
+     }
     }
    ],
    "dm": [
@@ -5593,16 +5645,25 @@
    "bg": "beach",
    "choices": [
     {
-     "label": "全部牵，叠罗汉",
-     "next": "c488"
+     "label": "站C位，被六个人包围",
+     "next": "c488",
+     "set": {
+      "photo": "center"
+     }
     },
     {
-     "label": "严肃装死",
-     "next": "c490"
+     "label": "站边上，严肃装死",
+     "next": "c490",
+     "set": {
+      "photo": "edge"
+     }
     },
     {
-     "label": "曼波咒语",
-     "next": "c492"
+     "label": "躺沙滩中间，曼波合照",
+     "next": "c492",
+     "set": {
+      "photo": "lying"
+     }
     }
    ],
    "dm": [
@@ -5612,7 +5673,7 @@
    ],
    "expr": "shock",
    "sp": "",
-   "tx": "篝火旁，六位大小姐同时伸手，要牵章韦碣的手。",
+   "tx": "篝火旁要拍合照。六位大小姐同时伸手——你站哪？",
    "who": "none"
   },
   "c488": {
@@ -5621,13 +5682,13 @@
    "fx": "hearts",
    "next": "c489",
    "sp": "",
-   "tx": "六只手叠在一起，章韦碣的手在最下面。篝火都脸红了。",
+   "tx": "合照C位，六只手叠在他肩上。篝火都脸红了，快门连闪。",
    "who": "none"
   },
   "c489": {
    "bg": "beach",
    "expr": "love",
-   "next": "c494",
+   "next": "r07",
    "sp": "顾令仪",
    "stats": {
     "favor": 9999,
@@ -5642,14 +5703,14 @@
    "expr": "normal",
    "next": "c491",
    "sp": "",
-   "tx": "章韦碣往沙滩上一躺，严肃装死。星星真好看。",
+   "tx": "章韦碣站到合照最边上，严肃装死。六个人全往他那边挤。",
    "who": "none"
   },
   "c491": {
    "bg": "beach",
    "expr": "love",
    "fx": "hearts",
-   "next": "c494",
+   "next": "r07",
    "sp": "林晚晴",
    "stats": {
     "favor": 9999
@@ -5672,7 +5733,7 @@
     "全员被控"
    ],
    "expr": "shock",
-   "next": "c494",
+   "next": "r07",
    "sp": "",
    "stats": {
     "favor": 9999,
@@ -6150,15 +6211,24 @@
    "choices": [
     {
      "label": "严肃装死，趴桌不动",
-     "next": "c514"
+     "next": "c514",
+     "set": {
+      "soup": "playdead"
+     }
     },
     {
      "label": "端碗就喝，一口闷",
-     "next": "c516"
+     "next": "c516",
+     "set": {
+      "soup": "drink"
+     }
     },
     {
      "label": "哈基米南北绿豆，曼波曼波",
-     "next": "c518"
+     "next": "c518",
+     "set": {
+      "soup": "mantra"
+     }
     }
    ],
    "expr": "normal",
@@ -6634,7 +6704,7 @@
   "c548": {
    "bg": "banquet",
    "expr": "shock",
-   "next": "c549",
+   "next": "r08",
    "sp": "章韦碣",
    "tx": "妈，您这汤……是下了什么蛊吗。",
    "who": "zhang"
@@ -6644,6 +6714,14 @@
    "choices": [
     {
      "label": "再炖六碗，人人有份",
+     "labelByFlag": {
+      "flag": "soup",
+      "map": {
+       "drink": "听妈的：再炖六碗",
+       "mantra": "跟小棠唱着再炖六碗",
+       "playdead": "听林晚晴的：再炖六碗"
+      }
+     },
      "next": "c550"
     },
     {
@@ -7142,7 +7220,7 @@
   "c592": {
    "bg": "banquet",
    "expr": "pregnant",
-   "next": "c597",
+   "next": "r09",
    "sp": "许曼柔",
    "stats": {
     "favor": 9999
@@ -7164,7 +7242,7 @@
   "c594": {
    "bg": "banquet",
    "expr": "love",
-   "next": "c597",
+   "next": "r09",
    "sp": "顾令仪",
    "stats": {
     "favor": 9999
@@ -7189,7 +7267,7 @@
    ],
    "expr": "pregnant",
    "fx": "hearts",
-   "next": "c597",
+   "next": "r09",
    "sp": "",
    "stats": {
     "favor": 9999
@@ -7954,15 +8032,24 @@
    "choices": [
     {
      "label": "中式大办，丝瓜汤管够",
-     "next": "c641"
+     "next": "c641",
+     "set": {
+      "wedding": "chinese"
+     }
     },
     {
      "label": "海岛婚礼，包下整座岛",
-     "next": "c643"
+     "next": "c643",
+     "set": {
+      "wedding": "island"
+     }
     },
     {
      "label": "爱你老己，简单领证",
-     "next": "c645"
+     "next": "c645",
+     "set": {
+      "wedding": "simple"
+     }
     }
    ],
    "expr": "normal",
@@ -8039,15 +8126,24 @@
    "choices": [
     {
      "label": "月薪十万，好好干",
-     "next": "c648"
+     "next": "c648",
+     "set": {
+      "security": "salary"
+     }
     },
     {
      "label": "站岗C位，给你镜头",
-     "next": "c650"
+     "next": "c650",
+     "set": {
+      "security": "cpos"
+     }
     },
     {
      "label": "先喝碗丝瓜汤压压惊",
-     "next": "c652"
+     "next": "c652",
+     "set": {
+      "security": "soup"
+     }
     }
    ],
    "expr": "normal",
@@ -8070,7 +8166,7 @@
     "月薪十万"
    ],
    "expr": "love",
-   "next": "c654",
+   "next": "r10",
    "sp": "陆天骄",
    "stats": {
     "favor": 9999
@@ -8093,7 +8189,7 @@
     "你已急哭变感动哭"
    ],
    "expr": "cry",
-   "next": "c654",
+   "next": "r10",
    "sp": "陆天骄",
    "stats": {
     "favor": 9999
@@ -8116,7 +8212,7 @@
     "保安也想结婚"
    ],
    "expr": "shock",
-   "next": "c654",
+   "next": "r10",
    "sp": "陆天骄",
    "stats": {
     "favor": 9999
@@ -9015,7 +9111,7 @@
    "who": "zhang"
   },
   "i01": {
-   "bg": "auction",
+   "bg": "office",
    "choices": [
     {
      "label": "继续听介绍",
@@ -9032,14 +9128,14 @@
    "who": "none"
   },
   "i02": {
-   "bg": "auction",
+   "bg": "office",
    "next": "i03",
    "sp": "",
    "tx": "他只想辞职躺平。可魅力溢出系统，偏偏绑定了他。",
    "who": "none"
   },
   "i03": {
-   "bg": "auction",
+   "bg": "office",
    "dm": [
     "越拒绝越爱",
     "规则简单粗暴"
@@ -9051,7 +9147,7 @@
    "who": "none"
   },
   "i04": {
-   "bg": "auction",
+   "bg": "office",
    "next": "o01",
    "sp": "",
    "tx": "七个女人，七种理由。故事，从他吊老板那天开始。",
@@ -9171,8 +9267,21 @@
      },
      {
       "from": "shen",
+      "tx": "晨会的事，我都听说了。",
+      "txByFlag": {
+       "flag": "boss",
+       "map": {
+        "endure": "晨会你冷笑推眼镜那一下，我看了三遍。这句话她居然还记得——不，是那个眼神，我忘不掉。",
+        "resign": "辞职信拍桌上那一下，帅得我收购都慢了半拍。这句话她居然还记得，记得清清楚楚。",
+        "retort": "晨会那句“四千八的工资，操四千八百万的心”——这句话，她居然还记得。骂得好。"
+       }
+      },
+      "type": "text"
+     },
+     {
+      "from": "shen",
       "img": "assets/char/shen_gap.jpg",
-      "tx": "沈清晏卸了妆，抱着抱枕",
+      "tx": "沈清晏系着小熊围裙，端着一盘家常菜，耳根通红",
       "type": "image"
      },
      {
@@ -10193,7 +10302,7 @@
      {
       "from": "shen",
       "img": "assets/char/shen_gap.jpg",
-      "tx": "沈清晏抱着抱枕，瞪你",
+      "tx": "沈清晏系着小熊围裙，端着一盘家常菜，耳根通红",
       "type": "image"
      },
      {
@@ -10932,14 +11041,14 @@
    "who": "none"
   },
   "o01": {
-   "bg": "auction",
+   "bg": "office",
    "next": "p02",
    "sp": "",
    "tx": "周一早上九点。公司晨会。班味，冲天了。",
    "who": "none"
   },
   "o02": {
-   "bg": "auction",
+   "bg": "office",
    "expr": "angry",
    "fx": "shake",
    "next": "o03",
@@ -10948,7 +11057,7 @@
    "who": "boss"
   },
   "o03": {
-   "bg": "auction",
+   "bg": "office",
    "expr": "angry",
    "next": "o04",
    "sp": "老板",
@@ -10956,7 +11065,7 @@
    "who": "boss"
   },
   "o04": {
-   "bg": "auction",
+   "bg": "office",
    "expr": "normal",
    "next": "o05",
    "sp": "章韦碣",
@@ -10964,7 +11073,7 @@
    "who": "zhang"
   },
   "o05": {
-   "bg": "auction",
+   "bg": "office",
    "expr": "angry",
    "fx": "shake",
    "next": "o06",
@@ -10973,7 +11082,7 @@
    "who": "boss"
   },
   "o06": {
-   "bg": "auction",
+   "bg": "office",
    "dm": [
     "打工人狠狠共情了",
     "预制锅，笑死",
@@ -10986,7 +11095,7 @@
    "who": "zhang"
   },
   "o07": {
-   "bg": "auction",
+   "bg": "office",
    "expr": "cool",
    "fx": "sparkle",
    "next": "o08",
@@ -10995,19 +11104,28 @@
    "who": "zhang"
   },
   "o08": {
-   "bg": "auction",
+   "bg": "office",
    "choices": [
     {
      "label": "忍一手，冷笑推眼镜",
-     "next": "o09"
+     "next": "o09",
+     "set": {
+      "boss": "endure"
+     }
     },
     {
      "label": "当场回怼，火力全开",
-     "next": "o12"
+     "next": "o12",
+     "set": {
+      "boss": "retort"
+     }
     },
     {
      "label": "辞职信拍桌上",
-     "next": "o15"
+     "next": "o15",
+     "set": {
+      "boss": "resign"
+     }
     }
    ],
    "sp": "",
@@ -11015,7 +11133,7 @@
    "who": "none"
   },
   "o09": {
-   "bg": "auction",
+   "bg": "office",
    "expr": "cool",
    "next": "o10",
    "sp": "章韦碣",
@@ -11023,7 +11141,7 @@
    "who": "zhang"
   },
   "o10": {
-   "bg": "auction",
+   "bg": "office",
    "dm": [
     "推眼镜名场面",
     "老板心里发毛了",
@@ -11037,7 +11155,7 @@
    "who": "zhang"
   },
   "o11": {
-   "bg": "auction",
+   "bg": "office",
    "expr": "shock",
    "next": "o18",
    "sp": "老板",
@@ -11045,7 +11163,7 @@
    "who": "boss"
   },
   "o12": {
-   "bg": "auction",
+   "bg": "office",
    "expr": "cool",
    "fx": "shake",
    "next": "o13",
@@ -11054,7 +11172,7 @@
    "who": "zhang"
   },
   "o13": {
-   "bg": "auction",
+   "bg": "office",
    "expr": "normal",
    "next": "o14",
    "sp": "章韦碣",
@@ -11062,7 +11180,7 @@
    "who": "zhang"
   },
   "o14": {
-   "bg": "auction",
+   "bg": "office",
    "dm": [
     "你已急哭",
     "金句连环，夯爆了",
@@ -11075,7 +11193,7 @@
    "who": "boss"
   },
   "o15": {
-   "bg": "auction",
+   "bg": "office",
    "fx": "shake",
    "next": "o16",
    "sp": "",
@@ -11083,7 +11201,7 @@
    "who": "none"
   },
   "o16": {
-   "bg": "auction",
+   "bg": "office",
    "expr": "cool",
    "next": "o17",
    "sp": "章韦碣",
@@ -11091,7 +11209,7 @@
    "who": "zhang"
   },
   "o17": {
-   "bg": "auction",
+   "bg": "office",
    "expr": "shock",
    "next": "o18",
    "sp": "老板",
@@ -11099,7 +11217,7 @@
    "who": "boss"
   },
   "o18": {
-   "bg": "auction",
+   "bg": "office",
    "dm": [
     "五十亿？！",
     "卧虎藏龙实锤",
@@ -11113,7 +11231,7 @@
    "who": "zhang"
   },
   "o19": {
-   "bg": "auction",
+   "bg": "office",
    "expr": "cry",
    "next": "o20",
    "sp": "老板",
@@ -11121,7 +11239,7 @@
    "who": "boss"
   },
   "o20": {
-   "bg": "auction",
+   "bg": "office",
    "dm": [
     "同事：哥带我走",
     "老板破防挽留",
@@ -11133,7 +11251,7 @@
    "who": "none"
   },
   "o21": {
-   "bg": "auction",
+   "bg": "office",
    "expr": "cool",
    "next": "o22",
    "sp": "章韦碣",
@@ -11208,8 +11326,30 @@
   },
   "o30": {
    "bg": "door",
+   "choices": [
+    {
+     "label": "手机翻面扣桌上：不加",
+     "next": "r01",
+     "set": {
+      "refusal": "flip"
+     }
+    },
+    {
+     "label": "名片上画个躺平小人，推回去",
+     "next": "r02",
+     "set": {
+      "refusal": "doodle"
+     }
+    },
+    {
+     "label": "直接拒绝：我要回家躺平",
+     "next": "o31",
+     "set": {
+      "refusal": "direct"
+     }
+    }
+   ],
    "expr": "gap",
-   "next": "o31",
    "sp": "沈清晏",
    "tone": "gap",
    "tx": "不可能！我找了你三年！加微信。现在，立刻。",
@@ -11240,6 +11380,19 @@
    },
    "tone": "soft",
    "tx": "拒绝我？好。沈清晏想要的，从没有得不到的。",
+   "txByFlag": {
+    "flag": "refusal",
+    "map": {
+     "direct": "拒绝我？好。沈清晏想要的，从没有得不到的。",
+     "doodle": "躺平小人？……画得还挺像。拒绝我？好，我更想要了。",
+     "flip": "拒绝我？手机都翻面了。好，沈清晏想要的，从没有得不到的。"
+    },
+    "voiceMap": {
+     "direct": "o32",
+     "doodle": "o32_doodle",
+     "flip": "o32_flip"
+    }
+   },
    "who": "shen"
   },
   "o33": {
@@ -11755,7 +11908,7 @@
    "who": "none"
   },
   "p01": {
-   "bg": "auction",
+   "bg": "office",
    "chapter": "序章《严肃躺平》",
    "chapterCard": {
     "goal": "目标：辞职躺平",
@@ -11768,7 +11921,7 @@
    "who": "none"
   },
   "p02": {
-   "bg": "auction",
+   "bg": "office",
    "expr": "normal",
    "next": "p03",
    "sp": "",
@@ -11776,7 +11929,7 @@
    "who": "zhang"
   },
   "p03": {
-   "bg": "auction",
+   "bg": "office",
    "dm": [
     "卧虎藏龙！",
     "五十亿？？？",
@@ -12661,6 +12814,215 @@
    "tx": "暗恋你十年了。以后谁欺负你，我跟谁拼命。",
    "tx_clean": "暗恋你十年了。以后谁欺负你，我跟谁拼命。",
    "who": "tang"
+  },
+  "r01": {
+   "bg": "door",
+   "expr": "cool",
+   "next": "o32",
+   "sp": "章韦碣",
+   "tx": "手机翻面，扣在桌上。加微信？不加。我要回家躺平，谁都别拦我。",
+   "who": "zhang"
+  },
+  "r02": {
+   "bg": "door",
+   "expr": "cool",
+   "next": "o32",
+   "sp": "章韦碣",
+   "tx": "他在名片背面画了个躺平小人，推回去。微信没有，躺平小人，送你。",
+   "who": "zhang"
+  },
+  "r03": {
+   "bg": "restaurant",
+   "expr": "shock",
+   "next": "c156",
+   "sp": "相亲对象",
+   "tx": "等一下，那双筷子……",
+   "txByFlag": {
+    "flag": "chop",
+    "map": {
+     "bro": "那双筷子你给干哥哥留着，他到现在还念叨。你们男人，幼稚得一致。",
+     "gold": "那双筷子你递给我时，我还以为你认输了。结果你拒绝得更狠——我居然还记得那双筷子。",
+     "self": "两双筷子你一个人用，白饭吃出满汉全席。我记到现在，越想越上头。"
+    },
+    "voiceMap": {
+     "bro": "r03_bro",
+     "gold": "r03_gold",
+     "self": "r03_self"
+    }
+   },
+   "who": "gold"
+  },
+  "r03b": {
+   "bg": "restaurant",
+   "fx": "sparkle",
+   "next": "c157",
+   "sp": "",
+   "tx": "他看向最早回消息的那个人。她立刻接话，全场注意力被带偏，修罗场当场降温。",
+   "who": "none"
+  },
+  "r04": {
+   "bg": "auction",
+   "next": "c249",
+   "sp": "拍卖师",
+   "tx": "成交凭证打印中……",
+   "txByFlag": {
+    "flag": "auction",
+    "map": {
+     "donate": "成交凭证上盖了慈善章：您说成交的钱全捐。陆少这一个亿，捐得明明白白。",
+     "raise": "成交凭证上写着：本人曾加码一千万买自己。章先生，您这操作，拍卖行百年头一回。",
+     "stop": "成交凭证上备注着您刚才那句“都别拍了”。越喊停，价格越疯，凭证都打冒烟了。"
+    },
+    "voiceMap": {
+     "donate": "r04_donate",
+     "raise": "r04_raise",
+     "stop": "r04_stop"
+    }
+   },
+   "who": "auctioneer"
+  },
+  "r05": {
+   "bg": "bar",
+   "next": "c3113",
+   "sp": "",
+   "tx": "夜深了。",
+   "txByFlag": {
+    "flag": "drink",
+    "map": {
+     "all": "六杯全干的人，现在被六个人盯着扶。递杯的人，一个都不肯走。",
+     "cola": "只喝可乐的人最清醒。递可乐的林晚晴，早就把外套拿好了。",
+     "feed": "被喂了一晚的人，现在轮到被扶。喂酒的人，排队等着送他回家。"
+    },
+    "voiceMap": {
+     "all": "r05_all",
+     "cola": "r05_cola",
+     "feed": "r05_feed"
+    }
+   },
+   "who": "none"
+  },
+  "r06": {
+   "bg": "door_night",
+   "fx": "hearts",
+   "next": "c3120",
+   "sp": "",
+   "tx": "递杯的人扶着他，稳稳当当。其他人跟在后面，酸得冒泡，又谁都不肯先走。",
+   "who": "none"
+  },
+  "r07": {
+   "bg": "beach",
+   "fx": "sparkle",
+   "next": "c494",
+   "sp": "系统",
+   "tx": "叮！篝火合照已存入相册。",
+   "txByFlag": {
+    "flag": "photo",
+    "map": {
+     "center": "叮！篝火合照已存入相册：你站C位，六个人把你围成一朵花。图鉴里可回看。",
+     "edge": "叮！篝火合照已存入相册：你站边上装死，六个人全挤向你，构图歪得可爱。图鉴里可回看。",
+     "lying": "叮！篝火合照已存入相册：你躺沙滩中间曼波，六个人围成圈。图鉴里可回看。"
+    },
+    "voiceMap": {
+     "center": "r07_center",
+     "edge": "r07_edge",
+     "lying": "r07_lying"
+    }
+   },
+   "who": "sys"
+  },
+  "r08": {
+   "bg": "banquet",
+   "next": "c549",
+   "sp": "",
+   "tx": "一碗汤，六个人抢。",
+   "txByFlag": {
+    "flag": "soup",
+    "map": {
+     "drink": "刚才一口闷接汤，章母当场救场：好儿子喝了汤，儿媳妇排队，一人一碗！",
+     "mantra": "刚才曼波接汤，唐小棠带唱救场：全桌跟着哼，抢汤节奏被咒语带偏。",
+     "playdead": "刚才装死接汤，这会儿林晚晴先救场：测心跳挡在前面，谁都别抢，汤她来分。"
+    },
+    "voiceMap": {
+     "drink": "r08_drink",
+     "mantra": "r08_mantra",
+     "playdead": "r08_playdead"
+    }
+   },
+   "who": "none"
+  },
+  "r09": {
+   "bg": "banquet",
+   "choices": [
+    {
+     "label": "私下跟沈清晏解释",
+     "next": "r09a",
+     "set": {
+      "explain": "shen"
+     }
+    },
+    {
+     "label": "私下跟许曼柔解释",
+     "next": "r09b",
+     "set": {
+      "explain": "xu"
+     }
+    },
+    {
+     "label": "七个人一起解释，一个不落",
+     "next": "r09c",
+     "set": {
+      "explain": "all"
+     }
+    }
+   ],
+   "expr": "cool",
+   "sp": "章韦碣",
+   "tx": "散场前，私下跟谁解释一句？",
+   "who": "zhang"
+  },
+  "r09a": {
+   "bg": "banquet",
+   "expr": "gap",
+   "next": "c597",
+   "sp": "沈清晏",
+   "tx": "解释？不用。你认她，我也认你。今晚，陪我加班谈孩子。",
+   "who": "shen"
+  },
+  "r09b": {
+   "bg": "banquet",
+   "expr": "gap",
+   "next": "c597",
+   "sp": "许曼柔",
+   "tx": "小坏蛋，姐姐都懂。宝宝也懂。你这句解释，姐姐记一辈子。",
+   "who": "xu"
+  },
+  "r09c": {
+   "bg": "banquet",
+   "fx": "hearts",
+   "next": "c597",
+   "sp": "",
+   "tx": "七个人围成一圈听他解释。解释完，好感又涨了一圈。零惩罚，全是爱。",
+   "who": "none"
+  },
+  "r10": {
+   "bg": "wedding",
+   "expr": "gap",
+   "next": "c654",
+   "sp": "沈清晏",
+   "tx": "韦碣，还记得晨会吗？",
+   "txByFlag": {
+    "flag": "boss",
+    "map": {
+     "endure": "晨会你冷笑推眼镜，我看了三遍。这句话她居然还记得——辞职都辞到婚礼了，推眼镜的新郎。",
+     "resign": "辞职信拍桌上那天，我就知道。提辞职的人，最后提了婚。这句话她居然还记得。",
+     "retort": "“四千八的工资，操四千八百万的心。”这句话，她居然还记得。现在，你操五十亿的心，娶我。"
+    },
+    "voiceMap": {
+     "endure": "r10_endure",
+     "resign": "r10_resign",
+     "retort": "r10_retort"
+    }
+   },
+   "who": "shen"
   },
   "w01": {
    "bg": "door_night",

@@ -25,7 +25,7 @@ WHO = {"zhang", "shen", "lin", "jiang", "su", "gu", "tang", "lu", "ex", "xu", "n
 EXPR = {"normal", "love", "shy", "angry", "shock", "smug", "cry", "cool", "gap",
         # 六章新增：礼服/泳装/酒吧/婚纱/孕期
         "dress", "swim", "bar", "wedding", "pregnant"}
-BG = {"living", "breakfast", "door", "door_night",
+BG = {"living", "breakfast", "door", "door_night", "office",
       # 六章新增
       "restaurant", "auction", "bar", "beach", "onsen", "banquet", "wedding"}
 FX = {"hearts", "shock", "sparkle", "shake", "stamp"}
@@ -37,7 +37,9 @@ KNOWN_FIELDS = {"bg", "chapter", "choices", "dm", "double", "ending", "expr", "f
                 "next", "qte", "sp", "stats", "tone", "tx", "tx_clean", "who",
                 # 前端互动/介绍层字段（touch/chat/card/chapterCard/intro/sysTip）
                 "touch", "chat", "card", "introCard", "chapterCard", "intro",
-                "narration", "bridge", "sysTip", "system", "tip", "cg"}
+                "narration", "bridge", "sysTip", "system", "tip", "cg",
+                # 评审整改：flag 回调 / 救场选择
+                "txByFlag", "rescueChoice"}
 # 必须标成年年龄的角色（六位大小姐 + 许曼柔 + 男主）
 AGE_REQUIRED = {"shen", "lin", "jiang", "su", "gu", "tang", "zhang", "xu"}
 # 六章新增角色：有 characters 条目时建议标年龄
@@ -135,6 +137,8 @@ for nid, n in nodes.items():
     targets = []
     if n.get("next"):
         targets.append(n["next"])
+    if isinstance(n.get("rescueChoice"), dict) and n["rescueChoice"].get("next"):
+        targets.append(n["rescueChoice"]["next"])
     for c in choices or []:
         if not isinstance(c, dict) or not c.get("label") or not c.get("next"):
             errors.append(f"{nid}: choice missing label/next {c!r}")
@@ -161,6 +165,9 @@ while stack:
     n = nodes[cur]
     if n.get("next"):
         stack.append(n["next"])
+    rc = n.get("rescueChoice")
+    if isinstance(rc, dict) and rc.get("next"):
+        stack.append(rc["next"])
     for c in n.get("choices") or []:
         if isinstance(c, dict) and c.get("next"):
             stack.append(c["next"])
@@ -195,6 +202,24 @@ for key, ch in (data.get("characters") or {}).items():
         errors.append(f"character {key}: age missing (adult label required)")
     if key in AGE_SUGGESTED and age is None:
         warnings.append(f"character {key}: no age label (suggested for new cast)")
+
+for nid, n in nodes.items():
+    spec = n.get("txByFlag")
+    if spec is not None:
+        if not isinstance(spec, dict) or not spec.get("flag") or not isinstance(spec.get("map"), dict):
+            errors.append(f"{nid}: bad txByFlag {spec!r}")
+        else:
+            for val, fname in (spec.get("voiceMap") or {}).items():
+                pth = ROOT / "assets" / "voice" / f"{fname}.mp3"
+                if not (pth.exists() and pth.stat().st_size > 0):
+                    errors.append(f"{nid}: txByFlag voice missing {fname}.mp3")
+    for c in n.get("choices") or []:
+        if isinstance(c, dict):
+            if "set" in c and not isinstance(c["set"], dict):
+                errors.append(f"{nid}: bad choice set {c!r}")
+            if "labelByFlag" in c and not (isinstance(c["labelByFlag"], dict)
+                                           and c["labelByFlag"].get("flag")):
+                errors.append(f"{nid}: bad choice labelByFlag {c!r}")
 
 # 清水配音: 有 tx_clean 的节点必须有 <id>_clean.mp3，否则清水模式会播错/无声
 for nid, n in nodes.items():

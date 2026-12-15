@@ -5,7 +5,7 @@
 const STORY = window.STORY || { nodes: {}, characters: {}, start: "p01"};
 const NODES = STORY.nodes, CHARS = STORY.characters || {};
 const $ = (id) => document.getElementById(id);
-const SAVE_MAIN = "meinv.save.main", SAVE_BAK = "meinv.save.bak", PREFS = "meinv.prefs", GALLERY_KEY = "meinv.gallery";
+const SAVE_MAIN = "meinv.save.main", SAVE_BAK = "meinv.save.bak", SAVE_MANUAL = "meinv.save.manual", PREFS = "meinv.prefs", GALLERY_KEY = "meinv.gallery", ALBUM_KEY = "meinv.album";
 
 const CHAPTERS = [
 { id: "p01", no: "序", short: "序章", title: "序章《严肃躺平》"},
@@ -37,7 +37,7 @@ const EXPR_LABEL = { normal: "日常", love: "心动", shy: "害羞", angry: "�
 const EXPR_FACE = { normal: "🙂", love: "😍", shy: "🥺", angry: "😤", shock: "😱", smug: "😏", cry: "😭", cool: "😎", gap: "🫣", dress: "👗", swim: "🏖️", bar: "🍸", wedding: "👰", pregnant: "🤰"};
 const STAT_META = [
 ["favor", "♥ 六人好感", (v) => fmtFavor(v), (v) => Math.min(100, v / 400)],
-["xiuluo", "✸ 修罗场", (v) => v + "%", (v) => Math.min(100, v)],
+["xiuluo", "✸ 修罗场", (v) => (v % 100) + "/100 · 救场×" + rescueAvailable(), (v) => v % 100],
 ["hot", "↗ 热搜热度", (v) => "" + v, (v) => Math.min(100, v)],
 ["ren", "🧍 含人量", () => "999%", () => 100],
 ["lu", "💔 情敌破防", (v) => v + "%", (v) => Math.min(100, v)],
@@ -54,7 +54,17 @@ typing: false, fullText: "", qte: null, cgOpen: false, cgClose: null, choicesOpe
 reduced: false, skipping: false, read: new Set(), currentWasRead: false,
 chapter: null, chapterIdx: 0, chapterStart: "p01", ending: null, overlay: null,
 touch: null, chatOpen: false, introOpen: false,
+flags: {}, inbox: { pending: [], done: {}, firstReplyWho: null, firstReplyNode: null },
+chatState: null, touchRewarded: [], rescueUsed: 0, sceneSeq: 0,
 };
+function rescueEarned() { return Math.floor(Math.max(0, state.stats.xiuluo || 0) / 100); }
+function rescueAvailable() { return Math.max(0, rescueEarned() - (state.rescueUsed || 0)); }
+function flagText(spec, fallback) {
+if (!spec) return fallback;
+const v = state.flags[spec.flag];
+return (spec.map && spec.map[v]) || spec.default || fallback;
+}
+function nodeTextByFlag(n) { return flagText(n && n.txByFlag, null); }
 
 /* ---------- 章节推断 ---------- */
 function chapterNameOf(node) { // node.chapter 出现时取其名（字符串为主，容忍数字/对象）
@@ -121,26 +131,51 @@ return true;
 }
 
 /* ---------- 存档（主+备份双槽；旧序章存档兼容） ---------- */
-function snapshot() {
-return { v: 3, nodeId: state.nodeId, stats: state.stats, adult: state.adult, muted: state.muted,
-reduced: state.reduced, read: [...state.read].slice(-600),
+function snapshot(kind) {
+return { v: 4, kind: kind || "auto", nodeId: state.nodeId, stats: state.stats, adult: state.adult, muted: state.muted,
+reduced: state.reduced, read: [...state.read],
 backlog: state.backlog.slice(-200), prevChar: state.prevChar, finished: state.finished,
 chapter: state.chapter, chapterIdx: state.chapterIdx, chapterStart: state.chapterStart,
-ending: state.ending, ts: Date.now()};
+ending: state.ending, flags: state.flags, inbox: state.inbox, chatState: state.chatState,
+touchRewarded: state.touchRewarded, rescueUsed: state.rescueUsed, ts: Date.now()};
 }
-function save() {
-if (!state.nodeId &&!state.finished) return;
+function validSave(s) { return !!(s && typeof s === "object" && (NODES[s.nodeId] || s.finished)); }
+function readSaveKey(k) {
+try { const s = JSON.parse(localStorage.getItem(k)); return validSave(s) ? s : null; } catch (e) { return null; }
+}
+let lastSaveError = null;
+function save(kind) {
+if (!state.nodeId && !state.finished) return false;
 try {
-const s = JSON.stringify(snapshot());
-localStorage.setItem(SAVE_MAIN, s);
-localStorage.setItem(SAVE_BAK, s);
-} catch (e) { /* 存储不可用时静默 */}
+const str = JSON.stringify(snapshot(kind || "auto"));
+if (kind === "manual") { localStorage.setItem(SAVE_MANUAL, str); }
+else {
+const prev = localStorage.getItem(SAVE_MAIN);
+try { const prevObj = prev && JSON.parse(prev);
+if (prevObj && validSave(prevObj) && prevObj.nodeId !== state.nodeId) localStorage.setItem(SAVE_BAK, prev); // 上一有效快照(异节点才轮换)
+} catch (e) {}
+localStorage.setItem(SAVE_MAIN, str);
 }
-function loadSave() {
-for (const k of [SAVE_MAIN, SAVE_BAK]) {
-try { const s = JSON.parse(localStorage.getItem(k)); if (s && (NODES[s.nodeId] || s.finished)) return s;} catch (e) {}
+lastSaveError = null; return true;
+} catch (e) { lastSaveError = e; return false; }
 }
-return null;
+function loadSave() { return readSaveKey(SAVE_MAIN) || readSaveKey(SAVE_BAK) || readSaveKey(SAVE_MANUAL); }
+function loadManualSave() { return readSaveKey(SAVE_MANUAL); }
+function savePreview(s, label) {
+if (!s) return label + "：无存档";
+const node = NODES[s.nodeId] || {};
+const ch = s.chapter || CHAPTERS[typeof s.chapterIdx === "number" ? s.chapterIdx : 0].title;
+const who = node.sp || "旁白";
+const tx = String(node.tx || (s.finished ? "已完成" : "")).slice(0, 28);
+return label + "：" + ch + " · " + who + "「" + tx + "」";
+}
+function refreshSaveSlots() {
+const el = $("saveSlots"); if (!el) return;
+el.textContent = "";
+for (const [label, sv] of [["自动存档", readSaveKey(SAVE_MAIN) || readSaveKey(SAVE_BAK)], ["手动存档", loadManualSave()]]) {
+const d = document.createElement("div"); d.className = "save-slot"; d.textContent = savePreview(sv, label); el.appendChild(d);
+}
+const btn = $("btnLoadManual"); if (btn) btn.disabled = !loadManualSave();
 }
 function savePrefs() { try { localStorage.setItem(PREFS, JSON.stringify({ adult: state.adult, muted: state.muted, reduced: state.reduced}));} catch (e) {}}
 document.addEventListener("visibilitychange", () => { if (document.hidden) save();});
@@ -235,8 +270,12 @@ voiceEl.addEventListener("error", () => {
 if (!voiceNodeId || state.muted || state.skipping) return;
 retryVoice(voiceToken);
 });
-function voiceFile(id) { // 清水模式必须播清水录音，不能只换文字
+function voiceFile(id) { // 清水模式必须播清水录音，不能只换文字；回调句按 flag 选配音变体
 const n = NODES[id];
+if (n && n.txByFlag && n.txByFlag.voiceMap) {
+const v = state.flags[n.txByFlag.flag];
+if (n.txByFlag.voiceMap[v]) return n.txByFlag.voiceMap[v];
+}
 return (!state.adult && n && n.tx_clean)? id + "_clean": id;
 }
 function preloadVoice(id) {
@@ -528,8 +567,14 @@ const item = $("hudFavor").closest(".hud-item");
 if (item) { item.classList.remove("hud-pop"); void item.offsetWidth; item.classList.add("hud-pop"); }
 }
 hudPrevFavor = state.stats.favor;
-$("hudXiuluo").textContent = state.stats.xiuluo + "%";
-$("hudWall").textContent = state.stats.wall + "%";
+$("hudXiuluo").textContent = (state.stats.xiuluo % 100) + "/100";
+const rescueEl = $("hudRescue"); if (rescueEl) rescueEl.textContent = "救场×" + rescueAvailable();
+const goalEl = $("hudGoal");
+if (goalEl) goalEl.textContent = CHAPTER_GOALS[CHAPTERS[currentChapterIdx()].id] || "";
+const curEl = $("hudCurrent");
+if (curEl) { const nd = NODES[state.nodeId]; curEl.textContent = nd && nd.sp ? nd.sp : "旁白"; }
+const inboxBtn = $("btnInbox");
+if (inboxBtn) { const pend = (state.inbox.pending || []).length; inboxBtn.textContent = pend ? "收件箱·" + pend : "收件箱"; inboxBtn.classList.toggle("has-pending", pend > 0); }
 const full = state.chapter || CHAPTERS[currentChapterIdx()].title;
 $("hudChapter").textContent = chapterShortLabel();
 $("hudChapter").title = full;
@@ -549,12 +594,15 @@ if (FLOAT_LABEL[k]) floater(FLOAT_LABEL[k](v), k!== "favor", delay);
 delay += 420;
 }
 if (stats.favor) burst("hearts");
+const earnedNow = rescueEarned();
+if (earnedNow > (applyStats._earned || 0) && stats.xiuluo) toast("✸ 修罗场满100：救场机会+1（现有×" + rescueAvailable() + "）");
+applyStats._earned = earnedNow;
 updateHUD();
 }
 
 /* ---------- 打字机 ---------- */
 let typeTimer = null;
-function nodeText(n) { return (!state.adult && n.tx_clean)? n.tx_clean: n.tx;}
+function nodeText(n) { return nodeTextByFlag(n) || ((!state.adult && n.tx_clean)? n.tx_clean: n.tx); }
 function typeText(text, done, fast) {
 state.fullText = text;
 if (state.reduced || state.skipping) {
@@ -653,8 +701,28 @@ $("btnQteSkip").onclick = (e) => { e.stopPropagation(); if (state.qte) endQTE(tr
 
 /* ---------- 选项 / 双人 CG ---------- */
 let choiceWatchdog = null;
+function resolveChoices(node) {
+let list = (node.choices || []).map((c) => Object.assign({}, c));
+list = list.filter((c) => {
+if (c.onlyIfFlag && !state.flags[c.onlyIfFlag]) return false;
+if (c.hideIfFlag && state.flags[c.hideIfFlag]) return false;
+return true;
+});
+for (const c of list) {
+if (c.labelByFlag) c.label = flagText(c.labelByFlag, c.label);
+c.label = String(c.label).replace("{firstReplyName}", state.inbox.firstReplyWho ? charInfo(state.inbox.firstReplyWho).name : "她");
+}
+if (node.rescueChoice && rescueAvailable() > 0 && state.inbox.firstReplyWho) {
+const rc = Object.assign({}, node.rescueChoice);
+rc.label = String(rc.label).replace("{firstReplyName}", charInfo(state.inbox.firstReplyWho).name);
+list.push(rc);
+}
+return list;
+}
 function showChoices(node) {
 if (!node || !node.choices || !node.choices.length) return;
+const seqAtShow = state.sceneSeq, nodeIdAtShow = state.nodeId;
+const choices = resolveChoices(node);
 clearTimeout(choiceWatchdog); choiceWatchdog = null;
 /* P0 根治：选项出现时绝不被任何东西挡住——关面板、恢复隐藏UI、清抑制 */
 if (typeof anyPanelOpen === "function" && anyPanelOpen()) closePanels();
@@ -665,9 +733,9 @@ fxStats.choicesShown++;
 const hint = $("nextHint");
 hint.textContent = "请选择 ▾"; hint.style.visibility = "visible";
 const box = $("choices"); box.innerHTML = "";
-box.classList.toggle("many", node.choices.length > 3); // 终章8选一双列紧凑, 手机不溢出
+box.classList.toggle("many", choices.length > 3); // 终章8选一双列紧凑, 手机不溢出
 let picked = false;
-node.choices.forEach((c, idx) => {
+choices.forEach((c, idx) => {
 const b = document.createElement("button");
 b.className = "choice-btn";
 b.type = "button";
@@ -677,7 +745,10 @@ b.innerHTML = '<span class="choice-no">' + (idx + 1) + '</span><span class="choi
 b.querySelector(".choice-tx").textContent = c.label;
 b.onclick = (e) => { e.stopPropagation();
 if (picked) return;
+if (seqAtShow !== state.sceneSeq || nodeIdAtShow !== state.nodeId) return; // 过期回调拦截
 picked = true;
+if (c.set) { Object.assign(state.flags, c.set); if (c.set.photo) { try { localStorage.setItem(ALBUM_KEY, c.set.photo); } catch (err) {} } }
+if (c.rescue) { state.rescueUsed++; toast("✦ 救场成功！修罗场降温，好感照涨"); applyStats({ favor: 999 }); }
 if (!e.detail) playPop(0.42, 1.1); // 键盘/程序点击无 pointerdown，补音效
 vibrate([35, 30, 55]); burst("hearts");
 tapHearts(e.clientX || window.innerWidth / 2, e.clientY || window.innerHeight * 0.6, 8, true);
@@ -915,7 +986,11 @@ bubble.style.animation = "none"; void bubble.offsetWidth; bubble.style.animation
 clearTimeout(touchReact._bub);
 touchReact._bub = setTimeout(() => bubble.classList.add("hidden"), 2600);
 const gain = isSlap ? 999 : (zoneId === "chest" || zoneId === "leg" ? 720 : 520);
+const rewardKey = state.nodeId + ":" + who + ":" + zoneId;
+if (!state.touchRewarded.includes(rewardKey)) {
+state.touchRewarded.push(rewardKey);
 applyStats({ favor: free ? Math.round(gain / 3) : gain });
+} // 重复触摸：表情/台词/巴掌反馈照常，数值只发一次
 state.backlog.push({ sp: charInfo(who).name, tx: "（触摸·" + zoneId + "）" + line });
 if (t && !free) {
 t.count++;
@@ -1192,8 +1267,58 @@ state.cgClose = close;
 ov.onclick = close;
 setTimeout(close, state.reduced ? 1200 : 3200);
 }
+const INBOX_GROUP = ["m02", "m07", "m12", "m17", "m22", "m27", "m32", "m37"];
+function chatWhoOf(id) { const nd = NODES[id]; return nd && nd.chat && nd.chat.members ? nd.chat.members[0] : null; }
+function openChatNode(id, node, next) {
+stopSkip(true); clearAutoTimer(); // 自动/快进避开聊天
+if (INBOX_GROUP.includes(id) && !state.inbox.done[id]) {
+for (const mid of INBOX_GROUP) if (!state.inbox.done[mid] && !state.inbox.pending.includes(mid)) state.inbox.pending.push(mid);
+state.chatState = { mode: "inbox", returnNode: "o76" };
+save();
+window.MeinvChat.openInbox(inboxItems(), (pickedId) => {
+if (!pickedId) { state.chatState = null; save(); goto("o76"); return; }
+playInboxChat(pickedId, () => { state.chatState = null; save(); goto("o76"); });
+});
+return;
+}
+state.chatState = { mode: "single", nodeId: id };
+save();
+window.MeinvChat.open(node.chat, () => { state.chatState = null; save(); next(); }, { nodeId: id });
+}
+function inboxItems() {
+const order = { shen: 0, tang: 1, lin: 2, gu: 3, jiang: 4, su: 5, xu: 6 };
+return INBOX_GROUP.filter((mid) => !state.inbox.done[mid]).map((mid) => {
+const nd = NODES[mid], who = chatWhoOf(mid);
+const group = !!(nd.chat && nd.chat.group);
+return { id: mid, who, group, title: group ? "群聊「躺平保卫战」" : charInfo(who).name,
+preview: nd.tx || "", pinned: who === "shen" || group, memory: !!state.flags.boss && who === "shen" && !group,
+sort: group ? 99 : (order[who] == null ? 50 : order[who]) };
+}).sort((a, b) => (b.pinned - a.pinned) || (b.memory - a.memory) || (a.sort - b.sort));
+}
+function playInboxChat(mid, done) {
+const nd = NODES[mid];
+state.chatState = { mode: "inbox-chat", nodeId: mid, returnNode: "o76" };
+save();
+window.MeinvChat.open(nd.chat, () => {
+state.inbox.pending = state.inbox.pending.filter((x) => x !== mid);
+if (!state.inbox.done[mid]) state.inbox.done[mid] = { at: Date.now() };
+save(); updateHUD(); done();
+}, { nodeId: mid, inbox: true });
+}
+function openInboxLater() {
+if (!window.MeinvChat) return;
+const items = inboxItems();
+if (!items.length) { toast("📭 收件箱已清空，都回完了"); return; }
+stopSkip(true); clearAutoTimer();
+window.MeinvChat.openInbox(items, (pickedId) => {
+if (!pickedId) return;
+const backNode = state.nodeId;
+playInboxChat(pickedId, () => { state.chatState = null; save(); if (backNode && NODES[backNode]) enter(backNode, false); });
+});
+}
 function enter(id, fresh) {
 const node = NODES[id]; if (!node) return;
+state.sceneSeq++;
 clearAutoTimer();
 /* 跳转打断旧互动层（QA/章节跳转时不残留） */
 if (state.touch) cancelTouch();
@@ -1218,7 +1343,7 @@ unlockEnding(node.ending.id, !!fresh);
 if (fresh && state.chapter && state.chapter !== prevChapter && !CHAPTERS.some((c) => c.id === id) && !node.chapterCard && !node.intro && !node.card) showChapterToast(state.chapter);
 state.currentWasRead = state.read.has(id);
 if (fresh) state.read.add(id);
-if (state.skipping && (node.choices || node.qte || node.ending || (idx >= 0 && idx !== prevIdx) || (node.double && node.double.all) ||!state.currentWasRead)) stopSkip(true);
+if (state.skipping && (node.choices || node.qte || node.chat || node.ending || (idx >= 0 && idx !== prevIdx) || (node.double && node.double.all) ||!state.currentWasRead)) stopSkip(true);
 const dlg = $("dialogue"); dlg.classList.remove("dlg-in"); void dlg.offsetWidth; dlg.classList.add("dlg-in");
 $("choices").classList.add("hidden"); state.choicesOpen = false;
 renderBg(node.bg);
@@ -1264,8 +1389,8 @@ for (const spec of introSpecsOf(node, id, fresh)) chain.push((next) => showIntro
 const cardSpec = fresh ? genericCardOf(node) : null;
 if (cardSpec && !cardSpec.who) chain.push((next) => showGenericCard(cardSpec, next));
 else if (fresh && node.double && node.double.all) chain.push((next) => showCG(node, next));
-const hasChat = fresh && node.chat && window.MeinvChat;
-if (hasChat) chain.push((next) => window.MeinvChat.open(node.chat, next));
+const hasChat = node.chat && window.MeinvChat && (fresh || state.chatState);
+if (hasChat) chain.push((next) => openChatNode(id, node, next));
 (function runChain(i) {
 if (i < chain.length) chain[i](() => runChain(i + 1));
 else if (hasChat) { // 聊天即本节点内容，结束直接推进，避免与节点台词重复
@@ -1466,6 +1591,13 @@ return '<div class="gallery-card' + (has ? "" : " locked") + '" data-ending="' +
 '<div class="gallery-title">' + (has ? (meta.title || e.title) : "???") + "</div>" +
 '<div class="gallery-sub">' + (has ? (meta.sub || "") : "尚未到达的结局") + "</div></div>";
 }).join("");
+const albumPhoto = state.flags.photo || (() => { try { return localStorage.getItem(ALBUM_KEY); } catch (err) { return null; } })();
+const albumEl = $("albumCard");
+if (albumEl) {
+const compositions = { center: "C位被六个人包围，围成一朵花", edge: "站边上严肃装死，六个人全挤向你", lying: "躺沙滩中间曼波，六个人围成圈" };
+albumEl.textContent = albumPhoto ? "📷 篝火合照相册：" + (compositions[albumPhoto] || albumPhoto) : "📷 篝火合照相册：旅游章拍完合照后解锁";
+albumEl.classList.toggle("locked", !albumPhoto);
+}
 ENDINGS.forEach((e) => { // 已解锁才露 CG：ending.cg 优先，其次 assets/cg/ending_<id>.jpg
 if (!unlocked.includes(e.id)) return;
 const meta = endingMeta(e.id);
@@ -1488,13 +1620,23 @@ if (willOpen) $(id).classList.remove("hidden");
 return willOpen;
 }
 function openBacklog() {
-$("backlogList").innerHTML = state.backlog.map((b) =>
-'<p><span class="bl-sp">' + b.sp + "</span> " + b.tx + "</p>").join("") || "<p>暂无记录</p>";
+const list = $("backlogList"); list.textContent = "";
+if (!state.backlog.length) { const p0 = document.createElement("p"); p0.textContent = "暂无记录"; list.appendChild(p0); }
+for (const b of state.backlog) {
+const pEl = document.createElement("p");
+const sp = document.createElement("span"); sp.className = "bl-sp"; sp.textContent = b.sp || "";
+pEl.appendChild(sp); pEl.appendChild(document.createTextNode(" " + (b.tx || "")));
+list.appendChild(pEl);
+}
 if (togglePanel("backlogPanel")) { const p = $("backlogPanel"); p.scrollTop = p.scrollHeight;}
 }
 function manualSave() {
-if (!state.inGame &&!state.finished) { toast("还没开始游戏"); return;}
-save(); vibrate(30); toast("💾 已手动存档");
+if (!state.inGame && !state.finished) { toast("还没开始游戏"); return false; }
+const ok = save("manual");
+refreshSaveSlots();
+if (ok) { vibrate(30); toast("💾 已手动存档（与自动槽分离）"); }
+else toast("⚠️ 手动存档失败：浏览器存储不可用或空间不足，进度未保存");
+return ok;
 }
 
 /* ---------- 键盘快捷键 ---------- */
@@ -1605,6 +1747,16 @@ setTimeout(() => burst("sparkle"), 760);
 }
 voiceEl.pause(); heartbeat.pause();
 $("endingStats").innerHTML = statRowsHTML();
+const inviteEl = $("endingInvite");
+if (inviteEl) {
+const weddingNames = { chinese: "中式大办 · 丝瓜汤管够", island: "海岛婚礼 · 包下整座岛", simple: "简单领证 · 回家躺平" };
+const securityNames = { salary: "陆天骄月薪十万好好干", cpos: "陆天骄站岗C位给镜头", soup: "陆天骄先喝丝瓜汤压压惊" };
+const w = weddingNames[state.flags.wedding], sec = securityNames[state.flags.security];
+inviteEl.textContent = (w || sec)
+? "💌 结局请柬：婚礼方案「" + (w || "待定") + "」· 安保安排「" + (sec || "待定") + "」· 章韦碣（zhāng wéi jié）敬邀"
+: "";
+inviteEl.classList.toggle("hidden", !(w || sec));
+}
 const next = CHAPTERS[idx + 1];
 $("btnNextChapter").classList.toggle("hidden", !next); // 终章无下一章
 if (next) $("btnNextChapter").textContent = "下一章 · " + next.title;
@@ -1630,6 +1782,9 @@ const id = idx >= 0 ? CHAPTERS[idx].id : chapterId;
 if (!NODES[id]) { toast("📖 " + (idx >= 0 ? CHAPTERS[idx].title : id) + " 数据待合并，合并后自动开放"); return false;}
 enterStage();
 state.stats = emptyStats(); state.backlog = []; state.prevChar = null; state.finished = false;
+state.flags = {}; state.touchRewarded = []; state.rescueUsed = 0; state.chatState = null;
+if (id === "p01") state.inbox = { pending: [], done: {}, firstReplyWho: null, firstReplyNode: null };
+applyStats._earned = 0;
 state.ending = null; state.chapter = null; // 让 enter 触发章节大标题
 state.chapterIdx = idx >= 0 ? idx : 0; state.chapterStart = id;
 state.currentWasRead = state.read.has(id);
@@ -1643,6 +1798,12 @@ state.nodeId = restore.nodeId; state.stats = Object.assign(emptyStats(), restore
 state.adult = restore.adult!== false; state.backlog = restore.backlog || [];
 state.prevChar = restore.prevChar || null;
 state.read = new Set(restore.read || []);
+state.flags = restore.flags || {};
+state.inbox = restore.inbox || { pending: [], done: {}, firstReplyWho: null, firstReplyNode: null };
+state.chatState = restore.chatState || null;
+state.touchRewarded = restore.touchRewarded || [];
+state.rescueUsed = restore.rescueUsed || 0;
+applyStats._earned = rescueEarned();
 state.chapter = restore.chapter || null; // 旧存档无此字段：下面按 nodeId 推断
 state.ending = restore.ending || null;
 const idx = typeof restore.chapterIdx === "number" ? restore.chapterIdx
@@ -1723,7 +1884,10 @@ $("btnRestart").onclick = () => { $("menuPanel").classList.add("hidden"); startC
 $("btnTitle").onclick = backToTitle;
 $("btnReplay").onclick = (e) => { e.stopPropagation(); unlockAudio(); clearAutoTimer(); playVoice(state.nodeId);};
 $("btnDrawer").onclick = () => { updateHUD(); togglePanel("drawer");};
-$("btnMenu").onclick = () => togglePanel("menuPanel");
+$("btnMenu").onclick = () => { refreshSaveSlots(); togglePanel("menuPanel"); };
+const btnInbox = $("btnInbox"); if (btnInbox) btnInbox.onclick = () => openInboxLater();
+const btnLoadManual = $("btnLoadManual");
+if (btnLoadManual) btnLoadManual.onclick = () => { const sv = loadManualSave(); if (sv) { closePanels(); startGame(sv); } else toast("没有手动存档"); };
 $("btnBacklog").onclick = openBacklog;
 document.querySelectorAll(".panel-close").forEach((b) => b.onclick = () => $(b.dataset.close).classList.add("hidden"));
 document.addEventListener("click", (e) => {
@@ -1787,6 +1951,8 @@ if (p) { if (!s) { state.adult = p.adult!== false; state.muted =!!p.muted;} if (
 } catch (e) {}
 if (s) { state.adult = s.adult!== false; state.muted =!!s.muted;
 state.read = new Set(s.read || []);
+state.flags = s.flags || {}; state.inbox = s.inbox || state.inbox;
+state.rescueUsed = s.rescueUsed || 0;
 state.chapter = s.chapter || null; state.ending = s.ending || null;
 const sIdx = typeof s.chapterIdx === "number" ? s.chapterIdx : chapterIdxFor(s.nodeId, NODES[s.nodeId]);
 state.chapterIdx = sIdx >= 0 ? sIdx : 0;
@@ -1802,6 +1968,6 @@ window.MEINV = { state, goto, enter, startGame, startChapter, openOverlay, close
 loadGallery, unlockEnding, CHAPTERS, ENDINGS, toggleSkip, stopSkip, manualSave, setReduced,
 toggleAuto, setAuto, isAuto: () => autoPlaying, setHideUI, openLightbox, closeLightbox,
 charCandidates, costumeExpr, playVoice, playVoiceFile, playPop, applyStats, voiceStats, fxStats,
-showChoices, showSysTip, touchStats, touchSpecOf, endTouch, showIntro, closeIntro,
+showChoices, resolveChoices, save, loadSave, touchReact, updateHUD, openInboxLater, rescueAvailable, showSysTip, touchStats, touchSpecOf, endTouch, showIntro, closeIntro,
 setIntroCards: (v) => { window.MEINV_INTRO_CARDS = !!v; },
-version: "full-chapters-4-p0-touch-chat-intro"};
+version: "review-fixes-1-inbox-rescue-callbacks"};

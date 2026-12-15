@@ -1354,3 +1354,32 @@ button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
   .h-chip:not(:last-child)::after{margin:0 6px}
 }
 #bgImg,#bgImg2{filter:saturate(.96) contrast(1.01)}
+
+/* 评审整改：HUD 精简 / 存档槽 / 相册 / 请柬 / 会议室 */
+#bgLayer.bg-office{background:linear-gradient(160deg,#f3e7da,#e8c9b8 55%,#8a5a6e)}
+.hud-goal{max-width:34vw;overflow:hidden;text-overflow:ellipsis;font-size:12px;opacity:.92}
+.hud-current{font-weight:800;color:#b93a67}
+#btnInbox.has-pending{background:rgba(217,79,126,.75);color:#fff}
+.drawer-extra{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 12px;font-size:13.5px}
+#saveSlots{margin:8px 0;display:grid;gap:6px}
+.save-slot{background:rgba(255,227,239,.65);border:1px solid rgba(232,180,90,.55);border-radius:12px;padding:8px 10px;font-size:13px;text-align:left}
+#albumCard{margin:0 0 14px;padding:12px 14px;border-radius:16px;background:linear-gradient(135deg,#fff7ee,#fdeef3);border:1px solid rgba(194,161,92,.6);font-weight:700;color:#8e2a5c}
+#albumCard.locked{opacity:.65;font-weight:500}
+#endingInvite{margin:10px auto 16px;max-width:520px;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#fff7ee,#fdeef3);color:#8e2a5c;border:1.5px solid rgba(194,161,92,.75);line-height:1.7;font-weight:700}
+.keys-box summary{cursor:pointer;font-weight:900;letter-spacing:2px;color:#c2185b;min-height:44px;display:flex;align-items:center}
+@media(max-width:699px){.hud-goal{display:none}.hud-current{max-width:22vw;overflow:hidden;text-overflow:ellipsis}}
+
+/* HUD 防溢出硬化（100模拟P0复核）：390最坏组合(第三章+4字角色+10.0万+收件箱·8)
+   ☰ 原已在屏内(335-375)，但当前角色被压至27px截断；收紧间距/内边距腾 ~17px，
+   角色名完整显示、☰ 保持屏内。360 仍以角色名省略号为安全阀，按钮不溢出。 */
+@media(max-width:460px){
+  #hudBar{gap:1px;padding-left:6px;max-width:100%}
+  .hud-chapter{padding:2px 5px}
+  #btnInbox{padding:6px 4px}
+  #btnMenu{flex:none}
+}
+@media(min-width:461px) and (max-width:699px){
+  #hudBar{gap:2px;padding:5px 6px 5px 10px}
+  .hud-btn{min-width:40px;padding:6px 8px}
+  .hud-chapter{padding:3px 7px}
+}

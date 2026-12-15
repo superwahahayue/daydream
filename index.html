@@ -33,10 +33,10 @@
   <header id="hud" class="hidden">
     <div id="hudBar">
       <span class="hud-item hud-chapter" id="hudChapter" title="当前章节">序章</span>
+      <span class="hud-item hud-goal" id="hudGoal" title="本章目标"></span>
+      <span class="hud-item hud-current" id="hudCurrent" title="当前角色">旁白</span>
       <span class="hud-item" title="六人好感">♥<b id="hudFavor">0</b></span>
-      <span class="hud-item" title="修罗场">✸<b id="hudXiuluo">0</b></span>
-      <span class="hud-item" title="挖墙角进度">⚑<b id="hudWall">0%</b></span>
-      <span class="hud-item hud-ren" title="含人量">人<b>999%</b></span>
+      <button class="hud-btn" id="btnInbox" aria-label="聊天收件箱">收件箱</button>
       <button class="hud-btn" id="btnDrawer" aria-label="数值详情">数值</button>
       <button class="hud-btn" id="btnBacklog" aria-label="回看">回看</button>
       <button class="hud-btn" id="btnMute" aria-label="静音开关">♪</button>
@@ -48,6 +48,7 @@
   <aside id="drawer" class="hidden">
     <h3>数值详情</h3>
     <div id="drawerChapter" class="panel-chapter">序章《严肃躺平》</div>
+    <div class="drawer-extra"><span>✸ 修罗场 <b id="hudXiuluo">0/100</b></span><span id="hudRescue">救场×0</span><span>⚑ 挖墙角 <b id="hudWall">0%</b></span><span>人 <b>999%</b></span></div>
     <div id="drawerStats"></div>
     <button class="panel-close" data-close="drawer">关闭</button>
   </aside>
@@ -67,14 +68,16 @@
       <span class="switch-note">关粒子/转场</span>
     </label>
     <button class="menu-btn" id="btnSave">手动存档（S）</button>
+    <div id="saveSlots" aria-label="存档槽"></div>
+    <button class="menu-btn" id="btnLoadManual">读取手动存档</button>
     <div class="menu-row">
       <button class="menu-btn" id="btnMenuChapters">章节选择</button>
       <button class="menu-btn" id="btnMenuGallery">结局图鉴</button>
     </div>
     <button class="menu-btn" id="btnRestart">重玩本章</button>
     <button class="menu-btn" id="btnTitle">退出回标题</button>
-    <div class="keys-box">
-      <h4>键盘快捷键</h4>
+    <details class="keys-box">
+      <summary>键盘快捷键（点按展开）</summary>
       <div class="keys-grid">
         <span><kbd>空格</kbd>/<kbd>回车</kbd> 推进</span><span><kbd>1</kbd>–<kbd>8</kbd> 选选项</span>
         <span><kbd>S</kbd> 手动存档</span><span><kbd>H</kbd>/<kbd>B</kbd> 回看</span>
@@ -82,7 +85,7 @@
         <span><kbd>V</kbd> 隐藏界面</span><span><kbd>M</kbd> 静音</span>
         <span><kbd>Esc</kbd> 菜单 / 关闭</span><span>点按 / 点击 推进</span>
       </div>
-    </div>
+    </details>
     <button class="panel-close" data-close="menuPanel">关闭</button>
   </aside>
 
@@ -152,8 +155,8 @@
       <div class="heroine-chips" aria-label="七位女主">
         <span class="h-chip">沈清晏</span><span class="h-chip">林晚晴</span><span class="h-chip">姜星遥</span><span class="h-chip">苏小满</span><span class="h-chip">顾令仪</span><span class="h-chip">唐小棠</span><span class="h-chip">许曼柔</span>
       </div>
-      <button id="btnStart" class="title-btn primary"><span class="tb-main">▶ 开始游戏</span><span class="tb-sub">从序章《严肃躺平》开始</span></button>
-      <button id="btnContinue" class="title-btn hidden"><span class="tb-main">↻ 继续游戏</span><span class="tb-sub">回到上次进度</span></button>
+      <button id="btnContinue" class="title-btn primary hidden"><span class="tb-main">↻ 继续游戏</span><span class="tb-sub">回到上次进度</span></button>
+      <button id="btnStart" class="title-btn"><span class="tb-main">▶ 开始游戏</span><span class="tb-sub">从序章《严肃躺平》开始</span></button>
       <div class="title-row">
         <button id="btnTitleChapters" class="title-btn small">章节选择</button>
         <button id="btnTitleGallery" class="title-btn small">结局图鉴</button>
@@ -178,6 +181,7 @@
         <div id="endingCgFallback" class="hidden"><div class="cg-heart">♥</div><div class="cg-sub">结局 CG · 素材待接入</div></div>
       </div>
       <div id="endingFavor"></div>
+      <div id="endingInvite" class="hidden"></div>
       <div id="endingStats"></div>
       <div id="endingPreviewWrap">
         <h3>后续章节预告</h3>
@@ -217,6 +221,7 @@
       <div class="overlay-kicker">ENDING GALLERY</div>
       <h2>结局图鉴</h2>
       <p class="overlay-note" id="galleryCount">已解锁 0 / 8</p>
+      <div id="albumCard" class="locked">📷 篝火合照相册：旅游章拍完合照后解锁</div>
       <div id="galleryGrid"></div>
       <button id="btnGalleryClose" class="title-btn">返回</button>
     </div>

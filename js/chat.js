@@ -28,7 +28,7 @@ const SIGNS = { shen: "冷艳总裁", lin: "温柔医生", jiang: "傲娇明星"
   gu: "禁欲律师", tang: "青梅竹马", xu: "成熟姐姐", zhang: "严肃躺平" };
 const stats = { opened: 0, messages: 0, replies: 0, voicePlays: 0, recalls: 0 };
 let root = null, listEl = null, replyEl = null, titleEl = null, subEl = null;
-let queue = [], timer = null, onDoneCb = null, current = null, playingVoiceEl = null;
+let queue = [], timer = null, onDoneCb = null, current = null, playingVoiceEl = null, currentOpts = {};
 
 function build() {
   if (root) return;
@@ -156,7 +156,20 @@ function showReply(options) {
       replyEl.innerHTML = "";
       const row = addMessage({ from: "zhang", type: "text", tx: opt.tx });
       heartsAt(row, 5);
-      if (opt.favor && window.MEINV && MEINV.applyStats) MEINV.applyStats({ favor: opt.favor });
+      let reward = opt.favor || 0;
+      if (window.MEINV && currentOpts.nodeId) {
+        const inbox = MEINV.state.inbox;
+        const prev = inbox.done[currentOpts.nodeId];
+        if (prev && prev.rewarded) reward = 0; // 补回/重开：奖励只发一次
+        inbox.done[currentOpts.nodeId] = { label: opt.label || "", tx: opt.tx || "", rewarded: true, at: Date.now() };
+        inbox.pending = inbox.pending.filter((x) => x !== currentOpts.nodeId);
+        if (!inbox.firstReplyWho && current.members && current.members[0]) {
+          inbox.firstReplyWho = current.members[0]; inbox.firstReplyNode = currentOpts.nodeId;
+        }
+        if (MEINV.save) MEINV.save();
+        if (MEINV.updateHUD) MEINV.updateHUD();
+      }
+      if (reward && window.MEINV && MEINV.applyStats) MEINV.applyStats({ favor: reward });
       const after = (opt.after || []).slice();
       queue = after.concat(queue);
       timer = setTimeout(step, 620);
@@ -182,7 +195,11 @@ function step() {
     return;
   }
   if (item.reply) { showReply(item.reply.options || []); return; }
-  const msg = item;
+  const msg = Object.assign({}, item);
+  if (msg.txByFlag && window.MEINV) {
+    const v = MEINV.state.flags[msg.txByFlag.flag];
+    if (msg.txByFlag.map && msg.txByFlag.map[v]) msg.tx = msg.txByFlag.map[v];
+  }
   if (msg.type === "system" || msg.from === "sys") {
     addSystem(msg.tx || "");
     timer = setTimeout(step, msg.delay || 650);
@@ -227,8 +244,9 @@ function normalize(spec) {
   s.steps = steps;
   return s;
 }
-function open(spec, onDone) {
+function open(spec, onDone, opts) {
   build();
+  currentOpts = opts || {};
   current = normalize(spec);
   onDoneCb = onDone || null;
   stats.opened++;
@@ -259,6 +277,39 @@ function close(silent) { // 跳转打断时静默关闭，不回调推进
   if (window.MEINV) MEINV.state.chatOpen = false;
 }
 
+function openInbox(items, onPick) {
+  build();
+  current = { group: false, members: [], title: "收件箱" };
+  onDoneCb = null; currentOpts = {};
+  stats.opened++;
+  if (window.MEINV) MEINV.state.chatOpen = true;
+  titleEl.textContent = "收件箱（" + items.length + "）";
+  subEl.textContent = "先回谁，你说了算 · 其余稍后读";
+  listEl.innerHTML = ""; replyEl.innerHTML = ""; replyEl.classList.add("hidden");
+  root.classList.remove("hidden");
+  addSystem("七个新好友轮流发来消息。置顶/有记忆的排前面，回一条进主线，其余稍后读。");
+  const wrap = document.createElement("div"); wrap.className = "inbox-list";
+  items.forEach((it) => {
+    const b = document.createElement("button"); b.className = "inbox-row"; b.type = "button";
+    b.dataset.chatId = it.id;
+    const av = it.group ? '<span class="inbox-group-av">群</span>' : avatar(it.who);
+    b.innerHTML = av + '<span class="inbox-main"><span class="inbox-name"></span>' +
+      '<span class="inbox-preview"></span></span>' +
+      (it.pinned ? '<span class="inbox-pin">置顶</span>' : "") +
+      (it.memory ? '<span class="inbox-mem">记得晨会</span>' : "") +
+      '<span class="inbox-dot"></span>';
+    b.querySelector(".inbox-name").textContent = it.title;
+    b.querySelector(".inbox-preview").textContent = it.preview || "";
+    b.onclick = () => { root.classList.add("hidden"); if (window.MEINV) MEINV.state.chatOpen = false; current = null; onPick(it.id); };
+    wrap.appendChild(b);
+  });
+  const later = document.createElement("button");
+  later.className = "chat-reply-btn inbox-later"; later.type = "button";
+  later.innerHTML = '<span class="cr-label">稍后读</span><span class="cr-tx">先推进剧情，收件箱随时可打开补回 ▸</span>';
+  later.onclick = () => { root.classList.add("hidden"); if (window.MEINV) MEINV.state.chatOpen = false; current = null; onPick(null); };
+  listEl.appendChild(wrap); listEl.appendChild(later);
+  requestAnimationFrame(() => { listEl.scrollTop = 0; });
+}
 const DEMO = {
   "demo-su": {
     title: "苏小满", members: ["su"],
@@ -315,5 +366,5 @@ const DEMO = {
     ],
   },
 };
-window.MeinvChat = { open, close, DEMO, stats, NAMES };
+window.MeinvChat = { open, openInbox, close, DEMO, stats, NAMES };
 })();
