@@ -14,13 +14,13 @@ const CHAPTERS = [
 { id: "c301", no: "三", short: "第三章", title: "第三章《酒吧之夜》"},
 { id: "c401", no: "四", short: "第四章", title: "第四章《旅游艳遇》"},
 { id: "c501", no: "五", short: "第五章", title: "第五章《豪门晚宴》"},
-{ id: "c601", no: "终", short: "终章", title: "终章《七人同时求婚》"},
+{ id: "c601", no: "终", short: "终章", title: "终章《四人求婚·全员撑场》"},
 ];
 const ENDINGS = [
 { id: "shen", title: "沈清晏结局"}, { id: "lin", title: "林晚晴结局"},
-{ id: "jiang", title: "姜星遥结局"}, { id: "su", title: "苏小满结局"},
-{ id: "gu", title: "顾令仪结局"}, { id: "tang", title: "唐小棠结局"},
-{ id: "xu", title: "许曼柔结局"}, { id: "all", title: "全都要结局"},
+{ id: "jiang", title: "姜星遥·巡演之约"}, { id: "su", title: "苏小满·合作帝国"},
+{ id: "gu", title: "顾令仪·律所合伙人"}, { id: "tang", title: "唐小棠结局"},
+{ id: "xu", title: "许曼柔结局"}, { id: "all", title: "四人全都要结局"},
 ];
 /* 新 who 角色兜底名/色（characters 数据合并后以数据为准） */
 const CHAR_FALLBACK = {
@@ -29,14 +29,14 @@ auctioneer: { name: "拍卖师", color: "#553c9a"}, chairman: { name: "董事长
 boss: { name: "老板", color: "#4a5568"},
 singer: { name: "歌手", color: "#d53f8c"}, tourist: { name: "游客", color: "#dd6b20"},
 husband: { name: "丈夫", color: "#718096"}, elder: { name: "长辈", color: "#975a16"},
-sys: { name: "系统", color: "#b83280"},
+sys: { name: "系统", color: "#b83280"}, buddy: { name: "陈大炮", color: "#2f855a"}, mate: { name: "赵天豪", color: "#975a16"},
 };
 function charInfo(key) { return CHARS[key] || CHAR_FALLBACK[key] || { name: key, color: "#8e2a5c"};}
 
 const EXPR_LABEL = { normal: "日常", love: "心动", shy: "害羞", angry: "生气", shock: "震惊", smug: "得意", cry: "哭哭", cool: "推眼镜", gap: "反差", dress: "礼服", swim: "泳装", bar: "酒吧", wedding: "婚纱", pregnant: "孕期"};
 const EXPR_FACE = { normal: "🙂", love: "😍", shy: "🥺", angry: "😤", shock: "😱", smug: "😏", cry: "😭", cool: "😎", gap: "🫣", dress: "👗", swim: "🏖️", bar: "🍸", wedding: "👰", pregnant: "🤰"};
 const STAT_META = [
-["favor", "♥ 六人好感", (v) => fmtFavor(v), (v) => Math.min(100, v / 400)],
+["favor", "♥ 好感（分级）", (v) => fmtFavor(v), (v) => Math.min(100, v / 400)],
 ["xiuluo", "✸ 修罗场", (v) => (v % 100) + "/100 · 救场×" + rescueAvailable(), (v) => v % 100],
 ["hot", "↗ 热搜热度", (v) => "" + v, (v) => Math.min(100, v)],
 ["ren", "🧍 含人量", () => "999%", () => 100],
@@ -60,7 +60,7 @@ chatState: null, touchRewarded: [], rescueUsed: 0, sceneSeq: 0,
 function rescueEarned() { return Math.floor(Math.max(0, state.stats.xiuluo || 0) / 100); }
 function rescueAvailable() { return Math.max(0, rescueEarned() - (state.rescueUsed || 0)); }
 /* v8收件箱锁定:认识并加微信(chat节点到达)后逐步解锁联系人,群聊建群后出现;旧存档按pending/done/章节/read推断 */
-const CONTACT_ORDER = ["shen","lin","jiang","su","gu","tang","xu"];
+const CONTACT_ORDER = ["buddy","shen","tang","lin","gu","jiang","su","xu"];
 function emptyInbox() { return { pending: [], done: {}, firstReplyWho: null, firstReplyNode: null, contacts: [], groupUnlocked: false }; }
 function normalizeInbox(inbox, chapterIdx, readSet) {
 const ib = Object.assign(emptyInbox(), inbox || {});
@@ -71,10 +71,13 @@ const seen = new Set([...ib.pending, ...Object.keys(ib.done)]);
 for (const mid of seen) { const nd = NODES[mid];
   if (nd && nd.chat && nd.chat.members) for (const m of nd.chat.members) if (!ib.contacts.includes(m)) ib.contacts.push(m);
   if (nd && nd.chat && nd.chat.group) ib.groupUnlocked = true; }
-if (readSet) for (const mid of ["m02","m07","m12","m17","m22","m27","m32","m37"]) if (readSet.has(mid)) {
+if (readSet) for (const mid of ["m02","m37","m07","m12","m17","m22","m27","m32","y40g"]) if (readSet.has(mid)) {
   const nd = NODES[mid]; if (nd && nd.chat) { for (const m of nd.chat.members || []) if (!ib.contacts.includes(m)) ib.contacts.push(m);
   if (nd.chat.group) ib.groupUnlocked = true; } }
-if ((chapterIdx || 0) >= 1) { ib.contacts = [...CONTACT_ORDER]; ib.groupUnlocked = true; }
+/* v10旧存档迁移:按章节推断已认识联系人(序沈+死党/一唐林/二顾/三姜苏/四许+群聊) */
+const MIGRATE = [["buddy","shen"],["tang","lin"],["gu"],["jiang","su"],["xu"]];
+for (let ci = 0; ci <= Math.min(chapterIdx || 0, 4); ci++) for (const m of MIGRATE[ci]) if (!ib.contacts.includes(m)) ib.contacts.push(m);
+if ((chapterIdx || 0) >= 4) ib.groupUnlocked = true;
 ib.contacts = CONTACT_ORDER.filter((x) => ib.contacts.includes(x));
 return ib;
 }
@@ -541,7 +544,7 @@ async function firstOk(urls) { for (const u of urls) { const r = await tryLoad(u
 const CHAR_PNG = new Set(["zhang", "zhang_cool", "zhang_wedding", "shen_dress", "shen_shy",
 "lin_shy", "lin_swim", "jiang_bar", "jiang_angry", "su_bar", "su_swim", "gu_gap",
 "tang_swim", "xu_dress", "xu_gap"]);
-const CHAR_JPG = new Set(["auctioneer", "boss", "bro", "chairman", "elder", "ex", "gold", "gu",
+const CHAR_JPG = new Set(["auctioneer", "boss", "bro", "buddy", "mate", "chairman", "elder", "ex", "gold", "gu",
 "gu_dress", "gu_gap", "gu_swim", "gu_wedding", "husband", "jiang", "jiang_bar", "jiang_dress",
 "jiang_gap", "jiang_swim", "jiang_wedding", "lin", "lin_dress", "lin_gap", "lin_swim",
 "lin_wedding", "lu", "shen", "shen_bar", "shen_dress", "shen_gap", "shen_swim", "shen_wedding",
@@ -917,12 +920,12 @@ shen: { head: "别揉。……再揉一下，也不是不行。", face: "手拿�
 chest: "章韦碣，你胆子见长。心跳？那是你的。", waist: "腰？……扶稳了，别松手。", leg: "腿也敢碰。……今晚加班，陪我。" },
 lin: { head: "唔……摸头会长不高的。……但如果是你，可以。", face: "别捏脸啦……我、我心跳好快。",
 chest: "呀……你、你听见我心跳了？不许说出去。", waist: "腰好痒……躲开又舍不得，你抱紧点。", leg: "别摸腿……我站不稳了，扶我一下。" },
-jiang: { head: "喂！摸头杀犯规！……再摸一次，就一次。", face: "捏脸？变态！……脸红是因为热！",
-chest: "啪！变态！……打疼你没有？谁让你先动手的。", waist: "手放哪呢！……哼，抱就抱，轻点。", leg: "啪！看哪摸哪！……腿好看也不是给你摸的……好吧，就一下。" },
-su: { head: "榜一大哥摸头！下播福利，只给你哦。", face: "捏脸杀！再捏，我可要撒娇了哦。",
-chest: "呀！捂住啦捂住啦……大哥，你心跳比我还快。", waist: "腰好细对不对？……只给你抱，别人想都别想。", leg: "腿控实锤！直播间没有的福利，你独一份。" },
-gu: { head: "摸头？……眼镜都歪了。你负责扶正。", face: "警告一次。……心跳失控，不在合同条款里。",
-chest: "推眼镜警告。……再靠近，我可要索赔了，赔一辈子。", waist: "腰是禁区。……禁区对你，暂不设防。", leg: "腿？……证据确凿，你对我图谋不轨。判你陪我。" },
+jiang: { head: "喂！摸头杀犯规！巡演回来再说。", face: "捏脸？变态！……脸红是因为热！",
+chest: "啪！变态！我现在不谈恋爱，巡演优先！", waist: "手放哪呢！暧昧可以，别越界。", leg: "啪！看哪摸哪！腿好看也不是给你摸的。" },
+su: { head: "榜一大哥摸头！合作福利，只此一次。", face: "捏脸杀！谈恋爱伤流量，谈合作！",
+chest: "呀！捂住啦！合伙人，别越界哦。", waist: "腰好细对不对？合作归合作，手拿开。", leg: "腿控实锤！直播间没有，合作也没有。" },
+gu: { head: "摸头？公事场合，请自重。", face: "警告一次。我只谈生意，不谈别的。",
+chest: "推眼镜警告。再靠近，我发律师函。", waist: "腰是禁区。条款里写得很清楚。", leg: "腿？证据确凿。判你加倍谈合作。" },
 tang: { head: "摸头！那我也要摸回来！扑倒你哦。", face: "捏脸捏脸！韦碣哥哥的脸也给我捏！",
 chest: "哇你先动手的！那我扑过来啦，接住我！", waist: "抱腰！小时候你就这么抱我，不许松手。", leg: "摸腿？反摸回来！看谁先脸红！" },
 xu: { head: "摸头？小坏蛋，姐姐的头也敢摸……再摸，姐姐要耳语了。", face: "捏姐姐的脸？……凑近点，姐姐告诉你个秘密。",
@@ -932,9 +935,9 @@ chest: "心跳这么快……是姐姐的，还是你的？嗯？", waist: "腰�
 const TOUCH_LINES2 = {
 shen: "……行，这门反锁了。刚才摸哪儿了，现在给我原样补回来。",
 lin: "体温升高、呼吸急促……看来普通处方治不好你了，今晚留院观察吧。",
-jiang: "……不准停。再敢把手收回去，我就发微博官宣你是我的人。",
-su: "（啪地合上电脑镜头，秒切御姐音）好了，下播了。现在没人看，你想怎么闹都行。",
-gu: "条款作废。我现在以私人名义起诉你蓄意撩拨——判你今晚归我。",
+jiang: "……巡演回来再说。现在，陪我看星星就行。",
+su: "（合上电脑）下播了。合作谈完，合伙人请回吧。",
+gu: "条款生效。我以合伙人名义警告你——只谈生意。",
 tang: "……笨蛋，我都把脸凑这么近了，你手怎么还抖啊？抱紧点。",
 xu: "姐姐门没锁，孩子睡着了。有本事……晚上别只会嘴上逞强。",
 };
@@ -1118,7 +1121,7 @@ bubble.classList.remove("hidden");
 restartAnim(bubble, ANIM_IN, { duration: 300, easing: "ease-out" });
 clearTimeout(touchReact._bub);
 touchReact._bub = setTimeout(() => bubble.classList.add("hidden"), 2600);
-const gain = isSlap ? 999 : (zoneId === "chest" || zoneId === "leg" ? 720 : 520);
+const gain = isSlap ? 999 : (who === "gu" ? 99 : (who === "su" || who === "jiang") ? 199 : (zoneId === "chest" || zoneId === "leg" ? 720 : 520));
 const rewardKey = state.nodeId + ":" + who + ":" + zoneId;
 if (!state.touchRewarded.includes(rewardKey)) {
 state.touchRewarded.push(rewardKey);
@@ -2094,4 +2097,4 @@ toggleAuto, setAuto, isAuto: () => autoPlaying, setHideUI, openLightbox, closeLi
 charCandidates, costumeExpr, playVoice, playVoiceFile, playPop, applyStats, voiceStats, fxStats,
 showChoices, resolveChoices, resolveNext, condMet, save, loadSave, touchReact, updateHUD, openInboxLater, rescueAvailable, showSysTip, touchStats, touchSpecOf, endTouch, showIntro, closeIntro,
 setIntroCards: (v) => { window.MEINV_INTRO_CARDS = !!v; },
-overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "zwj-v9-branch"};
+overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "zwj-v10-visual"};

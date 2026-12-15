@@ -1,0 +1,134 @@
+=== qa-v10 ===
+PASS 序章女主<=2(实际沈1人) 
+PASS 序章死党出场 
+PASS 一章唐+林认识,姜苏顾许未出 
+PASS 二章顾认识,姜苏许未出 
+PASS 三章姜+苏认识,许未出 
+PASS 四章许认识全员齐 
+PASS 同学聚会段存在 
+PASS 群聊四章才建 
+PASS 终章四人求婚 
+PASS 顾无感只谈生意 
+PASS 姜暧昧未定选巡演 
+PASS 苏合作不恋爱 
+PASS 8结局图鉴同步 
+PASS 日常段充足 daily=84
+PASS 死党台词充足 buddy=83
+PASS 对话短(均长<=20) avg=16.4
+PASS cold路线通关终章选择 nodes=964
+PASS tease路线通关终章选择 nodes=964
+PASS flirt路线通关终章选择 nodes=962
+PASS 拥挤度错峰(序1一3二4三6四7) 1,3,4,6,7,7,7
+pc inbox {"contacts":[{"who":"buddy","name":"陈大炮","unlocked":true},{"who":"shen","name":"沈清晏","unlocked":true},{"who":"tang","name":"唐小棠","unlocked":true},{"who":"lin","name":"林晚晴","unlocked":true},{"who":"gu","name":"顾令仪","unlocked":true},{"who":"jiang","name":"姜星遥","unlocked":true},{"who":"su","name":"苏小满","unlocked":true},{"who":"xu","name":"许曼柔","unlocked":true}],"groupUnlocked":true}
+PASS pc无横向溢出 
+mob inbox {"contacts":[{"who":"buddy","name":"陈大炮","unlocked":true},{"who":"shen","name":"沈清晏","unlocked":true},{"who":"tang","name":"唐小棠","unlocked":true},{"who":"lin","name":"林晚晴","unlocked":true},{"who":"gu","name":"顾令仪","unlocked":true},{"who":"jiang","name":"姜星遥","unlocked":true},{"who":"su","name":"苏小满","unlocked":true},{"who":"xu","name":"许曼柔","unlocked":true}],"groupUnlocked":true}
+PASS mob无横向溢出 
+PASS 浏览器无JS错误 
+QA-V10 23/23
+exit=0
+=== qa-v9 ===
+cold nodes=965 flags={"cold":34,"tease":1,"flirt":1,"hidden":2} stats={"favor":1045468,"xiuluo":1780,"hot":1419,"lu":495,"asset":7,"wall":98}
+tease nodes=965 flags={"cold":1,"tease":32,"flirt":1,"hidden":1} stats={"favor":1023230,"xiuluo":1786,"hot":1720,"lu":485,"asset":7,"wall":100}
+flirt nodes=962 flags={"cold":4,"flirt":32,"hidden":2} stats={"favor":1005003,"xiuluo":1947,"hot":1670,"lu":448,"asset":7,"wall":116}
+diffs {"cold-tease":{"only":346,"rate":35.9},"cold-flirt":{"only":341,"rate":35.3},"tease-flirt":{"only":371,"rate":38.4}}
+PASS 三路线均通关到终章选择 
+PASS 路线节点差异率>=15% {"cold-tease":{"only":346,"rate":35.9},"cold-flirt":{"only":341,"rate":35.3},"tease-flirt":{"only":371,"rate":38.4}}
+PASS 每路线命中专属章节门>=4 18,18,18
+PASS 隐藏选项至少两路线解锁 2,1,2
+FAIL 39选择全选项有计数/数值/memory/hint choices=41
+PASS 节点数>=1300 1451
+PASS tx_clean=0成人版 
+PASS pc选项后果hint可见 ["↳ 她破例追上来拦人","↳ 躺平小人被她珍藏","↳ 总裁被反将一军"]
+shot v9-pc-choice-hint.png
+PASS pc挑逗落计数+memory提示 {"node":"r02","flags":{"refusal":"doodle","pick_o30_1":1,"style_tease":1,"tease_shen":1},"toast":"✦ 她记住了：名片上的躺平小人被她收好","favor":1499}
+shot v9-pc-branch-tease.png
+PASS pc主导风格路由门 g9p56cold1
+shot v9-pc-gate-cold.png
+PASS pc累计解锁隐藏选项 ["全都要","严肃装死","抽签决定","✦隐藏：座位拍卖，一块起拍"]
+shot v9-pc-hidden-choice.png
+PASS pc无横向溢出 
+PASS mob选项后果hint可见 ["↳ 她破例追上来拦人","↳ 躺平小人被她珍藏","↳ 总裁被反将一军"]
+shot v9-mob-choice-hint.png
+PASS mob挑逗落计数+memory提示 {"node":"r02","flags":{"refusal":"doodle","pick_o30_1":1,"style_tease":1,"tease_shen":1},"toast":"✦ 她记住了：名片上的躺平小人被她收好","favor":1499}
+shot v9-mob-branch-tease.png
+PASS mob主导风格路由门 g9p56cold1
+shot v9-mob-gate-cold.png
+PASS mob累计解锁隐藏选项 ["全都要","严肃装死","抽签决定","✦隐藏：座位拍卖，一块起拍"]
+shot v9-mob-hidden-choice.png
+PASS mob无横向溢出 
+PASS 浏览器无JS错误 
+QA-V9 17/18
+exit=1
+=== qa-p0 ===
+PASS PC 首页拼贴+新标题 8/我叫ZWJ
+PASS PC 成人版固定标识(无清水开关) 
+PASS PC 七女主+死党chips chips=8
+PASS PC 标题/按钮不溢出 {"h1":{"l":88,"t":147.484375,"r":362.28125,"b":408.578125,"w":274.28125,"h":261.09375},"start":{"l":88,"t":687.578125,"r":448,"b":760.328125,"w":360,"h":72.75}}
+PASS PC 标题不压按钮 
+  shot qa/p0-pc-title.png
+PASS PC 按钮点击反馈(涟漪/爱心/音效) ripple=1 hearts 0->2 sfx 0->1
+PASS PC 章节屏打开 
+PASS PC 章节介绍卡出现 
+PASS PC 立绘/舞台点击反馈+推进 node p01->i01 charTaps 0->0 hearts 8->11
+  PC 动态发现选择点 41 个
+PASS PC 全部选择点遍历 (41个) 41/41
+  shot qa/p0-pc-choice.png
+PASS PC 选择时隐藏UI被阻止 
+PASS PC 键盘1选选项推进 
+PASS 手机 首页拼贴+新标题 8/我叫ZWJ
+PASS 手机 成人版固定标识(无清水开关) 
+PASS 手机 七女主+死党chips chips=8
+PASS 手机 标题/按钮不溢出 {"h1":{"l":18,"t":321.625,"r":259.40625,"b":375.328125,"w":241.40625,"h":53.703125},"start":{"l":18,"t":521.328125,"r":372,"b":591.578125,"w":354,"h":70.25}}
+PASS 手机 标题不压按钮 
+  shot qa/p0-mobile-title.png
+PASS 手机 按钮点击反馈(涟漪/爱心/音效) ripple=1 hearts 0->2 sfx 0->1
+PASS 手机 章节屏打开 
+PASS 手机 章节介绍卡出现 
+PASS 手机 立绘/舞台点击反馈+推进 node p01->i01 charTaps 0->0 hearts 8->11
+  手机 动态发现选择点 41 个
+PASS 手机 全部选择点遍历 (41个) 41/41
+  shot qa/p0-mobile-choice.png
+PASS 手机 选择时隐藏UI被阻止 
+PASS 手机 键盘1选选项推进 
+PASS 面板遮挡选择点自愈 node=c117
+PASS QTE/触摸完成出选项 (c471) 
+PASS toast不遮挡选项 
+PASS 系统提示横幅渲染 
+PASS 旧存档继续恢复 
+PASS 无console/page错误 
+PASS 无404 
+
+选择点动态计数 PC=41 手机=41
+QA-P0: 31 PASS / 0 FAIL
+exit=0
+=== qa-touch-chat ===
+PASS PC 章节介绍卡 
+  shot qa/intro-pc.png
+PASS PC 女主登场卡 
+PASS PC 旁白打字串场 
+PASS PC 亲密QTE升级触摸模式 
+  shot qa/touch-pc.png
+PASS PC 姜星遥巴掌特效+台词 {"favor":6998,"slaps":1,"hearts":8,"line":"啪！变态！我现在不谈恋爱，巡演优先！","bubble":"啪！变态！我现在不谈恋爱，巡演优先！","blush":true,"print":true}
+PASS PC 巴掌好感照涨(零惩罚) 5999->6998
+PASS PC 脸红叠加 
+PASS PC 拖动触摸轨迹反馈 1->5
+PASS PC 触摸完成推进剧情 
+  shot qa/chat-pc.png
+PASS PC 聊天语音条可点 
+PASS PC 聊天撤回梗 
+PASS PC 聊天回复选项上屏+好感涨 {"favor":14114,"mine":1,"replies":1}
+  shot qa/intro-mobile.png
+PASS 手机 双人触摸模式 
+PASS 手机 双人左右触摸区 {"zones":10,"whos":["lin","jiang"],"inView":true}
+  shot qa/touch-mobile.png
+PASS 手机 双人触摸差异台词+好感 {"favor":8718,"line":"捏脸？变态！……脸红是因为热！","count":2}
+PASS 手机 点对话框完成触摸出选项 
+  shot qa/chat-group.png
+PASS 手机 群聊头像昵称@高亮 {"names":5,"at":1,"avatars":5}
+PASS 手机 群聊回复差异化 
+  shot qa/chat-mobile.png
+PASS 无console/page错误 
+PASS 无404 
+
+QA-TOUCH-CHAT: 20 PASS / 0 FAIL
+exit=0
