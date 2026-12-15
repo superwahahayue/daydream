@@ -6,6 +6,10 @@
    "color": "#6b46c1",
    "name": "拍卖师"
   },
+  "boss": {
+   "color": "#4a5568",
+   "name": "老板"
+  },
   "bro": {
    "color": "#744210",
    "name": "干哥哥"
@@ -252,6 +256,11 @@
   "c101": {
    "bg": "living",
    "chapter": "第一章《相亲修罗场》",
+   "chapterCard": {
+    "goal": "目标：活过相亲",
+    "sub": "妈安排的相亲，六位大小姐组团砸场。",
+    "title": "第一章《相亲修罗场》"
+   },
    "expr": "normal",
    "next": "c102",
    "sp": "",
@@ -1223,7 +1232,7 @@
    "bg": "living",
    "expr": "love",
    "fx": "hearts",
-   "next": "c201",
+   "next": "m42",
    "sp": "",
    "stats": {
     "favor": 9999
@@ -1530,6 +1539,11 @@
   "c201": {
    "bg": "living",
    "chapter": "第二章《拍卖会一个亿》",
+   "chapterCard": {
+    "goal": "目标：低调花钱",
+    "sub": "拍卖会装穷，结果一个亿砸下去，全场破防。",
+    "title": "第二章《拍卖会一个亿》"
+   },
    "expr": "dress",
    "fx": "sparkle",
    "next": "c202",
@@ -2599,7 +2613,7 @@
    "bg": "living",
    "expr": "love",
    "fx": "hearts",
-   "next": "c301",
+   "next": "m47",
    "sp": "",
    "stats": {
     "favor": 9999
@@ -2922,6 +2936,11 @@
   "c301": {
    "bg": "living",
    "chapter": "第三章《酒吧之夜》",
+   "chapterCard": {
+    "goal": "目标：全身而退",
+    "sub": "酒吧之夜，情敌装逼，大小姐们轮流护夫。",
+    "title": "第三章《酒吧之夜》"
+   },
    "expr": "normal",
    "next": "c302",
    "sp": "",
@@ -3376,7 +3395,7 @@
    "bg": "living",
    "expr": "normal",
    "fx": "sparkle",
-   "next": "c401",
+   "next": "m52",
    "sp": "",
    "tx": "下一章，海岛之旅。泳装、温泉、游艇——修罗场，升级。",
    "who": "none"
@@ -3847,6 +3866,16 @@
   },
   "c357": {
    "bg": "bar",
+   "double": {
+    "all": true,
+    "caption": "💞 酒吧之夜 · 微醺卡座 💞",
+    "cg": "assets/cg/event_bar.jpg",
+    "members": [
+     "shen",
+     "jiang"
+    ],
+    "pair": "酒吧之夜"
+   },
    "expr": "gap",
    "fx": "hearts",
    "next": "c358",
@@ -4333,6 +4362,11 @@
   "c401": {
    "bg": "living",
    "chapter": "第四章《旅游艳遇》",
+   "chapterCard": {
+    "goal": "目标：躺平度假",
+    "sub": "海岛旅游，泳装修罗场，拒绝都拒绝不过来。",
+    "title": "第四章《旅游艳遇》"
+   },
    "expr": "normal",
    "next": "c402",
    "sp": "",
@@ -4694,7 +4728,7 @@
    "bg": "living",
    "expr": "normal",
    "fx": "sparkle",
-   "next": "c501",
+   "next": "m57",
    "sp": "",
    "tx": "下一章，豪门晚宴。深夜独处，修罗场再升级。",
    "who": "none"
@@ -4709,6 +4743,16 @@
   },
   "c414": {
    "bg": "beach",
+   "double": {
+    "all": true,
+    "caption": "💞 海岛之约 · 泳装登场 💞",
+    "cg": "assets/cg/event_beach.jpg",
+    "members": [
+     "shen",
+     "tang"
+    ],
+    "pair": "海岛之约"
+   },
    "expr": "normal",
    "next": "c415",
    "sp": "",
@@ -5697,6 +5741,11 @@
   "c501": {
    "bg": "banquet",
    "chapter": "第五章 · 豪门晚宴",
+   "chapterCard": {
+    "goal": "目标：过丈母娘关",
+    "sub": "豪门晚宴，章母一碗丝瓜汤，七人抢着当儿媳。",
+    "title": "第五章《豪门晚宴》"
+   },
    "dm": [
     "丝瓜汤文学来了",
     "催婚现场直播"
@@ -6091,7 +6140,7 @@
    ],
    "expr": "love",
    "fx": "hearts",
-   "next": "c601",
+   "next": "m62",
    "sp": "",
    "tx": "窗外烟花升起。七位佳人同时看向他，目光灼灼。求婚之夜，即将到来。",
    "who": "none"
@@ -7181,6 +7230,11 @@
   "c601": {
    "bg": "wedding",
    "chapter": "终章 · 六人同时求婚",
+   "chapterCard": {
+    "goal": "目标：做出选择",
+    "sub": "全国直播，七位佳人同时求婚。选谁，还是全都要？",
+    "title": "终章《七人同时求婚》"
+   },
    "dm": [
     "全国直播抢婚",
     "历史性一刻"
@@ -8960,6 +9014,49 @@
    "tx_clean": "严肃律师，私下反差这么大。我这五十亿，迟早被她们玩没。",
    "who": "zhang"
   },
+  "i01": {
+   "bg": "auction",
+   "choices": [
+    {
+     "label": "继续听介绍",
+     "next": "i02"
+    },
+    {
+     "label": "跳过，直接开爽",
+     "next": "o01"
+    }
+   ],
+   "fx": "sparkle",
+   "sp": "",
+   "tx": "【故事介绍】他叫章韦碣。工资四千八，账户五十亿。卧虎藏龙，说的就是他。",
+   "who": "none"
+  },
+  "i02": {
+   "bg": "auction",
+   "next": "i03",
+   "sp": "",
+   "tx": "他只想辞职躺平。可魅力溢出系统，偏偏绑定了他。",
+   "who": "none"
+  },
+  "i03": {
+   "bg": "auction",
+   "dm": [
+    "越拒绝越爱",
+    "规则简单粗暴"
+   ],
+   "fx": "stamp",
+   "next": "i04",
+   "sp": "",
+   "tx": "规则只有一条：他越拒绝，她们越爱他。拒绝一次，好感加九千九百九十九。",
+   "who": "none"
+  },
+  "i04": {
+   "bg": "auction",
+   "next": "o01",
+   "sp": "",
+   "tx": "七个女人，七种理由。故事，从他吊老板那天开始。",
+   "who": "none"
+  },
   "k01": {
    "bg": "living",
    "expr": "gap",
@@ -8989,6 +9086,16 @@
    "stats": {
     "favor": 9999,
     "xiuluo": 20
+   },
+   "touch": {
+    "label": "浴袍沈总，差点亲上",
+    "need": 5,
+    "who": "shen",
+    "zones": [
+     "face",
+     "waist",
+     "chest"
+    ]
    },
    "tx": "沈清晏穿着浴袍，湿发垂在肩上，越靠越近。差一点，就要亲上了。",
    "tx_clean": "沈清晏走近过来。长按心跳。",
@@ -9021,24 +9128,2655 @@
    "tx": "修罗场这就开始了？我五十亿的身家，今晚怕是保不住了。",
    "who": "zhang"
   },
-  "p01": {
-   "bg": "living",
-   "chapter": "序章《严肃躺平》",
+  "m01": {
+   "bg": "door_night",
+   "dm": [
+    "加微信了",
+    "手机要震爆了"
+   ],
+   "next": "m02",
+   "sp": "",
+   "tx": "当晚。手机震个不停。七个新好友，轮流发来消息。",
+   "who": "none"
+  },
+  "m02": {
+   "bg": "door_night",
+   "chat": {
+    "group": false,
+    "members": [
+     "shen"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "当晚 22:03",
+      "type": "system"
+     },
+     {
+      "from": "shen",
+      "tx": "在吗？",
+      "type": "text"
+     },
+     {
+      "from": "shen",
+      "tx": "🧊💗",
+      "type": "sticker"
+     },
+     {
+      "dur": 4,
+      "from": "shen",
+      "tx": "韦碣。公司我收购了。老板，我开除了。满意吗？",
+      "type": "voice",
+      "voice": "m02"
+     },
+     {
+      "from": "shen",
+      "img": "assets/char/shen_gap.jpg",
+      "tx": "沈清晏卸了妆，抱着抱枕",
+      "type": "image"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "after": [
+          {
+           "from": "sys",
+           "tx": "对方正在输入…",
+           "type": "system"
+          },
+          {
+           "from": "shen",
+           "tx": "花钱？我乐意。越拒绝，我越要宠你。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "shen",
+           "tx": "花钱？我乐意。越拒绝，我越要宠你。",
+           "type": "voice",
+           "voice": "m04"
+          }
+         ],
+         "favor": 9999,
+         "label": "拒绝",
+         "tx": "别为我花钱"
+        },
+        {
+         "after": [
+          {
+           "from": "shen",
+           "tx": "……算了，当我没说",
+           "type": "recall"
+          },
+          {
+           "from": "shen",
+           "tx": "哦？就一个哦？……今晚，我睡不着了。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "shen",
+           "tx": "哦？就一个哦？……今晚，我睡不着了。",
+           "type": "voice",
+           "voice": "m05"
+          }
+         ],
+         "favor": 9999,
+         "label": "敷衍",
+         "tx": "哦，知道了"
+        },
+        {
+         "after": [
+          {
+           "from": "shen",
+           "tx": "🧊💗",
+           "type": "sticker"
+          },
+          {
+           "from": "shen",
+           "tx": "……闭嘴。脸红了，不许看。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "shen",
+           "tx": "……闭嘴。脸红了，不许看。",
+           "type": "voice",
+           "voice": "m06"
+          }
+         ],
+         "favor": 9999,
+         "label": "反撩",
+         "tx": "沈总好帅"
+        }
+       ]
+      }
+     }
+    ],
+    "title": "沈清晏"
+   },
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "m07",
+   "sp": "沈清晏",
+   "tone": "soft",
+   "tx": "韦碣。公司我收购了。老板，我开除了。满意吗？",
+   "who": "shen"
+  },
+  "m07": {
+   "bg": "door_night",
+   "chat": {
+    "group": false,
+    "members": [
+     "lin"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "当晚 22:17",
+      "type": "system"
+     },
+     {
+      "from": "lin",
+      "tx": "在吗？",
+      "type": "text"
+     },
+     {
+      "from": "lin",
+      "tx": "🍲💗",
+      "type": "sticker"
+     },
+     {
+      "dur": 4,
+      "from": "lin",
+      "tx": "韦碣，汤炖好了。明天我送去。三个月，我陪你过。",
+      "type": "voice",
+      "voice": "m07"
+     },
+     {
+      "from": "lin",
+      "img": "assets/char/lin_gap.jpg",
+      "tx": "林晚晴围裙，端着汤",
+      "type": "image"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "after": [
+          {
+           "from": "sys",
+           "tx": "对方正在输入…",
+           "type": "system"
+          },
+          {
+           "from": "lin",
+           "tx": "还逞强。越拒绝，我越要照顾你。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "lin",
+           "tx": "还逞强。越拒绝，我越要照顾你。",
+           "type": "voice",
+           "voice": "m09"
+          }
+         ],
+         "favor": 9999,
+         "label": "拒绝",
+         "tx": "我真没病"
+        },
+        {
+         "after": [
+          {
+           "from": "lin",
+           "tx": "……算了，当我没说",
+           "type": "recall"
+          },
+          {
+           "from": "lin",
+           "tx": "就嗯？……那我天天送，送到你心软。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "lin",
+           "tx": "就嗯？……那我天天送，送到你心软。",
+           "type": "voice",
+           "voice": "m10"
+          }
+         ],
+         "favor": 9999,
+         "label": "敷衍",
+         "tx": "嗯，谢谢"
+        },
+        {
+         "after": [
+          {
+           "from": "lin",
+           "tx": "🍲💗",
+           "type": "sticker"
+          },
+          {
+           "from": "lin",
+           "tx": "乖。以后，只能喝我炖的汤。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "lin",
+           "tx": "乖。以后，只能喝我炖的汤。",
+           "type": "voice",
+           "voice": "m11"
+          }
+         ],
+         "favor": 9999,
+         "label": "反撩",
+         "tx": "姐姐真好"
+        }
+       ]
+      }
+     }
+    ],
+    "title": "林晚晴"
+   },
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "m12",
+   "sp": "林晚晴",
+   "tone": "soft",
+   "tx": "韦碣，汤炖好了。明天我送去。三个月，我陪你过。",
+   "who": "lin"
+  },
+  "m12": {
+   "bg": "door_night",
+   "chat": {
+    "group": false,
+    "members": [
+     "jiang"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "当晚 22:31",
+      "type": "system"
+     },
+     {
+      "from": "jiang",
+      "tx": "在吗？",
+      "type": "text"
+     },
+     {
+      "from": "jiang",
+      "tx": "😤💗",
+      "type": "sticker"
+     },
+     {
+      "dur": 4,
+      "from": "jiang",
+      "tx": "金主大人。八千万，我记账了。你打算怎么还？",
+      "type": "voice",
+      "voice": "m12"
+     },
+     {
+      "from": "jiang",
+      "img": "assets/char/jiang_gap.jpg",
+      "tx": "姜星遥素颜，嘟嘴",
+      "type": "image"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "after": [
+          {
+           "from": "sys",
+           "tx": "对方正在输入…",
+           "type": "system"
+          },
+          {
+           "from": "jiang",
+           "tx": "不用还？！……那我把自己抵给你。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "jiang",
+           "tx": "不用还？！……那我把自己抵给你。",
+           "type": "voice",
+           "voice": "m14"
+          }
+         ],
+         "favor": 9999,
+         "label": "拒绝",
+         "tx": "不用还了"
+        },
+        {
+         "after": [
+          {
+           "from": "jiang",
+           "tx": "……算了，当我没说",
+           "type": "recall"
+          },
+          {
+           "from": "jiang",
+           "tx": "随我？好，明天官宣，你别跑。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "jiang",
+           "tx": "随我？好，明天官宣，你别跑。",
+           "type": "voice",
+           "voice": "m15"
+          }
+         ],
+         "favor": 9999,
+         "label": "敷衍",
+         "tx": "随你吧"
+        },
+        {
+         "after": [
+          {
+           "from": "jiang",
+           "tx": "😤💗",
+           "type": "sticker"
+          },
+          {
+           "from": "jiang",
+           "tx": "哼，算你有眼光。只许看我。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "jiang",
+           "tx": "哼，算你有眼光。只许看我。",
+           "type": "voice",
+           "voice": "m16"
+          }
+         ],
+         "favor": 9999,
+         "label": "反撩",
+         "tx": "你真好看"
+        }
+       ]
+      }
+     }
+    ],
+    "title": "姜星遥"
+   },
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "m17",
+   "sp": "姜星遥",
+   "tone": "gap",
+   "tx": "金主大人。八千万，我记账了。你打算怎么还？",
+   "who": "jiang"
+  },
+  "m17": {
+   "bg": "door_night",
+   "chat": {
+    "group": false,
+    "members": [
+     "su"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "当晚 22:45",
+      "type": "system"
+     },
+     {
+      "from": "su",
+      "tx": "在吗？",
+      "type": "text"
+     },
+     {
+      "from": "su",
+      "tx": "🥺💗",
+      "type": "sticker"
+     },
+     {
+      "dur": 4,
+      "from": "su",
+      "tx": "榜一大哥！今晚直播，你还来吗？人家等你哦。",
+      "type": "voice",
+      "voice": "m17"
+     },
+     {
+      "from": "su",
+      "img": "assets/char/su_gap.jpg",
+      "tx": "苏小满双马尾，比心",
+      "type": "image"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "after": [
+          {
+           "from": "sys",
+           "tx": "对方正在输入…",
+           "type": "system"
+          },
+          {
+           "from": "su",
+           "tx": "不来？那我下播去找你。越拒绝越上头！",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "su",
+           "tx": "不来？那我下播去找你。越拒绝越上头！",
+           "type": "voice",
+           "voice": "m19"
+          }
+         ],
+         "favor": 9999,
+         "label": "拒绝",
+         "tx": "不去了，躺平"
+        },
+        {
+         "after": [
+          {
+           "from": "su",
+           "tx": "……算了，当我没说",
+           "type": "recall"
+          },
+          {
+           "from": "su",
+           "tx": "看情况？家人们，他说看情况！有戏！",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "su",
+           "tx": "看情况？家人们，他说看情况！有戏！",
+           "type": "voice",
+           "voice": "m20"
+          }
+         ],
+         "favor": 9999,
+         "label": "敷衍",
+         "tx": "看情况吧"
+        },
+        {
+         "after": [
+          {
+           "from": "su",
+           "tx": "🥺💗",
+           "type": "sticker"
+          },
+          {
+           "from": "su",
+           "tx": "真的？！榜一位置，永远给你留着。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "su",
+           "tx": "真的？！榜一位置，永远给你留着。",
+           "type": "voice",
+           "voice": "m21"
+          }
+         ],
+         "favor": 9999,
+         "label": "反撩",
+         "tx": "你播我必到"
+        }
+       ]
+      }
+     }
+    ],
+    "title": "苏小满"
+   },
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "m22",
+   "sp": "苏小满",
+   "tone": "soft",
+   "tx": "榜一大哥！今晚直播，你还来吗？人家等你哦。",
+   "who": "su"
+  },
+  "m22": {
+   "bg": "door_night",
+   "chat": {
+    "group": false,
+    "members": [
+     "gu"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "当晚 23:02",
+      "type": "system"
+     },
+     {
+      "from": "gu",
+      "tx": "在吗？",
+      "type": "text"
+     },
+     {
+      "from": "gu",
+      "tx": "👓💗",
+      "type": "sticker"
+     },
+     {
+      "dur": 4,
+      "from": "gu",
+      "tx": "章先生。竞业案，赢了。补偿金，明天到账。",
+      "type": "voice",
+      "voice": "m22"
+     },
+     {
+      "from": "gu",
+      "img": "assets/char/gu_gap.jpg",
+      "tx": "顾令仪摘了眼镜，抱着手办",
+      "type": "image"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "after": [
+          {
+           "from": "sys",
+           "tx": "对方正在输入…",
+           "type": "system"
+          },
+          {
+           "from": "gu",
+           "tx": "付？合同第七条，你归我管。不收钱。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "gu",
+           "tx": "付？合同第七条，你归我管。不收钱。",
+           "type": "voice",
+           "voice": "m24"
+          }
+         ],
+         "favor": 9999,
+         "label": "拒绝",
+         "tx": "律师费我付"
+        },
+        {
+         "after": [
+          {
+           "from": "gu",
+           "tx": "……算了，当我没说",
+           "type": "recall"
+          },
+          {
+           "from": "gu",
+           "tx": "就辛苦了？……秘密，你还替我守着吗？",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "gu",
+           "tx": "就辛苦了？……秘密，你还替我守着吗？",
+           "type": "voice",
+           "voice": "m25"
+          }
+         ],
+         "favor": 9999,
+         "label": "敷衍",
+         "tx": "辛苦了"
+        },
+        {
+         "after": [
+          {
+           "from": "gu",
+           "tx": "👓💗",
+           "type": "sticker"
+          },
+          {
+           "from": "gu",
+           "tx": "……别夸。心跳，乱了。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "gu",
+           "tx": "……别夸。心跳，乱了。",
+           "type": "voice",
+           "voice": "m26"
+          }
+         ],
+         "favor": 9999,
+         "label": "反撩",
+         "tx": "顾律师好厉害"
+        }
+       ]
+      }
+     }
+    ],
+    "title": "顾令仪"
+   },
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "m27",
+   "sp": "顾令仪",
+   "tone": "soft",
+   "tx": "章先生。竞业案，赢了。补偿金，明天到账。",
+   "who": "gu"
+  },
+  "m27": {
+   "bg": "door_night",
+   "chat": {
+    "group": false,
+    "members": [
+     "tang"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "当晚 23:15",
+      "type": "system"
+     },
+     {
+      "from": "tang",
+      "tx": "在吗？",
+      "type": "text"
+     },
+     {
+      "from": "tang",
+      "tx": "🐶💗",
+      "type": "sticker"
+     },
+     {
+      "dur": 4,
+      "from": "tang",
+      "tx": "韦碣哥哥！小时候的婚约，我截图存证了！不许赖！",
+      "type": "voice",
+      "voice": "m27"
+     },
+     {
+      "from": "tang",
+      "img": "assets/char/tang_gap.jpg",
+      "tx": "唐小棠抱着旧合影",
+      "type": "image"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "after": [
+          {
+           "from": "sys",
+           "tx": "对方正在输入…",
+           "type": "system"
+          },
+          {
+           "from": "tang",
+           "tx": "算！越拒绝，我越要嫁！",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "tang",
+           "tx": "算！越拒绝，我越要嫁！",
+           "type": "voice",
+           "voice": "m29"
+          }
+         ],
+         "favor": 9999,
+         "label": "拒绝",
+         "tx": "五岁的话不算"
+        },
+        {
+         "after": [
+          {
+           "from": "tang",
+           "tx": "……算了，当我没说",
+           "type": "recall"
+          },
+          {
+           "from": "tang",
+           "tx": "好好好？那就是答应了！截图了！",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "tang",
+           "tx": "好好好？那就是答应了！截图了！",
+           "type": "voice",
+           "voice": "m30"
+          }
+         ],
+         "favor": 9999,
+         "label": "敷衍",
+         "tx": "好好好"
+        },
+        {
+         "after": [
+          {
+           "from": "tang",
+           "tx": "🐶💗",
+           "type": "sticker"
+          },
+          {
+           "from": "tang",
+           "tx": "哥哥……那你娶我，好不好嘛。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "tang",
+           "tx": "哥哥……那你娶我，好不好嘛。",
+           "type": "voice",
+           "voice": "m31"
+          }
+         ],
+         "favor": 9999,
+         "label": "反撩",
+         "tx": "小棠长大了"
+        }
+       ]
+      }
+     }
+    ],
+    "title": "唐小棠"
+   },
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "m32",
+   "sp": "唐小棠",
+   "tone": "gap",
+   "tx": "韦碣哥哥！小时候的婚约，我截图存证了！不许赖！",
+   "who": "tang"
+  },
+  "m32": {
+   "bg": "door_night",
+   "chat": {
+    "group": false,
+    "members": [
+     "xu"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "当晚 23:28",
+      "type": "system"
+     },
+     {
+      "from": "xu",
+      "tx": "在吗？",
+      "type": "text"
+     },
+     {
+      "from": "xu",
+      "tx": "🌹💗",
+      "type": "sticker"
+     },
+     {
+      "dur": 4,
+      "from": "xu",
+      "tx": "韦碣弟弟。汤好喝吗？姐姐家里，还有一锅。",
+      "type": "voice",
+      "voice": "m32"
+     },
+     {
+      "from": "xu",
+      "img": "assets/char/xu_gap.jpg",
+      "tx": "许曼柔家居服，端着汤",
+      "type": "image"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "after": [
+          {
+           "from": "sys",
+           "tx": "对方正在输入…",
+           "type": "system"
+          },
+          {
+           "from": "xu",
+           "tx": "赶我走？越拒绝，姐姐越想来。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "xu",
+           "tx": "赶我走？越拒绝，姐姐越想来。",
+           "type": "voice",
+           "voice": "m34"
+          }
+         ],
+         "favor": 9999,
+         "label": "拒绝",
+         "tx": "姐姐早点休息"
+        },
+        {
+         "after": [
+          {
+           "from": "xu",
+           "tx": "……算了，当我没说",
+           "type": "recall"
+          },
+          {
+           "from": "xu",
+           "tx": "好喝就天天送。老公出差，家里冷清。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "xu",
+           "tx": "好喝就天天送。老公出差，家里冷清。",
+           "type": "voice",
+           "voice": "m35"
+          }
+         ],
+         "favor": 9999,
+         "label": "敷衍",
+         "tx": "好喝，谢谢"
+        },
+        {
+         "after": [
+          {
+           "from": "xu",
+           "tx": "🌹💗",
+           "type": "sticker"
+          },
+          {
+           "from": "xu",
+           "tx": "嘴真甜。改天，来姐姐家喝。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "xu",
+           "tx": "嘴真甜。改天，来姐姐家喝。",
+           "type": "voice",
+           "voice": "m36"
+          }
+         ],
+         "favor": 9999,
+         "label": "反撩",
+         "tx": "姐姐手艺真好"
+        }
+       ]
+      }
+     }
+    ],
+    "title": "许曼柔"
+   },
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "m37",
+   "sp": "许曼柔",
+   "tone": "soft",
+   "tx": "韦碣弟弟。汤好喝吗？姐姐家里，还有一锅。",
+   "who": "xu"
+  },
+  "m37": {
+   "bg": "door_night",
+   "chat": {
+    "group": true,
+    "members": [
+     "shen",
+     "lin",
+     "jiang",
+     "su",
+     "gu",
+     "tang",
+     "xu"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "当晚 23:40 · 群聊「躺平保卫战」",
+      "type": "system"
+     },
+     {
+      "from": "shen",
+      "tx": "他是我的救命恩人。谁都别抢。",
+      "type": "text"
+     },
+     {
+      "from": "lin",
+      "tx": "他身体不好，我来照顾。",
+      "type": "text"
+     },
+     {
+      "from": "jiang",
+      "tx": "八千万金主，我的。",
+      "type": "text"
+     },
+     {
+      "from": "su",
+      "tx": "榜一大哥，我的！",
+      "type": "text"
+     },
+     {
+      "from": "gu",
+      "tx": "按合同，他归我管。",
+      "type": "text"
+     },
+     {
+      "from": "tang",
+      "tx": "婚约在先！我先来的！",
+      "type": "text"
+     },
+     {
+      "from": "xu",
+      "tx": "小姑娘们，姐姐只是送汤哦。",
+      "type": "text"
+     },
+     {
+      "from": "sys",
+      "tx": "[修罗场预警：全员正在输入…]",
+      "type": "system"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "after": [
+          {
+           "from": "sys",
+           "tx": "全员正在输入…",
+           "type": "system"
+          },
+          {
+           "from": "shen",
+           "tx": "躺平？躺我怀里。群里，继续吵。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "shen",
+           "tx": "躺平？躺我怀里。群里，继续吵。",
+           "type": "voice",
+           "voice": "m39"
+          }
+         ],
+         "favor": 9999,
+         "label": "拒绝",
+         "tx": "都别吵，我躺平"
+        },
+        {
+         "after": [
+          {
+           "from": "tang",
+           "tx": "……算了，当我没说",
+           "type": "recall"
+          },
+          {
+           "from": "tang",
+           "tx": "晚安？哥哥不许睡！修罗场刚开始！",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "tang",
+           "tx": "晚安？哥哥不许睡！修罗场刚开始！",
+           "type": "voice",
+           "voice": "m40"
+          }
+         ],
+         "favor": 9999,
+         "label": "敷衍",
+         "tx": "大家晚安"
+        },
+        {
+         "after": [
+          {
+           "from": "su",
+           "tx": "🥺💗",
+           "type": "sticker"
+          },
+          {
+           "from": "su",
+           "tx": "家人们！他说我们都很好！全员上头！",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "su",
+           "tx": "家人们！他说我们都很好！全员上头！",
+           "type": "voice",
+           "voice": "m41"
+          }
+         ],
+         "favor": 9999,
+         "label": "反撩",
+         "tx": "你们都很好"
+        }
+       ]
+      }
+     }
+    ],
+    "title": "躺平保卫战"
+   },
+   "fx": "shake",
+   "next": "o76",
+   "sp": "",
+   "tx": "七人群聊「躺平保卫战」建好了。消息，刷屏了。",
+   "who": "none"
+  },
+  "m42": {
+   "bg": "door_night",
+   "chat": {
+    "group": false,
+    "members": [
+     "shen"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "相亲当晚 23:05",
+      "type": "system"
+     },
+     {
+      "from": "shen",
+      "tx": "在吗？",
+      "type": "text"
+     },
+     {
+      "from": "shen",
+      "tx": "🧊💗",
+      "type": "sticker"
+     },
+     {
+      "dur": 4,
+      "from": "shen",
+      "tx": "相亲对象，好看吗？说实话。",
+      "type": "voice",
+      "voice": "m42"
+     },
+     {
+      "from": "shen",
+      "img": "assets/char/shen_gap.jpg",
+      "tx": "沈清晏抱着抱枕，瞪你",
+      "type": "image"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "after": [
+          {
+           "from": "sys",
+           "tx": "对方正在输入…",
+           "type": "system"
+          },
+          {
+           "from": "shen",
+           "tx": "……这还差不多。越拒绝相亲，我越安心。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "shen",
+           "tx": "……这还差不多。越拒绝相亲，我越安心。",
+           "type": "voice",
+           "voice": "m44"
+          }
+         ],
+         "favor": 9999,
+         "label": "拒绝",
+         "tx": "没你好看，别醋了"
+        },
+        {
+         "after": [
+          {
+           "from": "shen",
+           "tx": "……算了，当我没说",
+           "type": "recall"
+          },
+          {
+           "from": "shen",
+           "tx": "还行？！明天，我陪你相亲。我坐对面。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "shen",
+           "tx": "还行？！明天，我陪你相亲。我坐对面。",
+           "type": "voice",
+           "voice": "m45"
+          }
+         ],
+         "favor": 9999,
+         "label": "敷衍",
+         "tx": "还行吧"
+        },
+        {
+         "after": [
+          {
+           "from": "shen",
+           "tx": "🧊💗",
+           "type": "sticker"
+          },
+          {
+           "from": "shen",
+           "tx": "闭嘴。……再说一遍。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "shen",
+           "tx": "闭嘴。……再说一遍。",
+           "type": "voice",
+           "voice": "m46"
+          }
+         ],
+         "favor": 9999,
+         "label": "反撩",
+         "tx": "我只看你"
+        }
+       ]
+      }
+     }
+    ],
+    "title": "沈清晏"
+   },
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c201",
+   "sp": "沈清晏",
+   "tone": "soft",
+   "tx": "相亲对象，好看吗？说实话。",
+   "who": "shen"
+  },
+  "m47": {
+   "bg": "door_night",
+   "chat": {
+    "group": false,
+    "members": [
+     "gu"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "拍卖会当晚 23:20",
+      "type": "system"
+     },
+     {
+      "from": "gu",
+      "tx": "在吗？",
+      "type": "text"
+     },
+     {
+      "from": "gu",
+      "tx": "👓💗",
+      "type": "sticker"
+     },
+     {
+      "dur": 4,
+      "from": "gu",
+      "tx": "一个亿。章先生，你的账户，我又查到一页。",
+      "type": "voice",
+      "voice": "m47"
+     },
+     {
+      "from": "gu",
+      "img": "assets/char/gu_gap.jpg",
+      "tx": "顾令仪礼服，摘眼镜",
+      "type": "image"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "after": [
+          {
+           "from": "sys",
+           "tx": "对方正在输入…",
+           "type": "system"
+          },
+          {
+           "from": "gu",
+           "tx": "越拒绝，我越好奇。秘密，我替你守。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "gu",
+           "tx": "越拒绝，我越好奇。秘密，我替你守。",
+           "type": "voice",
+           "voice": "m49"
+          }
+         ],
+         "favor": 9999,
+         "label": "拒绝",
+         "tx": "别查了，睡觉"
+        },
+        {
+         "after": [
+          {
+           "from": "gu",
+           "tx": "……算了，当我没说",
+           "type": "recall"
+          },
+          {
+           "from": "gu",
+           "tx": "随我？那合同，再加一条：你归我。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "gu",
+           "tx": "随我？那合同，再加一条：你归我。",
+           "type": "voice",
+           "voice": "m50"
+          }
+         ],
+         "favor": 9999,
+         "label": "敷衍",
+         "tx": "查吧，随你"
+        },
+        {
+         "after": [
+          {
+           "from": "gu",
+           "tx": "👓💗",
+           "type": "sticker"
+          },
+          {
+           "from": "gu",
+           "tx": "……拍卖会你看我了？心跳，乱了。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "gu",
+           "tx": "……拍卖会你看我了？心跳，乱了。",
+           "type": "voice",
+           "voice": "m51"
+          }
+         ],
+         "favor": 9999,
+         "label": "反撩",
+         "tx": "顾律师今晚真美"
+        }
+       ]
+      }
+     }
+    ],
+    "title": "顾令仪"
+   },
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c301",
+   "sp": "顾令仪",
+   "tone": "soft",
+   "tx": "一个亿。章先生，你的账户，我又查到一页。",
+   "who": "gu"
+  },
+  "m52": {
+   "bg": "door_night",
+   "chat": {
+    "group": false,
+    "members": [
+     "jiang"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "酒吧当晚 23:50",
+      "type": "system"
+     },
+     {
+      "from": "jiang",
+      "tx": "在吗？",
+      "type": "text"
+     },
+     {
+      "from": "jiang",
+      "tx": "😤💗",
+      "type": "sticker"
+     },
+     {
+      "dur": 4,
+      "from": "jiang",
+      "tx": "今晚护我的样子，帅爆了。热搜都爆了。",
+      "type": "voice",
+      "voice": "m52"
+     },
+     {
+      "from": "jiang",
+      "img": "assets/char/jiang_gap.jpg",
+      "tx": "姜星遥酒吧妆，wink",
+      "type": "image"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "after": [
+          {
+           "from": "sys",
+           "tx": "对方正在输入…",
+           "type": "system"
+          },
+          {
+           "from": "jiang",
+           "tx": "低调？你越低调，粉丝越磕。官宣吧。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "jiang",
+           "tx": "低调？你越低调，粉丝越磕。官宣吧。",
+           "type": "voice",
+           "voice": "m54"
+          }
+         ],
+         "favor": 9999,
+         "label": "拒绝",
+         "tx": "低调，别上热搜"
+        },
+        {
+         "after": [
+          {
+           "from": "jiang",
+           "tx": "……算了，当我没说",
+           "type": "recall"
+          },
+          {
+           "from": "jiang",
+           "tx": "哦？！我经纪人说，你是我的绯闻男友了。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "jiang",
+           "tx": "哦？！我经纪人说，你是我的绯闻男友了。",
+           "type": "voice",
+           "voice": "m55"
+          }
+         ],
+         "favor": 9999,
+         "label": "敷衍",
+         "tx": "哦，知道了"
+        },
+        {
+         "after": [
+          {
+           "from": "jiang",
+           "tx": "😤💗",
+           "type": "sticker"
+          },
+          {
+           "from": "jiang",
+           "tx": "哼。只许对我一个人说。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "jiang",
+           "tx": "哼。只许对我一个人说。",
+           "type": "voice",
+           "voice": "m56"
+          }
+         ],
+         "favor": 9999,
+         "label": "反撩",
+         "tx": "你今晚更美"
+        }
+       ]
+      }
+     }
+    ],
+    "title": "姜星遥"
+   },
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c401",
+   "sp": "姜星遥",
+   "tone": "gap",
+   "tx": "今晚护我的样子，帅爆了。热搜都爆了。",
+   "who": "jiang"
+  },
+  "m57": {
+   "bg": "door_night",
+   "chat": {
+    "group": false,
+    "members": [
+     "lin"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "旅游回来当晚 22:40",
+      "type": "system"
+     },
+     {
+      "from": "lin",
+      "tx": "在吗？",
+      "type": "text"
+     },
+     {
+      "from": "lin",
+      "tx": "🍲💗",
+      "type": "sticker"
+     },
+     {
+      "dur": 4,
+      "from": "lin",
+      "tx": "海岛晒伤了吧？明天我来给你涂药。",
+      "type": "voice",
+      "voice": "m57"
+     },
+     {
+      "from": "lin",
+      "img": "assets/char/lin_gap.jpg",
+      "tx": "林晚晴泳装外搭，拿药膏",
+      "type": "image"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "after": [
+          {
+           "from": "sys",
+           "tx": "对方正在输入…",
+           "type": "system"
+          },
+          {
+           "from": "lin",
+           "tx": "还逞强。越拒绝，我越要来。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "lin",
+           "tx": "还逞强。越拒绝，我越要来。",
+           "type": "voice",
+           "voice": "m59"
+          }
+         ],
+         "favor": 9999,
+         "label": "拒绝",
+         "tx": "不用，我皮厚"
+        },
+        {
+         "after": [
+          {
+           "from": "lin",
+           "tx": "……算了，当我没说",
+           "type": "recall"
+          },
+          {
+           "from": "lin",
+           "tx": "就嗯？温泉里，你心跳可快了。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "lin",
+           "tx": "就嗯？温泉里，你心跳可快了。",
+           "type": "voice",
+           "voice": "m60"
+          }
+         ],
+         "favor": 9999,
+         "label": "敷衍",
+         "tx": "嗯，谢谢"
+        },
+        {
+         "after": [
+          {
+           "from": "lin",
+           "tx": "🍲💗",
+           "type": "sticker"
+          },
+          {
+           "from": "lin",
+           "tx": "乖。以后旅游，只能跟我。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "lin",
+           "tx": "乖。以后旅游，只能跟我。",
+           "type": "voice",
+           "voice": "m61"
+          }
+         ],
+         "favor": 9999,
+         "label": "反撩",
+         "tx": "姐姐真温柔"
+        }
+       ]
+      }
+     }
+    ],
+    "title": "林晚晴"
+   },
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c501",
+   "sp": "林晚晴",
+   "tone": "soft",
+   "tx": "海岛晒伤了吧？明天我来给你涂药。",
+   "who": "lin"
+  },
+  "m62": {
+   "bg": "door_night",
+   "chat": {
+    "group": false,
+    "members": [
+     "tang"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "晚宴当晚 23:10",
+      "type": "system"
+     },
+     {
+      "from": "tang",
+      "tx": "在吗？",
+      "type": "text"
+     },
+     {
+      "from": "tang",
+      "tx": "🐶💗",
+      "type": "sticker"
+     },
+     {
+      "dur": 4,
+      "from": "tang",
+      "tx": "韦碣哥哥，妈说我像儿媳妇！你听见没？",
+      "type": "voice",
+      "voice": "m62"
+     },
+     {
+      "from": "tang",
+      "img": "assets/char/tang_gap.jpg",
+      "tx": "唐小棠礼服，抱丝瓜汤",
+      "type": "image"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "after": [
+          {
+           "from": "sys",
+           "tx": "对方正在输入…",
+           "type": "system"
+          },
+          {
+           "from": "tang",
+           "tx": "随口？婚约加婆婆认可，你跑不掉了！",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "tang",
+           "tx": "随口？婚约加婆婆认可，你跑不掉了！",
+           "type": "voice",
+           "voice": "m64"
+          }
+         ],
+         "favor": 9999,
+         "label": "拒绝",
+         "tx": "妈随口说的"
+        },
+        {
+         "after": [
+          {
+           "from": "tang",
+           "tx": "……算了，当我没说",
+           "type": "recall"
+          },
+          {
+           "from": "tang",
+           "tx": "听见了就是答应了！明天求婚，我先！",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "tang",
+           "tx": "听见了就是答应了！明天求婚，我先！",
+           "type": "voice",
+           "voice": "m65"
+          }
+         ],
+         "favor": 9999,
+         "label": "敷衍",
+         "tx": "听见了"
+        },
+        {
+         "after": [
+          {
+           "from": "tang",
+           "tx": "🐶💗",
+           "type": "sticker"
+          },
+          {
+           "from": "tang",
+           "tx": "哥哥……明天，我穿婚纱给你看。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "tang",
+           "tx": "哥哥……明天，我穿婚纱给你看。",
+           "type": "voice",
+           "voice": "m66"
+          }
+         ],
+         "favor": 9999,
+         "label": "反撩",
+         "tx": "小棠最乖"
+        }
+       ]
+      }
+     }
+    ],
+    "title": "唐小棠"
+   },
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "m67",
+   "sp": "唐小棠",
+   "tone": "gap",
+   "tx": "韦碣哥哥，妈说我像儿媳妇！你听见没？",
+   "who": "tang"
+  },
+  "m67": {
+   "bg": "door_night",
+   "chat": {
+    "group": true,
+    "members": [
+     "shen",
+     "lin",
+     "jiang",
+     "su",
+     "gu",
+     "tang",
+     "xu"
+    ],
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "求婚前夜 23:59 · 群聊「躺平保卫战」",
+      "type": "system"
+     },
+     {
+      "from": "shen",
+      "tx": "他是我的救命恩人。谁都别抢。",
+      "type": "text"
+     },
+     {
+      "from": "lin",
+      "tx": "他身体不好，我来照顾。",
+      "type": "text"
+     },
+     {
+      "from": "jiang",
+      "tx": "八千万金主，我的。",
+      "type": "text"
+     },
+     {
+      "from": "su",
+      "tx": "榜一大哥，我的！",
+      "type": "text"
+     },
+     {
+      "from": "gu",
+      "tx": "按合同，他归我管。",
+      "type": "text"
+     },
+     {
+      "from": "tang",
+      "tx": "婚约在先！我先来的！",
+      "type": "text"
+     },
+     {
+      "from": "xu",
+      "tx": "小姑娘们，姐姐只是送汤哦。",
+      "type": "text"
+     },
+     {
+      "from": "sys",
+      "tx": "[修罗场预警：全员正在输入…]",
+      "type": "system"
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "after": [
+          {
+           "from": "sys",
+           "tx": "全员正在输入…",
+           "type": "system"
+          },
+          {
+           "from": "shen",
+           "tx": "躺平？躺我怀里。群里，继续吵。",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "shen",
+           "tx": "躺平？躺我怀里。群里，继续吵。",
+           "type": "voice",
+           "voice": "m69"
+          }
+         ],
+         "favor": 9999,
+         "label": "拒绝",
+         "tx": "都别吵，我躺平"
+        },
+        {
+         "after": [
+          {
+           "from": "tang",
+           "tx": "……算了，当我没说",
+           "type": "recall"
+          },
+          {
+           "from": "tang",
+           "tx": "晚安？哥哥不许睡！修罗场刚开始！",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "tang",
+           "tx": "晚安？哥哥不许睡！修罗场刚开始！",
+           "type": "voice",
+           "voice": "m70"
+          }
+         ],
+         "favor": 9999,
+         "label": "敷衍",
+         "tx": "大家晚安"
+        },
+        {
+         "after": [
+          {
+           "from": "su",
+           "tx": "🥺💗",
+           "type": "sticker"
+          },
+          {
+           "from": "su",
+           "tx": "家人们！他说我们都很好！全员上头！",
+           "type": "text"
+          },
+          {
+           "dur": 4,
+           "from": "su",
+           "tx": "家人们！他说我们都很好！全员上头！",
+           "type": "voice",
+           "voice": "m71"
+          }
+         ],
+         "favor": 9999,
+         "label": "反撩",
+         "tx": "你们都很好"
+        }
+       ]
+      }
+     }
+    ],
+    "title": "躺平保卫战"
+   },
+   "fx": "shake",
+   "next": "c601",
+   "sp": "",
+   "tx": "求婚前夜。七人群聊，又炸了。明天，全国直播。",
+   "who": "none"
+  },
+  "o01": {
+   "bg": "auction",
    "next": "p02",
    "sp": "",
-   "tx": "拒绝一个人很基础。拒绝六位大小姐，就不基础了。",
+   "tx": "周一早上九点。公司晨会。班味，冲天了。",
+   "who": "none"
+  },
+  "o02": {
+   "bg": "auction",
+   "expr": "angry",
+   "fx": "shake",
+   "next": "o03",
+   "sp": "老板",
+   "tx": "章韦碣！项目黄了，你背锅。这个月绩效，扣光！",
+   "who": "boss"
+  },
+  "o03": {
+   "bg": "auction",
+   "expr": "angry",
+   "next": "o04",
+   "sp": "老板",
+   "tx": "月薪四千八，还想准时下班？周末全员加班，你带头！",
+   "who": "boss"
+  },
+  "o04": {
+   "bg": "auction",
+   "expr": "normal",
+   "next": "o05",
+   "sp": "章韦碣",
+   "tx": "老板，项目不是我做的。周末，我已经加了三周了。",
+   "who": "zhang"
+  },
+  "o05": {
+   "bg": "auction",
+   "expr": "angry",
+   "fx": "shake",
+   "next": "o06",
+   "sp": "老板",
+   "tx": "顶嘴？不想干就滚！外面排队的人，多的是！",
+   "who": "boss"
+  },
+  "o06": {
+   "bg": "auction",
+   "dm": [
+    "打工人狠狠共情了",
+    "预制锅，笑死",
+    "四千八还要扣绩效？"
+   ],
+   "expr": "shock",
+   "next": "o07",
+   "sp": "",
+   "tx": "全办公室低头装忙，没人敢出声。这口锅，又大又圆，还是预制的。",
+   "who": "zhang"
+  },
+  "o07": {
+   "bg": "auction",
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "o08",
+   "sp": "章韦碣",
+   "tx": "（内心）五十亿。陪这老登演了三年。够了。",
+   "who": "zhang"
+  },
+  "o08": {
+   "bg": "auction",
+   "choices": [
+    {
+     "label": "忍一手，冷笑推眼镜",
+     "next": "o09"
+    },
+    {
+     "label": "当场回怼，火力全开",
+     "next": "o12"
+    },
+    {
+     "label": "辞职信拍桌上",
+     "next": "o15"
+    }
+   ],
+   "sp": "",
+   "tx": "忍，还是不忍？这一次，你说了算。",
+   "who": "none"
+  },
+  "o09": {
+   "bg": "auction",
+   "expr": "cool",
+   "next": "o10",
+   "sp": "章韦碣",
+   "tx": "行。锅我背，绩效你扣。周末，我不来了。",
+   "who": "zhang"
+  },
+  "o10": {
+   "bg": "auction",
+   "dm": [
+    "推眼镜名场面",
+    "老板心里发毛了",
+    "这气场不对劲"
+   ],
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "o11",
+   "sp": "",
+   "tx": "他推了推眼镜，冷笑一声。老板后背，莫名发凉。",
+   "who": "zhang"
+  },
+  "o11": {
+   "bg": "auction",
+   "expr": "shock",
+   "next": "o18",
+   "sp": "老板",
+   "tx": "你、你笑什么？！有话好好说，别这么笑！",
+   "who": "boss"
+  },
+  "o12": {
+   "bg": "auction",
+   "expr": "cool",
+   "fx": "shake",
+   "next": "o13",
+   "sp": "章韦碣",
+   "tx": "四千八的工资，操四千八百万的心。老板，你配吗？",
+   "who": "zhang"
+  },
+  "o13": {
+   "bg": "auction",
+   "expr": "normal",
+   "next": "o14",
+   "sp": "章韦碣",
+   "tx": "锅是你的，功是你的，错全是我的。这班，谁爱上谁上！",
+   "who": "zhang"
+  },
+  "o14": {
+   "bg": "auction",
+   "dm": [
+    "你已急哭",
+    "金句连环，夯爆了",
+    "打工人嘴替"
+   ],
+   "expr": "cry",
+   "next": "o18",
+   "sp": "老板",
+   "tx": "你、你反了！保安！保安呢？！",
+   "who": "boss"
+  },
+  "o15": {
+   "bg": "auction",
+   "fx": "shake",
+   "next": "o16",
+   "sp": "",
+   "tx": "啪！辞职信，拍在会议桌上。全场抬头。",
+   "who": "none"
+  },
+  "o16": {
+   "bg": "auction",
+   "expr": "cool",
+   "next": "o17",
+   "sp": "章韦碣",
+   "tx": "不干了。辞职信写好了，工资结清。",
+   "who": "zhang"
+  },
+  "o17": {
+   "bg": "auction",
+   "expr": "shock",
+   "next": "o18",
+   "sp": "老板",
+   "tx": "你、你来真的？！你走了，活谁干？！",
+   "who": "boss"
+  },
+  "o18": {
+   "bg": "auction",
+   "dm": [
+    "五十亿？！",
+    "卧虎藏龙实锤",
+    "推眼镜，夯爆了"
+   ],
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "o19",
+   "sp": "章韦碣",
+   "tx": "五十亿，陪你演了三年。够了。从今天起，我躺平。",
+   "who": "zhang"
+  },
+  "o19": {
+   "bg": "auction",
+   "expr": "cry",
+   "next": "o20",
+   "sp": "老板",
+   "tx": "五、五十亿？！韦碣！加薪，翻倍！不，十倍！求你别走！",
+   "who": "boss"
+  },
+  "o20": {
+   "bg": "auction",
+   "dm": [
+    "同事：哥带我走",
+    "老板破防挽留",
+    "含人量999%"
+   ],
+   "next": "o21",
+   "sp": "",
+   "tx": "全办公室炸了。刚才装忙的人，现在全在拍视频，喊哥。",
+   "who": "none"
+  },
+  "o21": {
+   "bg": "auction",
+   "expr": "cool",
+   "next": "o22",
+   "sp": "章韦碣",
+   "tx": "晚了。吗喽不当了。爷，自由了。",
+   "who": "zhang"
+  },
+  "o22": {
+   "bg": "door",
+   "next": "o23",
+   "sp": "",
+   "tx": "他转身就走，头也不回。身后，老板还在喊加薪。目标只有一个：辞职，躺平！",
+   "who": "none"
+  },
+  "o23": {
+   "bg": "door",
+   "next": "o24",
+   "sp": "",
+   "tx": "公司楼下。一排黑车停住。为首的女人下车，全场安静。",
+   "who": "none"
+  },
+  "o24": {
+   "bg": "door",
+   "expr": "normal",
+   "next": "o25",
+   "sp": "沈清晏",
+   "tone": "cold",
+   "tx": "这家公司，我收购了。老板，换人。",
+   "who": "shen"
+  },
+  "o25": {
+   "bg": "door",
+   "expr": "shock",
+   "next": "o26",
+   "sp": "老板",
+   "tx": "沈、沈总？！您收购我们？！那我……",
+   "who": "boss"
+  },
+  "o26": {
+   "bg": "door",
+   "expr": "angry",
+   "fx": "shake",
+   "next": "o27",
+   "sp": "沈清晏",
+   "tone": "cold",
+   "tx": "你刚才骂的人，是他？",
+   "who": "shen"
+  },
+  "o27": {
+   "bg": "door",
+   "expr": "shock",
+   "next": "o28",
+   "sp": "",
+   "tx": "沈清晏盯着章韦碣，忽然愣住。像见了鬼，又像见了光。",
+   "who": "shen"
+  },
+  "o28": {
+   "bg": "door",
+   "expr": "gap",
+   "next": "o29",
+   "sp": "沈清晏",
+   "tone": "soft",
+   "tx": "三年前，车祸现场。是你把我从车里拖出来的。对不对？",
+   "who": "shen"
+  },
+  "o29": {
+   "bg": "door",
+   "expr": "normal",
+   "next": "o30",
+   "sp": "章韦碣",
+   "tx": "认错人了。我就是个刚辞职的吗喽。",
+   "who": "zhang"
+  },
+  "o30": {
+   "bg": "door",
+   "expr": "gap",
+   "next": "o31",
+   "sp": "沈清晏",
+   "tone": "gap",
+   "tx": "不可能！我找了你三年！加微信。现在，立刻。",
+   "who": "shen"
+  },
+  "o31": {
+   "bg": "door",
+   "expr": "normal",
+   "next": "o32",
+   "sp": "章韦碣",
+   "tx": "不加。我要回家躺平，谁都别拦我。",
+   "who": "zhang"
+  },
+  "o32": {
+   "bg": "door",
+   "dm": [
+    "收购公司的是她！",
+    "救命恩人实锤",
+    "越拒绝越上头"
+   ],
+   "expr": "love",
+   "fx": "hearts",
+   "next": "o33",
+   "sp": "沈清晏",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "tone": "soft",
+   "tx": "拒绝我？好。沈清晏想要的，从没有得不到的。",
+   "who": "shen"
+  },
+  "o33": {
+   "bg": "door",
+   "card": {
+    "age": 28,
+    "expr": "gap",
+    "identity": "冷艳总裁，刚收购了他前公司",
+    "name": "沈清晏",
+    "relation": "三年前车祸，他把她从车里拖出来。她找了他三年。",
+    "sub": "冷艳总裁，刚收购了他前公司。三年前车祸，他把她从车里拖出来。她找了他三年。",
+    "title": "沈清晏 · 28岁",
+    "who": "shen"
+   },
+   "expr": "normal",
+   "fx": "sparkle",
+   "next": "o34",
+   "sp": "系统",
+   "tx": "叮！沈清晏好感加九千九百九十九。冷艳总裁，沦陷开始。",
+   "who": "shen"
+  },
+  "o34": {
+   "bg": "living",
+   "next": "o35",
+   "sp": "",
+   "tx": "第二天。辞职先体检，躺平也要健康。医院走廊。",
+   "who": "none"
+  },
+  "o35": {
+   "bg": "living",
+   "expr": "shock",
+   "fx": "shake",
+   "next": "o36",
+   "sp": "林晚晴",
+   "tx": "章韦碣？你的报告……只剩三个月了？！",
+   "who": "lin"
+  },
+  "o36": {
+   "bg": "living",
+   "expr": "shock",
+   "next": "o37",
+   "sp": "章韦碣",
+   "tx": "三个月？我刚辞职，还没开始躺呢。",
+   "who": "zhang"
+  },
+  "o37": {
+   "bg": "living",
+   "expr": "love",
+   "next": "o38",
+   "sp": "林晚晴",
+   "tx": "别怕。加我微信，我照顾你。汤我炖，药我盯。",
+   "who": "lin"
+  },
+  "o38": {
+   "bg": "living",
+   "expr": "normal",
+   "next": "o39",
+   "sp": "章韦碣",
+   "tx": "不用。我壮得像头牛，真的。",
+   "who": "zhang"
+  },
+  "o39": {
+   "bg": "living",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "o40",
+   "sp": "林晚晴",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "gap",
+   "tx": "还逞强？越拒绝，我越心疼。从今天起，你归我管。",
+   "who": "lin"
+  },
+  "o40": {
+   "bg": "living",
+   "dm": [
+    "误诊！",
+    "她装没听见",
+    "绝症误诊被医生追"
+   ],
+   "expr": "gap",
+   "next": "o41",
+   "sp": "",
+   "tx": "护士小声说，报告拿错了。林晚晴，假装没听见。",
+   "who": "lin"
+  },
+  "o41": {
+   "bg": "living",
+   "card": {
+    "age": 29,
+    "expr": "gap",
+    "identity": "温柔医生",
+    "name": "林晚晴",
+    "relation": "体检误诊，以为他只剩三个月，主动要照顾他一辈子。",
+    "sub": "温柔医生。体检误诊，以为他只剩三个月，主动要照顾他一辈子。",
+    "title": "林晚晴 · 29岁",
+    "who": "lin"
+   },
+   "expr": "normal",
+   "fx": "sparkle",
+   "next": "o42",
+   "sp": "系统",
+   "tx": "叮！林晚晴好感加九千九百九十九。温柔医生，盯上他了。",
+   "who": "lin"
+  },
+  "o42": {
+   "bg": "bar",
+   "next": "o43",
+   "sp": "",
+   "tx": "第三天。商场活动后台，他路过买奶茶，被当场逮住。",
+   "who": "none"
+  },
+  "o43": {
+   "bg": "bar",
+   "expr": "smug",
+   "fx": "shake",
+   "next": "o44",
+   "sp": "姜星遥",
+   "tx": "站住！匿名砸我八千万的金主，就是你！",
+   "who": "jiang"
+  },
+  "o44": {
+   "bg": "bar",
+   "expr": "shock",
+   "next": "o45",
+   "sp": "章韦碣",
+   "tx": "八千万？我月薪四千八，你认错了。",
+   "who": "zhang"
+  },
+  "o45": {
+   "bg": "bar",
+   "expr": "angry",
+   "next": "o46",
+   "sp": "姜星遥",
+   "tx": "账号尾号、打赏时间，我都查了。还装？",
+   "who": "jiang"
+  },
+  "o46": {
+   "bg": "bar",
+   "expr": "normal",
+   "next": "o47",
+   "sp": "章韦碣",
+   "tx": "合影不拍，微信不加。我赶着回家躺平。",
+   "who": "zhang"
+  },
+  "o47": {
+   "bg": "bar",
+   "dm": [
+    "金主掉马了",
+    "八千万随手砸",
+    "傲娇破防"
+   ],
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "o48",
+   "sp": "姜星遥",
+   "stats": {
+    "favor": 9999,
+    "hot": 20
+   },
+   "tone": "gap",
+   "tx": "拒绝我？全网排队见我！你越跑，我越追，追到你服！",
+   "who": "jiang"
+  },
+  "o48": {
+   "bg": "bar",
+   "card": {
+    "age": 25,
+    "expr": "gap",
+    "identity": "傲娇明星",
+    "name": "姜星遥",
+    "relation": "匿名金主砸她八千万，掉马就是他。她认定了。",
+    "sub": "傲娇明星。匿名金主砸她八千万，掉马就是他。她认定了。",
+    "title": "姜星遥 · 25岁",
+    "who": "jiang"
+   },
+   "expr": "normal",
+   "fx": "sparkle",
+   "next": "o49",
+   "sp": "系统",
+   "tx": "叮！姜星遥好感加九千九百九十九。傲娇明星，追到底了。",
+   "who": "jiang"
+  },
+  "o49": {
+   "bg": "wedding",
+   "next": "o50",
+   "sp": "",
+   "tx": "周末。漫展现场，他戴着口罩路过。主播苏小满，直播中。",
+   "who": "none"
+  },
+  "o50": {
+   "bg": "wedding",
+   "expr": "love",
+   "fx": "shake",
+   "next": "o51",
+   "sp": "苏小满",
+   "tx": "榜一大哥？！这声音、这眼睛，绝对是你！",
+   "who": "su"
+  },
+  "o51": {
+   "bg": "wedding",
+   "expr": "shock",
+   "next": "o52",
+   "sp": "章韦碣",
+   "tx": "不是我。我不看直播，我只躺平。",
+   "who": "zhang"
+  },
+  "o52": {
+   "bg": "wedding",
+   "expr": "gap",
+   "next": "o53",
+   "sp": "苏小满",
+   "tone": "flustered",
+   "tx": "刷完礼物就跑，今天跑不掉了！加微信，线下见面！",
+   "who": "su"
+  },
+  "o53": {
+   "bg": "wedding",
+   "expr": "normal",
+   "next": "o54",
+   "sp": "章韦碣",
+   "tx": "不露脸，不见面。榜一，已下线。",
+   "who": "zhang"
+  },
+  "o54": {
+   "bg": "wedding",
+   "dm": [
+    "榜一掉马",
+    "直播间炸了",
+    "越拒绝越上头"
+   ],
+   "expr": "love",
+   "fx": "hearts",
+   "next": "o55",
+   "sp": "苏小满",
+   "stats": {
+    "favor": 9999,
+    "hot": 20
+   },
+   "tx": "越拒绝越上头，家人们！榜一大哥，我追定了！",
+   "who": "su"
+  },
+  "o55": {
+   "bg": "wedding",
+   "card": {
+    "age": 24,
+    "expr": "gap",
+    "identity": "甜妹主播",
+    "name": "苏小满",
+    "relation": "他是她直播间榜一大哥，刷完就跑。她线下逮人。",
+    "sub": "甜妹主播。他是她直播间榜一大哥，刷完就跑。她线下逮人。",
+    "title": "苏小满 · 24岁",
+    "who": "su"
+   },
+   "expr": "normal",
+   "fx": "sparkle",
+   "next": "o56",
+   "sp": "系统",
+   "tx": "叮！苏小满好感加九千九百九十九。甜妹主播，公开追了。",
+   "who": "su"
+  },
+  "o56": {
+   "bg": "living",
+   "next": "o57",
+   "sp": "",
+   "tx": "辞职补偿被拖欠。他去找律师，律所门口，撞见顾令仪。",
+   "who": "none"
+  },
+  "o57": {
+   "bg": "living",
+   "expr": "smug",
+   "next": "o58",
+   "sp": "顾令仪",
+   "tx": "竞业纠纷？这案子，我接了。免费。",
+   "who": "gu"
+  },
+  "o58": {
+   "bg": "living",
+   "expr": "normal",
+   "next": "o59",
+   "sp": "章韦碣",
+   "tx": "免费的，最贵。我自己能搞定。",
+   "who": "zhang"
+  },
+  "o59": {
+   "bg": "living",
+   "expr": "normal",
+   "next": "o60",
+   "sp": "顾令仪",
+   "tone": "cold",
+   "tx": "我查过你。工资四千八，账户……深不见底。",
+   "who": "gu"
+  },
+  "o60": {
+   "bg": "living",
+   "expr": "cool",
+   "next": "o61",
+   "sp": "章韦碣",
+   "tx": "查我？律师都这么闲吗。",
+   "who": "zhang"
+  },
+  "o61": {
+   "bg": "living",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "o62",
+   "sp": "顾令仪",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "gap",
+   "tx": "越拒绝，我越好奇。章先生，合同我都拟好了。",
+   "who": "gu"
+  },
+  "o62": {
+   "bg": "living",
+   "card": {
+    "age": 28,
+    "expr": "gap",
+    "identity": "禁欲律师",
+    "name": "顾令仪",
+    "relation": "接他的竞业案，查到他隐藏身家线索，越查越好奇。",
+    "sub": "禁欲律师。接他的竞业案，查到他隐藏身家线索，越查越好奇。",
+    "title": "顾令仪 · 28岁",
+    "who": "gu"
+   },
+   "expr": "normal",
+   "fx": "sparkle",
+   "next": "o63",
+   "sp": "系统",
+   "tx": "叮！顾令仪好感加九千九百九十九。禁欲律师，好奇爆了。",
+   "who": "gu"
+  },
+  "o63": {
+   "bg": "door",
+   "next": "o64",
+   "sp": "",
+   "tx": "回家路上。街角，一个姑娘冲过来，眼睛都红了。",
+   "who": "none"
+  },
+  "o64": {
+   "bg": "door",
+   "expr": "love",
+   "fx": "hearts",
+   "next": "o65",
+   "sp": "唐小棠",
+   "tx": "韦碣哥哥！我是小棠！找了你二十年，终于找到了！",
+   "who": "tang"
+  },
+  "o65": {
+   "bg": "door",
+   "expr": "shock",
+   "next": "o66",
+   "sp": "章韦碣",
+   "tx": "小棠？你都长这么大了？",
+   "who": "zhang"
+  },
+  "o66": {
+   "bg": "door",
+   "expr": "angry",
+   "next": "o67",
+   "sp": "唐小棠",
+   "tx": "小时候你说长大娶我！不许赖账，加微信！",
+   "who": "tang"
+  },
+  "o67": {
+   "bg": "door",
+   "expr": "normal",
+   "next": "o68",
+   "sp": "章韦碣",
+   "tx": "五岁的话，也算数？我现在只想躺平。",
+   "who": "zhang"
+  },
+  "o68": {
+   "bg": "door",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "o69",
+   "sp": "唐小棠",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "tone": "gap",
+   "tx": "算！越拒绝我越不依！谁欺负你，我跟谁拼命！",
+   "who": "tang"
+  },
+  "o69": {
+   "bg": "door",
+   "card": {
+    "age": 26,
+    "expr": "gap",
+    "identity": "元气青梅",
+    "name": "唐小棠",
+    "relation": "多年重逢。小时候的婚约，她记了二十年。",
+    "sub": "元气青梅。多年重逢。小时候的婚约，她记了二十年。",
+    "title": "唐小棠 · 26岁",
+    "who": "tang"
+   },
+   "expr": "normal",
+   "fx": "sparkle",
+   "next": "o70",
+   "sp": "系统",
+   "tx": "叮！唐小棠好感加九千九百九十九。元气青梅，不依不饶。",
+   "who": "tang"
+  },
+  "o70": {
+   "bg": "door",
+   "next": "o71",
+   "sp": "",
+   "tx": "搬进新住处第一晚。门铃响了。邻居姐姐，端着一锅汤。",
+   "who": "none"
+  },
+  "o71": {
+   "bg": "door",
+   "expr": "normal",
+   "next": "o72",
+   "sp": "许曼柔",
+   "tone": "soft",
+   "tx": "新邻居？我是许曼柔。炖多了汤，送你一碗。",
+   "who": "xu"
+  },
+  "o72": {
+   "bg": "door",
+   "expr": "gap",
+   "next": "o73",
+   "sp": "",
+   "tx": "她无名指上，婚戒闪着光。笑起来，成熟又温柔。",
+   "who": "xu"
+  },
+  "o73": {
+   "bg": "door",
+   "expr": "normal",
+   "next": "o74",
+   "sp": "章韦碣",
+   "tx": "谢谢姐姐。我一个人，躺平就够了。",
+   "who": "zhang"
+  },
+  "o74": {
+   "bg": "door",
+   "dm": [
+    "少妇邻居登场",
+    "婚戒细节",
+    "暧昧种子种下了"
+   ],
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "o75",
+   "sp": "许曼柔",
+   "stats": {
+    "favor": 9999,
+    "wall": 10
+   },
+   "tone": "soft",
+   "tx": "一个人多冷清。以后姐姐天天来，汤管够，人也管够。",
+   "who": "xu"
+  },
+  "o75": {
+   "bg": "door",
+   "card": {
+    "age": 32,
+    "expr": "gap",
+    "identity": "已婚少妇，新邻居",
+    "name": "许曼柔",
+    "relation": "老公常年出差。她端汤上门，暧昧种子种下了。",
+    "sub": "已婚少妇，新邻居。老公常年出差。她端汤上门，暧昧种子种下了。",
+    "title": "许曼柔 · 32岁",
+    "who": "xu"
+   },
+   "expr": "normal",
+   "fx": "sparkle",
+   "next": "m01",
+   "sp": "系统",
+   "tx": "叮！许曼柔好感加九千九百九十九。邻居姐姐，心动了。",
+   "who": "xu"
+  },
+  "o76": {
+   "bg": "door",
+   "dm": [
+    "越拒绝越爱",
+    "七人齐了",
+    "躺平失败"
+   ],
+   "fx": "stamp",
+   "next": "o77",
+   "sp": "系统",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "七个女人，七种理由。躺平没躺成，被美女包围了。",
+   "who": "none"
+  },
+  "o77": {
+   "bg": "living",
+   "next": "p04",
+   "sp": "",
+   "tx": "一周后。七个人，用七种理由，堵进了同一栋豪宅。",
+   "who": "none"
+  },
+  "o78": {
+   "bg": "living",
+   "next": "q01",
+   "sp": "",
+   "tx": "打脸结束，夜幕降临。六位大小姐，开始轮流进攻了。",
+   "who": "none"
+  },
+  "o79": {
+   "bg": "door_night",
+   "next": "k01",
+   "sp": "",
+   "tx": "双人包围刚结束，沈清晏又单独杀了回来。",
+   "who": "none"
+  },
+  "p01": {
+   "bg": "auction",
+   "chapter": "序章《严肃躺平》",
+   "chapterCard": {
+    "goal": "目标：辞职躺平",
+    "sub": "吊老板、辞职，七个女人依次初遇。越拒绝，越上头。",
+    "title": "序章《严肃躺平》"
+   },
+   "next": "i01",
+   "sp": "",
+   "tx": "拒绝一个人很基础。拒绝七个女人，就不基础了。",
    "who": "none"
   },
   "p02": {
-   "bg": "living",
+   "bg": "auction",
    "expr": "normal",
    "next": "p03",
    "sp": "",
-   "tx": "章韦碣，工资四千八，骑共享单车，穿拼多多。所有人都当他是屌丝。",
+   "tx": "三年了。工资四千八，骑共享单车，穿拼多多。装穷，他是专业的。",
    "who": "zhang"
   },
   "p03": {
-   "bg": "living",
+   "bg": "auction",
    "dm": [
     "卧虎藏龙！",
     "五十亿？？？",
@@ -9046,9 +11784,9 @@
    ],
    "expr": "cool",
    "fx": "sparkle",
-   "next": "p04",
+   "next": "o02",
    "sp": "",
-   "tx": "只有你知道——他账户里，躺着五十亿。",
+   "tx": "只有你知道——他账户里，躺着五十亿。密码，他都快忘了。",
    "who": "zhang"
   },
   "p04": {
@@ -9056,7 +11794,7 @@
    "expr": "shock",
    "next": "p05",
    "sp": "章韦碣",
-   "tx": "我只是来应聘保洁的。合同上为什么写着，生活管家，包吃包住，月薪十万？",
+   "tx": "说好躺平。一周后，他成了豪宅生活管家。月薪十万，包吃包住。",
    "who": "zhang"
   },
   "p05": {
@@ -9064,7 +11802,7 @@
    "expr": "normal",
    "next": "p06",
    "sp": "章韦碣",
-   "tx": "……算了，我账户里五十亿，差这十万吗。低调，低调。",
+   "tx": "五十亿的人，差这十万吗。……差。蚊子腿，也是肉。",
    "who": "zhang"
   },
   "p06": {
@@ -9107,7 +11845,7 @@
    "expr": "shock",
    "next": "p10",
    "sp": "章韦碣",
-   "tx": "救你？我什么时候……",
+   "tx": "救命之恩，涌泉相报。沈总，你这泉，是不是太汹涌了？",
    "who": "zhang"
   },
   "p10": {
@@ -9115,7 +11853,7 @@
    "expr": "love",
    "next": "p11",
    "sp": "林晚晴",
-   "tx": "别激动。你的身体，医生说只剩三个月了，要好好休息。",
+   "tx": "汤趁热喝。你的命，我盯着。谁，也别想抢。",
    "who": "lin"
   },
   "p11": {
@@ -9123,7 +11861,7 @@
    "expr": "shock",
    "next": "p12",
    "sp": "章韦碣",
-   "tx": "三个月？我上周体检，医生说我壮得像头牛。",
+   "tx": "我壮得像头牛。牛，都没我能躺。",
    "who": "zhang"
   },
   "p12": {
@@ -9144,7 +11882,7 @@
    "expr": "smug",
    "next": "p14",
    "sp": "姜星遥",
-   "tx": "如何呢，又能怎。匿名给我砸八千万的人，还想装不认识我？",
+   "tx": "如何呢，又能怎。金主大人，今晚陪我对台词。",
    "who": "jiang"
   },
   "p14": {
@@ -9152,7 +11890,7 @@
    "expr": "normal",
    "next": "p15",
    "sp": "章韦碣",
-   "tx": "八千万？我……随手刷的吧，我忘了。",
+   "tx": "对台词可以。先说好，我只躺着对。",
    "who": "zhang"
   },
   "p15": {
@@ -9169,7 +11907,7 @@
     "favor": 9999
    },
    "tone": "gap",
-   "tx": "忘了？！你、你别走……我怕黑，晚上你陪我对台词，不许拒绝。",
+   "tx": "忘了？！……我怕黑。晚上陪我，不许拒绝。",
    "who": "jiang"
   },
   "p16": {
@@ -9177,7 +11915,7 @@
    "expr": "love",
    "next": "p17",
    "sp": "苏小满",
-   "tx": "榜一大哥！真的是你！你每次在我直播间刷完礼物就跑，今天不许跑！",
+   "tx": "榜一大哥！刷完就跑的账，今天一起算！",
    "who": "su"
   },
   "p17": {
@@ -9207,7 +11945,7 @@
    "expr": "smug",
    "next": "p20",
    "sp": "顾令仪",
-   "tx": "隐形豪门唯一继承人，装普通人体验生活。章先生，你的伪装，漏洞百出。",
+   "tx": "伪装漏洞百出。章先生，你的底，我迟早摸清。",
    "who": "gu"
   },
   "p20": {
@@ -9240,7 +11978,7 @@
    "expr": "love",
    "next": "p23",
    "sp": "唐小棠",
-   "tx": "韦碣哥哥！你小时候说过长大娶我的，我记了二十年，你不许赖账！",
+   "tx": "韦碣哥哥，婚约我记了二十年。你，跑不掉的！",
    "who": "tang"
   },
   "p23": {
@@ -9280,7 +12018,7 @@
   "p26": {
    "bg": "living",
    "fx": "stamp",
-   "next": "q01",
+   "next": "x01",
    "sp": "系统",
    "stats": {
     "favor": 9999
@@ -9497,7 +12235,7 @@
     "卧虎藏龙"
    ],
    "expr": "normal",
-   "next": "k01",
+   "next": "o78",
    "sp": "章韦碣",
    "tx": "我说的是……五十，亿点点困。低调，低调。",
    "who": "zhang"
@@ -9583,7 +12321,7 @@
    "fx": "hearts",
    "next": "c101",
    "sp": "",
-   "tx": "序章结算：六位大小姐好感，全部夯爆了。今日，又是一个大结果。",
+   "tx": "序章结算：七人好感，全部夯爆了。躺平？不存在的。",
    "who": "none"
   },
   "q01": {
@@ -9614,6 +12352,15 @@
    "stats": {
     "favor": 9999,
     "xiuluo": 10
+   },
+   "touch": {
+    "label": "摸摸头，帮她吹头发",
+    "need": 5,
+    "who": "shen",
+    "zones": [
+     "head",
+     "face"
+    ]
    },
    "tx": "沈清晏系着围裙靠过来，发丝带着香气。滑动屏幕，帮她吹头发。",
    "tx_clean": "沈清晏坐过来。滑动屏幕，帮她吹头发。",
@@ -9662,6 +12409,15 @@
     "favor": 9999,
     "xiuluo": 10
    },
+   "touch": {
+    "label": "擦擦嘴角，听她心跳",
+    "need": 5,
+    "who": "lin",
+    "zones": [
+     "face",
+     "chest"
+    ]
+   },
    "tx": "林晚晴凑得很近，指尖擦过嘴角。点按心跳，别让它停。",
    "tx_clean": "林晚晴把汤递过来。点按心跳。",
    "who": "none"
@@ -9708,6 +12464,16 @@
    "stats": {
     "favor": 9999,
     "xiuluo": 10
+   },
+   "touch": {
+    "label": "摸摸头，稳住肩膀",
+    "need": 5,
+    "who": "jiang",
+    "zones": [
+     "head",
+     "face",
+     "waist"
+    ]
    },
    "tx": "姜星遥靠在肩上装睡，睫毛轻轻颤。长按屏幕，稳住别动。",
    "tx_clean": "姜星遥靠在肩上。长按屏幕，稳住别动。",
@@ -9756,6 +12522,15 @@
     "favor": 9999,
     "xiuluo": 10
    },
+   "touch": {
+    "label": "捏捏脸，抱抱腰",
+    "need": 5,
+    "who": "su",
+    "zones": [
+     "face",
+     "waist"
+    ]
+   },
    "tx": "苏小满牵住你的手，脸颊贴过来比心。长按牵手，别松开。",
    "tx_clean": "苏小满牵住你的手。长按牵手。",
    "who": "none"
@@ -9803,6 +12578,16 @@
     "favor": 9999,
     "xiuluo": 10
    },
+   "touch": {
+    "label": "壁咚距离，摸脸抱腰",
+    "need": 5,
+    "who": "gu",
+    "zones": [
+     "face",
+     "waist",
+     "chest"
+    ]
+   },
    "tx": "顾令仪壁咚过来，摘下金丝眼镜，距离近得能听见呼吸。点按心跳。",
    "tx_clean": "顾令仪走近一步。点按心跳。",
    "who": "none"
@@ -9849,6 +12634,15 @@
    "stats": {
     "favor": 9999,
     "xiuluo": 10
+   },
+   "touch": {
+    "label": "揉揉头发，捏捏脸",
+    "need": 5,
+    "who": "tang",
+    "zones": [
+     "head",
+     "face"
+    ]
    },
    "tx": "唐小棠扑进怀里揉头发。滑动屏幕，揉回去。",
    "tx_clean": "唐小棠扑过来。滑动屏幕。",
@@ -9943,6 +12737,16 @@
    "stats": {
     "favor": 9999,
     "xiuluo": 20
+   },
+   "touch": {
+    "label": "双人包围，左右都摸",
+    "need": 5,
+    "who": "shen",
+    "zones": [
+     "head",
+     "face",
+     "waist"
+    ]
    },
    "tx": "冰山双姝，左右包围。耳语一左一右，心跳声大得离谱。",
    "tx_clean": "沈清晏和顾令仪一左一右站过来，想和你聊聊。",
@@ -10058,7 +12862,7 @@
   "w13": {
    "bg": "door_night",
    "fx": "stamp",
-   "next": "x01",
+   "next": "o79",
    "sp": "系统",
    "tx": "双人包围事件结束。这种高光，偶尔一次就够了。",
    "who": "none"
@@ -10087,7 +12891,7 @@
    "fx": "shake",
    "next": "x04",
    "sp": "",
-   "tx": "三十二岁的已婚少妇姐姐，无名指上婚戒闪着光。老公只给钱不给陪伴，她寂寞得主动送上门。六位大小姐瞬间如临大敌。",
+   "tx": "婚戒闪着光。老公只给钱，不给陪伴。六位大小姐，如临大敌。",
    "tx_clean": "三十二岁的邻居姐姐，无名指上婚戒闪着光。六位大小姐瞬间如临大敌。",
    "who": "none"
   },
@@ -10129,6 +12933,15 @@
     "favor": 9999,
     "wall": 20,
     "xiuluo": 30
+   },
+   "touch": {
+    "label": "姐姐耳边，摸脸抱腰",
+    "need": 5,
+    "who": "xu",
+    "zones": [
+     "face",
+     "waist"
+    ]
    },
    "tx": "许曼柔凑近耳边，声音成熟妩媚，带着慵懒。点按心跳，别露馅。",
    "tx_clean": "许曼柔把汤递过来，笑着打招呼。点按心跳。",
@@ -10179,7 +12992,7 @@
    "stats": {
     "wall": 10
    },
-   "tx": "许曼柔忽然捂住嘴干呕了一下，手下意识摸了摸小腹，看章韦碣的眼神拉丝。六位大小姐察觉不对，集体眯起眼睛。",
+   "tx": "许曼柔忽然干呕，手摸小腹，眼神拉丝。大小姐们，集体眯眼。",
    "tx_clean": "许曼柔忽然捂住嘴干呕了一下，手下意识摸了摸小腹。六位大小姐察觉不对，集体眯起眼睛。",
    "who": "xu"
   },

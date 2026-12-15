@@ -19,7 +19,9 @@ errors, warnings = [], []
 
 WHO = {"zhang", "shen", "lin", "jiang", "su", "gu", "tang", "lu", "ex", "xu", "none", "sys",
        # 六章新增
-       "gold", "bro", "auctioneer", "chairman", "singer", "tourist", "husband", "elder"}
+       "gold", "bro", "auctioneer", "chairman", "singer", "tourist", "husband", "elder",
+       # 序章重构：老板（与拍卖行董事长 chairman 分开，立绘复用 chairman 图为 boss.jpg）
+       "boss"}
 EXPR = {"normal", "love", "shy", "angry", "shock", "smug", "cry", "cool", "gap",
         # 六章新增：礼服/泳装/酒吧/婚纱/孕期
         "dress", "swim", "bar", "wedding", "pregnant"}
@@ -28,11 +30,14 @@ BG = {"living", "breakfast", "door", "door_night",
       "restaurant", "auction", "bar", "beach", "onsen", "banquet", "wedding"}
 FX = {"hearts", "shock", "sparkle", "shake", "stamp"}
 STATS = {"favor", "xiuluo", "hot", "lu", "asset", "wall"}
-QTE = {"tap", "hold", "swipe"}
+QTE = {"tap", "hold", "swipe", "touch"}
 CHAPTER_STARTS = ["p01", "c101", "c201", "c301", "c401", "c501", "c601"]
 ENDING_IDS = {"shen", "lin", "jiang", "su", "gu", "tang", "xu", "all"}
 KNOWN_FIELDS = {"bg", "chapter", "choices", "dm", "double", "ending", "expr", "fx",
-                "next", "qte", "sp", "stats", "tone", "tx", "tx_clean", "who"}
+                "next", "qte", "sp", "stats", "tone", "tx", "tx_clean", "who",
+                # 前端互动/介绍层字段（touch/chat/card/chapterCard/intro/sysTip）
+                "touch", "chat", "card", "introCard", "chapterCard", "intro",
+                "narration", "bridge", "sysTip", "system", "tip", "cg"}
 # 必须标成年年龄的角色（六位大小姐 + 许曼柔 + 男主）
 AGE_REQUIRED = {"shen", "lin", "jiang", "su", "gu", "tang", "zhang", "xu"}
 # 六章新增角色：有 characters 条目时建议标年龄
