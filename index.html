@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>我越拒绝，她们越爱我 · 序章 + 六章</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <!-- 背景层 -->
+  <div id="bgLayer"><img id="bgImg" alt=""><img id="bgImg2" alt=""><div id="bgShade"></div></div>
+  <div id="lightFx"></div>
+  <div id="particles"></div>
+
+  <!-- 立绘层 -->
+  <div id="charLayer">
+    <div class="char-slot" id="slotLeft"></div>
+    <div class="char-slot" id="slotCenter"></div>
+    <div class="char-slot" id="slotRight"></div>
+  </div>
+
+  <div id="vignette"></div>
+  <div id="fadeFx"></div>
+  <div id="danmaku"></div>
+  <div id="floaters"></div>
+  <div id="fxLayer"></div>
+  <div id="stamp" class="hidden">魅力溢出</div>
+
+  <!-- HUD -->
+  <header id="hud" class="hidden">
+    <div id="hudBar">
+      <span class="hud-item hud-chapter" id="hudChapter" title="当前章节">序章</span>
+      <span class="hud-item" title="六人好感">💗<b id="hudFavor">0</b></span>
+      <span class="hud-item" title="修罗场">🔥<b id="hudXiuluo">0</b></span>
+      <span class="hud-item" title="挖墙角进度">🧱<b id="hudWall">0%</b></span>
+      <span class="hud-item hud-ren" title="含人量">🧍<b>999%</b></span>
+      <button class="hud-btn" id="btnDrawer" aria-label="数值详情">数值</button>
+      <button class="hud-btn" id="btnBacklog" aria-label="回看">回看</button>
+      <button class="hud-btn" id="btnMute" aria-label="静音开关">🔊</button>
+      <button class="hud-btn" id="btnMenu" aria-label="菜单">☰</button>
+    </div>
+  </header>
+
+  <!-- 数值抽屉 -->
+  <aside id="drawer" class="hidden">
+    <h3>数值详情</h3>
+    <div id="drawerChapter" class="panel-chapter">序章《严肃躺平》</div>
+    <div id="drawerStats"></div>
+    <button class="panel-close" data-close="drawer">关闭</button>
+  </aside>
+
+  <!-- 菜单 -->
+  <aside id="menuPanel" class="hidden">
+    <h3>菜单</h3>
+    <div id="menuChapter" class="panel-chapter">序章《严肃躺平》</div>
+    <label class="switch-row">成人内容
+      <input type="checkbox" id="adultToggleMenu" checked><span class="switch"></span>
+    </label>
+    <label class="switch-row">声音
+      <input type="checkbox" id="soundToggle" checked><span class="switch"></span>
+    </label>
+    <label class="switch-row">减弱动效
+      <input type="checkbox" id="reducedToggle"><span class="switch"></span>
+      <span class="switch-note">关粒子/转场</span>
+    </label>
+    <button class="menu-btn" id="btnSave">💾 手动存档（S）</button>
+    <div class="menu-row">
+      <button class="menu-btn" id="btnMenuChapters">📖 章节选择</button>
+      <button class="menu-btn" id="btnMenuGallery">🏆 结局图鉴</button>
+    </div>
+    <button class="menu-btn" id="btnRestart">重玩本章</button>
+    <button class="menu-btn" id="btnTitle">退出回标题</button>
+    <div class="keys-box">
+      <h4>键盘快捷键</h4>
+      <div class="keys-grid">
+        <span><kbd>空格</kbd>/<kbd>回车</kbd> 推进</span><span><kbd>1</kbd>–<kbd>8</kbd> 选选项</span>
+        <span><kbd>S</kbd> 手动存档</span><span><kbd>H</kbd>/<kbd>B</kbd> 回看</span>
+        <span><kbd>F</kbd> 快进已读</span><span><kbd>M</kbd> 静音</span>
+        <span><kbd>Esc</kbd> 菜单 / 关闭</span><span>点按 / 点击 推进</span>
+      </div>
+    </div>
+    <button class="panel-close" data-close="menuPanel">关闭</button>
+  </aside>
+
+  <!-- 回看 -->
+  <aside id="backlogPanel" class="hidden">
+    <h3>回看</h3>
+    <div id="backlogList"></div>
+    <button class="panel-close" data-close="backlogPanel">关闭</button>
+  </aside>
+
+  <!-- QTE -->
+  <div id="qteLayer" class="hidden">
+    <div id="qteHint"></div>
+    <div id="qteHeart">💗</div>
+    <svg id="qteRing" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg" id="qteRingFg"/></svg>
+    <div id="qteBar"><div id="qteBarFill"></div></div>
+    <div id="qteTimer"></div>
+  </div>
+
+  <!-- 对话框 -->
+  <section id="dialogue" class="hidden">
+    <div id="speakerTag"></div>
+    <p id="dialogueText"></p>
+    <div id="dialogueFoot">
+      <span class="dlg-tools"><button id="btnReplay" aria-label="重播配音">🔁 配音</button><button id="btnSkip" aria-label="快进已读">⏩ 快进</button></span>
+      <span id="nextHint">点按继续 ▾</span>
+    </div>
+  </section>
+
+  <!-- 选项 -->
+  <div id="choices" class="hidden"></div>
+
+  <!-- 双人 CG 全屏 -->
+  <div id="cgOverlay" class="hidden">
+    <img id="cgImg" alt="">
+    <div id="cgFallback" class="hidden"><div class="cg-pair"></div><div class="cg-sub">双人 CG · 素材待接入</div></div>
+    <div id="cgCaption"></div>
+    <div id="cgSkip">点按跳过</div>
+  </div>
+
+  <!-- 标题屏 -->
+  <section id="titleScreen">
+    <img id="posterImg" alt="">
+    <div id="posterFallback"></div>
+    <div id="titleParticles"></div>
+    <div id="titleShade"></div>
+    <div id="titleContent">
+      <div class="title-kicker">魅力溢出系统 · 已绑定</div>
+      <h1>我越拒绝<br>她们越爱我</h1>
+      <div class="title-chapter">序章 + 六章 · 全本</div>
+      <div class="title-tagline">月薪四千八，严肃躺平。六位大小姐 + 许曼柔，夯爆了。</div>
+      <button id="btnStart" class="title-btn primary">开始游戏</button>
+      <button id="btnContinue" class="title-btn hidden">继续游戏</button>
+      <div class="title-row">
+        <button id="btnTitleChapters" class="title-btn small">📖 章节选择</button>
+        <button id="btnTitleGallery" class="title-btn small">🏆 结局图鉴</button>
+      </div>
+      <label class="switch-row title-switch">成人内容
+        <input type="checkbox" id="adultToggle" checked><span class="switch"></span>
+        <span class="switch-note">关 = 清水版台词</span>
+      </label>
+      <div class="title-hint">手机点按推进 · 电脑空格/回车推进，F 快进已读</div>
+      <div class="age-note">全员成年（24–32岁）：沈清晏28 · 林晚晴29 · 姜星遥25 · 苏小满24 · 顾令仪28 · 唐小棠26 · 许曼柔32 · 章韦碣26</div>
+    </div>
+  </section>
+
+  <!-- 结算 -->
+  <section id="endingScreen" class="hidden">
+    <div id="endingCard">
+      <div class="ending-kicker" id="endingKicker">序章完</div>
+      <h2 id="endingTitle">六人好感 · 夯爆了</h2>
+      <div id="endingSub" class="hidden"></div>
+      <div id="endingCgWrap" class="hidden">
+        <img id="endingCg" alt="">
+        <div id="endingCgFallback" class="hidden"><div class="cg-heart">💞</div><div class="cg-sub">结局 CG · 素材待接入</div></div>
+      </div>
+      <div id="endingFavor"></div>
+      <div id="endingStats"></div>
+      <div id="endingPreviewWrap">
+        <h3>后续章节预告</h3>
+        <ul id="endingPreview">
+          <li>第一章《相亲修罗场》</li>
+          <li>第二章《拍卖会一个亿》</li>
+          <li>第三章《酒吧之夜》</li>
+          <li>第四章《旅游艳遇》</li>
+          <li>第五章《豪门晚宴》</li>
+          <li>终章《六人求婚》</li>
+        </ul>
+      </div>
+      <button id="btnNextChapter" class="title-btn primary">下一章</button>
+      <div class="ending-btn-grid">
+        <button id="btnEndingChapters" class="title-btn">📖 章节选择</button>
+        <button id="btnEndingGallery" class="title-btn">🏆 结局图鉴</button>
+        <button id="btnEndingTitle" class="title-btn">回标题</button>
+        <button id="btnAgain" class="title-btn">重玩本章</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 章节选择 -->
+  <section id="chapterScreen" class="hidden overlay-screen">
+    <div class="overlay-card">
+      <div class="overlay-kicker">CHAPTER SELECT</div>
+      <h2>章节选择</h2>
+      <p class="overlay-note">从任意章开始：数值重置，成人 / 静音 / 减弱动效偏好保留。</p>
+      <div id="chapterList"></div>
+      <button id="btnChapterClose" class="title-btn">返回</button>
+    </div>
+  </section>
+
+  <!-- 结局图鉴 -->
+  <section id="galleryScreen" class="hidden overlay-screen">
+    <div class="overlay-card wide">
+      <div class="overlay-kicker">ENDING GALLERY</div>
+      <h2>结局图鉴</h2>
+      <p class="overlay-note" id="galleryCount">已解锁 0 / 8</p>
+      <div id="galleryGrid"></div>
+      <button id="btnGalleryClose" class="title-btn">返回</button>
+    </div>
+  </section>
+
+  <!-- 章节大标题 toast -->
+  <div id="chapterToast" class="hidden"><div class="ct-kicker">— 新章节 —</div><div id="chapterToastTitle"></div></div>
+
+  <div id="skipBadge" class="hidden">⏩ 快进已读中 · F / 点按停止</div>
+  <div id="toast" class="hidden"></div>
+</div>
+<script src="data/story.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

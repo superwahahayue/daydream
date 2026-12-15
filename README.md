@@ -1,0 +1,75 @@
+# 我越拒绝，她们越爱我
+
+被美女包围的逆天抽象恋爱视觉小说。主角章韦碣表面工资4800被当屌丝，实际身家50亿卧虎藏龙；魅力溢出系统下，他越拒绝、越躺平，六位大小姐（冷艳总裁沈清晏、温柔医生林晚晴、傲娇明星姜星遥、甜妹主播苏小满、禁欲律师顾令仪、元气青梅唐小棠）和已婚少妇许曼柔越爱他。情敌陆天骄每章装逼破防。
+
+- 全本成人版：序章+六章873节点，单周目约698节点、配音全听约65分钟，26处选择零惩罚，53个亲密QTE
+- 章节：序章《严肃躺平》/第一章《相亲修罗场》/第二章《拍卖会一个亿》/第三章《酒吧之夜》/第四章《旅游艳遇》/第五章《豪门晚宴》/终章《六人同时求婚》
+- 8结局：七位单人结局（含许曼柔带娃）+隐藏全员结局，结局图鉴、章节选择
+- 全配音873条+清水版187条（成人开关默认开可关，全员成年），PC横屏+手机竖屏双端
+
+## 运行
+```bash
+python3 -m http.server 8000   # 打开 http://localhost:8000
+```
+或直接双击 `index.html`（file:// 可开，剧情数据已嵌入）。
+
+---
+# 我越拒绝，她们越爱我 · 序章 + 六章
+
+纯静态站点，无构建步骤。全本成人版已完成：序章+六章共 873 节点（单周目约698节点、配音全听约65分钟），8结局（七单人+全员），章节首节点 `p01/c101/c201/c301/c401/c501/c601`。成人开关默认开，清水版台词187条+清水配音同步。
+
+## 运行
+```bash
+cd ~/workspace/meinv-game
+python3 -m http.server 8000   # 打开 http://localhost:8000
+```
+也可以直接双击 `index.html`（file://）：剧情数据已嵌入 `data/story.js`，不依赖 fetch。
+
+## 剧情更新后
+```bash
+python3 scripts/embed_story.py   # story.json -> data/story.js（勿手改 story.js）
+python3 scripts/validate.py      # 校验链接/可达(序章+各章首)/选项/QTE/数值键/年龄/chapter/ending
+node scripts/qa.mjs              # Playwright 全流程 QA + qa/ 截图（借用 yelaixiang 的 playwright-core）
+python3 scripts/gen_clean_voices.py  # tx_clean 节点清水配音 -> assets/voice/<id>_clean.mp3（改 tx_clean 后必跑）
+node scripts/qa-dual.mjs         # 双端验收：1920/1366/390/360/844x390 截图 qa/dual-*.png + 快捷键实测
+```
+全本升级冒烟截图在 `qa/full-*.png`（标题/章节选择/结局图鉴/结算，390 + 桌面 + 360 + 横屏）。
+
+## 功能（全本）
+- **章节选择**：标题屏 + 菜单抽屉可进，列序章 + 六章标题，从任意章开始（重置数值，保留成人/静音/减弱动效/已读）；当前章高亮，未合并章「待开放」。
+- **结局图鉴**：8 结局 `shen/lin/jiang/su/gu/tang/xu/all`，标题屏 + 菜单 + 结算屏可进；到达带 `ending` 字段节点自动解锁，存 `localStorage["meinv.gallery"]`（已解锁 id 数组）；已解锁显示 CG（`ending.cg` 优先，其次 `assets/cg/ending_<id>.jpg`，缺图占位）+ 标题/副题，未解锁显示 `???`。
+- **结算屏**：显示当前结局 title/sub/CG（无 ending 时序章结算文案 + 后续预告）；按钮：下一章（按当前章推断，序章→c101，终章无）、章节选择、结局图鉴、回标题、重玩本章。
+- **章节名**：HUD 胶囊 + 数值抽屉 + 菜单抽屉显示当前章节（节点 `chapter` 字段出现时更新并存档）；章节切换时大标题 toast。快进已读在章节边界/结局节点自动停。
+- 双端质感：PC 横屏全屏舞台 / 手机竖屏触控 / 横屏手机紧凑；快捷键（空格/回车推进、1-8 选项、S 存档、H/B 回看、F 快进已读、M 静音、Esc 菜单/关闭覆盖屏）、成人/清水开关、QTE、配音重播、减弱动效全保留。
+
+## 文件
+- `index.html` 页面骨架（标题屏/HUD/抽屉/菜单/回看/QTE/双人CG/结算/章节选择/结局图鉴）
+- `css/style.css` 双端样式：粉金奶油玻璃拟态、爱心/光斑粒子、聚光暗角、立绘圆角卡；新背景渐变兜底
+- `js/app.js` 引擎：打字机、立绘卡槽位（左/中/右+双人同框）、弹幕、飘字、三种亲密 QTE（tap/hold/swipe，零惩罚）、配音预加载+ducking+重播、双槽自动存档+手动存档、成人/清水开关、章节/图鉴/结算、键盘快捷键、减弱动效开关（尊重 prefers-reduced-motion）
+- `data/story.json` 剧情源数据（勿由开发组改动）；`data/story.js` 为嵌入生成物
+- `scripts/` embed / validate / qa
+- `qa/` QA 截图（390×844、桌面、双端 dual-*.png、全本 full-*.png）
+
+## 数据契约（新章节）
+- 节点可带 `chapter: "第一章《相亲修罗场》"`（章节名，出现时更新 HUD/抽屉并存档、切换时大标题 toast）。
+- 结局节点带 `ending: {id, title, sub, cg?}`，`id` ∈ `shen/lin/jiang/su/gu/tang/xu/all`；终章末节点 `next: "END"`。序章末 `p56.next` 改到 `c101` 后连续进第一章，引擎无需特判。
+- 新 `who`：`gold/bro/auctioneer/chairman/singer/tourist/husband/elder`（characters 未合并时引擎有角色名/色兜底）。
+- 新 `bg`：`restaurant/auction/bar/beach/onsen/banquet/wedding`（`assets/bg/<bg>.jpg`，缺图渐变兜底）。
+- 新 `expr`：`dress/swim/bar/wedding/pregnant`。
+- `validate.py`：章节首未合并只警告；全节点须从 p01 或任一章首可达；`next`/选项目标须存在（`END` 除外）；choices/QTE 结构、年龄标注（核心角色必须标成年、新角色建议标）、`tx_clean` 须有清水配音文件。
+
+## 素材契约（缺失自动渐变占位+角色名，不白屏；到位后自动生效）
+- `assets/char/<key>.jpg|.png` 日常立绘（jpg 优先）；`expr=gap/cool/dress/swim/bar/wedding` 找 `<key>_<expr>.jpg|.png`（如 `zhang_cool`），`expr=pregnant` 找 `xu_pregnant.jpg|.png`，均回退 `<key>.jpg/.png`
+  key: zhang/shen/lin/jiang/su/gu/tang/xu/lu/ex + gold/bro/auctioneer/chairman/singer/tourist/husband/elder
+- `assets/bg/<living|breakfast|door|door_night|restaurant|auction|bar|beach|onsen|banquet|wedding>.jpg`；`assets/poster.jpg` 标题海报
+- 双人 CG：`double.cg` 优先，其次 `assets/cg/double_<a>_<b>.jpg`；caption 用 `double.caption` 或 `double.pair` 名通用化
+- 结局 CG：`ending.cg` 优先，其次 `assets/cg/ending_<id>.jpg`
+- `assets/voice/<节点id>.mp3`（成人版）/ `<节点id>_clean.mp3`（清水版）；`assets/bgm/main.mp3`、`heartbeat.mp3`、`pop.mp3`
+
+## 数值
+好感 favor / 修罗场 xiuluo / 热搜 hot / 含人量 999%（固定梗）/ 情敌破防 lu / 挖墙角进度 wall（许曼柔专属）/ 资产曝光度 asset（分母 /7）。数值条溢出钳制 0–100%。HUD 紧凑条（含当前章节）+「数值」抽屉详情，结算卡全量展示。
+
+## 存档
+localStorage 双槽 `meinv.save.main` / `meinv.save.bak`，含节点、数值、成人开关、静音、回看记录、当前章节（名/序号/章首）、当前结局；visibilitychange/beforeunload 刷盘。
+旧序章存档兼容：旧 `finished` 存档打开序章结算屏且可点「下一章」进 c101；旧 `nodeId` 存档照常恢复（章节按节点推断）。
+结局图鉴独立存 `meinv.gallery`，重开/换章不清除。
