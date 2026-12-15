@@ -135,3 +135,45 @@ body.reduced .chat-row,body.reduced .chat-system{animation-duration:.001s}
 .inbox-dot{width:9px;height:9px;border-radius:50%;background:#d94f7e;flex:none}
 .inbox-group-av{width:40px;height:40px;border-radius:50%;background:#d94f7e;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;flex:none}
 .inbox-later{width:100%;margin-top:4px}
+
+/* v5 方向C：聊天同步红黄黑米白爽文色板 */
+#chatScreen{background:rgba(23,19,15,.62)}
+@media(min-width:700px){
+  #chatPhone{border:3px solid #17130f;border-radius:30px;box-shadow:10px 10px 0 rgba(217,35,35,.85)}
+}
+#chatPhone{background:#fff3df;color:#17130f}
+#chatHead{background:#17130f;border-bottom:3px solid #17130f;color:#fff}
+#chatBack{color:#ffc400}
+#chatTitle{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-weight:900;letter-spacing:1px}
+#chatSub{color:rgba(255,255,255,.65)}
+#chatHeadDots{color:#ffc400}
+#chatList{background:radial-gradient(circle,rgba(23,19,15,.1) 1.4px,transparent 1.5px) 0 0/20px 20px,#fff3df}
+.chat-system{background:#17130f;color:#ffc400;font-weight:800;border-radius:99px}
+.chat-avatar{border-radius:12px;border:2.5px solid #17130f;box-shadow:3px 3px 0 rgba(23,19,15,.8)}
+.chat-name{color:rgba(23,19,15,.6);font-weight:800}
+.chat-sign{color:#d92323}
+.chat-bubble{background:#fff;border:2.5px solid #17130f;border-radius:14px;
+  box-shadow:4px 4px 0 rgba(23,19,15,.8);font-weight:600}
+.chat-row.other .chat-bubble{border-top-left-radius:4px}
+.chat-row.mine .chat-bubble{background:#ffc400;border-top-right-radius:4px;color:#17130f}
+.chat-bubble.img-bubble{border-radius:14px}
+.chat-bubble.img-bubble img{border-radius:9px}
+.voice-bubble.playing .vb-wave i{background:#d92323}
+#chatReply{background:#fffaf0;border-top:3px solid #17130f}
+.chat-reply-hint{color:#d92323;font-weight:900;letter-spacing:2px}
+.chat-reply-btn{background:#fff;border:2.5px solid #17130f;border-radius:13px;
+  box-shadow:4px 4px 0 rgba(23,19,15,.85);font-weight:800;color:#17130f}
+.chat-reply-btn:hover{background:#ffc400}
+.chat-reply-btn:active{background:#ffc400;transform:translate(2px,2px);box-shadow:2px 2px 0 #17130f}
+.cr-label{background:#d92323;color:#fff;font-weight:900}
+.chat-done-btn .cr-label{background:#17130f;color:#ffc400}
+#chatInput{background:#fffaf0;border-top:3px solid #17130f}
+#chatInputBox{background:#fff;border:2.5px solid #17130f;border-radius:99px;color:rgba(23,19,15,.5)}
+.inbox-row{background:#fff;border:2.5px solid #17130f;border-radius:14px;
+  box-shadow:4px 4px 0 rgba(23,19,15,.8)}
+.inbox-row:active{background:#ffc400}
+.inbox-name{color:#17130f}
+.inbox-preview{color:rgba(23,19,15,.62)}
+.inbox-pin,.inbox-mem{color:#fff;background:#d92323;border:2px solid #17130f}
+.inbox-dot{background:#d92323;border:2px solid #17130f}
+.inbox-group-av{background:#d92323;border:2.5px solid #17130f;border-radius:12px}

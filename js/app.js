@@ -1942,6 +1942,10 @@ im.classList.toggle("poster-wide", url.includes("poster_wide"));
 });
 }
 loadPoster();
+// 首页拼贴立绘条（v5 抽象爽文海报风）
+document.querySelectorAll(".poster-collage img[data-char]").forEach((im) => {
+  firstOk(["assets/char/" + im.dataset.char + ".jpg"]).then((url) => { if (url) { im.src = url; im.classList.add("loaded"); } });
+});
 window.addEventListener("resize", () => { clearTimeout(posterTimer); posterTimer = setTimeout(loadPoster, 200);});
 // 偏好：存档优先，其次 prefs
 const s = loadSave();
