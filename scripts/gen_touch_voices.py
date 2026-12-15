@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """触摸互动台词配音：同声线（gen_voices.py VOICES/TONE flustered），speed=flustered×1.25，-16 LUFS。
-输出 assets/touch-voice/touch_<who>_<zone>.mp3（不碰 assets/voice 原配音目录）。
+输出 assets/touch-voice/touch_<who>_<zone>.mp3 + 二段破防 touch_<who>_break.mp3（v6指南9.3）。
 用法: python3 scripts/gen_touch_voices.py [--force]"""
 import os, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -67,6 +67,17 @@ LINES = {
     },
 }
 
+# 二段破防台词（与 js/app.js TOUCH_LINES2 同步，同女主连续触摸第2次）
+LINES2 = {
+    "shen": "……行，这门反锁了。刚才摸哪儿了，现在给我原样补回来。",
+    "lin": "体温升高、呼吸急促……看来普通处方治不好你了，今晚留院观察吧。",
+    "jiang": "……不准停。再敢把手收回去，我就发微博官宣你是我的人。",
+    "su": "好了，下播了。现在没人看，你想怎么闹都行。",
+    "gu": "条款作废。我现在以私人名义起诉你蓄意撩拨——判你今晚归我。",
+    "tang": "……笨蛋，我都把脸凑这么近了，你手怎么还抖啊？抱紧点。",
+    "xu": "姐姐门没锁，孩子睡着了。有本事……晚上别只会嘴上逞强。",
+}
+
 def gen(job):
     who, zone, text = job
     out = os.path.join(OUT, f"touch_{who}_{zone}.mp3")
@@ -76,7 +87,7 @@ def gen(job):
     speed = min(200, round(base_speed * 1.25))
     with tempfile.TemporaryDirectory() as td:
         raw = os.path.join(td, "raw.mp3")
-        r = subprocess.run([TTS, "speak", "--text", text, "--voice", voice,
+        r = subprocess.run([TTS, "speak", "--text", text.replace("章韦碣", "章韦杰"), "--voice", voice,
                             "--language", "zh", "--speed", str(speed),
                             "--output", raw], capture_output=True, text=True, timeout=180)
         if r.returncode != 0 or not os.path.exists(raw):
@@ -92,7 +103,7 @@ def gen(job):
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    jobs = [(who, zone, tx) for who, zones in LINES.items() for zone, tx in zones.items()]
+    jobs = [(who, zone, tx) for who, zones in LINES.items() for zone, tx in zones.items()] + [(who, "break", tx) for who, tx in LINES2.items()]
     with ThreadPoolExecutor(max_workers=7) as ex:
         for res in ex.map(gen, jobs):
             print(res, flush=True)

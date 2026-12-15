@@ -42,9 +42,9 @@ const gotoNode = async (id) => { await page.evaluate((i) => window.MEINV.goto(i)
 
 await page.goto(BASE);
 await page.waitForTimeout(600);
-ok("标题屏标题", (await page.textContent("#titleScreen h1")).includes("我越拒绝"));
+ok("标题屏标题", (await page.textContent("#titleScreen h1")).includes("ZWJ"));
 ok("年龄标注含许曼柔32/24-32", /许曼柔32/.test(await page.textContent(".age-note")) && /24–32/.test(await page.textContent(".age-note")));
-ok("成人开关默认开", await page.isChecked("#adultToggle"));
+ok("成人版固定标识", await page.isVisible("#adultBadge"));
 await shot(page, "01-title-390.png");
 
 await page.click("#btnStart");
@@ -64,12 +64,9 @@ ok("点按推进到p02", (await nodeId()) === "p02", await nodeId());
 await page.evaluate(() => window.MEINV.goto("p08")); await page.waitForTimeout(900);
 await shot(page, "02-dialogue-390.png");
 
-// 清水版：关成人开关后 q01 用 tx_clean
-await page.click("#btnMenu"); await page.click("label:has(#adultToggleMenu)"); await page.click("#menuPanel .panel-close"); await page.waitForTimeout(200);
+// 成人版固定台词（v6无清水切换）
 await gotoNode("q01"); await page.waitForTimeout(900);
-ok("清水版台词", (await page.textContent("#dialogueText")).includes("坐这里就好"));
-await page.click("#btnMenu"); await page.click("label:has(#adultToggleMenu)"); await page.click("#menuPanel .panel-close"); await page.waitForTimeout(200);
-ok("成人版台词恢复", (await page.textContent("#dialogueText")).includes("从背后抱住我"));
+ok("成人版台词", (await page.textContent("#dialogueText")).includes("从背后抱住我"));
 
 // 选择
 await gotoNode("p32");
@@ -145,17 +142,16 @@ ok("验孕棒选择推进z07", (await nodeId()) === "z07", await nodeId());
 // 存档恢复（关成人开关后刷新）
 await gotoNode("p20"); await page.waitForTimeout(500);
 const favorBefore = await page.evaluate(() => window.MEINV.state.stats.favor);
-await page.click("#btnMenu"); await page.click("label:has(#adultToggleMenu)"); await page.click("#menuPanel .panel-close"); await page.waitForTimeout(300);
 await page.reload(); await page.waitForTimeout(700);
 ok("刷新后继续按钮可见", await page.isVisible("#btnContinue"));
 await page.click("#btnContinue"); await page.waitForTimeout(700);
 ok("存档恢复节点p20", (await nodeId()) === "p20", await nodeId());
 ok("存档恢复数值", (await page.evaluate(() => window.MEINV.state.stats.favor)) === favorBefore);
-ok("存档恢复成人开关=关", !(await page.isChecked("#adultToggle")));
+ok("存档恢复成人版标识", await page.evaluate(() => !!document.getElementById("adultBadge")));
 await shot(page, "08-restored-390.png");
 
 // 结算
-await page.evaluate(() => { window.MEINV.state.adult = true; window.MEINV.goto("p56"); });
+await page.evaluate(() => { window.MEINV.goto("p56"); });
 await page.waitForTimeout(1200);
 await page.click("#dialogue"); await page.waitForTimeout(300);
 if (!(await page.isVisible("#endingScreen"))) { await page.click("#dialogue"); await page.waitForTimeout(700); }

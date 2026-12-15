@@ -1,5 +1,5 @@
 "use strict";
-/* 《我越拒绝，她们越爱我》微信聊天系统（独立模块）
+/* 《我叫ZWJ》微信聊天系统（独立模块）
    数据驱动，节点字段 node.chat 触发，结束回主线：
    node.chat = {
      title: "苏小满", group: false, members: ["su"],
@@ -26,7 +26,17 @@ const NAMES = { shen: "沈清晏", lin: "林晚晴", jiang: "姜星遥", su: "�
   gu: "顾令仪", tang: "唐小棠", xu: "许曼柔", zhang: "章韦碣" };
 const SIGNS = { shen: "冷艳总裁", lin: "温柔医生", jiang: "傲娇明星", su: "甜妹主播",
   gu: "禁欲律师", tang: "青梅竹马", xu: "成熟姐姐", zhang: "严肃躺平" };
-const stats = { opened: 0, messages: 0, replies: 0, voicePlays: 0, recalls: 0 };
+const stats = { opened: 0, messages: 0, replies: 0, voicePlays: 0, recalls: 0, lastRecallWho: null };
+/* 深夜撤回彩蛋（指南9.4）：暧昧消息2秒撤回+嘴硬补句，章末随机1位女主 */
+const RECALL_EGGS = {
+  shen: ["刚洗完澡，你上次落在我这儿的衬衫还留着你的味道，什么时候来拿？", "发错了，我是问明天早上九点的财报。"],
+  jiang: ["酒店房卡放前台了，报我名字拿，敢不来就拉黑你。", "刚猫踩键盘了，晚安！"],
+  lin: ["今晚值班室只有我一个人，你失眠的话……可以过来我哄你睡。", "记得按时吃维生素。"],
+  su: ["下播了，房间好安静。哥哥，你今晚能不能别走，陪我聊到睡着？", "刚才那条是直播间粉丝发的，我复制错了！晚安！"],
+  gu: ["合同附件第七页我改了。改成：你的周末，归我。签字吗？", "发错文件了。那是……草稿。别当真。"],
+  tang: ["韦碣哥哥，我洗完澡穿了你小时候送我的那件睡衣，还合身。你想看吗？", "啊啊啊发错了！是发给我闺蜜的！你什么都没看见！"],
+  xu: ["孩子睡了，姐姐刚洗完澡。阳台风大，你要不要过来……帮姐姐关窗？", "手滑。姐姐是说，明天记得来喝汤。"],
+};
 let root = null, listEl = null, replyEl = null, titleEl = null, subEl = null;
 let queue = [], timer = null, onDoneCb = null, current = null, playingVoiceEl = null, currentOpts = {};
 
@@ -220,11 +230,11 @@ function step() {
     if (msg.type === "recall") {
       timer = setTimeout(() => {
         row.remove();
-        stats.recalls++;
+        stats.recalls++; stats.lastRecallWho = msg.from;
         addSystem('"' + (NAMES[msg.from] || msg.from) + '" 撤回了一条消息');
         pop(0.18, 0.9);
         timer = setTimeout(step, 780);
-      }, 1250);
+      }, msg.recallDelay || 1250);
     } else {
       timer = setTimeout(step, msg.afterDelay || 560);
     }
@@ -240,6 +250,17 @@ function normalize(spec) {
   if (!steps.length && s.messages) {
     steps = s.messages.slice();
     if (s.replies) steps.push({ reply: { options: s.replies } });
+  }
+  if (s.recallEgg) { // 章末深夜撤回：随机（或指定）1位女主，2秒撤回+嘴硬补句
+    const whos = Object.keys(RECALL_EGGS);
+    const who = RECALL_EGGS[s.recallEgg] ? s.recallEgg : whos[Math.floor(Math.random() * whos.length)];
+    const egg = RECALL_EGGS[who];
+    steps = steps.concat([
+      { from: "sys", type: "system", tx: "深夜 23:59" },
+      { from: who, type: "recall", tx: egg[0], recallDelay: 2000 },
+      { from: who, type: "text", tx: egg[1] },
+    ]);
+    s.recallWho = who;
   }
   s.steps = steps;
   return s;
@@ -366,5 +387,5 @@ const DEMO = {
     ],
   },
 };
-window.MeinvChat = { open, openInbox, close, DEMO, stats, NAMES };
+window.MeinvChat = { open, openInbox, close, DEMO, stats, NAMES, RECALL_EGGS };
 })();

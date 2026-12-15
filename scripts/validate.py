@@ -5,7 +5,7 @@ Checks: start exists, every next/choice target exists (or END), all nodes
 reachable from p01 or any chapter start (c101..c601), enum fields in range
 (who/bg/expr incl. new chapter values), chapter/ending field shape, the 8
 endings, choice/QTE structure, stats keys, tx_clean clean-voice files, and
-adult age labels. Chapter starts not merged yet -> warning only, not error.
+adult age labels; tx_clean must be absent (v6 adult-only). Chapter starts not merged yet -> warning only, not error.
 Exit 1 on any error.
 """
 import json
@@ -34,7 +34,7 @@ QTE = {"tap", "hold", "swipe", "touch"}
 CHAPTER_STARTS = ["p01", "c101", "c201", "c301", "c401", "c501", "c601"]
 ENDING_IDS = {"shen", "lin", "jiang", "su", "gu", "tang", "xu", "all"}
 KNOWN_FIELDS = {"bg", "chapter", "choices", "dm", "double", "ending", "expr", "fx",
-                "next", "qte", "sp", "stats", "tone", "tx", "tx_clean", "who",
+                "next", "qte", "sp", "stats", "tone", "tx", "who",
                 # 前端互动/介绍层字段（touch/chat/card/chapterCard/intro/sysTip）
                 "touch", "chat", "card", "introCard", "chapterCard", "intro",
                 "narration", "bridge", "sysTip", "system", "tip", "cg",
@@ -65,8 +65,8 @@ for nid, n in nodes.items():
         warnings.append(f"{nid}: unknown fields {sorted(unknown)} (typo?)")
     if not n.get("tx") or not isinstance(n.get("tx"), str):
         errors.append(f"{nid}: missing tx")
-    if "tx_clean" in n and (not isinstance(n["tx_clean"], str) or not n["tx_clean"]):
-        errors.append(f"{nid}: bad tx_clean {n['tx_clean']!r}")
+    if "tx_clean" in n:  # v6 砍清水版：只保留成人版 tx
+        errors.append(f"{nid}: tx_clean present (clean mode removed in v6)")
     if n.get("who", "none") not in WHO:
         errors.append(f"{nid}: bad who {n.get('who')!r}")
     if n.get("expr") and n["expr"] not in EXPR:
@@ -221,21 +221,13 @@ for nid, n in nodes.items():
                                            and c["labelByFlag"].get("flag")):
                 errors.append(f"{nid}: bad choice labelByFlag {c!r}")
 
-# 清水配音: 有 tx_clean 的节点必须有 <id>_clean.mp3，否则清水模式会播错/无声
-for nid, n in nodes.items():
-    if n.get("tx_clean"):
-        p = ROOT / "assets" / "voice" / f"{nid}_clean.mp3"
-        if not (p.exists() and p.stat().st_size > 0):
-            errors.append(f"{nid}: tx_clean without clean voice {p.name} "
-                          "(run scripts/gen_clean_voices.py)")
-
 print(f"nodes={len(nodes)} reachable={len(seen)} END-from={end_from}")
 print(f"chapters present={[c for c in CHAPTER_STARTS if c in nodes]} "
       f"missing={missing_chapters}")
 print(f"endings found={sorted(ending_nodes)} missing={missing_endings}")
 print(f"choices={sum(1 for n in nodes.values() if n.get('choices'))} "
       f"qte={sum(1 for n in nodes.values() if n.get('qte'))} "
-      f"tx_clean={sum(1 for n in nodes.values() if n.get('tx_clean'))}")
+      f"tx_clean={sum(1 for n in nodes.values() if n.get('tx_clean'))} (must be 0)")
 for w in warnings:
     print("WARN:", w)
 for e in errors:

@@ -1,5 +1,5 @@
 "use strict";
-/* 《我越拒绝，她们越爱我》全本引擎（序章+六章）— 纯静态，素材缺失自动占位兜底
+/* 《我叫ZWJ》全本引擎（序章+六章）— 纯静态，素材缺失自动占位兜底
    章节首节点 p01/c101/c201/c301/c401/c501/c601；节点可带 chapter / ending{id,title,sub,cg}；
    终章末节点 next="END"。新章节数据未合并时章节入口显示「即将开放」，合并后自动生效。 */
 const STORY = window.STORY || { nodes: {}, characters: {}, start: "p01"};
@@ -48,17 +48,18 @@ function fmtFavor(v) { return v >= 10000? (v / 10000).toFixed(1) + "万": "" + v
 function emptyStats() { return { favor: 0, xiuluo: 0, hot: 0, lu: 0, asset: 0, wall: 0};}
 
 const state = {
-nodeId: null, stats: emptyStats(), adult: true, muted: false,
+nodeId: null, stats: emptyStats(), muted: false,
 backlog: [], prevChar: null, finished: false, inGame: false,
 typing: false, fullText: "", qte: null, cgOpen: false, cgClose: null, choicesOpen: false, suppressTapUntil: 0,
 reduced: false, skipping: false, read: new Set(), currentWasRead: false,
 chapter: null, chapterIdx: 0, chapterStart: "p01", ending: null, overlay: null,
-touch: null, chatOpen: false, introOpen: false,
+touch: null, chatOpen: false, introOpen: false, touchCounts: {},
 flags: {}, inbox: { pending: [], done: {}, firstReplyWho: null, firstReplyNode: null },
 chatState: null, touchRewarded: [], rescueUsed: 0, sceneSeq: 0,
 };
 function rescueEarned() { return Math.floor(Math.max(0, state.stats.xiuluo || 0) / 100); }
 function rescueAvailable() { return Math.max(0, rescueEarned() - (state.rescueUsed || 0)); }
+function overloadActive() { return state.stats.favor >= 30000 || (state.rescueUsed || 0) >= 2; }
 function flagText(spec, fallback) {
 if (!spec) return fallback;
 const v = state.flags[spec.flag];
@@ -97,12 +98,20 @@ const name = state.chapter || CHAPTERS[currentChapterIdx()].title;
 const m = /^[^《]+/.exec(name);
 return (m ? m[0] : name).trim() || CHAPTERS[currentChapterIdx()].short;
 }
+/* el.animate 重播动画，替代 void offsetWidth 强制回流 */
+function restartAnim(el, keyframes, options) {
+if (!el || state.reduced || !el.animate) return;
+try { el.animate(keyframes, options); } catch (e) {}
+}
+const ANIM_POP = [{ transform: "scale(.92)" }, { transform: "scale(1.06)", offset: .55 }, { transform: "scale(1)" }];
+const ANIM_SHAKE = [{ transform: "translateX(0)" }, { transform: "translateX(-9px)", offset: .2 }, { transform: "translateX(8px)", offset: .4 }, { transform: "translateX(-6px)", offset: .6 }, { transform: "translateX(4px)", offset: .8 }, { transform: "translateX(0)" }];
+const ANIM_IN = [{ opacity: 0, transform: "translateY(14px) scale(.97)" }, { opacity: 1, transform: "none" }];
 let chapterToastTimer = null;
 function showChapterToast(title) {
 const el = $("chapterToast");
 $("chapterToastTitle").textContent = title;
 el.classList.remove("hidden");
-el.style.animation = "none"; void el.offsetWidth; el.style.animation = "";
+restartAnim(el, ANIM_IN, { duration: 420, easing: "ease-out" });
 clearTimeout(chapterToastTimer);
 chapterToastTimer = setTimeout(() => el.classList.add("hidden"), state.reduced ? 900 : 2450);
 }
@@ -132,7 +141,7 @@ return true;
 
 /* ---------- 存档（主+备份双槽；旧序章存档兼容） ---------- */
 function snapshot(kind) {
-return { v: 4, kind: kind || "auto", nodeId: state.nodeId, stats: state.stats, adult: state.adult, muted: state.muted,
+return { v: 4, kind: kind || "auto", nodeId: state.nodeId, stats: state.stats, muted: state.muted,
 reduced: state.reduced, read: [...state.read],
 backlog: state.backlog.slice(-200), prevChar: state.prevChar, finished: state.finished,
 chapter: state.chapter, chapterIdx: state.chapterIdx, chapterStart: state.chapterStart,
@@ -144,20 +153,32 @@ function readSaveKey(k) {
 try { const s = JSON.parse(localStorage.getItem(k)); return validSave(s) ? s : null; } catch (e) { return null; }
 }
 let lastSaveError = null;
+let lastAutoStr = null, lastAutoNodeId = null, saveTimer = null;
 function save(kind) {
 if (!state.nodeId && !state.finished) return false;
 try {
 const str = JSON.stringify(snapshot(kind || "auto"));
 if (kind === "manual") { localStorage.setItem(SAVE_MANUAL, str); }
 else {
+if (lastAutoStr && lastAutoNodeId && lastAutoNodeId !== state.nodeId) localStorage.setItem(SAVE_BAK, lastAutoStr);
+else if (!lastAutoStr) { // 冷启动首存：从存储读一次上一快照轮换
 const prev = localStorage.getItem(SAVE_MAIN);
 try { const prevObj = prev && JSON.parse(prev);
-if (prevObj && validSave(prevObj) && prevObj.nodeId !== state.nodeId) localStorage.setItem(SAVE_BAK, prev); // 上一有效快照(异节点才轮换)
+if (prevObj && validSave(prevObj) && prevObj.nodeId !== state.nodeId) localStorage.setItem(SAVE_BAK, prev);
 } catch (e) {}
+}
 localStorage.setItem(SAVE_MAIN, str);
+lastAutoStr = str; lastAutoNodeId = state.nodeId;
 }
 lastSaveError = null; return true;
 } catch (e) { lastSaveError = e; return false; }
+}
+function scheduleSave() { // 自动存档600ms防抖+空闲落盘；手动/隐藏/选择/结局仍直存
+clearTimeout(saveTimer);
+saveTimer = setTimeout(() => {
+const run = () => save("auto");
+if (window.requestIdleCallback) requestIdleCallback(run, { timeout: 1000 }); else run();
+}, 600);
 }
 function loadSave() { return readSaveKey(SAVE_MAIN) || readSaveKey(SAVE_BAK) || readSaveKey(SAVE_MANUAL); }
 function loadManualSave() { return readSaveKey(SAVE_MANUAL); }
@@ -177,8 +198,8 @@ const d = document.createElement("div"); d.className = "save-slot"; d.textConten
 }
 const btn = $("btnLoadManual"); if (btn) btn.disabled = !loadManualSave();
 }
-function savePrefs() { try { localStorage.setItem(PREFS, JSON.stringify({ adult: state.adult, muted: state.muted, reduced: state.reduced}));} catch (e) {}}
-document.addEventListener("visibilitychange", () => { if (document.hidden) save();});
+function savePrefs() { try { localStorage.setItem(PREFS, JSON.stringify({ muted: state.muted, reduced: state.reduced}));} catch (e) {}}
+document.addEventListener("visibilitychange", () => { if (document.hidden) { clearTimeout(saveTimer); save(); } });
 window.addEventListener("beforeunload", save);
 
 /* ---------- 音频 ----------
@@ -193,7 +214,7 @@ const bgm = new Audio("assets/bgm/main.mp3"); bgm.loop = true; bgm.volume = 0.35
 const heartbeat = new Audio("assets/bgm/heartbeat.mp3"); heartbeat.loop = true; heartbeat.volume = 0.8; heartbeat.preload = "none";
 const popSfx = new Audio("assets/bgm/pop.mp3"); popSfx.volume = 0.7; popSfx.preload = "none";
 const voiceEl = new Audio(); voiceEl.preload = "auto";
-let audioUnlocked = false, voiceToken = 0, voiceNodeId = null, voiceRetries = 0;
+let audioUnlocked = false, voiceToken = 0, voiceNodeId = null, voiceRetries = 0, voiceWatchdog = null;
 let pendingVoiceId = null, bgmTimer = null;
 const voiceStats = []; // {id, delayMs, source, retries} 起播延迟记录（QA/排查用）
 let voiceReqAt = 0, voiceSource = "";
@@ -242,10 +263,10 @@ bgmTimer = setTimeout(() => {
 if (state.inGame && !state.muted && audioUnlocked) bgm.play().catch(() => {});
 }, delay == null ? 1200 : delay);
 }
-function unlockAudio() {
+function unlockAudio(fromGesture) {
 const first = !audioUnlocked; audioUnlocked = true;
-try { // 预热 AudioContext（部分浏览器 HTMLAudio 也受其状态影响）
-if (!unlockAudio._ctx && (window.AudioContext || window.webkitAudioContext))
+try { // AudioContext 只在真实交互回调里创建，避免自动启动警告
+if (fromGesture !== false && !unlockAudio._ctx && (window.AudioContext || window.webkitAudioContext))
 unlockAudio._ctx = new (window.AudioContext || window.webkitAudioContext)();
 if (unlockAudio._ctx && unlockAudio._ctx.state === "suspended") unlockAudio._ctx.resume();
 } catch (e) {}
@@ -270,13 +291,13 @@ voiceEl.addEventListener("error", () => {
 if (!voiceNodeId || state.muted || state.skipping) return;
 retryVoice(voiceToken);
 });
-function voiceFile(id) { // 清水模式必须播清水录音，不能只换文字；回调句按 flag 选配音变体
+function voiceFile(id) { // 成人版固定（v6砍清水逻辑）；回调句按 flag 选配音变体
 const n = NODES[id];
 if (n && n.txByFlag && n.txByFlag.voiceMap) {
 const v = state.flags[n.txByFlag.flag];
 if (n.txByFlag.voiceMap[v]) return n.txByFlag.voiceMap[v];
 }
-return (!state.adult && n && n.tx_clean)? id + "_clean": id;
+return id;
 }
 function preloadVoice(id) {
 if (!id || id === "END" || state.muted || state.skipping) return;
@@ -295,6 +316,18 @@ if (nx && nx !== "END" && !seen.has(nx) && count < PREFETCH_AHEAD) { seen.add(nx
 }
 cur = nexts[0];
 }
+/* 预载下一场景背景+立绘（1-2步），切场景不白闪/不阻塞解码 */
+try {
+let c2 = id;
+for (let i = 0; i < 2 && c2 && NODES[c2]; i++) {
+const nn = NODES[c2];
+if (nn.bg) { const im = new Image(); im.decoding = "async"; im.src = "assets/bg/" + nn.bg + ".jpg"; }
+const who = nn.who && nn.who !== "none" ? nn.who : null;
+if (who) { const u = charCandidates(who, costumeExpr(nn, who, nn.expr || "normal"))[0];
+if (u) { const im2 = new Image(); im2.decoding = "async"; im2.src = u; } }
+c2 = nn.choices ? nn.choices[0].next : nn.next;
+}
+} catch (e) {}
 }
 function retryVoice(token) {
 if (token !== voiceToken || !voiceNodeId || voiceRetries >= 2) { // 仍失败不卡剧情
@@ -308,6 +341,8 @@ voiceEl.src = voiceUrl(voiceFile(id), voiceRetries);
 voiceEl.play().catch(() => {});
 }
 function playVoice(id, isRetry) {
+clearTimeout(voiceWatchdog);
+voiceEl.volume = 1; touchVoiceDucked = false;
 const token = ++voiceToken;
 voiceNodeId = id || null; voiceRetries = 0; voiceReqAt = performance.now();
 voiceEl.pause();
@@ -327,7 +362,7 @@ if (err && err.name === "NotAllowedError") { pendingVoiceId = id; return; } // �
 if (!isRetry) setTimeout(() => { if (token === voiceToken) retryVoice(token); }, 300);
 });
 /* 起播看门狗：2.5s 仍未真正出声（CDN 卡住）则换缓存参数重试 */
-setTimeout(() => {
+voiceWatchdog = setTimeout(() => {
 if (token !== voiceToken || state.muted || state.skipping) return;
 if (!voiceEl.paused && !voiceEl.ended && voiceEl.currentTime < 0.05 && voiceEl.readyState < 3) retryVoice(token);
 }, 2500);
@@ -357,7 +392,7 @@ fxStats.sfx++;
 function tapHearts(x, y, count, big) {
 if (state.reduced || x == null) return;
 const layer = $("fxLayer");
-if (!layer || layer.childElementCount > 42) return;
+if (!layer || layer.childElementCount > 18) return;
 const glyphs = ["♥", "♥", "♥", "♥"];
 const n = count || 4;
 for (let i = 0; i < n; i++) {
@@ -396,8 +431,7 @@ fxStats.ripples++;
 }
 function pressFx(el) {
 if (!el || state.reduced) return;
-el.classList.remove("fx-press"); void el.offsetWidth; el.classList.add("fx-press");
-setTimeout(() => el.classList.remove("fx-press"), 340);
+restartAnim(el, [{ transform: "scale(.94)" }, { transform: "scale(1.03)", offset: .55 }, { transform: "scale(1)" }], { duration: 300, easing: "ease-out" });
 }
 /* 全局 pointerdown 反馈：点哪都有回应。只做视觉+音效，不拦截事件，推进不受影响。 */
 document.addEventListener("pointerdown", (e) => {
@@ -408,13 +442,13 @@ const inQte = t.closest && t.closest("#qteLayer");
 const inDlg = t.closest && t.closest("#dialogue");
 if (btn && !btn.disabled) {
 pressFx(btn); addRipple(btn, e.clientX, e.clientY);
-tapHearts(e.clientX, e.clientY, btn.classList.contains("choice-btn") ? 7 : 4, btn.classList.contains("choice-btn"));
+tapHearts(e.clientX, e.clientY, btn.classList.contains("choice-btn") ? 4 : 2, btn.classList.contains("choice-btn"));
 playPop(btn.classList.contains("choice-btn") ? 0.42 : 0.3, btn.classList.contains("primary") ? 1.05 : 1.2);
 } else if (inQte && !t.closest("#btnQteSkip")) {
-tapHearts(e.clientX, e.clientY, 5, true);
+tapHearts(e.clientX, e.clientY, 3, true);
 playPop(0.22, 1.45);
 const heart = $("qteHeart");
-if (heart && !state.reduced) { heart.classList.remove("qte-pulse"); void heart.offsetWidth; heart.classList.add("qte-pulse"); }
+restartAnim(heart, ANIM_POP, { duration: 320, easing: "ease-out" });
 } else if (inDlg && state.inGame) {
 tapHearts(e.clientX, e.clientY, 3, false);
 playPop(0.16, 1.35);
@@ -484,7 +518,7 @@ slot.dataset.sig = sig;
 const ch = charInfo(key);
 const url = await firstOk(charCandidates(key, expr));
 if (slot.dataset.sig!== sig) return; // 已切到别人
-if (url) slot.innerHTML = '<div class="char-card ' + (url.endsWith(".png") ? "char-png" : "char-jpg") + '"><img alt="' + ch.name + '" src="' + url + '">' +
+if (url) slot.innerHTML = '<div class="char-card ' + (url.endsWith(".png") ? "char-png" : "char-jpg") + '"><img decoding="async" alt="' + ch.name + '" src="' + url + '">' +
 '<span class="char-name">' + ch.name + "</span></div>";
 else {
 const c = ch.color || "#8e2a5c";
@@ -506,8 +540,8 @@ $("bgImg").classList.remove("loaded"); $("bgImg2").classList.remove("loaded"); r
 }
 bgFlip = !bgFlip;
 const show = $(bgFlip? "bgImg": "bgImg2"), hide = $(bgFlip? "bgImg2": "bgImg");
-show.src = url; show.classList.add("loaded"); hide.classList.remove("loaded");
-if (!first &&!state.reduced) { const f = $("fadeFx"); f.classList.remove("go"); void f.offsetWidth; f.classList.add("go");}
+show.decoding = "async"; show.src = url; show.classList.add("loaded"); hide.classList.remove("loaded");
+if (!first) restartAnim($("fadeFx"), [{ opacity: .55 }, { opacity: 0 }], { duration: 520, easing: "ease-out" });
 }
 
 /* ---------- 特效 ---------- */
@@ -515,7 +549,7 @@ function burst(kind) {
 if (state.reduced) return;
 const layer = $("fxLayer");
 const glyphs = kind === "sparkle"? ["✦", "✦", "✦"]: ["♥", "♥", "♥", "♥"];
-for (let i = 0; i < 12; i++) {
+for (let i = 0; i < 8; i++) {
 const s = document.createElement("span");
 s.className = kind === "sparkle"? "fx-spark": "fx-heart";
 s.textContent = glyphs[i % glyphs.length];
@@ -564,7 +598,7 @@ function updateHUD() {
 $("hudFavor").textContent = fmtFavor(state.stats.favor);
 if (hudPrevFavor !== null && state.stats.favor !== hudPrevFavor && !state.reduced) {
 const item = $("hudFavor").closest(".hud-item");
-if (item) { item.classList.remove("hud-pop"); void item.offsetWidth; item.classList.add("hud-pop"); }
+restartAnim(item, ANIM_POP, { duration: 360, easing: "ease-out" });
 }
 hudPrevFavor = state.stats.favor;
 $("hudXiuluo").textContent = (state.stats.xiuluo % 100) + "/100";
@@ -580,7 +614,7 @@ $("hudChapter").textContent = chapterShortLabel();
 $("hudChapter").title = full;
 $("drawerChapter").textContent = full;
 $("menuChapter").textContent = full;
-$("drawerStats").innerHTML = statRowsHTML();
+if (!$("drawer").classList.contains("hidden")) $("drawerStats").innerHTML = statRowsHTML(); // 抽屉隐藏时懒渲染
 }
 const FLOAT_LABEL = { favor: (v) => "♥ 好感 +" + v, xiuluo: (v) => "✸ 修罗场 +" + v + "%", hot: (v) => "↗ 热搜 +" + v,
 lu: (v) => "💔 情敌破防 +" + v + "%", asset: (v) => "💰 资产曝光 +" + v, wall: (v) => "🧱 挖墙角 +" + v + "%"};
@@ -602,7 +636,7 @@ updateHUD();
 
 /* ---------- 打字机 ---------- */
 let typeTimer = null;
-function nodeText(n) { return nodeTextByFlag(n) || ((!state.adult && n.tx_clean)? n.tx_clean: n.tx); }
+function nodeText(n) { return nodeTextByFlag(n) || n.tx; }
 function typeText(text, done, fast) {
 state.fullText = text;
 if (state.reduced || state.skipping) {
@@ -616,17 +650,20 @@ const el = $("dialogueText"); el.textContent = "";
 const hint = $("nextHint");
 if (fast) { hint.textContent = "点按显示选项 ▾"; hint.style.visibility = "visible"; }
 else hint.style.visibility = "hidden";
-clearInterval(typeTimer);
+cancelAnimationFrame(typeTimer);
 typeText._done = done;
-const t0 = performance.now(), cps = fast ? 150 : 58; // 时间戳推进：主线程卡顿/定时器节流也能追上，不卡选项
-typeTimer = setInterval(() => {
+const t0 = performance.now(), cps = fast ? 150 : 58; // rAF+时间戳推进，不卡选项
+let lastI = -1;
+const step = () => {
 const i = Math.min(text.length, Math.floor((performance.now() - t0) / 1000 * cps) + 2);
-el.textContent = text.slice(0, i);
-if (i >= text.length) finishTyping(done);
-}, fast ? 30 : 40);
+if (i !== lastI) { lastI = i; el.textContent = text.slice(0, i); }
+if (i >= text.length) { finishTyping(done); return; }
+typeTimer = requestAnimationFrame(step);
+};
+typeTimer = requestAnimationFrame(step);
 }
 function finishTyping(done) {
-clearInterval(typeTimer); state.typing = false;
+cancelAnimationFrame(typeTimer); state.typing = false;
 $("dialogueText").textContent = state.fullText;
 const cb = done || typeText._done; typeText._done = null;
 if (cb) cb();
@@ -650,25 +687,25 @@ if (q.holding && q.kind !== "tap" && nowTick - (q.lastHeartAt || 0) > 340) {
 q.lastHeartAt = nowTick;
 tapHearts(window.innerWidth / 2 + (Math.random() - 0.5) * 160, window.innerHeight * 0.42, 2, false);
 }
-$("qteBarFill").style.width = pct * 100 + "%";
+$("qteBarFill").style.transform = "scaleX(" + pct + ")";
 $("qteRingFg").style.strokeDashoffset = 326.7 * (1 - pct);
 $("qteTimer").textContent = "剩余 " + (remain / 1000).toFixed(1) + "s · 零惩罚，好感照涨";
 $("qteLayer").dataset.progress = pct.toFixed(2);
 if (pct >= 1) return endQTE(true);
 if (remain <= 0) return endQTE(false);
-q.timer = setTimeout(tick, 50);
+q.timer = requestAnimationFrame(tick);
 };
 tick();
 }
 function cancelQTE() { // 重开/回标题时清掉旧QTE/触摸，防止它推进新局
 if (state.touch) cancelTouch();
 const q = state.qte; if (!q) return;
-q.done = true; clearTimeout(q.timer); state.qte = null;
+q.done = true; cancelAnimationFrame(q.timer); state.qte = null;
 heartbeat.pause(); $("qteLayer").classList.add("hidden");
 }
 function endQTE(success) {
 const q = state.qte; if (!q || q.done) return; q.done = true;
-clearTimeout(q.timer); heartbeat.pause();
+cancelAnimationFrame(q.timer); heartbeat.pause();
 $("qteLayer").classList.add("hidden");
 burst("hearts"); playPop(); vibrate(success? [60, 40, 90]: 40);
 toast(success? "♥ 心跳爆表！好感夯爆了": "♥ 没关系，她们更爱了");
@@ -712,6 +749,10 @@ for (const c of list) {
 if (c.labelByFlag) c.label = flagText(c.labelByFlag, c.label);
 c.label = String(c.label).replace("{firstReplyName}", state.inbox.firstReplyWho ? charInfo(state.inbox.firstReplyWho).name : "她");
 }
+if (state.nodeId === "c656" && overloadActive()) { // 终章系统过载：全都要金色升级
+const last = list[list.length - 1];
+if (last && last.next === "c6106") { last.label = "✦ 系统过载·真全都要（含陆天骄证婚彩蛋）"; last.overload = true; }
+}
 if (node.rescueChoice && rescueAvailable() > 0 && state.inbox.firstReplyWho) {
 const rc = Object.assign({}, node.rescueChoice);
 rc.label = String(rc.label).replace("{firstReplyName}", charInfo(state.inbox.firstReplyWho).name);
@@ -737,7 +778,7 @@ box.classList.toggle("many", choices.length > 3); // 终章8选一双列紧凑, 
 let picked = false;
 choices.forEach((c, idx) => {
 const b = document.createElement("button");
-b.className = "choice-btn";
+b.className = "choice-btn" + (c.overload ? " overload" : "");
 b.type = "button";
 b.setAttribute("aria-label", "选项" + (idx + 1) + "：" + c.label);
 b.style.animationDelay = state.reduced ? "0s" : (idx * 0.07) + "s";
@@ -817,6 +858,16 @@ chest: "哇你先动手的！那我扑过来啦，接住我！", waist: "抱腰�
 xu: { head: "摸头？小坏蛋，姐姐的头也敢摸……再摸，姐姐要耳语了。", face: "捏姐姐的脸？……凑近点，姐姐告诉你个秘密。",
 chest: "心跳这么快……是姐姐的，还是你的？嗯？", waist: "腰软不软？……抱紧了，姐姐可不轻易让人抱。", leg: "腿好看吗？……只给你看，也只给你摸。" },
 };
+/* 二段破防：一摸嘴硬（TOUCH_LINES），同女主连续触摸第2次起反客为主（指南9.3） */
+const TOUCH_LINES2 = {
+shen: "……行，这门反锁了。刚才摸哪儿了，现在给我原样补回来。",
+lin: "体温升高、呼吸急促……看来普通处方治不好你了，今晚留院观察吧。",
+jiang: "……不准停。再敢把手收回去，我就发微博官宣你是我的人。",
+su: "（啪地合上电脑镜头，秒切御姐音）好了，下播了。现在没人看，你想怎么闹都行。",
+gu: "条款作废。我现在以私人名义起诉你蓄意撩拨——判你今晚归我。",
+tang: "……笨蛋，我都把脸凑这么近了，你手怎么还抖啊？抱紧点。",
+xu: "姐姐门没锁，孩子睡着了。有本事……晚上别只会嘴上逞强。",
+};
 const TOUCH_PROFILE = {
 jiang: { slapZones: ["chest", "leg"], style: "傲娇巴掌" },
 shen: { warnZones: ["chest", "leg"], style: "冷脸警告·耳根红" },
@@ -826,13 +877,13 @@ gu: { warnZones: ["chest", "face"], style: "推眼镜警告·心跳失控" },
 tang: { counterZones: ["head", "face", "chest", "leg"], style: "反摸回来·扑倒" },
 xu: { style: "反撩耳语" },
 };
-const touchStats = { touches: 0, slaps: 0, reactions: 0, sessions: 0, lastWho: null, lastZone: null, lastLine: "" };
+const touchStats = { touches: 0, slaps: 0, reactions: 0, sessions: 0, lastWho: null, lastZone: null, lastLine: "", lastStage: 1 };
 const touchVoiceEl = new Audio(); touchVoiceEl.preload = "none";
 let touchVoiceDucked = false;
-function playTouchVoice(who, zone) {
+function playTouchVoice(who, zone, stage) {
 if (state.muted) return;
 try {
-touchVoiceEl.src = "assets/touch-voice/touch_" + who + "_" + zone + ".mp3";
+touchVoiceEl.src = "assets/touch-voice/touch_" + who + "_" + (stage >= 2 ? "break" : zone) + ".mp3";
 touchVoiceEl.volume = 0.95;
 if (!touchVoiceDucked) { touchVoiceDucked = true; voiceEl.volume = 0.22; }
 touchVoiceEl.onended = touchVoiceEl.onerror = () => { voiceEl.volume = 1; touchVoiceDucked = false; };
@@ -858,8 +909,7 @@ function slapFx(x, y) {
 touchStats.slaps++;
 slapSound(); vibrate([90, 40, 90]);
 if (state.reduced) return;
-const st = $("stage");
-st.classList.remove("shake"); void st.offsetWidth; st.classList.add("shake");
+restartAnim($("stage"), ANIM_SHAKE, { duration: 420, easing: "ease-in-out" });
 const layer = $("fxLayer");
 const hand = document.createElement("span");
 hand.className = "slap-print"; hand.textContent = "🖐️";
@@ -898,15 +948,24 @@ return null;
 function layoutTouchZones() {
 const t = state.touch; if (!t) return;
 const box = $("touchZones");
+/* 安全区：光圈不落入对话框/底部栏，不与顶部提示重叠 */
+const hudEl = $("hud"), footEl = $("touchFoot"), dlgEl = $("dialogue");
+const safeTop = (hudEl && !hudEl.classList.contains("hidden") ? hudEl.getBoundingClientRect().bottom : 0) + 76;
+let safeBottom = window.innerHeight - 28;
+if (footEl) safeBottom = Math.min(safeBottom, footEl.getBoundingClientRect().top - 16);
+if (dlgEl && !dlgEl.classList.contains("hidden")) safeBottom = Math.min(safeBottom, dlgEl.getBoundingClientRect().top - 16);
 box.querySelectorAll(".touch-zone").forEach((el) => {
 const slot = $(el.dataset.slot), zone = TOUCH_ZONES.find((z) => z.id === el.dataset.zone);
 if (!slot || !zone) return;
 const r = slot.getBoundingClientRect();
-const d = Math.max(56, Math.min(112, r.width * 0.27));
+const d = Math.max(52, Math.min(104, r.width * 0.25));
+const cx = r.left + r.width * zone.x / 100;
+let cy = r.top + r.height * zone.y / 100;
+cy = Math.max(safeTop + d / 2, Math.min(safeBottom - d / 2, cy));
 el.style.width = el.style.height = d + "px";
-el.style.left = (r.left + r.width * zone.x / 100 - d / 2) + "px";
-el.style.top = (r.top + r.height * zone.y / 100 - d / 2) + "px";
-el._rect = { l: r.left + r.width * zone.x / 100 - d / 2, t: r.top + r.height * zone.y / 100 - d / 2, d };
+el.style.left = (cx - d / 2) + "px";
+el.style.top = (cy - d / 2) + "px";
+el._rect = { l: cx - d / 2, t: cy - d / 2, d };
 });
 }
 function updateTouchProgress() {
@@ -917,6 +976,7 @@ $("btnTouchDone").classList.toggle("ready", t.count >= t.need);
 }
 function startTouch(node, spec) {
 cancelQTE();
+$("chapterToast").classList.add("hidden"); clearTimeout(chapterToastTimer);
 const t = state.touch = { nodeId: node === NODES[state.nodeId] ? state.nodeId : state.nodeId,
 targets: spec.targets, need: spec.need, count: 0, cooldowns: {}, slapped: {}, done: false, dragging: false, lastTrail: 0 };
 touchStats.sessions++;
@@ -951,16 +1011,19 @@ const t = state.touch;
 if (t && now - (t.cooldowns[key] || 0) < 1000) return false;
 if (t) t.cooldowns[key] = now;
 const profile = TOUCH_PROFILE[who] || {};
-const line = (TOUCH_LINES[who] || {})[zoneId] || "……别、别摸了，心跳好快。";
+state.touchCounts[who] = (state.touchCounts[who] || 0) + 1;
+const stage = state.touchCounts[who] >= 2 ? 2 : 1; // 二段破防
+const line = stage >= 2 ? (TOUCH_LINES2[who] || "……别停。")
+: ((TOUCH_LINES[who] || {})[zoneId] || "……别、别摸了，心跳好快。");
 touchStats.touches++; touchStats.reactions++;
-touchStats.lastWho = who; touchStats.lastZone = zoneId; touchStats.lastLine = line;
-const isSlap = (profile.slapZones || []).includes(zoneId) && !(t && t.slapped[key]);
+touchStats.lastWho = who; touchStats.lastZone = zoneId; touchStats.lastLine = line; touchStats.lastStage = stage;
+const isSlap = stage < 2 && (profile.slapZones || []).includes(zoneId) && !(t && t.slapped[key]);
 if (isSlap && t) t.slapped[key] = true;
 if (isSlap) slapFx(x, y);
 else { tapHearts(x, y, 7, true); vibrate(profile.screamZones && profile.screamZones.includes(zoneId) ? [70, 40, 70] : 35); }
 if (!state.muted) { heartbeat.currentTime = 0; heartbeat.play().catch(() => {});
 clearTimeout(touchReact._hb); touchReact._hb = setTimeout(() => { if (!state.touch) heartbeat.pause(); }, 1100); }
-playTouchVoice(who, zoneId);
+playTouchVoice(who, zoneId, stage);
 /* 脸红：叠加层 + 有差分素材时切 shy/gap（姜星遥巴掌瞬间切 angry 再转 shy） */
 const slotId = t ? (t.targets.find((a) => a.who === who) || {}).slot
 : ["slotLeft", "slotCenter", "slotRight"].find((id) => $(id).dataset.who === who);
@@ -982,7 +1045,7 @@ const bubble = $("touchBubble");
 $("touchBubbleName").textContent = charInfo(who).name;
 $("touchBubbleTx").textContent = line;
 bubble.classList.remove("hidden");
-bubble.style.animation = "none"; void bubble.offsetWidth; bubble.style.animation = "";
+restartAnim(bubble, ANIM_IN, { duration: 300, easing: "ease-out" });
 clearTimeout(touchReact._bub);
 touchReact._bub = setTimeout(() => bubble.classList.add("hidden"), 2600);
 const gain = isSlap ? 999 : (zoneId === "chest" || zoneId === "leg" ? 720 : 520);
@@ -991,7 +1054,7 @@ if (!state.touchRewarded.includes(rewardKey)) {
 state.touchRewarded.push(rewardKey);
 applyStats({ favor: free ? Math.round(gain / 3) : gain });
 } // 重复触摸：表情/台词/巴掌反馈照常，数值只发一次
-state.backlog.push({ sp: charInfo(who).name, tx: "（触摸·" + zoneId + "）" + line });
+state.backlog.push({ sp: charInfo(who).name, tx: "（触摸·" + zoneId + (stage >= 2 ? "·破防" : "") + "）" + line });
 if (t && !free) {
 t.count++;
 updateTouchProgress();
@@ -1000,12 +1063,14 @@ if (t.count >= t.need && !t.done) setTimeout(() => { if (state.touch === t && !t
 return true;
 }
 function cancelTouch() {
+voiceEl.volume = 1; touchVoiceDucked = false;
 if (!state.touch) return;
 state.touch.done = true; state.touch = null;
 $("touchLayer").classList.add("hidden");
 heartbeat.pause();
 }
 function endTouch(success) {
+voiceEl.volume = 1; touchVoiceDucked = false;
 const t = state.touch; if (!t || t.done) return;
 t.done = true;
 const nodeId = state.nodeId, node = NODES[nodeId];
@@ -1125,25 +1190,26 @@ pw.classList.remove("hidden");
 firstOk(charCandidates(spec.who, spec.expr || "love")).then((url) => { if (url) pimg.src = url; });
 } else pw.classList.add("hidden");
 const sub = $("introSub"), text = spec.sub || spec.text || "";
-clearInterval(introTypeTimer);
+cancelAnimationFrame(introTypeTimer);
 if (spec.kind === "narration" && text && !state.reduced) {
 sub.textContent = "";
 const t0 = performance.now();
-introTypeTimer = setInterval(() => {
+const istep = () => {
 const i = Math.min(text.length, Math.floor((performance.now() - t0) / 1000 * 26) + 2);
 sub.textContent = text.slice(0, i);
-if (i >= text.length) clearInterval(introTypeTimer);
-}, 40);
+if (i < text.length) introTypeTimer = requestAnimationFrame(istep);
+};
+introTypeTimer = requestAnimationFrame(istep);
 } else sub.textContent = text;
 layer.classList.remove("hidden");
 const card = $("introCard");
-card.style.animation = "none"; void card.offsetWidth; card.style.animation = "";
+restartAnim(card, ANIM_IN, { duration: 460, easing: "cubic-bezier(.2,.9,.3,1.1)" });
 burst("sparkle");
 }
 function closeIntro() {
 if (!state.introOpen) return;
 state.introOpen = false;
-clearInterval(introTypeTimer);
+cancelAnimationFrame(introTypeTimer);
 $("introLayer").classList.add("hidden");
 state.suppressTapUntil = Date.now() + 300;
 const cb = introDoneCb; introDoneCb = null;
@@ -1171,6 +1237,8 @@ title: card.title || charInfo(card.who).name, sub: card.sub || card.text || "", 
 return specs;
 }
 function playVoiceFile(idOrPath) { // 聊天语音条等外部模块复用配音通道+blob缓存
+if (state.muted) return 0;
+clearTimeout(voiceWatchdog);
 const token = ++voiceToken;
 voiceNodeId = null; voiceReqAt = 0;
 const file = String(idOrPath || "").replace(/\.mp3$/, "");
@@ -1239,7 +1307,7 @@ $("sysTipTitle").classList.toggle("hidden", !title);
 $("sysTipText").textContent = text;
 const el = $("sysTip");
 el.classList.remove("hidden");
-el.style.animation = "none"; void el.offsetWidth; el.style.animation = "";
+restartAnim(el, ANIM_IN, { duration: 380, easing: "ease-out" });
 clearTimeout(sysTipTimer);
 sysTipTimer = setTimeout(() => el.classList.add("hidden"), state.reduced ? 1400 : 2600);
 burst("sparkle");
@@ -1344,7 +1412,7 @@ if (fresh && state.chapter && state.chapter !== prevChapter && !CHAPTERS.some((c
 state.currentWasRead = state.read.has(id);
 if (fresh) state.read.add(id);
 if (state.skipping && (node.choices || node.qte || node.chat || node.ending || (idx >= 0 && idx !== prevIdx) || (node.double && node.double.all) ||!state.currentWasRead)) stopSkip(true);
-const dlg = $("dialogue"); dlg.classList.remove("dlg-in"); void dlg.offsetWidth; dlg.classList.add("dlg-in");
+restartAnim($("dialogue"), [{ opacity: .78, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 160, easing: "ease-out" });
 $("choices").classList.add("hidden"); state.choicesOpen = false;
 renderBg(node.bg);
 renderChars(node);
@@ -1357,12 +1425,12 @@ applyStats(node.stats);
 state.backlog.push({ sp: node.sp || "旁白", tx: nodeText(node)});
 if (node.fx === "hearts") burst("hearts");
 if (node.fx === "sparkle") burst("sparkle");
-if ((node.fx === "shake" || node.fx === "shock") &&!state.reduced) { $("stage").classList.remove("shake"); void $("stage").offsetWidth; $("stage").classList.add("shake"); vibrate(50);}
+if ((node.fx === "shake" || node.fx === "shock") &&!state.reduced) { restartAnim($("stage"), ANIM_SHAKE, { duration: 420, easing: "ease-in-out" }); vibrate(50);}
 if (node.fx === "stamp") { const s = $("stamp"); s.classList.remove("hidden"); burst("hearts"); vibrate([70, 40, 70]); setTimeout(() => s.classList.add("hidden"), 1800);}
 danmaku(node.dm);
 showSysTip(node.sysTip || node.system || node.tip);
 }
-updateHUD(); save(); preloadAhead(id);
+updateHUD(); scheduleSave(); preloadAhead(id);
 const begin = () => {
 playVoice(id);
 typeText(nodeText(node), () => {
@@ -1412,7 +1480,7 @@ if (e.target.closest("#dialogue") && !e.target.closest("button")) endTouch(true)
 return;
 }
 if (e.target.closest("button,aside,#hud,#choices")) return;
-unlockAudio();
+unlockAudio(true);
 /* 面板打开时点面板外 = 关面板，不偷偷推进剧情 */
 if (anyPanelOpen()) { closePanels(); tapHearts(e.clientX, e.clientY, 3, false); return; }
 /* 立绘点按反馈：点中可见立绘卡 -> 弹跳 + 爱心（仍正常推进，不阻塞） */
@@ -1421,9 +1489,8 @@ for (const card of slots) {
 const r = card.getBoundingClientRect();
 if (e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) {
 fxStats.charTaps++;
-if (!state.reduced) { card.classList.remove("char-tap"); void card.offsetWidth; card.classList.add("char-tap");
-setTimeout(() => card.classList.remove("char-tap"), 480); }
-tapHearts(e.clientX, e.clientY, 6, true);
+restartAnim(card, [{ transform: "scale(1)" }, { transform: "scale(.965)", offset: .4 }, { transform: "scale(1.02)", offset: .7 }, { transform: "scale(1)" }], { duration: 440, easing: "ease-out" });
+tapHearts(e.clientX, e.clientY, 4, true);
 break;
 }
 }
@@ -1752,10 +1819,12 @@ if (inviteEl) {
 const weddingNames = { chinese: "中式大办 · 丝瓜汤管够", island: "海岛婚礼 · 包下整座岛", simple: "简单领证 · 回家躺平" };
 const securityNames = { salary: "陆天骄月薪十万好好干", cpos: "陆天骄站岗C位给镜头", soup: "陆天骄先喝丝瓜汤压压惊" };
 const w = weddingNames[state.flags.wedding], sec = securityNames[state.flags.security];
-inviteEl.textContent = (w || sec)
+const badge = overloadActive() ? "【系统认证·人类魅力天花板】" : "";
+inviteEl.textContent = ((w || sec)
 ? "💌 结局请柬：婚礼方案「" + (w || "待定") + "」· 安保安排「" + (sec || "待定") + "」· 章韦碣（zhāng wéi jié）敬邀"
-: "";
-inviteEl.classList.toggle("hidden", !(w || sec));
+: "") + badge;
+inviteEl.classList.toggle("hidden", !(w || sec || badge));
+inviteEl.classList.toggle("overload-badge", !!badge);
 }
 const next = CHAPTERS[idx + 1];
 $("btnNextChapter").classList.toggle("hidden", !next); // 终章无下一章
@@ -1768,7 +1837,7 @@ burst("hearts"); playPop(); vibrate([80, 60, 140]);
 /* ---------- 开局 / 继续 / 章节开始 / 重玩本章 ---------- */
 function enterStage() {
 stopSkip(true); cancelQTE(); closePanels(); closeOverlay();
-unlockAudio();
+unlockAudio(false); // 程序化进舞台不建AudioContext，真实点击的pointerdown已解锁
 $("titleScreen").classList.add("hidden");
 $("endingScreen").classList.add("hidden");
 $("hud").classList.remove("hidden");
@@ -1776,13 +1845,13 @@ $("dialogue").classList.remove("hidden");
 state.inGame = true;
 if (!state.muted) startBgmSoon(1200); // BGM 延后，不抢首句配音带宽
 }
-function startChapter(chapterId) { // 从任意章开始：重置数值，保留成人/静音/减弱动效/已读
+function startChapter(chapterId) { // 从任意章开始：重置数值，保留静音/减弱动效/已读
 const idx = CHAPTERS.findIndex((ch) => ch.id === chapterId);
 const id = idx >= 0 ? CHAPTERS[idx].id : chapterId;
 if (!NODES[id]) { toast("📖 " + (idx >= 0 ? CHAPTERS[idx].title : id) + " 数据待合并，合并后自动开放"); return false;}
 enterStage();
 state.stats = emptyStats(); state.backlog = []; state.prevChar = null; state.finished = false;
-state.flags = {}; state.touchRewarded = []; state.rescueUsed = 0; state.chatState = null;
+state.flags = {}; state.touchRewarded = []; state.rescueUsed = 0; state.chatState = null; state.touchCounts = {};
 if (id === "p01") state.inbox = { pending: [], done: {}, firstReplyWho: null, firstReplyNode: null };
 applyStats._earned = 0;
 state.ending = null; state.chapter = null; // 让 enter 触发章节大标题
@@ -1795,7 +1864,7 @@ function startGame(restore) {
 if (!restore) return startChapter(STORY.start || "p01");
 enterStage();
 state.nodeId = restore.nodeId; state.stats = Object.assign(emptyStats(), restore.stats);
-state.adult = restore.adult!== false; state.backlog = restore.backlog || [];
+state.backlog = restore.backlog || [];
 state.prevChar = restore.prevChar || null;
 state.read = new Set(restore.read || []);
 state.flags = restore.flags || {};
@@ -1812,7 +1881,7 @@ state.chapterIdx = idx >= 0 ? idx : 0;
 state.chapterStart = restore.chapterStart || CHAPTERS[state.chapterIdx].id;
 if (!state.chapter) state.chapter = CHAPTERS[state.chapterIdx].title;
 if (typeof restore.reduced === "boolean") setReduced(restore.reduced, true);
-syncAdultUI(); setMuted(!!restore.muted);
+setMuted(!!restore.muted);
 if (restore.finished) { updateHUD(); showEnding(); return;} // 旧 finished 存档 -> 结算屏，可点下一章
 enter(restore.nodeId, false);
 }
@@ -1841,24 +1910,6 @@ if (!silent) toast(state.reduced? "🌙 减弱动效：开（粒子/转场关）
 }
 
 /* ---------- UI 绑定 ---------- */
-function syncAdultUI() { $("adultToggle").checked = state.adult; $("adultToggleMenu").checked = state.adult;}
-function setAdult(on) {
-state.adult = on; syncAdultUI(); savePrefs(); save();
-const node = NODES[state.nodeId];
-if (state.inGame && node &&!state.qte &&!state.cgOpen) { // 立即刷新当前台词+配音
-state.fullText = nodeText(node);
-if (state.typing) finishTyping(); // 触发 QTE/选项，不能清掉回调
-else {
-$("dialogueText").textContent = state.fullText;
-if (!node.choices) $("nextHint").style.visibility = "visible";
-}
-clearAutoTimer(); playVoice(state.nodeId); // 按成人/清水模式重播当前句
-preloadAhead(state.nodeId);
-}
-toast(on? "成人内容：开": "成人内容：关（清水版）");
-}
-$("adultToggle").addEventListener("change", (e) => setAdult(e.target.checked));
-$("adultToggleMenu").addEventListener("change", (e) => setAdult(e.target.checked));
 $("soundToggle").addEventListener("change", (e) => setMuted(!e.target.checked));
 $("reducedToggle").addEventListener("change", (e) => setReduced(e.target.checked));
 $("btnSave").onclick = () => manualSave();
@@ -1917,43 +1968,33 @@ layer.appendChild(p);
 }
 }
 (function init() {
-const wide = window.innerWidth >= 900 && window.innerHeight > 500;
-makeParticles($("particles"), wide? 22: 10);
-makeParticles($("titleParticles"), wide? 18: 8);
+/* v5起粒子层已隐藏，不再初始化无用DOM */
 // 对话框/HUD 高度变量：选项、立绘、面板据此避让
+let syncVarsRaf = 0, lastDlgH = -1, lastHudH = -1;
 const syncVars = () => {
+if (syncVarsRaf) return;
+syncVarsRaf = requestAnimationFrame(() => {
+syncVarsRaf = 0;
 const st = $("stage").style;
-st.setProperty("--dlgH", $("dialogue").offsetHeight + "px");
-st.setProperty("--hudH", ($("hud").offsetHeight || 64) + "px");
+const dh = $("dialogue").offsetHeight, hh = $("hud").offsetHeight || 64;
+if (Math.abs(dh - lastDlgH) >= 2) { lastDlgH = dh; st.setProperty("--dlgH", dh + "px"); }
+if (Math.abs(hh - lastHudH) >= 2) { lastHudH = hh; st.setProperty("--hudH", hh + "px"); }
+});
 };
 if (window.ResizeObserver) { new ResizeObserver(syncVars).observe($("dialogue")); new ResizeObserver(syncVars).observe($("hud"));}
 window.addEventListener("resize", syncVars); syncVars();
-// 海报：横屏宽屏海报 / 竖屏原海报，旋转或改窗时按宽高比切换
-let posterWide = null, posterTimer = null;
-function loadPoster() {
-const wantWide = window.innerWidth > window.innerHeight;
-if (wantWide === posterWide) return;
-posterWide = wantWide;
-const cands = wantWide ? ["assets/poster_wide.jpg", "assets/poster.jpg"] : ["assets/poster.jpg", "assets/poster_wide.jpg"];
-firstOk(cands).then((url) => {
-if (!url || posterWide !== wantWide) return;
-const im = $("posterImg"); im.src = url; im.classList.add("loaded");
-im.classList.toggle("poster-wide", url.includes("poster_wide"));
-});
-}
-loadPoster();
+/* v5起海报图已隐藏（拼贴立绘条替代），不再下载不可见海报 */
 // 首页拼贴立绘条（v5 抽象爽文海报风）
 document.querySelectorAll(".poster-collage img[data-char]").forEach((im) => {
-  firstOk(["assets/char/" + im.dataset.char + ".jpg"]).then((url) => { if (url) { im.src = url; im.classList.add("loaded"); } });
+  im.decoding = "async"; firstOk(["assets/char/" + im.dataset.char + ".jpg"]).then((url) => { if (url) { im.src = url; im.classList.add("loaded"); } });
 });
-window.addEventListener("resize", () => { clearTimeout(posterTimer); posterTimer = setTimeout(loadPoster, 200);});
 // 偏好：存档优先，其次 prefs
 const s = loadSave();
 let prefReduced = null;
 try { const p = JSON.parse(localStorage.getItem(PREFS));
-if (p) { if (!s) { state.adult = p.adult!== false; state.muted =!!p.muted;} if (typeof p.reduced === "boolean") prefReduced = p.reduced;}
+if (p) { if (!s) { state.muted =!!p.muted;} if (typeof p.reduced === "boolean") prefReduced = p.reduced;}
 } catch (e) {}
-if (s) { state.adult = s.adult!== false; state.muted =!!s.muted;
+if (s) { state.muted =!!s.muted;
 state.read = new Set(s.read || []);
 state.flags = s.flags || {}; state.inbox = s.inbox || state.inbox;
 state.rescueUsed = s.rescueUsed || 0;
@@ -1965,7 +2006,7 @@ if (!state.chapter) state.chapter = CHAPTERS[state.chapterIdx].title;
 if (typeof s.reduced === "boolean") prefReduced = s.reduced;}
 if (prefReduced === null) prefReduced = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
 setReduced(prefReduced, true);
-syncAdultUI(); setMuted(state.muted); updateHUD(); refreshContinue();
+setMuted(state.muted); updateHUD(); refreshContinue();
 })();
 
 window.MEINV = { state, goto, enter, startGame, startChapter, openOverlay, closeOverlay,
@@ -1974,4 +2015,4 @@ toggleAuto, setAuto, isAuto: () => autoPlaying, setHideUI, openLightbox, closeLi
 charCandidates, costumeExpr, playVoice, playVoiceFile, playPop, applyStats, voiceStats, fxStats,
 showChoices, resolveChoices, save, loadSave, touchReact, updateHUD, openInboxLater, rescueAvailable, showSysTip, touchStats, touchSpecOf, endTouch, showIntro, closeIntro,
 setIntroCards: (v) => { window.MEINV_INTRO_CARDS = !!v; },
-version: "review-fixes-1-inbox-rescue-callbacks"};
+overloadActive, TOUCH_LINES2, version: "zwj-v6-story-rework"};

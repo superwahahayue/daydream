@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<title>我越拒绝，她们越爱我 · 序章 + 六章</title>
+<title>我叫ZWJ · 我越拒绝，她们越爱我</title>
+<meta name="description" content="《我叫ZWJ》——我越拒绝，她们越爱我。章韦碣（ZWJ）被美女包围的逆天抽象恋爱视觉小说，全本成人版，序章+六章，8个结局。">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/chat.css">
@@ -11,7 +12,7 @@
 <body>
 <div id="stage">
   <!-- 背景层 -->
-  <div id="bgLayer"><img id="bgImg" alt=""><img id="bgImg2" alt=""><div id="bgShade"></div></div>
+  <div id="bgLayer"><img decoding="async" id="bgImg" alt=""><img decoding="async" id="bgImg2" alt=""><div id="bgShade"></div></div>
   <div id="lightFx"></div>
   <div id="particles"></div>
 
@@ -57,9 +58,7 @@
   <aside id="menuPanel" class="hidden">
     <h3>菜单</h3>
     <div id="menuChapter" class="panel-chapter">序章《严肃躺平》</div>
-    <label class="switch-row">成人内容
-      <input type="checkbox" id="adultToggleMenu" checked><span class="switch"></span>
-    </label>
+    <div class="switch-row adult-badge" id="adultBadgeMenu">成人版 · 全员成年</div>
     <label class="switch-row">声音
       <input type="checkbox" id="soundToggle" checked><span class="switch"></span>
     </label>
@@ -133,7 +132,7 @@
 
   <!-- 双人 CG 全屏 -->
   <div id="cgOverlay" class="hidden">
-    <img id="cgImg" alt="">
+    <img decoding="async" id="cgImg" alt="">
     <div id="cgFallback" class="hidden"><div class="cg-pair"></div><div class="cg-sub">双人 CG · 素材待接入</div></div>
     <div id="cgCaption"></div>
     <div id="cgSkip">点按跳过</div>
@@ -141,16 +140,16 @@
 
   <!-- 标题屏 -->
   <section id="titleScreen">
-    <img id="posterImg" alt="">
+    <img decoding="async" id="posterImg" alt="">
     <div id="posterFallback"></div>
     <div class="poster-collage" aria-hidden="true">
-      <figure class="p-strip"><img data-char="shen" alt=""><figcaption>沈清晏<i>冷艳总裁</i></figcaption></figure>
-      <figure class="p-strip"><img data-char="lin" alt=""><figcaption>林晚晴<i>温柔医生</i></figcaption></figure>
-      <figure class="p-strip"><img data-char="jiang" alt=""><figcaption>姜星遥<i>傲娇顶流</i></figcaption></figure>
-      <figure class="p-strip"><img data-char="su" alt=""><figcaption>苏小满<i>甜妹主播</i></figcaption></figure>
-      <figure class="p-strip"><img data-char="gu" alt=""><figcaption>顾令仪<i>禁欲律师</i></figcaption></figure>
-      <figure class="p-strip"><img data-char="tang" alt=""><figcaption>唐小棠<i>青梅竹马</i></figcaption></figure>
-      <figure class="p-strip"><img data-char="xu" alt=""><figcaption>许曼柔<i>邻家少妇</i></figcaption></figure>
+      <figure class="p-strip"><img decoding="async" data-char="shen" alt=""><figcaption>沈清晏<i>冷艳总裁</i></figcaption></figure>
+      <figure class="p-strip"><img decoding="async" data-char="lin" alt=""><figcaption>林晚晴<i>温柔医生</i></figcaption></figure>
+      <figure class="p-strip"><img decoding="async" data-char="jiang" alt=""><figcaption>姜星遥<i>傲娇顶流</i></figcaption></figure>
+      <figure class="p-strip"><img decoding="async" data-char="su" alt=""><figcaption>苏小满<i>甜妹主播</i></figcaption></figure>
+      <figure class="p-strip"><img decoding="async" data-char="gu" alt=""><figcaption>顾令仪<i>禁欲律师</i></figcaption></figure>
+      <figure class="p-strip"><img decoding="async" data-char="tang" alt=""><figcaption>唐小棠<i>青梅竹马</i></figcaption></figure>
+      <figure class="p-strip"><img decoding="async" data-char="xu" alt=""><figcaption>许曼柔<i>邻家少妇</i></figcaption></figure>
     </div>
     <div class="title-sticker st-a">月薪<b>4800</b></div>
     <div class="title-sticker st-b">资产<b>50亿</b></div>
@@ -160,7 +159,8 @@
     <div id="titleGlow"></div>
     <div id="titleContent">
       <div class="title-kicker">⚠ 系统警告：魅力溢出 · 已绑定 ⚠</div>
-      <h1 aria-label="我越拒绝，她们越爱我"><span class="t-line"><span class="t-ch">我</span><span class="t-ch">越</span><span class="t-ch">拒</span><span class="t-ch">绝</span><span class="t-ch t-comma">，</span></span><span class="t-line t-line2"><span class="t-ch">她</span><span class="t-ch">们</span><span class="t-ch">越</span><span class="t-ch">爱</span><span class="t-ch">我</span></span></h1>
+      <h1 aria-label="我叫ZWJ"><span class="t-line"><span class="t-ch">我</span><span class="t-ch">叫</span></span><span class="t-line t-line2 t-zwj"><span class="t-ch">Z</span><span class="t-ch">W</span><span class="t-ch">J</span></span></h1>
+      <div class="title-slogan">我越拒绝，她们越爱我<span class="slogan-sub">章韦碣 · ZWJ</span></div>
       <div class="title-rule"><span class="tr-line"></span><span class="tr-heart">♥</span><span class="tr-line"></span></div>
       <div class="title-chapter">序章 + 六章全本 · 8个结局</div>
       <div class="title-tagline">严肃躺平，装不下去了。她越追，我越跑；我越跑，她越爱。夯爆了。</div>
@@ -173,10 +173,7 @@
         <button id="btnTitleChapters" class="title-btn small">章节选择</button>
         <button id="btnTitleGallery" class="title-btn small">结局图鉴</button>
       </div>
-      <label class="switch-row title-switch">成人内容
-        <input type="checkbox" id="adultToggle" checked><span class="switch"></span>
-        <span class="switch-note">关 = 清水版台词</span>
-      </label>
+      <div class="switch-row title-switch adult-badge" id="adultBadge">成人版 · 全员成年</div>
       <div class="title-hint">手机点按推进 · 电脑空格/回车推进，F 快进已读</div>
       <div class="age-note">全员成年（24–32岁）：沈清晏28 · 林晚晴29 · 姜星遥25 · 苏小满24 · 顾令仪28 · 唐小棠26 · 许曼柔32 · 章韦碣26</div>
     </div>
@@ -190,7 +187,7 @@
       <h2 id="endingTitle">六人好感 · 夯爆了</h2>
       <div id="endingSub" class="hidden"></div>
       <div id="endingCgWrap" class="hidden">
-        <img id="endingCg" alt="">
+        <img decoding="async" id="endingCg" alt="">
         <div id="endingCgFallback" class="hidden"><div class="cg-heart">♥</div><div class="cg-sub">结局 CG · 素材待接入</div></div>
       </div>
       <div id="endingFavor"></div>
@@ -222,7 +219,7 @@
     <div class="overlay-card">
       <div class="overlay-kicker">CHAPTER SELECT</div>
       <h2>章节选择</h2>
-      <p class="overlay-note">从任意章开始：数值重置，成人 / 静音 / 减弱动效偏好保留。</p>
+      <p class="overlay-note">从任意章开始：数值重置，静音 / 减弱动效偏好保留。</p>
       <div id="chapterList"></div>
       <button id="btnChapterClose" class="title-btn">返回</button>
     </div>
@@ -245,7 +242,7 @@
 
   <!-- 结局图鉴大图 Lightbox -->
   <div id="cgLightbox" class="hidden" role="dialog" aria-modal="true" aria-label="结局 CG 大图">
-    <img id="cgLightboxImg" alt="">
+    <img decoding="async" id="cgLightboxImg" alt="">
     <div class="lb-title" id="cgLightboxTitle"></div>
     <div class="lb-sub" id="cgLightboxSub"></div>
     <button id="cgLightboxClose" aria-label="关闭大图">✕ 关闭</button>
@@ -258,7 +255,7 @@
     <div id="introBg"></div>
     <div id="introCard">
       <div id="introKicker"></div>
-      <div id="introPortraitWrap" class="hidden"><img id="introPortrait" alt=""></div>
+      <div id="introPortraitWrap" class="hidden"><img decoding="async" id="introPortrait" alt=""></div>
       <h2 id="introTitle"></h2>
       <div id="introRule"><span></span><em>♥</em><span></span></div>
       <p id="introSub"></p>
@@ -272,8 +269,8 @@
   <div id="skipBadge" class="hidden">» 快进已读中 · F / 点按停止</div>
   <div id="toast" class="hidden"></div>
 </div>
-<script src="data/story.js"></script>
-<script src="js/app.js"></script>
-<script src="js/chat.js"></script>
+<script defer src="data/story.js"></script>
+<script defer src="js/app.js"></script>
+<script defer src="js/chat.js"></script>
 </body>
 </html>

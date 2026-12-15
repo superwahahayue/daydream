@@ -51,8 +51,7 @@ ok("数据 链接无断裂", ids.every((i) => (!N[i].next || N[i].next === "END"
   (N[i].choices || []).every((c) => N[c.next]) && (!N[i].rescueChoice || N[N[i].rescueChoice.next])));
 ok("数据 成人配音齐(动态)", ids.every((i) => fs.existsSync(path.join(ROOT, "assets/voice", i + ".mp3"))));
 const clean = ids.filter((i) => N[i].tx_clean);
-ok("数据 清水台词+配音齐(动态)", clean.length > 0 &&
-  clean.every((i) => fs.existsSync(path.join(ROOT, "assets/voice", i + "_clean.mp3"))), "" + clean.length);
+ok("数据 无清水台词(v6成人版固定)", clean.length === 0, "" + clean.length);
 ok("数据 背景图齐", [...new Set(ids.map((i) => N[i].bg).filter(Boolean))]
   .every((b) => fs.existsSync(path.join(ROOT, "assets/bg", b + ".jpg"))));
 ok("数据 结局CG8+双人CG2齐", ["shen","lin","jiang","su","gu","tang","xu","all"]
@@ -97,7 +96,7 @@ const pc = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
 watch(pc, "pc");
 await pc.goto(BASE); await pc.waitForTimeout(1200);
 await pc.evaluate(() => { localStorage.clear(); }); await pc.reload(); await pc.waitForTimeout(1200);
-ok("PC 标题屏", await pc.isVisible("#titleScreen") && (await pc.textContent("#titleScreen h1")).includes("我越拒绝"));
+ok("PC 标题屏", await pc.isVisible("#titleScreen") && (await pc.textContent("#titleScreen h1")).includes("ZWJ"));
 await shot(pc, "full2-pc-title.png");
 
 // 图鉴打开（未解锁）
@@ -227,19 +226,8 @@ await pc.waitForFunction((from) => window.MEINV.state.nodeId !== from, qteTimeou
 ok(`PC QTE超时零惩罚推进(${qteTimeoutNode})`, (await nodeId(pc)) === N[qteTimeoutNode].next,
   `${await nodeId(pc)} after ${Date.now() - t0}ms toast=${await pc.textContent("#toast")}`);
 
-// 成人/清水切换台词（找 tx_clean 节点）
-const cleanNode = clean.find((i) => N[i].tx !== N[i].tx_clean);
-await gotoNode(pc, cleanNode, 400); await settle(pc);
-const adultTx = await pc.textContent("#dialogueText");
-await pc.click("#btnMenu"); await pc.waitForTimeout(250);
-await pc.click("label:has(#adultToggleMenu)"); await pc.waitForTimeout(400);
-const cleanTx = await pc.textContent("#dialogueText");
-ok("PC 成人->清水台词切换", adultTx === N[cleanNode].tx && cleanTx === N[cleanNode].tx_clean,
-  `${cleanNode} adult=${adultTx.slice(0,24)} clean=${cleanTx.slice(0,24)}`);
-await pc.click("label:has(#adultToggleMenu)"); await pc.waitForTimeout(400);
-ok("PC 清水->成人台词恢复", (await pc.textContent("#dialogueText")) === N[cleanNode].tx);
-await pc.click("#menuPanel .panel-close"); await pc.waitForTimeout(250);
-
+// 成人版固定标识（v6砍清水开关）
+ok("PC 成人版固定标识无开关", await pc.evaluate(() => !!document.getElementById("adultBadge") && !document.getElementById("adultToggle")));
 // 快进已读：走 p01-p04 标已读，重开 F 快进停未读
 await pc.evaluate(() => window.MEINV.startChapter("p01")); await pc.waitForTimeout(600);
 for (let i = 0; i < 3; i++) { await pc.waitForTimeout(900); await pc.keyboard.press("Space"); await pc.waitForTimeout(250); }
