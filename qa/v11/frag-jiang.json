@@ -1,0 +1,1497 @@
+{
+  "jiang": [
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "拍卖上热搜后，他只想躺平。",
+      "bg": "bar",
+      "expr": "normal",
+      "chapterCard": {
+        "title": "第五章《误入卡座》",
+        "sub": "躲狗仔的顶流，躲进了他的酒局",
+        "goal": "守住暧昧，陪她把巡演走完"
+      },
+      "tone": "calm"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "辞职躺平，卡里躺着五十亿。",
+      "bg": "bar",
+      "expr": "normal",
+      "tone": "calm"
+    },
+    {
+      "who": "buddy",
+      "sp": "死党阿凯",
+      "tx": "韦碣，你现在可是名人了！",
+      "bg": "bar",
+      "expr": "smug",
+      "dm": "热搜本人！"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "名人也得自己剥花生。",
+      "bg": "bar",
+      "expr": "cool"
+    },
+    {
+      "who": "buddy",
+      "sp": "死党阿凯",
+      "tx": "拍卖八千万，眼都不眨？",
+      "bg": "bar",
+      "expr": "shock"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "眨了，眨得比较慢。",
+      "bg": "bar",
+      "expr": "smug"
+    },
+    {
+      "who": "buddy",
+      "sp": "死党阿凯",
+      "tx": "月薪四千八，藏这么深？",
+      "bg": "bar",
+      "expr": "shock"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "低调，是我的保护色。",
+      "bg": "bar",
+      "expr": "cool",
+      "dm": "凡尔赛本赛"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "卡座帘子忽然被人掀开。",
+      "bg": "bar",
+      "expr": "normal",
+      "fx": "shake"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "借个位置，千万别出声！",
+      "bg": "bar",
+      "expr": "bar",
+      "fx": "shake"
+    },
+    {
+      "who": "buddy",
+      "sp": "死党阿凯",
+      "tx": "我靠，活的姜星遥？",
+      "bg": "bar",
+      "expr": "shock",
+      "dm": "顶流空降！"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "嘘！狗仔就在外面呢！",
+      "bg": "bar",
+      "expr": "bar"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "她钻进卡座，帽子压得极低。",
+      "bg": "bar",
+      "expr": "bar"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "位置可以借，酒别偷喝。",
+      "bg": "bar",
+      "expr": "cool"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "谁稀罕你的酒啊，哼！",
+      "bg": "bar",
+      "expr": "angry"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "姜星遥，顶流歌手，巡演在即。",
+      "bg": "bar",
+      "expr": "dress",
+      "card": {
+        "who": "jiang",
+        "name": "姜星遥",
+        "age": 25,
+        "identity": "顶流歌手 · 巡演筹备中",
+        "relation": "误入卡座的陌生人"
+      }
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "外面那几个狗仔走了没？",
+      "bg": "bar",
+      "expr": "bar"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "没走，还在外面举相机。",
+      "bg": "bar",
+      "expr": "normal"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "你怎么一点都不激动啊？",
+      "bg": "bar",
+      "expr": "shock"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "激动也要排队取号的。",
+      "bg": "bar",
+      "expr": "smug",
+      "dm": "冷处理大师"
+    },
+    {
+      "choice_tx": "她缩在卡座角落，狗仔就在帘外。",
+      "who": "zhang",
+      "sp": "章韦碣",
+      "bg": "bar",
+      "options": [
+        {
+          "label": "把外套递过去",
+          "hint": "冷处理",
+          "style": "cold",
+          "memory": "jiang_coat",
+          "stats": {
+            "favor": 2,
+            "hot": 0
+          },
+          "branch": [
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "披上，帽子太显眼了。",
+              "bg": "bar",
+              "expr": "cool"
+            },
+            {
+              "who": "jiang",
+              "sp": "姜星遥",
+              "tx": "……你还挺细心。",
+              "bg": "bar",
+              "expr": "shy"
+            },
+            {
+              "who": "sys",
+              "sp": "",
+              "tx": "她把外套裹得严严实实。",
+              "bg": "bar",
+              "expr": "normal",
+              "stats": {
+                "favor": 2
+              }
+            }
+          ]
+        },
+        {
+          "label": "借位置要收费",
+          "hint": "逗她",
+          "style": "tease",
+          "memory": "jiang_rent",
+          "stats": {
+            "favor": 3,
+            "hot": 1
+          },
+          "branch": [
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "借座收费，一首歌起。",
+              "bg": "bar",
+              "expr": "smug"
+            },
+            {
+              "who": "jiang",
+              "sp": "姜星遥",
+              "tx": "你抢劫啊，章韦碣！",
+              "bg": "bar",
+              "expr": "angry"
+            },
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "你居然知道我名字？",
+              "bg": "bar",
+              "expr": "shock"
+            }
+          ]
+        },
+        {
+          "label": "坐我旁边最安全",
+          "hint": "撩她",
+          "style": "flirt",
+          "memory": "jiang_sit_close",
+          "stats": {
+            "favor": 4,
+            "xiuluo": 1
+          },
+          "branch": [
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "坐近点，帘子挡得住。",
+              "bg": "bar",
+              "expr": "cool"
+            },
+            {
+              "who": "jiang",
+              "sp": "姜星遥",
+              "tx": "你、你别靠太近！",
+              "bg": "bar",
+              "expr": "shy"
+            },
+            {
+              "who": "buddy",
+              "sp": "死党阿凯",
+              "tx": "我应该在车底待着。",
+              "bg": "bar",
+              "expr": "cry",
+              "dm": "电灯泡实锤"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "等等，你就是那个章韦碣？",
+      "bg": "bar",
+      "expr": "shock"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "拍卖花八千万那个？",
+      "bg": "bar",
+      "expr": "shock"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "还有直播间刷礼物那个？",
+      "bg": "bar",
+      "expr": "angry"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "哪个直播间？我刷过吗？",
+      "bg": "bar",
+      "expr": "shock"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "你刷了八百万，忘了吗？",
+      "bg": "bar",
+      "expr": "shock",
+      "dm": "八百万忘了？！"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "随手点的，可能吧，忘了。",
+      "bg": "bar",
+      "expr": "normal",
+      "stats": {
+        "asset": 0,
+        "hot": 2
+      }
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "你该不会是私生饭吧你？",
+      "bg": "bar",
+      "expr": "angry"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "私生饭会坐这儿剥花生？",
+      "bg": "bar",
+      "expr": "cool"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "那你就是想当金主，对吧！",
+      "bg": "bar",
+      "expr": "angry"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "金主没空，忙着躺平呢。",
+      "bg": "bar",
+      "expr": "smug"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "我连你唱啥都没记住呢。",
+      "bg": "bar",
+      "expr": "normal"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "你再说一遍试试看啊？",
+      "bg": "bar",
+      "expr": "angry",
+      "fx": "shake"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "歌很好听，人记不住啊。",
+      "bg": "bar",
+      "expr": "cool"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "这还差不多，哼，算你识相。",
+      "bg": "bar",
+      "expr": "shy",
+      "stats": {
+        "favor": 3
+      }
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "今晚的事，不许说出去啊。",
+      "bg": "bar",
+      "expr": "bar"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "说了也没人信，太离谱了。",
+      "bg": "bar",
+      "expr": "normal"
+    },
+    {
+      "who": "singer",
+      "sp": "黄毛驻唱",
+      "tx": "哟，卡座里藏着大明星呢？",
+      "bg": "bar",
+      "expr": "smug",
+      "fx": "flash"
+    },
+    {
+      "who": "singer",
+      "sp": "黄毛驻唱",
+      "tx": "姜星遥，赏脸来一首呗？",
+      "bg": "bar",
+      "expr": "smug"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "我今天不唱，谢谢配合。",
+      "bg": "bar",
+      "expr": "cool"
+    },
+    {
+      "who": "singer",
+      "sp": "黄毛驻唱",
+      "tx": "顶流架子就是大啊，啧啧。",
+      "bg": "bar",
+      "expr": "smug",
+      "dm": "这黄毛欠揍"
+    },
+    {
+      "who": "singer",
+      "sp": "黄毛驻唱",
+      "tx": "唱不了就承认假唱呗。",
+      "bg": "bar",
+      "expr": "smug"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "你说谁假唱？你再说一遍！",
+      "bg": "bar",
+      "expr": "angry",
+      "fx": "shake"
+    },
+    {
+      "who": "singer",
+      "sp": "黄毛驻唱",
+      "tx": "敢唱，就当场证明给我看。",
+      "bg": "bar",
+      "expr": "smug"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "全酒吧的手机都举起来了。",
+      "bg": "bar",
+      "expr": "normal",
+      "fx": "flash",
+      "stats": {
+        "hot": 5
+      }
+    },
+    {
+      "choice_tx": "黄毛把话筒递到她面前。",
+      "who": "zhang",
+      "sp": "章韦碣",
+      "bg": "bar",
+      "options": [
+        {
+          "label": "唱不唱，你自己定",
+          "hint": "冷处理",
+          "style": "cold",
+          "memory": "jiang_own_stage",
+          "stats": {
+            "favor": 4,
+            "hot": 3
+          },
+          "branch": [
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "不想唱，没人能逼你。",
+              "bg": "bar",
+              "expr": "cool"
+            },
+            {
+              "who": "jiang",
+              "sp": "姜星遥",
+              "tx": "……那我想唱了。",
+              "bg": "bar",
+              "expr": "shy"
+            },
+            {
+              "who": "sys",
+              "sp": "",
+              "tx": "她站起来，接过话筒。",
+              "bg": "bar",
+              "expr": "normal",
+              "fx": "flash"
+            }
+          ]
+        },
+        {
+          "label": "唱哭他，我刷礼物",
+          "hint": "逗她",
+          "style": "tease",
+          "memory": "jiang_sing_bet",
+          "stats": {
+            "favor": 3,
+            "hot": 5
+          },
+          "branch": [
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "唱哭他，我再刷八百万。",
+              "bg": "bar",
+              "expr": "smug"
+            },
+            {
+              "who": "jiang",
+              "sp": "姜星遥",
+              "tx": "你敢刷，我就敢唱！",
+              "bg": "bar",
+              "expr": "angry"
+            },
+            {
+              "who": "buddy",
+              "sp": "死党阿凯",
+              "tx": "八百万说刷就刷？",
+              "bg": "bar",
+              "expr": "shock"
+            }
+          ]
+        },
+        {
+          "label": "你的舞台，我守着",
+          "hint": "撩她",
+          "style": "flirt",
+          "memory": "jiang_guard_stage",
+          "stats": {
+            "favor": 5,
+            "hot": 4
+          },
+          "branch": [
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "放心唱，我替你挡镜头。",
+              "bg": "bar",
+              "expr": "cool"
+            },
+            {
+              "who": "jiang",
+              "sp": "姜星遥",
+              "tx": "那你可要挡好了。",
+              "bg": "bar",
+              "expr": "shy"
+            },
+            {
+              "who": "sys",
+              "sp": "",
+              "tx": "他起身站到卡座外侧。",
+              "bg": "bar",
+              "expr": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "这首歌，送给躲狗仔的夜晚。",
+      "bg": "bar",
+      "expr": "dress",
+      "fx": "flash"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "清唱第一句，全场安静。",
+      "bg": "bar",
+      "expr": "normal",
+      "tone": "warm"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "原来她唱歌这么好听。",
+      "bg": "bar",
+      "expr": "love"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "星星躲进云里，也会发光。",
+      "bg": "bar",
+      "expr": "dress"
+    },
+    {
+      "who": "singer",
+      "sp": "黄毛驻唱",
+      "tx": "我、我刚才说着玩的啊。",
+      "bg": "bar",
+      "expr": "cry"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "假唱的人，可唱不了这样。",
+      "bg": "bar",
+      "expr": "cool"
+    },
+    {
+      "who": "singer",
+      "sp": "黄毛驻唱",
+      "tx": "姐，我错了，我真错了。",
+      "bg": "bar",
+      "expr": "cry",
+      "dm": "黄毛滑跪"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "视频半小时冲上热搜第一。",
+      "bg": "bar",
+      "expr": "normal",
+      "fx": "flash",
+      "stats": {
+        "hot": 10
+      }
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "完了完了，公司要炸了。",
+      "bg": "bar",
+      "expr": "shock"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "炸之前，先把外套还我。",
+      "bg": "bar",
+      "expr": "cool"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "你这人，怎么只惦记外套啊？",
+      "bg": "bar",
+      "expr": "angry"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "外套口袋里还有花生呢。",
+      "bg": "bar",
+      "expr": "normal"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "……下次请你吃饭，行了吧。",
+      "bg": "bar",
+      "expr": "shy",
+      "stats": {
+        "favor": 4
+      }
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "深夜，她发来好友申请。",
+      "bg": "living",
+      "expr": "normal",
+      "chat": {
+        "group": false,
+        "members": [
+          "jiang"
+        ],
+        "steps": [
+          {
+            "type": "system",
+            "tx": "你已添加姜星遥，现在可以开始聊天了"
+          },
+          {
+            "type": "text",
+            "who": "jiang",
+            "tx": "外套我洗好了，怎么还你？"
+          },
+          {
+            "type": "text",
+            "who": "jiang",
+            "tx": "还有，今晚谢谢你。"
+          },
+          {
+            "type": "voice",
+            "who": "jiang",
+            "voice": "SELF",
+            "tx": "别误会啊，我只是不想欠人情。"
+          },
+          {
+            "type": "reply",
+            "options": [
+              "外套不急，人别丢了。",
+              "请吃饭就一笔勾销。",
+              "欠着吧，慢慢还。"
+            ]
+          }
+        ]
+      },
+      "stats": {
+        "favor": 2
+      }
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "排练室地址发你了，别迟到。",
+      "bg": "living",
+      "expr": "normal"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "顺便让你听听新歌。",
+      "bg": "living",
+      "expr": "shy"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "第二天，排练室门口。",
+      "bg": "door",
+      "expr": "normal"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "你真来了？我随口说的啊。",
+      "bg": "door",
+      "expr": "shock"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "你随口说，我可当真了。",
+      "bg": "door",
+      "expr": "cool"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "巡演还有二十天，紧张死了。",
+      "bg": "living",
+      "expr": "cry"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "这段高音，我总唱不稳啊。",
+      "bg": "living",
+      "expr": "normal"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "唱不稳的话，就降个调吧。",
+      "bg": "living",
+      "expr": "cool"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "粉丝等了三年，绝不能降调。",
+      "bg": "living",
+      "expr": "cool"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "那就练，我陪你慢慢耗着。",
+      "bg": "living",
+      "expr": "normal",
+      "stats": {
+        "favor": 3
+      }
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "她一遍遍唱，他一遍遍听。",
+      "bg": "living",
+      "expr": "normal",
+      "tone": "warm"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "忽然，排练室停电了。",
+      "bg": "living",
+      "expr": "shock",
+      "fx": "shake"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "啊！别、别关灯，我怕！",
+      "bg": "living",
+      "expr": "cry",
+      "fx": "shake"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "没关灯，是停电了，别怕。",
+      "bg": "living",
+      "expr": "normal"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "我怕黑，你千万别走开。",
+      "bg": "living",
+      "expr": "cry"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "顶流拽着他的袖子不放。",
+      "bg": "living",
+      "expr": "gap",
+      "dm": "社恐怕黑反差！"
+    },
+    {
+      "choice_tx": "黑暗里，她拽着袖子发抖。",
+      "who": "zhang",
+      "sp": "章韦碣",
+      "bg": "living",
+      "options": [
+        {
+          "label": "手机开灯，坐这别动",
+          "hint": "冷处理",
+          "style": "cold",
+          "memory": "jiang_dark_light",
+          "stats": {
+            "favor": 4
+          },
+          "branch": [
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "灯开了，坐我旁边。",
+              "bg": "living",
+              "expr": "cool"
+            },
+            {
+              "who": "jiang",
+              "sp": "姜星遥",
+              "tx": "你这人，还挺可靠。",
+              "bg": "living",
+              "expr": "shy"
+            },
+            {
+              "who": "sys",
+              "sp": "",
+              "tx": "光晕里，她慢慢松了手。",
+              "bg": "living",
+              "expr": "gap"
+            }
+          ]
+        },
+        {
+          "label": "怕黑还敢躲狗仔？",
+          "hint": "逗她",
+          "style": "tease",
+          "memory": "jiang_dark_tease",
+          "stats": {
+            "favor": 3
+          },
+          "branch": [
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "躲狗仔时胆子挺大啊。",
+              "bg": "living",
+              "expr": "smug"
+            },
+            {
+              "who": "jiang",
+              "sp": "姜星遥",
+              "tx": "那不一样，黑会吃人！",
+              "bg": "living",
+              "expr": "cry"
+            },
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "行，我陪你被吃。",
+              "bg": "living",
+              "expr": "cool"
+            }
+          ]
+        },
+        {
+          "label": "手给我，牵着不怕",
+          "hint": "撩她",
+          "style": "flirt",
+          "memory": "jiang_dark_hand",
+          "stats": {
+            "favor": 5,
+            "xiuluo": 1
+          },
+          "branch": [
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "手给我，牵着就不怕了。",
+              "bg": "living",
+              "expr": "cool"
+            },
+            {
+              "who": "jiang",
+              "sp": "姜星遥",
+              "tx": "只、只牵到亮为止！",
+              "bg": "living",
+              "expr": "shy"
+            },
+            {
+              "who": "sys",
+              "sp": "",
+              "tx": "她的手凉得像冰块。",
+              "bg": "living",
+              "expr": "gap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "电来了，她立刻弹开三米。",
+      "bg": "living",
+      "expr": "gap",
+      "fx": "flash"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "刚才的事，全部给我忘掉！",
+      "bg": "living",
+      "expr": "angry"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "我忘性大，正好全忘光。",
+      "bg": "living",
+      "expr": "cool"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "我饿了，想吃关东煮了。",
+      "bg": "living",
+      "expr": "shy"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "顶流也吃便利店关东煮？",
+      "bg": "living",
+      "expr": "shock"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "社恐只配深夜的便利店。",
+      "bg": "living",
+      "expr": "gap",
+      "dm": "真实"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "深夜便利店，关东煮冒热气。",
+      "bg": "breakfast",
+      "expr": "normal"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "萝卜海带鱼丸，各来两串。",
+      "bg": "breakfast",
+      "expr": "love"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "这家关东煮，我吃了五年了。",
+      "bg": "breakfast",
+      "expr": "normal"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "你这样，粉丝见了要脱粉了。",
+      "bg": "breakfast",
+      "expr": "smug"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "脱粉也得先吃完这一串。",
+      "bg": "breakfast",
+      "expr": "love",
+      "stats": {
+        "favor": 3
+      }
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "她嘴角沾着汤汁，毫无察觉。",
+      "bg": "breakfast",
+      "expr": "gap",
+      "touch": {
+        "who": "jiang",
+        "label": "帮她擦掉嘴角的汤汁",
+        "need": 5,
+        "zones": [
+          "face",
+          "waist"
+        ]
+      }
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "你、你干嘛突然摸我脸？！",
+      "bg": "breakfast",
+      "expr": "shy",
+      "fx": "shake",
+      "qte": {
+        "kind": "swipe",
+        "label": "左右滑动，躲开巴掌！"
+      }
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "巴掌扇飞了关东煮的签子。",
+      "bg": "breakfast",
+      "expr": "gap",
+      "fx": "shake",
+      "dm": "零惩罚喜剧"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "擦个嘴，差点变成工伤。",
+      "bg": "breakfast",
+      "expr": "shock"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "谁让你突然凑过来的啊！",
+      "bg": "breakfast",
+      "expr": "angry"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "下次擦嘴，我先打报告。",
+      "bg": "breakfast",
+      "expr": "cool"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "……汤汁真的沾上了吗？",
+      "bg": "breakfast",
+      "expr": "shy"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "现在没了，被巴掌扇没了。",
+      "bg": "breakfast",
+      "expr": "smug",
+      "stats": {
+        "favor": 2
+      }
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "她笑得差点呛到关东煮。",
+      "bg": "breakfast",
+      "expr": "love"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "第二天，公司放出绯闻通稿。",
+      "bg": "living",
+      "expr": "normal",
+      "stats": {
+        "hot": 6
+      }
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "公司让我跟师弟炒CP啊！",
+      "bg": "living",
+      "expr": "angry"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "师弟唱歌有你好听吗？",
+      "bg": "living",
+      "expr": "normal"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "重点是这个吗？你清醒点！",
+      "bg": "living",
+      "expr": "angry",
+      "fx": "shake"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "重点是，你根本不想炒。",
+      "bg": "living",
+      "expr": "cool"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "巡演前炒绯闻，太恶心了。",
+      "bg": "living",
+      "expr": "cry"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "餐厅包场，陆天骄闪亮登场。",
+      "bg": "restaurant",
+      "expr": "smug"
+    },
+    {
+      "who": "lu",
+      "sp": "陆天骄",
+      "tx": "星遥，今晚这餐厅我包了。",
+      "bg": "restaurant",
+      "expr": "smug"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "陆总，我只是来吃个饭的。",
+      "bg": "restaurant",
+      "expr": "cool"
+    },
+    {
+      "who": "lu",
+      "sp": "陆天骄",
+      "tx": "九层香槟塔，专门给你庆功。",
+      "bg": "restaurant",
+      "expr": "smug",
+      "fx": "flash"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "九层啊，倒了算谁的账？",
+      "bg": "restaurant",
+      "expr": "normal"
+    },
+    {
+      "who": "lu",
+      "sp": "陆天骄",
+      "tx": "章韦碣？你也配坐在这里？",
+      "bg": "restaurant",
+      "expr": "angry",
+      "stats": {
+        "lu": 3
+      }
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "我坐这儿，关东煮都香了。",
+      "bg": "restaurant",
+      "expr": "cool",
+      "dm": "陆天骄又来了"
+    },
+    {
+      "who": "lu",
+      "sp": "陆天骄",
+      "tx": "都看好了，这才叫排面！",
+      "bg": "restaurant",
+      "expr": "smug"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "他倒香槟，塔身晃了晃。",
+      "bg": "restaurant",
+      "expr": "shock"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "陆总，小心香槟塔——",
+      "bg": "restaurant",
+      "expr": "shock"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "香槟塔哗啦喷了他一身。",
+      "bg": "restaurant",
+      "expr": "gap",
+      "fx": "shake",
+      "dm": "喷自己了哈哈哈"
+    },
+    {
+      "who": "lu",
+      "sp": "陆天骄",
+      "tx": "这、这塔质量肯定有问题！",
+      "bg": "restaurant",
+      "expr": "cry",
+      "stats": {
+        "lu": -5,
+        "hot": 4
+      }
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "排面挺大，就是有点湿啊。",
+      "bg": "restaurant",
+      "expr": "smug"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "噗——对不起，我忍不住了。",
+      "bg": "restaurant",
+      "expr": "love"
+    },
+    {
+      "who": "lu",
+      "sp": "陆天骄",
+      "tx": "你们两个，给我等着瞧！",
+      "bg": "restaurant",
+      "expr": "angry"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "陆天骄湿漉漉地落荒而逃。",
+      "bg": "restaurant",
+      "expr": "gap"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "公司那边，我想说清楚了。",
+      "bg": "restaurant",
+      "expr": "cool"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "想清楚了，那就去说吧。",
+      "bg": "restaurant",
+      "expr": "cool"
+    },
+    {
+      "choice_tx": "她握着手机，准备发声明。",
+      "who": "zhang",
+      "sp": "章韦碣",
+      "bg": "restaurant",
+      "options": [
+        {
+          "label": "巡演优先，我等你",
+          "hint": "冷处理",
+          "style": "cold",
+          "memory": "jiang_tour_first",
+          "stats": {
+            "favor": 5,
+            "wall": 1
+          },
+          "branch": [
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "先把巡演唱完，其他再说。",
+              "bg": "restaurant",
+              "expr": "cool"
+            },
+            {
+              "who": "jiang",
+              "sp": "姜星遥",
+              "tx": "你就不怕我跑了？",
+              "bg": "restaurant",
+              "expr": "shy"
+            },
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "跑了，我再刷八百万找你。",
+              "bg": "restaurant",
+              "expr": "smug"
+            }
+          ]
+        },
+        {
+          "label": "官宣我，热搜更爆",
+          "hint": "逗她",
+          "style": "tease",
+          "memory": "jiang_announce_tease",
+          "stats": {
+            "favor": 4,
+            "hot": 5
+          },
+          "branch": [
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "官宣我，热搜直接爆了。",
+              "bg": "restaurant",
+              "expr": "smug"
+            },
+            {
+              "who": "jiang",
+              "sp": "姜星遥",
+              "tx": "你想得美，章韦碣！",
+              "bg": "restaurant",
+              "expr": "angry"
+            },
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "想想而已，又不犯法。",
+              "bg": "restaurant",
+              "expr": "cool"
+            }
+          ]
+        },
+        {
+          "label": "喜欢就说，别憋着",
+          "hint": "撩她",
+          "style": "flirt",
+          "memory": "jiang_say_like",
+          "stats": {
+            "favor": 6,
+            "xiuluo": 1
+          },
+          "branch": [
+            {
+              "who": "zhang",
+              "sp": "章韦碣",
+              "tx": "喜欢谁，就大大方方说。",
+              "bg": "restaurant",
+              "expr": "cool"
+            },
+            {
+              "who": "jiang",
+              "sp": "姜星遥",
+              "tx": "那你可要听好了。",
+              "bg": "restaurant",
+              "expr": "shy"
+            },
+            {
+              "who": "sys",
+              "sp": "",
+              "tx": "她深吸一口气，点开微博。",
+              "bg": "restaurant",
+              "expr": "gap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "当晚，她发了长微博。",
+      "bg": "living",
+      "expr": "normal",
+      "fx": "flash",
+      "stats": {
+        "hot": 9
+      }
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "我有喜欢的人，但巡演优先。",
+      "bg": "living",
+      "expr": "cool"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "热搜炸了，CP粉当场心碎。",
+      "bg": "living",
+      "expr": "gap",
+      "dm": "官宣了！！"
+    },
+    {
+      "who": "buddy",
+      "sp": "死党阿凯",
+      "tx": "兄弟，她说的就是你吧？",
+      "bg": "living",
+      "expr": "shock"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "她没点名，别乱认领啊。",
+      "bg": "living",
+      "expr": "cool"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "巡演结束，再给你答案吧。",
+      "bg": "door_night",
+      "expr": "shy"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "行，我买票去现场听。",
+      "bg": "door_night",
+      "expr": "cool"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "第一排的位置，留给你了。",
+      "bg": "door_night",
+      "expr": "love",
+      "stats": {
+        "favor": 5,
+        "wall": 1
+      }
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "第一排睡觉，会被拍到吗？",
+      "bg": "door_night",
+      "expr": "normal"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "你敢睡，我就当场点你名！",
+      "bg": "door_night",
+      "expr": "angry"
+    },
+    {
+      "who": "sys",
+      "sp": "",
+      "tx": "暧昧未定，巡演先行。",
+      "bg": "door_night",
+      "expr": "gap",
+      "tone": "warm"
+    },
+    {
+      "who": "jiang",
+      "sp": "姜星遥",
+      "tx": "章韦碣，你等我回来啊。",
+      "bg": "door_night",
+      "expr": "shy"
+    },
+    {
+      "who": "zhang",
+      "sp": "章韦碣",
+      "tx": "嗯，我躺平了慢慢等你。",
+      "bg": "door_night",
+      "expr": "cool",
+      "stats": {
+        "favor": 3,
+        "hot": 3
+      }
+    }
+  ]
+}

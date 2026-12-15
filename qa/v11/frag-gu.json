@@ -1,0 +1,2252 @@
+{
+ "gu": [
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "辞职躺平第三周，律师函先敲门。",
+   "bg": "door",
+   "expr": "normal",
+   "tone": "cold",
+   "fx": "shake",
+   "dm": [
+    "躺平也有售后"
+   ],
+   "chapterCard": {
+    "title": "第四章《只谈生意》",
+    "sub": "竞业律师函、慈善拍卖、一个亿。她只认条款，不认心动。",
+    "goal": "目标：撤掉竞业案，拿下股权，谈成合伙人"
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "竞业限制？索赔八百万？",
+   "bg": "door",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "八百万天价"
+   ]
+  },
+  {
+   "who": "buddy",
+   "sp": "死党",
+   "tx": "你月薪四千八，他们敢要八百个？",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "索赔离谱"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我躺平，又没去对家上班。",
+   "bg": "living",
+   "expr": "normal",
+   "tone": "soft",
+   "dm": [
+    "躺平无罪"
+   ]
+  },
+  {
+   "who": "sys",
+   "sp": "系统",
+   "tx": "叮！竞业案开庭倒计时：七天。",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "cold",
+   "fx": "shake",
+   "dm": [
+    "七天倒计时"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "七天？够我睡十四个午觉。",
+   "bg": "living",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "心态稳如老狗"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "慌什么。先看看谁代理的。",
+   "bg": "living",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "先看对手"
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "落款：顾令仪律师，胜率九成八。",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "cold",
+   "fx": "stamp",
+   "dm": [
+    "胜率九成八"
+   ]
+  },
+  {
+   "who": "buddy",
+   "sp": "死党",
+   "tx": "这姐们专打竞业，输了赔裤衩。",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "对手很强"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "裤衩我多。走，去律所。",
+   "bg": "door",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "裤衩管够"
+   ]
+  },
+  {
+   "choice_tx": "律师函在手，怎么回？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "living",
+   "expr": "cool",
+   "tone": "cold",
+   "options": [
+    {
+     "label": "冷处理",
+     "hint": "只回一句：收到",
+     "style": "cold",
+     "memory": "她记住了：他回函只有两个字",
+     "stats": {
+      "favor": 29,
+      "wall": 2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "回函就俩字：收到。",
+       "bg": "living",
+       "expr": "cool",
+       "tone": "cold",
+       "dm": [
+        "两个字回函"
+       ]
+      },
+      {
+       "who": "buddy",
+       "sp": "死党",
+       "tx": "对面律师怕是要气笑了。",
+       "bg": "living",
+       "expr": "shock",
+       "tone": "flustered",
+       "dm": [
+        "气笑预警"
+       ]
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "果然，三分钟后电话打来了。",
+       "bg": "living",
+       "expr": "normal",
+       "tone": "cold",
+       "dm": [
+        "电话来了"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "挑逗",
+     "hint": "附一张躺平表情包",
+     "style": "tease",
+     "memory": "她记住了：他回函附了躺平表情包",
+     "stats": {
+      "favor": 19,
+      "hot": 5
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "附个躺平小人，态度明确。",
+       "bg": "living",
+       "expr": "smug",
+       "tone": "gap",
+       "dm": [
+        "躺平小人出战"
+       ]
+      },
+      {
+       "who": "buddy",
+       "sp": "死党",
+       "tx": "你这是挑衅律政女王啊。",
+       "bg": "living",
+       "expr": "shock",
+       "tone": "flustered",
+       "dm": [
+        "挑衅女王"
+       ]
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "回信秒到：明日九点，律所见。",
+       "bg": "living",
+       "expr": "shock",
+       "tone": "cold",
+       "dm": [
+        "秒回约见"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "反撩",
+     "hint": "问她：能谈个价吗",
+     "style": "flirt",
+     "memory": "她记住了：他开口先问能不能谈价",
+     "stats": {
+      "favor": 9,
+      "hot": 5
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "问问她，八百万能打折吗？",
+       "bg": "living",
+       "expr": "smug",
+       "tone": "gap",
+       "dm": [
+        "索赔打折"
+       ]
+      },
+      {
+       "who": "buddy",
+       "sp": "死党",
+       "tx": "律师函你当菜市场砍价？",
+       "bg": "living",
+       "expr": "shock",
+       "tone": "flustered",
+       "dm": [
+        "砍价鬼才"
+       ]
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "回复冰冷：明日九点，当面谈。",
+       "bg": "living",
+       "expr": "cool",
+       "tone": "cold",
+       "dm": [
+        "当面谈"
+       ]
+      }
+     ]
+    }
+   ],
+   "tx": "律师函在手，怎么回？"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "高跟鞋声先到，人后到。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "气场先到"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "章先生，请坐。只谈案子。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "只谈案子"
+   ],
+   "card": {
+    "who": "gu",
+    "name": "顾令仪",
+    "age": 28,
+    "identity": "竞业案金牌律师，胜率九成八",
+    "relation": "对手方代理律师。明确无感，只谈生意，条款至上"
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "顾律师，你比律师函好看。",
+   "bg": "office",
+   "expr": "smug",
+   "tone": "gap",
+   "dm": [
+    "开局先夸"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "夸奖不抵扣赔偿。看材料。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "夸奖不抵扣"
+   ],
+   "stats": {
+    "favor": 19
+   }
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "月薪四千八，存款三位数？",
+   "bg": "office",
+   "expr": "shock",
+   "tone": "cold",
+   "dm": [
+    "查底了"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "你辞职后没工作，靠什么活？",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "灵魂拷问"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "靠躺。躺着省钱，还养生。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "躺平养生"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "装穷骗子，我见得多了。",
+   "bg": "office",
+   "expr": "angry",
+   "tone": "cold",
+   "dm": [
+    "被当骗子"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "骗你什么了？骗你多看我？",
+   "bg": "office",
+   "expr": "smug",
+   "tone": "gap",
+   "dm": [
+    "反将一军"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "对你没兴趣。只谈生意。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "fx": "stamp",
+   "dm": [
+    "明确无感"
+   ],
+   "stats": {
+    "favor": 29,
+    "wall": 3
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "干脆好。省得我装深情。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "不用装深情"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "竞业协议你签过，认吗？",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "直奔主题"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "签过。但补偿金，一分没给。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "关键一刀"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "……没给补偿金？你确定？",
+   "bg": "office",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "她愣住了"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "工资条都在。你慢慢查。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "证据在手"
+   ],
+   "stats": {
+    "favor": 39
+   }
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "若属实，竞业条款很难成立。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "专业判断"
+   ]
+  },
+  {
+   "who": "chairman",
+   "sp": "董事长",
+   "tx": "顾律师，电话里不是这么说的！",
+   "bg": "office",
+   "expr": "angry",
+   "tone": "cold",
+   "fx": "shake",
+   "dm": [
+    "董事长急了"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "董事长，隐瞒事实，我不接。",
+   "bg": "office",
+   "expr": "angry",
+   "tone": "cold",
+   "dm": [
+    "律师反水？"
+   ],
+   "stats": {
+    "favor": 49
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "废物躺平，你急什么？",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "躺平气死人"
+   ]
+  },
+  {
+   "choice_tx": "她当场查证，怎么配合？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "options": [
+    {
+     "label": "冷处理",
+     "hint": "材料全交，转身走",
+     "style": "cold",
+     "memory": "她记住了：他交完材料转身就走",
+     "stats": {
+      "favor": 59,
+      "wall": 2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "材料都在这。我回去补觉。",
+       "bg": "office",
+       "expr": "cool",
+       "tone": "cold",
+       "dm": [
+        "交完就走"
+       ]
+      },
+      {
+       "who": "gu",
+       "sp": "顾令仪",
+       "tx": "……你就不怕我做手脚？",
+       "bg": "office",
+       "expr": "shock",
+       "tone": "flustered",
+       "dm": [
+        "她没料到"
+       ]
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "你只认条款。我信这个。",
+       "bg": "office",
+       "expr": "cool",
+       "tone": "cold",
+       "dm": [
+        "信条款"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "挑逗",
+     "hint": "请她喝杯冰美式",
+     "style": "tease",
+     "memory": "她记住了：他请的冰美式不加糖",
+     "stats": {
+      "favor": 49,
+      "hot": 5
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "冰美式，不加糖。像你。",
+       "bg": "office",
+       "expr": "smug",
+       "tone": "gap",
+       "dm": [
+        "冰美式比喻"
+       ]
+      },
+      {
+       "who": "gu",
+       "sp": "顾令仪",
+       "tx": "咖啡收下。案子照查。",
+       "bg": "office",
+       "expr": "cool",
+       "tone": "cold",
+       "dm": [
+        "公私分明"
+       ]
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "她喝了一口，眉头都没皱。",
+       "bg": "office",
+       "expr": "normal",
+       "tone": "cold",
+       "dm": [
+        "面不改色"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "反撩",
+     "hint": "说：查我，随便查",
+     "style": "flirt",
+     "memory": "她记住了：他说查我随便查",
+     "stats": {
+      "favor": 39,
+      "hot": 8
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "查我，随便查。越细越好。",
+       "bg": "office",
+       "expr": "smug",
+       "tone": "gap",
+       "dm": [
+        "随便查"
+       ]
+      },
+      {
+       "who": "gu",
+       "sp": "顾令仪",
+       "tx": "查案可以。查人，没兴趣。",
+       "bg": "office",
+       "expr": "cool",
+       "tone": "cold",
+       "dm": [
+        "再次无感"
+       ]
+      },
+      {
+       "who": "buddy",
+       "sp": "死党",
+       "tx": "哥，她防线比金库还厚。",
+       "bg": "office",
+       "expr": "shock",
+       "tone": "flustered",
+       "dm": [
+        "金库防线"
+       ]
+      }
+     ]
+    }
+   ],
+   "tx": "她当场查证，怎么配合？"
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "补偿金确实未付。案子撤了。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "fx": "stamp",
+   "dm": [
+    "竞业案撤销"
+   ],
+   "stats": {
+    "favor": 69,
+    "asset": 10
+   }
+  },
+  {
+   "who": "chairman",
+   "sp": "董事长",
+   "tx": "撤了？那我公司面子呢？",
+   "bg": "office",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "面子没了"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "面子不值八百万。醒醒。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "面子不值钱"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "不是合作。是你运气好。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "嘴硬律师"
+   ]
+  },
+  {
+   "who": "sys",
+   "sp": "系统",
+   "tx": "叮！竞业案撤销。躺平合法化。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "躺平合法"
+   ],
+   "stats": {
+    "hot": 10
+   }
+  },
+  {
+   "who": "chairman",
+   "sp": "董事长",
+   "tx": "等等！下周慈善拍卖，你来吗？",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "soft",
+   "dm": [
+    "拍卖邀约"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "拍卖？我只拍黄瓜，凉拌的。",
+   "bg": "office",
+   "expr": "smug",
+   "tone": "gap",
+   "dm": [
+    "只拍黄瓜"
+   ]
+  },
+  {
+   "who": "chairman",
+   "sp": "董事长",
+   "tx": "拍的是我公司百分之十股权。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "股权拍卖"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "我是拍卖法律顾问。条款我定。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "她是顾问"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "起拍三千万。验资，查流水。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "验资查流水"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "查吧。查完别哭就行。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "查完别哭"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "四千八月薪，拿什么竞拍？",
+   "bg": "office",
+   "expr": "shock",
+   "tone": "cold",
+   "dm": [
+    "拿什么拍"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "拿诚意。诚意按亿算。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "诚意按亿"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "……五十亿？你藏得真深。",
+   "bg": "office",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "底牌曝光"
+   ],
+   "stats": {
+    "favor": 79
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "嘘。躺平的人，低调点。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "低调躺平"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "装穷骗子。果然是骗子。",
+   "bg": "office",
+   "expr": "angry",
+   "tone": "cold",
+   "dm": [
+    "坐实骗子"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我没装。我是真想躺。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "soft",
+   "dm": [
+    "真想躺"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "行。条款谈判，下午三点。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "条款谈判"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "股权锁定三年，不得转售。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "锁定三年"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "可以。但分红按月结。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "分红按月"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "慈善款三成，定向捐赠。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "慈善三成"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "五成。名字写公司，别写我。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "五成还匿名"
+   ],
+   "stats": {
+    "favor": 89,
+    "hot": 10
+   }
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "匿名捐赠，条款我来补。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "她补条款"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "还有，员工竞业全取消。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "取消竞业"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "这条……我替打工人谢谢你。",
+   "bg": "office",
+   "expr": "gap",
+   "tone": "soft",
+   "dm": [
+    "替打工人谢"
+   ],
+   "stats": {
+    "favor": 99
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "谢就免了。条款写清楚。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "只谈条款"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "放心。一字不差。只谈生意。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "cold",
+   "fx": "stamp",
+   "dm": [
+    "一字不差"
+   ]
+  },
+  {
+   "who": "sys",
+   "sp": "系统",
+   "tx": "叮！顾令仪已添加你为好友。",
+   "bg": "living",
+   "expr": "normal",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "添加好友"
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "果然，第一条就是文件。",
+   "bg": "living",
+   "expr": "normal",
+   "tone": "soft",
+   "dm": [
+    "果然文件"
+   ],
+   "chat": {
+    "group": false,
+    "members": [
+     "gu"
+    ],
+    "title": "顾令仪",
+    "steps": [
+     {
+      "from": "sys",
+      "tx": "当晚 21:40",
+      "type": "system"
+     },
+     {
+      "from": "gu",
+      "tx": "条款终稿发你了。查收。",
+      "type": "text"
+     },
+     {
+      "from": "gu",
+      "tx": "拍卖保证金，明早十点前到账。",
+      "type": "text"
+     },
+     {
+      "from": "gu",
+      "tx": "只谈生意。私人问题一律不答。",
+      "type": "voice",
+      "voice": "SELF",
+      "dur": 4
+     },
+     {
+      "reply": {
+       "options": [
+        {
+         "label": "冷处理",
+         "tx": "收到。已转。",
+         "favor": 49,
+         "after": [
+          {
+           "from": "gu",
+           "tx": "到账确认。效率不错。",
+           "type": "text"
+          },
+          {
+           "from": "gu",
+           "tx": "明早拍卖会，准时到。",
+           "type": "voice",
+           "voice": "SELF",
+           "dur": 3
+          }
+         ]
+        },
+        {
+         "label": "挑逗",
+         "tx": "顾律师，晚安也算私人吗",
+         "favor": 39,
+         "after": [
+          {
+           "from": "gu",
+           "tx": "算。不答。早点睡。",
+           "type": "text"
+          },
+          {
+           "from": "gu",
+           "tx": "迟到一分钟，保证金没收。",
+           "type": "voice",
+           "voice": "SELF",
+           "dur": 4
+          }
+         ]
+        },
+        {
+         "label": "反撩",
+         "tx": "你声音挺好听的",
+         "favor": 29,
+         "after": [
+          {
+           "from": "gu",
+           "tx": "语音是工作需要。别多想。",
+           "type": "text"
+          },
+          {
+           "from": "gu",
+           "tx": "再多想，条款加一条保密。",
+           "type": "voice",
+           "voice": "SELF",
+           "dur": 4
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "who": "buddy",
+   "sp": "死党",
+   "tx": "这聊天，比合同还合同。",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "合同式聊天"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "挺好。不用猜，不用哄。",
+   "bg": "living",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "不用猜不用哄"
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "次日午休，楼下盖浇饭小店。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "soft",
+   "dm": [
+    "盖浇饭副本"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "顾律师也吃十五块盖浇饭？",
+   "bg": "restaurant",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "十五块盖浇"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "鱼香肉丝盖饭。性价比最高。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "性价比最高"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "省下的钱，够买两个吧唧。",
+   "bg": "restaurant",
+   "expr": "gap",
+   "tone": "soft",
+   "dm": [
+    "吧唧暴露"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "吧唧？什么吧唧？",
+   "bg": "restaurant",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "吧唧是什么"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "……没什么。你听错了。",
+   "bg": "restaurant",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "她慌了"
+   ],
+   "stats": {
+    "favor": 59
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "亮了？谈条款时都没亮。",
+   "bg": "restaurant",
+   "expr": "smug",
+   "tone": "gap",
+   "dm": [
+    "条款不如吧唧"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "吃饭。食不言，懂不懂？",
+   "bg": "restaurant",
+   "expr": "angry",
+   "tone": "cold",
+   "dm": [
+    "食不言"
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "傍晚送文件，她家门口。",
+   "bg": "door_night",
+   "expr": "normal",
+   "tone": "cold",
+   "dm": [
+    "送文件上门"
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "门开了。痛衣、吧唧墙、海报。",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "flustered",
+   "fx": "shake",
+   "dm": [
+    "谷子房曝光"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "这……是你的房间？",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "房间震撼"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "不许看！这是……证物间！",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "证物间狡辩"
+   ],
+   "stats": {
+    "favor": 69
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "证物还穿痛衣，挂满墙？",
+   "bg": "living",
+   "expr": "smug",
+   "tone": "gap",
+   "dm": [
+    "证物穿痛衣"
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "抽屉忽然嗡嗡震动起来。",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "flustered",
+   "fx": "shake",
+   "dm": [
+    "抽屉震动"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "什么东西在震？还挺有劲。",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "震动之谜"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "肩颈按摩器！电动的！懂吗？",
+   "bg": "living",
+   "expr": "angry",
+   "tone": "flustered",
+   "dm": [
+    "肩颈按摩器"
+   ],
+   "stats": {
+    "favor": 79,
+    "hot": 10
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "按摩器……形状挺别致啊。",
+   "bg": "living",
+   "expr": "smug",
+   "tone": "gap",
+   "dm": [
+    "形状别致"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "再问，按窥探隐私起诉你。",
+   "bg": "living",
+   "expr": "angry",
+   "tone": "cold",
+   "dm": [
+    "起诉威胁"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "今天看到的，全部保密。",
+   "bg": "living",
+   "expr": "cool",
+   "tone": "cold",
+   "fx": "stamp",
+   "dm": [
+    "保密警告"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "保密可以。得签协议吧？",
+   "bg": "living",
+   "expr": "smug",
+   "tone": "gap",
+   "dm": [
+    "保密协议"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "签。现在就签。违约赔十万。",
+   "bg": "living",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "违约十万"
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "我抬手想拍拍她肩，她退半步。",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "退半步"
+   ],
+   "touch": {
+    "who": "gu",
+    "label": "拍拍肩？她公事拒绝",
+    "need": 5,
+    "zones": [
+     "head",
+     "face"
+    ]
+   },
+   "qte": {
+    "kind": "tap",
+    "label": "连点收手"
+   }
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "工作关系。别碰。谢谢。",
+   "bg": "living",
+   "expr": "cool",
+   "tone": "cold",
+   "fx": "stamp",
+   "dm": [
+    "公事拒绝"
+   ],
+   "stats": {
+    "favor": 89,
+    "wall": 2
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "行。手收回来了，零损失。",
+   "bg": "living",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "零损失"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "懂分寸。条款里给你加分。",
+   "bg": "living",
+   "expr": "gap",
+   "tone": "soft",
+   "dm": [
+    "懂分寸加分"
+   ]
+  },
+  {
+   "choice_tx": "谷子房的秘密，怎么处理？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "living",
+   "expr": "cool",
+   "tone": "cold",
+   "options": [
+    {
+     "label": "冷处理",
+     "hint": "签保密，转身就走",
+     "style": "cold",
+     "memory": "她记住了：他签完保密转身就走",
+     "stats": {
+      "favor": 99,
+      "wall": 2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "签好了。我什么都没看见。",
+       "bg": "living",
+       "expr": "cool",
+       "tone": "cold",
+       "dm": [
+        "什么没看见"
+       ]
+      },
+      {
+       "who": "gu",
+       "sp": "顾令仪",
+       "tx": "……你这人，倒挺守规矩。",
+       "bg": "living",
+       "expr": "gap",
+       "tone": "soft",
+       "dm": [
+        "守规矩"
+       ]
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "门关上前，她小声说了谢谢。",
+       "bg": "living",
+       "expr": "normal",
+       "tone": "soft",
+       "dm": [
+        "小声谢谢"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "挑逗",
+     "hint": "问吧唧在哪买的",
+     "style": "tease",
+     "memory": "她记住了：他问吧唧在哪买的",
+     "stats": {
+      "favor": 89,
+      "hot": 8
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "吧唧链接发我。我也入坑。",
+       "bg": "living",
+       "expr": "smug",
+       "tone": "gap",
+       "dm": [
+        "也要入坑"
+       ]
+      },
+      {
+       "who": "gu",
+       "sp": "顾令仪",
+       "tx": "链接可以。别跟人说是我。",
+       "bg": "living",
+       "expr": "shock",
+       "tone": "flustered",
+       "dm": [
+        "别说是我"
+       ]
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "三秒后，链接真发来了。",
+       "bg": "living",
+       "expr": "normal",
+       "tone": "soft",
+       "dm": [
+        "链接来了"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "反撩",
+     "hint": "说痛衣挺适合你",
+     "style": "flirt",
+     "memory": "她记住了：他说痛衣挺适合她",
+     "stats": {
+      "favor": 79,
+      "hot": 10
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "痛衣挺适合你。真的。",
+       "bg": "living",
+       "expr": "smug",
+       "tone": "gap",
+       "dm": [
+        "痛衣适合"
+       ]
+      },
+      {
+       "who": "gu",
+       "sp": "顾令仪",
+       "tx": "夸奖收到。保密照旧。",
+       "bg": "living",
+       "expr": "cool",
+       "tone": "cold",
+       "dm": [
+        "保密照旧"
+       ]
+      },
+      {
+       "who": "buddy",
+       "sp": "死党",
+       "tx": "哥，她耳朵红了，装镇定呢。",
+       "bg": "living",
+       "expr": "shock",
+       "tone": "flustered",
+       "dm": [
+        "耳朵红了"
+       ]
+      }
+     ]
+    }
+   ],
+   "tx": "谷子房的秘密，怎么处理？"
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "拍卖日，酒店宴会厅金光闪闪。",
+   "bg": "auction",
+   "expr": "normal",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "拍卖日"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "记住，条款第一，别上头。",
+   "bg": "auction",
+   "expr": "dress",
+   "tone": "cold",
+   "dm": [
+    "别上头"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "礼服是工作服。专心竞拍。",
+   "bg": "auction",
+   "expr": "dress",
+   "tone": "cold",
+   "dm": [
+    "礼服是工作服"
+   ],
+   "stats": {
+    "favor": 49
+   }
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "哟，四千八也来拍卖会？",
+   "bg": "auction",
+   "expr": "smug",
+   "tone": "gap",
+   "fx": "shake",
+   "dm": [
+    "陆天骄登场"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "来看看。你买得起什么？",
+   "bg": "auction",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "反问回去"
+   ]
+  },
+  {
+   "who": "auctioneer",
+   "sp": "拍卖师",
+   "tx": "股权拍卖，起拍三千万！",
+   "bg": "auction",
+   "expr": "normal",
+   "tone": "cold",
+   "fx": "stamp",
+   "dm": [
+    "起拍三千万"
+   ]
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "五千万！谁敢跟我抢？",
+   "bg": "auction",
+   "expr": "smug",
+   "tone": "gap",
+   "dm": [
+    "五千万叫价"
+   ]
+  },
+  {
+   "who": "buddy",
+   "sp": "死党",
+   "tx": "哥，他这是做局抬价套你。",
+   "bg": "auction",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "做局抬价"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "他资金链有问题。别跟。",
+   "bg": "auction",
+   "expr": "dress",
+   "tone": "cold",
+   "dm": [
+    "资金链问题"
+   ]
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "章韦碣，怂了？四千八的命！",
+   "bg": "auction",
+   "expr": "smug",
+   "tone": "gap",
+   "dm": [
+    "当众嘲讽"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "急什么。让子弹飞一会儿。",
+   "bg": "auction",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "让子弹飞"
+   ]
+  },
+  {
+   "who": "auctioneer",
+   "sp": "拍卖师",
+   "tx": "五千万一次！五千万两次！",
+   "bg": "auction",
+   "expr": "normal",
+   "tone": "cold",
+   "dm": [
+    "倒计时"
+   ]
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "哈哈，这公司归我了！",
+   "bg": "auction",
+   "expr": "smug",
+   "tone": "gap",
+   "dm": [
+    "提前庆祝"
+   ]
+  },
+  {
+   "choice_tx": "陆天骄做局，怎么破？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "auction",
+   "expr": "cool",
+   "tone": "cold",
+   "options": [
+    {
+     "label": "冷处理",
+     "hint": "等最后一秒举牌",
+     "style": "cold",
+     "memory": "她记住了：他等到最后一秒才举牌",
+     "stats": {
+      "favor": 99,
+      "lu": 20
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "等。最后一秒，再举。",
+       "bg": "auction",
+       "expr": "cool",
+       "tone": "cold",
+       "dm": [
+        "最后一秒"
+       ]
+      },
+      {
+       "who": "gu",
+       "sp": "顾令仪",
+       "tx": "心理战。条款没禁止。",
+       "bg": "auction",
+       "expr": "dress",
+       "tone": "cold",
+       "dm": [
+        "条款允许"
+       ]
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "拍卖师锤子抬起，全场屏息。",
+       "bg": "auction",
+       "expr": "shock",
+       "tone": "cold",
+       "dm": [
+        "全场屏息"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "挑逗",
+     "hint": "先举个一块钱气他",
+     "style": "tease",
+     "memory": "她记住了：他先举了一块钱气人",
+     "stats": {
+      "favor": 89,
+      "lu": 20,
+      "hot": 10
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "我加一块。先热热身。",
+       "bg": "auction",
+       "expr": "smug",
+       "tone": "gap",
+       "dm": [
+        "加一块"
+       ]
+      },
+      {
+       "who": "lu",
+       "sp": "陆天骄",
+       "tx": "一块？！你耍我呢？！",
+       "bg": "auction",
+       "expr": "angry",
+       "tone": "flustered",
+       "dm": [
+        "被耍了"
+       ]
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "全场笑翻，陆天骄脸绿了。",
+       "bg": "auction",
+       "expr": "shock",
+       "tone": "gap",
+       "dm": [
+        "脸绿了"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "反撩",
+     "hint": "问顾律师：能举吗",
+     "style": "flirt",
+     "memory": "她记住了：举牌前他先问了她",
+     "stats": {
+      "favor": 109,
+      "lu": 20
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "顾律师，举牌合规吗？",
+       "bg": "auction",
+       "expr": "cool",
+       "tone": "cold",
+       "dm": [
+        "先问合规"
+       ]
+      },
+      {
+       "who": "gu",
+       "sp": "顾令仪",
+       "tx": "合规。举吧，我兜底。",
+       "bg": "auction",
+       "expr": "dress",
+       "tone": "cold",
+       "dm": [
+        "她兜底"
+       ]
+      },
+      {
+       "who": "none",
+       "sp": "",
+       "tx": "她把条款翻到那一页，点头。",
+       "bg": "auction",
+       "expr": "normal",
+       "tone": "cold",
+       "dm": [
+        "点头确认"
+       ]
+      }
+     ]
+    }
+   ],
+   "tx": "陆天骄做局，怎么破？"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "一个亿。现金，马上验。",
+   "bg": "auction",
+   "expr": "cool",
+   "tone": "cold",
+   "fx": "stamp",
+   "dm": [
+    "一个亿"
+   ],
+   "stats": {
+    "lu": 50,
+    "hot": 30,
+    "asset": 20
+   }
+  },
+  {
+   "who": "auctioneer",
+   "sp": "拍卖师",
+   "tx": "一、一个亿？！还有更高的吗？",
+   "bg": "auction",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "拍卖师结巴"
+   ]
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "一个亿？！你哪来的钱？！",
+   "bg": "auction",
+   "expr": "shock",
+   "tone": "flustered",
+   "dm": [
+    "陆天骄破防"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "躺平攒的。你学不来。",
+   "bg": "auction",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "躺平攒的"
+   ]
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "我不信！验资！必须验资！",
+   "bg": "auction",
+   "expr": "angry",
+   "tone": "flustered",
+   "dm": [
+    "要求验资"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "验资已完成。资金合规。",
+   "bg": "auction",
+   "expr": "dress",
+   "tone": "cold",
+   "fx": "stamp",
+   "dm": [
+    "合规认证"
+   ],
+   "stats": {
+    "favor": 119,
+    "lu": 30
+   }
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "陆先生，你的保证金呢？",
+   "bg": "auction",
+   "expr": "dress",
+   "tone": "cold",
+   "dm": [
+    "反问保证金"
+   ]
+  },
+  {
+   "who": "buddy",
+   "sp": "死党",
+   "tx": "他保证金是借的，早到期了！",
+   "bg": "auction",
+   "expr": "smug",
+   "tone": "gap",
+   "dm": [
+    "保证金是借的"
+   ]
+  },
+  {
+   "who": "auctioneer",
+   "sp": "拍卖师",
+   "tx": "一个亿，成交！恭喜章先生！",
+   "bg": "auction",
+   "expr": "normal",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "成交"
+   ],
+   "stats": {
+    "hot": 30,
+    "asset": 30
+   }
+  },
+  {
+   "who": "chairman",
+   "sp": "董事长",
+   "tx": "章先生，公司有救了啊！",
+   "bg": "auction",
+   "expr": "cry",
+   "tone": "soft",
+   "dm": [
+    "公司有救"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "慈善五成，竞业取消。照办。",
+   "bg": "auction",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "照条款办"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "溢价三倍买清净。你真行。",
+   "bg": "auction",
+   "expr": "dress",
+   "tone": "cold",
+   "dm": [
+    "买清净"
+   ]
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "你等着！我还会回来的！",
+   "bg": "auction",
+   "expr": "angry",
+   "tone": "flustered",
+   "fx": "shake",
+   "dm": [
+    "放狠话"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "回来记得先还保证金。",
+   "bg": "auction",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "先还钱"
+   ],
+   "stats": {
+    "lu": 30
+   }
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "一周后，律所楼下咖啡馆。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "soft",
+   "dm": [
+    "一周后"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "我辞职了。准备自建律所。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "她辞职了"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "缺启动资金。三千万，占股两成。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "谈投资"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "两成？分红怎么算？",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "分红怎么算"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "按年分红。不干预经营。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "不干预经营"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "可以。但我有个条件。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "有个条件"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "说。私人条件一律拒绝。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "cold",
+   "fx": "stamp",
+   "dm": [
+    "私人拒绝"
+   ],
+   "stats": {
+    "favor": 99,
+    "wall": 3
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "律所打工人案子，收费打折。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "打工人打折"
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "她愣了两秒，忽然笑了。",
+   "bg": "restaurant",
+   "expr": "gap",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "她笑了"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "这条件……我接受。写进条款。",
+   "bg": "restaurant",
+   "expr": "gap",
+   "tone": "soft",
+   "dm": [
+    "接受条件"
+   ],
+   "stats": {
+    "favor": 129
+   }
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "好看不抵扣投资款。签字。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "签字吧"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "签。合伙人，只谈生意。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "cold",
+   "fx": "stamp",
+   "dm": [
+    "合伙人签约"
+   ],
+   "stats": {
+    "asset": 20,
+    "hot": 10
+   }
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "对。只谈生意。合作愉快。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "合作愉快"
+   ]
+  },
+  {
+   "who": "sys",
+   "sp": "系统",
+   "tx": "叮！顾令仪：对手→合伙人。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "关系升级"
+   ]
+  },
+  {
+   "who": "sys",
+   "sp": "系统",
+   "tx": "感情状态：明确无感。生意状态：火热。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "cold",
+   "dm": [
+    "无感但火热"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "章合伙人，明天九点，开会。",
+   "bg": "door_night",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "明天开会"
+   ]
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "九点？能改十点吗？我躺会儿。",
+   "bg": "door_night",
+   "expr": "smug",
+   "tone": "gap",
+   "dm": [
+    "想多躺会儿"
+   ]
+  },
+  {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "九点半。迟到，条款扣分。",
+   "bg": "door_night",
+   "expr": "cool",
+   "tone": "cold",
+   "dm": [
+    "九点半成交"
+   ],
+   "stats": {
+    "favor": 139
+   }
+  },
+  {
+   "who": "none",
+   "sp": "",
+   "tx": "第四章完。她只谈生意，我只想躺平。",
+   "bg": "door_night",
+   "expr": "normal",
+   "tone": "soft",
+   "fx": "stamp",
+   "dm": [
+    "第四章完"
+   ]
+  }
+ ]
+}

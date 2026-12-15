@@ -1,0 +1,1674 @@
+{
+ "lin": [
+  {
+   "who": "sys",
+   "sp": "系统",
+   "tx": "第三章《复查通知》开始。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "opening",
+   "chapterCard": {
+    "title": "第三章《复查通知》",
+    "sub": "4800的相亲局，噎住的邻桌，一份拿错的报告",
+    "goal": "说清复查乌龙，陪她熬过夜班"
+   }
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "辞职躺平第三天，死党硬拉我相亲。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "comedy"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我月薪四千八，还辞职了。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "comedy"
+  },
+  {
+   "who": "buddy",
+   "sp": "死党",
+   "tx": "那叫间隔年，听着高级点。",
+   "bg": "restaurant",
+   "expr": "smug",
+   "tone": "comedy"
+  },
+  {
+   "who": "gold",
+   "sp": "相亲对象",
+   "tx": "你好，我先问问收入情况。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "comedy"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "以前四千八，现在零。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "comedy"
+  },
+  {
+   "who": "gold",
+   "sp": "相亲对象",
+   "tx": "零？那房车总有一样吧？",
+   "bg": "restaurant",
+   "expr": "shock",
+   "tone": "comedy"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "租房，共享单车月卡还有。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "comedy",
+   "dm": "卡里五十亿，她看不见。"
+  },
+  {
+   "who": "gold",
+   "sp": "相亲对象",
+   "tx": "我月薪两万，怕你有压力。",
+   "bg": "restaurant",
+   "expr": "smug",
+   "tone": "comedy"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "没压力，我躺得很平。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "comedy"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "不能，但能做丝瓜汤。",
+   "bg": "restaurant",
+   "expr": "smug",
+   "tone": "comedy"
+  },
+  {
+   "who": "gold",
+   "sp": "相亲对象",
+   "tx": "我爸妈说，至少年薪三十万。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "comedy"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "那咱俩确实不合适。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "comedy",
+   "stats": {
+    "wall": 1
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我买，你安心吃完。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "comedy"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "邻桌忽然哗啦一声，椅子翻了。",
+   "bg": "restaurant",
+   "expr": "shock",
+   "tone": "comedy",
+   "fx": "shake"
+  },
+  {
+   "who": "bro",
+   "sp": "家属大哥",
+   "tx": "爸！爸你怎么喘不上气了！",
+   "bg": "restaurant",
+   "expr": "shock",
+   "tone": "comedy",
+   "fx": "shake"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "老人捂着喉咙，脸涨得通红。",
+   "bg": "restaurant",
+   "expr": "shock",
+   "tone": "comedy"
+  },
+  {
+   "who": "gold",
+   "sp": "相亲对象",
+   "tx": "天哪，别吓我，我先走了。",
+   "bg": "restaurant",
+   "expr": "shock",
+   "tone": "comedy"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "让开，他是异物卡喉了。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "tense"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "邻桌女人起身，袖子一挽。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "tense"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "你，扶住他肩膀，别晃。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "tense"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "好，我扶稳，你来。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "tense"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "老人家，跟着我咳嗽，用力。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "tense"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "她从背后环抱，猛地一顶。",
+   "bg": "restaurant",
+   "expr": "shock",
+   "tone": "tense",
+   "fx": "shake"
+  },
+  {
+   "who": "bro",
+   "sp": "家属大哥",
+   "tx": "出来了！花生米出来了！",
+   "bg": "restaurant",
+   "expr": "shock",
+   "tone": "tense"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "慢点呼吸，水先别喝。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "warm",
+   "card": {
+    "who": "lin",
+    "name": "林晚晴",
+    "age": 29,
+    "identity": "市一院急诊科主治医生",
+    "relation": "邻桌救人的医生，复查乌龙的误会对象"
+   },
+   "stats": {
+    "favor": 2
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "你刚才那一下，够利落。",
+   "bg": "restaurant",
+   "expr": "smug",
+   "tone": "warm"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "你扶得也稳，没添乱。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "warm"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "四千八的刑，判得挺快。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "comedy"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "四千八怎么了，命更贵。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "warm",
+   "stats": {
+    "favor": 2
+   }
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "科室催我，先走了。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "comedy"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "名字还没问，医生。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "tone": "comedy"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "林晚晴。复查记得找我。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "tone": "warm"
+  },
+  {
+   "who": "buddy",
+   "sp": "死党",
+   "tx": "她怎么知道你要复查？",
+   "bg": "restaurant",
+   "expr": "shock",
+   "tone": "comedy"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "我低头，包里报告露出边角。",
+   "bg": "restaurant",
+   "expr": "shock",
+   "tone": "comedy"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "那是死党塞我的体检报告。",
+   "bg": "living",
+   "expr": "normal",
+   "tone": "comedy"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "写着我名字，指标全红。",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "comedy"
+  },
+  {
+   "who": "buddy",
+   "sp": "死党",
+   "tx": "打印店把名字打串了！",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "comedy",
+   "fx": "shake"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "报告结论：建议三个月复查。",
+   "bg": "living",
+   "expr": "normal",
+   "tone": "tense"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "她不会以为我只剩三个月吧。",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "comedy"
+  },
+  {
+   "who": "buddy",
+   "sp": "死党",
+   "tx": "或者以为你装病逃相亲。",
+   "bg": "living",
+   "expr": "smug",
+   "tone": "comedy"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "报告我瞥见了，明天来复查。",
+   "bg": "living",
+   "expr": "cool",
+   "tone": "tense"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "那报告其实不是我的。",
+   "bg": "living",
+   "expr": "normal",
+   "tone": "comedy"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "装病逃相亲，也得来一趟。",
+   "bg": "living",
+   "expr": "cool",
+   "tone": "comedy"
+  },
+  {
+   "choice_tx": "明天去医院，怎么回她？",
+   "tx": "明天去医院，怎么回她？",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "living",
+   "expr": "normal",
+   "tone": "choice",
+   "options": [
+    {
+     "label": "冷处理：去，但别误会",
+     "hint": "划清界限，她反而上心",
+     "style": "cold",
+     "memory": "lin_cold_first",
+     "stats": {
+      "favor": 1,
+      "wall": 1
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "去。说清就走，不耽误你。",
+       "bg": "living",
+       "expr": "cool",
+       "tone": "cool"
+      },
+      {
+       "who": "lin",
+       "sp": "林晚晴",
+       "tx": "行，我倒要看看你多清白。",
+       "bg": "living",
+       "expr": "smug",
+       "tone": "cool"
+      },
+      {
+       "who": "none",
+       "sp": "旁白",
+       "tx": "她回得快，像怕我跑了。",
+       "bg": "living",
+       "expr": "normal",
+       "tone": "cool"
+      }
+     ]
+    },
+    {
+     "label": "挑逗：医生亲自盯我？",
+     "hint": "逗她一句，气氛升温",
+     "style": "tease",
+     "memory": "lin_tease_first",
+     "stats": {
+      "favor": 2,
+      "hot": 1
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "医生亲自盯我，这么负责？",
+       "bg": "living",
+       "expr": "smug",
+       "tone": "sweet"
+      },
+      {
+       "who": "lin",
+       "sp": "林晚晴",
+       "tx": "少贫，空腹，带身份证。",
+       "bg": "living",
+       "expr": "shy",
+       "tone": "sweet"
+      },
+      {
+       "who": "none",
+       "sp": "旁白",
+       "tx": "她打了又删，最后只剩句号。",
+       "bg": "living",
+       "expr": "normal",
+       "tone": "sweet"
+      }
+     ]
+    },
+    {
+     "label": "反撩：只剩三月也陪你",
+     "hint": "把误会撩成心动",
+     "style": "flirt",
+     "memory": "lin_flirt_first",
+     "stats": {
+      "favor": 3,
+      "hot": 2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "真只剩三月，也先来见你。",
+       "bg": "living",
+       "expr": "cool",
+       "tone": "sweet"
+      },
+      {
+       "who": "lin",
+       "sp": "林晚晴",
+       "tx": "……别拿命开玩笑。",
+       "bg": "living",
+       "expr": "shy",
+       "tone": "sweet"
+      },
+      {
+       "who": "none",
+       "sp": "旁白",
+       "tx": "她沉默半分钟，发来定位。",
+       "bg": "living",
+       "expr": "normal",
+       "tone": "sweet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "第二天，我准时到急诊科。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "comedy"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "坐。袖子挽起来，抽血。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "tense"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "轻点，我怕疼是真的。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "comedy"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "四千八的男人，还怕针？",
+   "bg": "office",
+   "expr": "smug",
+   "tone": "comedy"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "五十亿也怕针，真的。",
+   "bg": "office",
+   "expr": "smug",
+   "tone": "comedy",
+   "dm": "差点说漏嘴，赶紧闭嘴。"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "结果出来，指标全都正常。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "warm"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "报告拿错，你健康得很。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "warm",
+   "stats": {
+    "favor": 2
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "那我能活过三个月了。",
+   "bg": "office",
+   "expr": "smug",
+   "tone": "warm"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "能活很久，别得意。",
+   "bg": "office",
+   "expr": "shy",
+   "tone": "warm"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "你刚才，是松了口气？",
+   "bg": "office",
+   "expr": "smug",
+   "tone": "sweet"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "我是怕科室白忙一场。",
+   "bg": "office",
+   "expr": "shy",
+   "tone": "sweet"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "她夜班，我被抓去送晚饭。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "warm"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "丝瓜汤？你真会做这个？",
+   "bg": "office",
+   "expr": "shock",
+   "tone": "warm"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "清淡，正好，胃舒服了。",
+   "bg": "office",
+   "expr": "love",
+   "tone": "warm",
+   "stats": {
+    "favor": 3
+   }
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "你先回吧，我到天亮。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "warm"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "躺平的人，熬夜最专业。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "warm"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "她趴桌上，睡了十分钟。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "sweet"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "白大褂当被子，凑合吧。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "sweet",
+   "dm": "她睡着时，眉头还皱着。"
+  },
+  {
+   "choice_tx": "她睡着了，铃却响了。",
+   "tx": "她睡着了，铃却响了。",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "choice",
+   "options": [
+    {
+     "label": "冷处理：自己去看",
+     "hint": "不吵她，默默处理",
+     "style": "cold",
+     "memory": "lin_night_cold",
+     "stats": {
+      "favor": 2,
+      "wall": 1
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "我去看，你继续睡。",
+       "bg": "office",
+       "expr": "cool",
+       "tone": "cool"
+      },
+      {
+       "who": "lin",
+       "sp": "林晚晴",
+       "tx": "你怎么不叫醒我？",
+       "bg": "office",
+       "expr": "shock",
+       "tone": "cool"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "小事，不值得吵你。",
+       "bg": "office",
+       "expr": "cool",
+       "tone": "cool"
+      }
+     ]
+    },
+    {
+     "label": "挑逗：叫醒她讨赏",
+     "hint": "逗醒她，要一句夸",
+     "style": "tease",
+     "memory": "lin_night_tease",
+     "stats": {
+      "favor": 2,
+      "hot": 1
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "林医生，铃响，夸我再起。",
+       "bg": "office",
+       "expr": "smug",
+       "tone": "sweet"
+      },
+      {
+       "who": "lin",
+       "sp": "林晚晴",
+       "tx": "……你幼不幼稚。",
+       "bg": "office",
+       "expr": "shy",
+       "tone": "sweet"
+      },
+      {
+       "who": "none",
+       "sp": "旁白",
+       "tx": "她起身，耳朵有点红。",
+       "bg": "office",
+       "expr": "normal",
+       "tone": "sweet"
+      }
+     ]
+    },
+    {
+     "label": "反撩：替她披好外套",
+     "hint": "温柔一下，她记住了",
+     "style": "flirt",
+     "memory": "lin_night_flirt",
+     "stats": {
+      "favor": 3,
+      "hot": 2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "睡吧，我替你守一会儿。",
+       "bg": "office",
+       "expr": "cool",
+       "tone": "sweet"
+      },
+      {
+       "who": "lin",
+       "sp": "林晚晴",
+       "tx": "外套……是你披的？",
+       "bg": "office",
+       "expr": "shy",
+       "tone": "sweet"
+      },
+      {
+       "who": "none",
+       "sp": "旁白",
+       "tx": "她攥着衣角，没还我。",
+       "bg": "office",
+       "expr": "normal",
+       "tone": "sweet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "sys",
+   "sp": "系统",
+   "tx": "深夜，林晚晴发来微信。",
+   "bg": "living",
+   "expr": "normal",
+   "tone": "sweet",
+   "chat": {
+    "group": false,
+    "members": [
+     "lin"
+    ],
+    "steps": [
+     {
+      "kind": "system",
+      "tx": "林晚晴通过了你的好友验证"
+     },
+     {
+      "kind": "text",
+      "who": "lin",
+      "tx": "到家了？夜班汤很好喝。"
+     },
+     {
+      "kind": "voice",
+      "who": "lin",
+      "voice": "SELF",
+      "dur": 4,
+      "tx": "下次别熬太晚，听见没。"
+     },
+     {
+      "kind": "reply",
+      "options": [
+       {
+        "label": "冷处理",
+        "tx": "嗯，你也早点休息。",
+        "favor": 1,
+        "after": "她回了个晚安，很克制。"
+       },
+       {
+        "label": "挑逗",
+        "tx": "医生查岗，我很荣幸。",
+        "favor": 2,
+        "after": "她发来敲头表情，没再说话。"
+       },
+       {
+        "label": "反撩",
+        "tx": "汤只给你做，放心。",
+        "favor": 3,
+        "after": "她隔了很久，回：记住了。"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "聊天停在晚安，谁也没多说。",
+   "bg": "living",
+   "expr": "normal",
+   "tone": "sweet"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "三天后，急诊大厅吵起来了。",
+   "bg": "office",
+   "expr": "shock",
+   "tone": "tense",
+   "fx": "shake"
+  },
+  {
+   "who": "bro",
+   "sp": "家属大哥",
+   "tx": "我爸的费用凭什么这么高！",
+   "bg": "office",
+   "expr": "angry",
+   "tone": "tense"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "费用明细在这，您慢慢看。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "tense"
+  },
+  {
+   "who": "bro",
+   "sp": "家属大哥",
+   "tx": "你们医生就知道开贵药！",
+   "bg": "office",
+   "expr": "angry",
+   "tone": "tense"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "他推搡着，病历散了一地。",
+   "bg": "office",
+   "expr": "shock",
+   "tone": "tense",
+   "fx": "shake"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "有话好好说，别动手。",
+   "bg": "office",
+   "expr": "angry",
+   "tone": "tense"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "邻桌的。你爸我见过。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "tense"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "正是那天噎住的老人家属。",
+   "bg": "office",
+   "expr": "shock",
+   "tone": "tense"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "费用我刚帮你核过了。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "warm",
+   "dm": "欠费我悄悄补了，别声张。"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "窗口说，欠费已结清了。",
+   "bg": "office",
+   "expr": "shock",
+   "tone": "warm",
+   "stats": {
+    "asset": -1,
+    "favor": 2
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "医保报销，别多想。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "warm"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "医保……我怎么不知道？",
+   "bg": "office",
+   "expr": "shock",
+   "tone": "warm"
+  },
+  {
+   "who": "bro",
+   "sp": "家属大哥",
+   "tx": "林医生，刚才对不住了。",
+   "bg": "office",
+   "expr": "cry",
+   "tone": "warm"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "没事，老人康复最重要。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "warm"
+  },
+  {
+   "choice_tx": "她盯着我，明显不信。",
+   "tx": "她盯着我，明显不信。",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "choice",
+   "options": [
+    {
+     "label": "冷处理：转身去买水",
+     "hint": "不解释，深藏功与名",
+     "style": "cold",
+     "memory": "lin_help_cold",
+     "stats": {
+      "favor": 2,
+      "wall": 2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "我去买水，你先忙。",
+       "bg": "office",
+       "expr": "cool",
+       "tone": "cool"
+      },
+      {
+       "who": "lin",
+       "sp": "林晚晴",
+       "tx": "章韦碣，你站住。",
+       "bg": "office",
+       "expr": "angry",
+       "tone": "cool"
+      },
+      {
+       "who": "none",
+       "sp": "旁白",
+       "tx": "她没追，目光却追了很久。",
+       "bg": "office",
+       "expr": "normal",
+       "tone": "cool"
+      }
+     ]
+    },
+    {
+     "label": "挑逗：要以身相许？",
+     "hint": "逗她，她脸红了",
+     "style": "tease",
+     "memory": "lin_help_tease",
+     "stats": {
+      "favor": 3,
+      "hot": 1
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "感动了？要以身相许？",
+       "bg": "office",
+       "expr": "smug",
+       "tone": "sweet"
+      },
+      {
+       "who": "lin",
+       "sp": "林晚晴",
+       "tx": "想得美，顶多请你吃饭。",
+       "bg": "office",
+       "expr": "shy",
+       "tone": "sweet"
+      },
+      {
+       "who": "none",
+       "sp": "旁白",
+       "tx": "她说完，自己先笑了。",
+       "bg": "office",
+       "expr": "normal",
+       "tone": "sweet"
+      }
+     ]
+    },
+    {
+     "label": "反撩：为你，值得",
+     "hint": "直球，她心跳漏拍",
+     "style": "flirt",
+     "memory": "lin_help_flirt",
+     "stats": {
+      "favor": 4,
+      "hot": 2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "为你出头，多少钱都值。",
+       "bg": "office",
+       "expr": "cool",
+       "tone": "sweet"
+      },
+      {
+       "who": "lin",
+       "sp": "林晚晴",
+       "tx": "你这人……说话没分寸。",
+       "bg": "office",
+       "expr": "shy",
+       "tone": "sweet"
+      },
+      {
+       "who": "none",
+       "sp": "旁白",
+       "tx": "她转身，白大褂带起风。",
+       "bg": "office",
+       "expr": "normal",
+       "tone": "sweet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "手伸出来，我看看伤口。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "sweet",
+   "touch": {
+    "who": "lin",
+    "label": "她握住你的手检查",
+    "need": 5,
+    "zones": [
+     "face",
+     "chest"
+    ]
+   },
+   "qte": {
+    "kind": "hold",
+    "label": "按住别动，让她包扎"
+   },
+   "stats": {
+    "favor": 2,
+    "hot": 1
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "刚才推搡，蹭破点皮。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "sweet"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "别动，消毒会有点疼。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "sweet"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "你握这么紧，我不疼了。",
+   "bg": "office",
+   "expr": "smug",
+   "tone": "sweet"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "贫嘴。包好了，回去吧。",
+   "bg": "office",
+   "expr": "shy",
+   "tone": "sweet"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "周末，她难得休假一天。",
+   "bg": "breakfast",
+   "expr": "normal",
+   "tone": "warm"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "你家阳台，居然种橘子。",
+   "bg": "living",
+   "expr": "shock",
+   "tone": "warm"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "躺平标配，晒太阳吃橘子。",
+   "bg": "living",
+   "expr": "cool",
+   "tone": "warm"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "酸的。……还挺上头。",
+   "bg": "living",
+   "expr": "gap",
+   "tone": "warm"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "我论文卡了三天了。",
+   "bg": "living",
+   "expr": "cry",
+   "tone": "warm"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "晋升副高，就差这篇？",
+   "bg": "living",
+   "expr": "normal",
+   "tone": "warm"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "差这篇，也差一个名额。",
+   "bg": "living",
+   "expr": "normal",
+   "tone": "tense"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "你救人利落，论文也行。",
+   "bg": "living",
+   "expr": "cool",
+   "tone": "warm",
+   "stats": {
+    "favor": 2
+   }
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "她改论文，我在旁边剥橘子。",
+   "bg": "living",
+   "expr": "normal",
+   "tone": "sweet"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "你不无聊吗，陪我改稿。",
+   "bg": "living",
+   "expr": "shy",
+   "tone": "sweet"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "躺平的人，最不怕无聊。",
+   "bg": "living",
+   "expr": "cool",
+   "tone": "sweet"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "那以后……常来陪我改？",
+   "bg": "living",
+   "expr": "shy",
+   "tone": "sweet",
+   "stats": {
+    "favor": 3,
+    "hot": 1
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "管饭就行，丝瓜汤我包。",
+   "bg": "living",
+   "expr": "smug",
+   "tone": "sweet"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "周一，急诊来了位贵客。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "tense"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "晚晴，我胸口疼，快看看。",
+   "bg": "office",
+   "expr": "smug",
+   "tone": "tense",
+   "stats": {
+    "lu": 2
+   }
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "陆先生，你心电图很正常。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "tense"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "算，油腻综合征，晚期。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "comedy"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "四千八的，也配在这？",
+   "bg": "office",
+   "expr": "angry",
+   "tone": "tense"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "医院新楼，我家投了三千万。",
+   "bg": "office",
+   "expr": "smug",
+   "tone": "tense",
+   "stats": {
+    "lu": 2
+   }
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "投资归投资，诊疗归诊疗。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "tense"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "副高名额，我能帮你说话。",
+   "bg": "office",
+   "expr": "smug",
+   "tone": "tense"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "我的论文，不靠人情。",
+   "bg": "office",
+   "expr": "angry",
+   "tone": "tense"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "名额靠本事，她本事够。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "tense",
+   "dm": "匿名捐的设备，明天就到。"
+  },
+  {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "你拿什么跟我争？",
+   "bg": "office",
+   "expr": "angry",
+   "tone": "tense"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "拿丝瓜汤，她爱喝。",
+   "bg": "office",
+   "expr": "smug",
+   "tone": "comedy",
+   "stats": {
+    "lu": -1,
+    "favor": 2
+   }
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "噗……咳，陆先生请回吧。",
+   "bg": "office",
+   "expr": "gap",
+   "tone": "warm"
+  },
+  {
+   "choice_tx": "陆天骄堵在门口不走。",
+   "tx": "陆天骄堵在门口不走。",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "bg": "door",
+   "expr": "normal",
+   "tone": "choice",
+   "options": [
+    {
+     "label": "冷处理：拉她走侧门",
+     "hint": "不纠缠，带她离开",
+     "style": "cold",
+     "memory": "lin_lu_cold",
+     "stats": {
+      "favor": 3,
+      "wall": 1,
+      "lu": -1
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "走侧门，别理他。",
+       "bg": "door",
+       "expr": "cool",
+       "tone": "cool"
+      },
+      {
+       "who": "lin",
+       "sp": "林晚晴",
+       "tx": "你拉我手了，知道吗？",
+       "bg": "door",
+       "expr": "shy",
+       "tone": "cool"
+      },
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "知道。要我松开吗？",
+       "bg": "door",
+       "expr": "cool",
+       "tone": "cool"
+      }
+     ]
+    },
+    {
+     "label": "挑逗：当他面剥橘子",
+     "hint": "酸死他，甜到她",
+     "style": "tease",
+     "memory": "lin_lu_tease",
+     "stats": {
+      "favor": 3,
+      "hot": 2,
+      "lu": -1
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "晚晴，橘子剥好了。",
+       "bg": "door",
+       "expr": "smug",
+       "tone": "sweet"
+      },
+      {
+       "who": "lin",
+       "sp": "林晚晴",
+       "tx": "你故意的吧……真甜。",
+       "bg": "door",
+       "expr": "shy",
+       "tone": "sweet"
+      },
+      {
+       "who": "none",
+       "sp": "旁白",
+       "tx": "陆天骄脸都绿了。",
+       "bg": "door",
+       "expr": "normal",
+       "tone": "sweet"
+      }
+     ]
+    },
+    {
+     "label": "反撩：她只喝我的汤",
+     "hint": "宣示主权，她没否认",
+     "style": "flirt",
+     "memory": "lin_lu_flirt",
+     "stats": {
+      "favor": 4,
+      "hot": 2,
+      "lu": -2
+     },
+     "branch": [
+      {
+       "who": "zhang",
+       "sp": "章韦碣",
+       "tx": "她只喝我做的汤。",
+       "bg": "door",
+       "expr": "cool",
+       "tone": "sweet"
+      },
+      {
+       "who": "lin",
+       "sp": "林晚晴",
+       "tx": "……嗯，只喝他的。",
+       "bg": "door",
+       "expr": "shy",
+       "tone": "sweet"
+      },
+      {
+       "who": "none",
+       "sp": "旁白",
+       "tx": "这句嗯，比表白还响。",
+       "bg": "door",
+       "expr": "normal",
+       "tone": "sweet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "第二天，医院收到匿名捐赠。",
+   "bg": "office",
+   "expr": "shock",
+   "tone": "warm",
+   "stats": {
+    "asset": -2
+   }
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "整套急救设备，谁捐的？",
+   "bg": "office",
+   "expr": "shock",
+   "tone": "warm"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "好心人吧，深藏功与名。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "warm",
+   "dm": "五十亿花一点，护她周全。"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "你笑得，很可疑。",
+   "bg": "office",
+   "expr": "smug",
+   "tone": "warm"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "四千八的笑，能有什么阴谋。",
+   "bg": "office",
+   "expr": "smug",
+   "tone": "warm"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "晋升名单公布，她在第一行。",
+   "bg": "office",
+   "expr": "normal",
+   "tone": "warm",
+   "fx": "sparkle"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "副高……我真的评上了。",
+   "bg": "office",
+   "expr": "cry",
+   "tone": "warm",
+   "stats": {
+    "favor": 3
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我说过，你本事够。",
+   "bg": "office",
+   "expr": "cool",
+   "tone": "warm"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "夜里，她站在我家门口。",
+   "bg": "door_night",
+   "expr": "normal",
+   "tone": "sweet"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "路过。橘子还有吗？",
+   "bg": "door_night",
+   "expr": "shy",
+   "tone": "sweet"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "半夜路过，医生真敬业。",
+   "bg": "door_night",
+   "expr": "smug",
+   "tone": "sweet"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "复查结果，只许先给我看。",
+   "bg": "door_night",
+   "expr": "love",
+   "tone": "sweet",
+   "stats": {
+    "favor": 3,
+    "hot": 1
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "好，我的命归你管。",
+   "bg": "door_night",
+   "expr": "cool",
+   "tone": "sweet"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "夜班的汤，别给别人做。",
+   "bg": "door_night",
+   "expr": "shy",
+   "tone": "sweet"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "只给你。丝瓜汤专供。",
+   "bg": "door_night",
+   "expr": "smug",
+   "tone": "sweet"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "我很忙，没空天天黏人。",
+   "bg": "door_night",
+   "expr": "normal",
+   "tone": "sweet"
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "巧了，我躺平，不黏人。",
+   "bg": "door_night",
+   "expr": "cool",
+   "tone": "sweet"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "那……周末，阳台见。",
+   "bg": "door_night",
+   "expr": "love",
+   "tone": "sweet",
+   "stats": {
+    "favor": 3,
+    "hot": 2
+   }
+  },
+  {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "晚晴，橘子拿好，路上吃。",
+   "bg": "door_night",
+   "expr": "normal",
+   "tone": "sweet"
+  },
+  {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "嗯。晚安，章韦碣。",
+   "bg": "door_night",
+   "expr": "love",
+   "tone": "sweet"
+  },
+  {
+   "who": "none",
+   "sp": "旁白",
+   "tx": "慢热的心动，像丝瓜汤回甘。",
+   "bg": "door_night",
+   "expr": "normal",
+   "tone": "sweet"
+  },
+  {
+   "who": "sys",
+   "sp": "系统",
+   "tx": "第三章完。林晚晴好感上升。",
+   "bg": "door_night",
+   "expr": "normal",
+   "tone": "ending",
+   "stats": {
+    "favor": 2,
+    "xiuluo": 1
+   }
+  }
+ ]
+}

@@ -31,7 +31,7 @@ BG = {"living", "breakfast", "door", "door_night", "office",
 FX = {"hearts", "shock", "sparkle", "shake", "stamp"}
 STATS = {"favor", "xiuluo", "hot", "lu", "asset", "wall"}
 QTE = {"tap", "hold", "swipe", "touch"}
-CHAPTER_STARTS = ["p01", "c101", "c201", "c301", "c401", "c501", "c601"]
+CHAPTER_STARTS = ["p01", "c101", "c201", "c301", "c401", "c501", "c601", "c701", "c801"]
 ENDING_IDS = {"shen", "lin", "jiang", "su", "gu", "tang", "xu", "all"}
 KNOWN_FIELDS = {"bg", "chapter", "choices", "dm", "double", "ending", "expr", "fx",
                 "next", "qte", "sp", "stats", "tone", "tx", "who",
@@ -89,7 +89,7 @@ for nid, n in nodes.items():
     if "chapter" in n:
         c = n["chapter"]
         ok = (isinstance(c, str) and bool(c.strip())) or \
-             (isinstance(c, int) and not isinstance(c, bool) and 0 <= c <= 6) or \
+             (isinstance(c, int) and not isinstance(c, bool) and 0 <= c <= 8) or \
              (isinstance(c, dict) and bool(c.get("title") or c.get("name")))
         if not ok:
             errors.append(f"{nid}: bad chapter {c!r}")

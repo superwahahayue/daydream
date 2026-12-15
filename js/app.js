@@ -8,13 +8,15 @@ const $ = (id) => document.getElementById(id);
 const SAVE_MAIN = "meinv.save.main", SAVE_BAK = "meinv.save.bak", SAVE_MANUAL = "meinv.save.manual", PREFS = "meinv.prefs", GALLERY_KEY = "meinv.gallery", ALBUM_KEY = "meinv.album";
 
 const CHAPTERS = [
-{ id: "p01", no: "序", short: "序章", title: "序章《严肃躺平》"},
-{ id: "c101", no: "一", short: "第一章", title: "第一章《相亲修罗场》"},
-{ id: "c201", no: "二", short: "第二章", title: "第二章《拍卖会一个亿》"},
-{ id: "c301", no: "三", short: "第三章", title: "第三章《酒吧之夜》"},
-{ id: "c401", no: "四", short: "第四章", title: "第四章《旅游艳遇》"},
-{ id: "c501", no: "五", short: "第五章", title: "第五章《豪门晚宴》"},
-{ id: "c601", no: "终", short: "终章", title: "终章《四人求婚·全员撑场》"},
+{ id: "p01", no: "序", short: "序章", title: "序章《辞职那天》"},
+{ id: "c101", no: "一", short: "第一章", title: "第一章《收购他的前公司》"},
+{ id: "c201", no: "二", short: "第二章", title: "第二章《同学聚会》"},
+{ id: "c301", no: "三", short: "第三章", title: "第三章《复查通知》"},
+{ id: "c401", no: "四", short: "第四章", title: "第四章《只谈生意》"},
+{ id: "c501", no: "五", short: "第五章", title: "第五章《误入卡座》"},
+{ id: "c601", no: "六", short: "第六章", title: "第六章《榜一掉马》"},
+{ id: "c701", no: "七", short: "第七章", title: "第七章《隔壁民宿》"},
+{ id: "c801", no: "终", short: "终章", title: "终章《慢慢来的人》"},
 ];
 const ENDINGS = [
 { id: "shen", title: "沈清晏结局"}, { id: "lin", title: "林晚晴结局"},
@@ -36,7 +38,6 @@ function charInfo(key) { return CHARS[key] || CHAR_FALLBACK[key] || { name: key,
 const EXPR_LABEL = { normal: "日常", love: "心动", shy: "害羞", angry: "生气", shock: "震惊", smug: "得意", cry: "哭哭", cool: "推眼镜", gap: "反差", dress: "礼服", swim: "泳装", bar: "酒吧", wedding: "婚纱", pregnant: "孕期"};
 const EXPR_FACE = { normal: "🙂", love: "😍", shy: "🥺", angry: "😤", shock: "😱", smug: "😏", cry: "😭", cool: "😎", gap: "🫣", dress: "👗", swim: "🏖️", bar: "🍸", wedding: "👰", pregnant: "🤰"};
 const STAT_META = [
-["favor", "♥ 好感（分级）", (v) => fmtFavor(v), (v) => Math.min(100, v / 400)],
 ["xiuluo", "✸ 修罗场", (v) => (v % 100) + "/100 · 救场×" + rescueAvailable(), (v) => v % 100],
 ["hot", "↗ 热搜热度", (v) => "" + v, (v) => Math.min(100, v)],
 ["ren", "🧍 含人量", () => "999%", () => 100],
@@ -71,13 +72,11 @@ const seen = new Set([...ib.pending, ...Object.keys(ib.done)]);
 for (const mid of seen) { const nd = NODES[mid];
   if (nd && nd.chat && nd.chat.members) for (const m of nd.chat.members) if (!ib.contacts.includes(m)) ib.contacts.push(m);
   if (nd && nd.chat && nd.chat.group) ib.groupUnlocked = true; }
-if (readSet) for (const mid of ["m02","m37","m07","m12","m17","m22","m27","m32","y40g"]) if (readSet.has(mid)) {
-  const nd = NODES[mid]; if (nd && nd.chat) { for (const m of nd.chat.members || []) if (!ib.contacts.includes(m)) ib.contacts.push(m);
-  if (nd.chat.group) ib.groupUnlocked = true; } }
+/* v11: readSet推断已移除，联系人只随聊天节点解锁 */
 /* v10旧存档迁移:按章节推断已认识联系人(序沈+死党/一唐林/二顾/三姜苏/四许+群聊) */
-const MIGRATE = [["buddy","shen"],["tang","lin"],["gu"],["jiang","su"],["xu"]];
-for (let ci = 0; ci <= Math.min(chapterIdx || 0, 4); ci++) for (const m of MIGRATE[ci]) if (!ib.contacts.includes(m)) ib.contacts.push(m);
-if ((chapterIdx || 0) >= 4) ib.groupUnlocked = true;
+const MIGRATE = [["buddy"],["shen"],["tang"],["lin"],["gu"],["jiang"],["su"],["xu"]];
+for (let ci = 0; ci <= Math.min(chapterIdx || 0, 7); ci++) for (const m of MIGRATE[ci]) if (!ib.contacts.includes(m)) ib.contacts.push(m);
+if ((chapterIdx || 0) >= 8) ib.groupUnlocked = true;
 ib.contacts = CONTACT_ORDER.filter((x) => ib.contacts.includes(x));
 return ib;
 }
@@ -96,7 +95,7 @@ state.inbox = normalizeInbox(state.inbox, state.chapterIdx, null);
 return { contacts: CONTACT_ORDER.map((who) => ({ who, name: charInfo(who).name, unlocked: state.inbox.contacts.includes(who) })),
   groupUnlocked: !!state.inbox.groupUnlocked };
 }
-function overloadActive() { return state.stats.favor >= 30000 || (state.rescueUsed || 0) >= 2; }
+function overloadActive() { return state.stats.favor >= 120 || (state.rescueUsed || 0) >= 2; }
 function flagText(spec, fallback) {
 if (!spec) return fallback;
 const v = state.flags[spec.flag];
@@ -139,7 +138,7 @@ return null;
 function chapterIdxFor(id, node) {
 const exact = CHAPTERS.findIndex((ch) => ch.id === id);
 if (exact >= 0) return exact;
-const m = /^c([1-6])\d\d$/.exec(id || ""); // c1xx..c6xx
+const m = /^c([1-8])\d+$/.exec(id || ""); // c1xx..c8xx v11九章
 if (m) return Number(m[1]);
 const name = chapterNameOf(node);
 if (name) {
@@ -240,7 +239,9 @@ const run = () => save("auto");
 if (window.requestIdleCallback) requestIdleCallback(run, { timeout: 1000 }); else run();
 }, 600);
 }
-function loadSave() { return readSaveKey(SAVE_MAIN) || readSaveKey(SAVE_BAK) || readSaveKey(SAVE_MANUAL); }
+function loadSave() { const sv = readSaveKey(SAVE_MAIN) || readSaveKey(SAVE_BAK) || readSaveKey(SAVE_MANUAL);
+if (!sv) { try { if (localStorage.getItem(SAVE_MAIN)) { localStorage.removeItem(SAVE_MAIN); localStorage.removeItem(SAVE_BAK); setTimeout(() => toast("剧情已推倒重写，旧存档已重置，请重新开始"), 600); } } catch (e) {} }
+return sv; }
 function loadManualSave() { return readSaveKey(SAVE_MANUAL); }
 function savePreview(s, label) {
 if (!s) return label + "：无存档";
@@ -655,12 +656,7 @@ Math.max(0, Math.min(100, pct(v))) + '%"></div></div><span class="stat-val">' + 
 }
 let hudPrevFavor = null;
 function updateHUD() {
-$("hudFavor").textContent = fmtFavor(state.stats.favor);
-if (hudPrevFavor !== null && state.stats.favor !== hudPrevFavor && !state.reduced) {
-const item = $("hudFavor").closest(".hud-item");
-restartAnim(item, ANIM_POP, { duration: 360, easing: "ease-out" });
-}
-hudPrevFavor = state.stats.favor;
+/* v11好感隐藏:不显示数值,靠她的行为变化感知 */
 $("hudXiuluo").textContent = (state.stats.xiuluo % 100) + "/100";
 const rescueEl = $("hudRescue"); if (rescueEl) rescueEl.textContent = "救场×" + rescueAvailable();
 const goalEl = $("hudGoal");
@@ -681,7 +677,7 @@ $("drawerChapter").textContent = full;
 $("menuChapter").textContent = full;
 if (!$("drawer").classList.contains("hidden")) $("drawerStats").innerHTML = statRowsHTML(); // 抽屉隐藏时懒渲染
 }
-const FLOAT_LABEL = { favor: (v) => "♥ 好感 +" + v, xiuluo: (v) => "✸ 修罗场 +" + v + "%", hot: (v) => "↗ 热搜 +" + v,
+const FLOAT_LABEL = { xiuluo: (v) => "✸ 修罗场 +" + v + "%", hot: (v) => "↗ 热搜 +" + v,
 lu: (v) => "💔 情敌破防 +" + v + "%", asset: (v) => "💰 资产曝光 +" + v, wall: (v) => "🧱 挖墙角 +" + v + "%"};
 function applyStats(stats) {
 if (!stats) return;
@@ -694,7 +690,7 @@ if (k === "asset") state.stats[k] = Math.min(7, state.stats[k]);
 if (FLOAT_LABEL[k]) floater(FLOAT_LABEL[k](v), k!== "favor", delay);
 delay += 420;
 }
-if (stats.favor) burst("hearts");
+/* 好感变化不弹字不爆心 */
 const earnedNow = rescueEarned();
 if (earnedNow > (applyStats._earned || 0) && stats.xiuluo) toast("✸ 修罗场满100：救场机会+1（现有×" + rescueAvailable() + "）");
 applyStats._earned = earnedNow;
@@ -756,7 +752,7 @@ tapHearts(window.innerWidth / 2 + (Math.random() - 0.5) * 160, window.innerHeigh
 }
 $("qteBarFill").style.transform = "scaleX(" + pct + ")";
 $("qteRingFg").style.strokeDashoffset = 326.7 * (1 - pct);
-$("qteTimer").textContent = "剩余 " + (remain / 1000).toFixed(1) + "s · 零惩罚，好感照涨";
+$("qteTimer").textContent = "剩余 " + (remain / 1000).toFixed(1) + "s";
 $("qteLayer").dataset.progress = pct.toFixed(2);
 if (pct >= 1) return endQTE(true);
 if (remain <= 0) return endQTE(false);
@@ -775,7 +771,7 @@ const q = state.qte; if (!q || q.done) return; q.done = true;
 cancelAnimationFrame(q.timer); heartbeat.pause();
 $("qteLayer").classList.add("hidden");
 burst("hearts"); playPop(); vibrate(success? [60, 40, 90]: 40);
-toast(success? "♥ 心跳爆表！好感夯爆了": "♥ 没关系，她们更爱了");
+toast(success? "她没躲开。":"她躲开了，耳朵却红了。");
 const nodeId = state.nodeId, node = NODES[nodeId];
 state.qte = null; state.suppressTapUntil = Date.now() + 450;
 setTimeout(() => {
@@ -862,7 +858,7 @@ if (c.set) { Object.assign(state.flags, c.set); if (c.set.photo) { try { localSt
 if (c.add) for (const [k, v] of Object.entries(c.add)) state.flags[k] = (Number(state.flags[k]) || 0) + v;
 if (c.stats) applyStats(c.stats);
 if (c.memory) { toast("✦ " + c.memory); state.backlog.push({ sp: "✦", tx: c.memory }); }
-if (c.rescue) { state.rescueUsed++; toast("✦ 救场成功！修罗场降温，好感照涨"); applyStats({ favor: 999 }); }
+if (c.rescue) { state.rescueUsed++; toast("✦ 救场成功"); applyStats({ favor: 3 }); }
 if (!e.detail) playPop(0.42, 1.1); // 键盘/程序点击无 pointerdown，补音效
 vibrate([35, 30, 55]); burst("hearts");
 tapHearts(e.clientX || window.innerWidth / 2, e.clientY || window.innerHeight * 0.6, 8, true);
@@ -1121,7 +1117,7 @@ bubble.classList.remove("hidden");
 restartAnim(bubble, ANIM_IN, { duration: 300, easing: "ease-out" });
 clearTimeout(touchReact._bub);
 touchReact._bub = setTimeout(() => bubble.classList.add("hidden"), 2600);
-const gain = isSlap ? 999 : (who === "gu" ? 99 : (who === "su" || who === "jiang") ? 199 : (zoneId === "chest" || zoneId === "leg" ? 720 : 520));
+const gain = isSlap ? 2 : (who === "gu" ? 0 : 1); /* v11内部小步,不外显 */
 const rewardKey = state.nodeId + ":" + who + ":" + zoneId;
 if (!state.touchRewarded.includes(rewardKey)) {
 state.touchRewarded.push(rewardKey);
@@ -1151,7 +1147,7 @@ state.touch = null;
 $("touchLayer").classList.add("hidden");
 heartbeat.pause();
 burst("hearts"); playPop(0.4, 1.05); vibrate(success ? [60, 40, 90] : 40);
-toast(success ? "♥ 心跳爆表！好感夯爆了" : "♥ 她们更爱了");
+toast(success ? "她没躲开。" : "她躲开了，耳朵却红了。");
 if (node) renderChars(node); // 恢复场景服装/表情
 state.suppressTapUntil = Date.now() + 400;
 setTimeout(() => {
@@ -1237,13 +1233,15 @@ document.addEventListener("pointerup", () => { clearTimeout(holdTimer); start = 
         node.card{who,title,sub} -> 女主登场卡（立绘滑入）；node.card{img/cg} -> 全屏 CG（旧逻辑）
    点击继续 / 跳过按钮 / Esc 跳过；MEINV.introCards=false 可关自动章节卡（QA 用）。 */
 const CHAPTER_GOALS = {
-p01: "目标：辞职躺平创业，收购交割开局",
-c101: "目标：相亲修罗场全身而退（退不掉）",
-c201: "目标：拍卖会一个亿，低调到底",
-c301: "目标：酒吧之夜，守住清白（守不住）",
-c401: "目标：海岛之约，泳装与心跳",
-c501: "目标：豪门晚宴，身份曝光危机",
-c601: "目标：七人求婚——选一个，还是全都要",
+p01: "目标：辞职躺平，先过好自己的日子",
+c101: "目标：陪沈清晏交割完，慢慢来",
+c201: "目标：同学聚会撑场，青梅重逢",
+c301: "目标：复查别迟到，汤要喝完",
+c401: "目标：只谈生意，条款见真章",
+c501: "目标：酒吧救场，守住她的巡演",
+c601: "目标：直播翻车救场，谈成合作",
+c701: "目标：海岛民宿，陪她自立",
+c801: "目标：慢慢来的人，今天有答案",
 };
 let introDoneCb = null, introTypeTimer = null;
 function showIntro(spec, done) {
@@ -1862,7 +1860,7 @@ save();
 const idx = currentChapterIdx();
 $("endingKicker").textContent = ending ? "结局达成" : (CHAPTERS[idx].short + "完");
 $("endingTitle").textContent = ending ? (ending.title || "结局") :
-(idx === 0 ? "六人好感 · 夯爆了" : CHAPTERS[idx].title + " · 完");
+CHAPTERS[idx].title + " · 完";
 const sub = $("endingSub");
 sub.textContent = ending ? (ending.sub || "") : "";
 sub.classList.toggle("hidden", !(ending && ending.sub));
@@ -1877,23 +1875,7 @@ cgImg.classList.remove("hidden"); cgFb.classList.add("hidden");
 });
 }
 $("endingPreviewWrap").classList.toggle("hidden", !!ending || idx !== 0);
-$("endingFavor").innerHTML = '六人好感合计 <b id="endingFavorNum">0</b> · 含人量 999%';
-{ /* 结算动效：好感数字滚动到终值 + 爱心雨 */
-const target = state.stats.favor, numEl = $("endingFavorNum");
-if (state.reduced || target <= 0) numEl.textContent = fmtFavor(target);
-else {
-const t0 = performance.now(), dur = 950;
-const step = (t) => {
-const p = Math.min(1, (t - t0) / dur), ease = 1 - Math.pow(1 - p, 3);
-numEl.textContent = fmtFavor(Math.round(target * ease));
-if (p < 1 && state.finished) requestAnimationFrame(step);
-else numEl.textContent = fmtFavor(target);
-};
-requestAnimationFrame(step);
-setTimeout(() => burst("hearts"), 380);
-setTimeout(() => burst("sparkle"), 760);
-}
-}
+$("endingFavor").textContent = "慢慢来的人，故事还没完。";
 voiceEl.pause(); heartbeat.pause();
 $("endingStats").innerHTML = statRowsHTML();
 const inviteEl = $("endingInvite");
