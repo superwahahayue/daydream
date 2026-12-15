@@ -84,3 +84,42 @@
 body.reduced .chat-row,body.reduced .chat-system{animation-duration:.001s}
 
 .vb-tx{display:block;margin-top:4px;font-size:12px;color:#999;line-height:1.5;max-width:240px}
+
+/* v3 奶油玫瑰：聊天去微信绿，统一玫瑰奶油 */
+#chatScreen{background:radial-gradient(ellipse at 50% 0%,rgba(255,220,228,.6),transparent 56%),
+  linear-gradient(170deg,rgba(250,238,230,.96),rgba(232,206,212,.97))}
+@media(min-width:700px){
+  #chatPhone{border:1.5px solid rgba(194,161,92,.85);border-radius:34px;
+    box-shadow:0 36px 90px rgba(42,22,34,.45)}
+}
+#chatPhone{background:#f7efe9;color:#3f2233}
+#chatHead{background:rgba(255,251,246,.97);border-bottom:1px solid rgba(194,161,92,.45)}
+#chatTitle{font-family:"Songti SC","STSong","Noto Serif SC",serif;letter-spacing:2px}
+#chatSub{color:rgba(63,34,51,.55)}
+#chatList{background:linear-gradient(180deg,#faf2ec,#f7efe9 30%)}
+.chat-system{background:rgba(63,34,51,.16)}
+.chat-avatar{border-radius:50%;border:1.5px solid rgba(194,161,92,.65);box-shadow:0 3px 10px rgba(42,22,34,.18)}
+.chat-name{color:rgba(63,34,51,.55)}
+.chat-sign{color:#b93a67}
+.chat-bubble{background:#fff;border-radius:16px;box-shadow:0 3px 12px rgba(42,22,34,.08)}
+.chat-row.other .chat-bubble{border-top-left-radius:5px}
+.chat-row.mine .chat-bubble{background:#f6cfdd;border-top-right-radius:5px;color:#3f2233}
+.chat-bubble.img-bubble{border-radius:14px}
+.chat-bubble.img-bubble img{border-radius:11px}
+.voice-bubble.playing .vb-wave i{background:#d94f7e}
+#chatReply{background:rgba(255,251,246,.97);border-top:1px solid rgba(194,161,92,.45)}
+.chat-reply-hint{color:#b93a67;letter-spacing:2px}
+.chat-reply-btn{border:1.5px solid rgba(217,79,126,.45);border-radius:14px;
+  box-shadow:0 4px 14px rgba(42,22,34,.08)}
+.chat-reply-btn:hover{background:#fdf3ec}
+.chat-reply-btn:active{background:#fbeef3}
+.cr-label{background:#d94f7e;letter-spacing:2px}
+.chat-done-btn .cr-label{background:#3f2233}
+#chatInput{background:rgba(255,251,246,.97);border-top:1px solid rgba(194,161,92,.45)}
+#chatInputBox{background:#fff;border:1px solid rgba(194,161,92,.4);border-radius:99px;color:rgba(63,34,51,.45)}
+
+/* v3.1 聊天精致化 */
+#chatScreen{background:rgba(42,22,34,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.chat-sticker{font-size:64px}
+.chat-avatar{width:40px;height:40px}
+@media(min-width:700px){#chatPhone{width:min(400px,100%);height:min(800px,92dvh)}}

@@ -36,9 +36,9 @@ function charInfo(key) { return CHARS[key] || CHAR_FALLBACK[key] || { name: key,
 const EXPR_LABEL = { normal: "日常", love: "心动", shy: "害羞", angry: "生气", shock: "震惊", smug: "得意", cry: "哭哭", cool: "推眼镜", gap: "反差", dress: "礼服", swim: "泳装", bar: "酒吧", wedding: "婚纱", pregnant: "孕期"};
 const EXPR_FACE = { normal: "🙂", love: "😍", shy: "🥺", angry: "😤", shock: "😱", smug: "😏", cry: "😭", cool: "😎", gap: "🫣", dress: "👗", swim: "🏖️", bar: "🍸", wedding: "👰", pregnant: "🤰"};
 const STAT_META = [
-["favor", "💗 六人好感", (v) => fmtFavor(v), (v) => Math.min(100, v / 400)],
-["xiuluo", "🔥 修罗场", (v) => v + "%", (v) => Math.min(100, v)],
-["hot", "📈 热搜热度", (v) => "" + v, (v) => Math.min(100, v)],
+["favor", "♥ 六人好感", (v) => fmtFavor(v), (v) => Math.min(100, v / 400)],
+["xiuluo", "✸ 修罗场", (v) => v + "%", (v) => Math.min(100, v)],
+["hot", "↗ 热搜热度", (v) => "" + v, (v) => Math.min(100, v)],
 ["ren", "🧍 含人量", () => "999%", () => 100],
 ["lu", "💔 情敌破防", (v) => v + "%", (v) => Math.min(100, v)],
 ["wall", "🧱 挖墙角进度", (v) => v + "%", (v) => Math.min(100, v)],
@@ -116,7 +116,7 @@ const g = loadGallery();
 if (g.includes(id)) return false;
 g.push(id);
 try { localStorage.setItem(GALLERY_KEY, JSON.stringify(g));} catch (e) {}
-if (announce) toast("🏆 结局解锁：" + (endingMeta(id).title || id) + "（" + g.length + "/8）");
+if (announce) toast("结局解锁：" + (endingMeta(id).title || id) + "（" + g.length + "/8）");
 return true;
 }
 
@@ -319,7 +319,7 @@ function tapHearts(x, y, count, big) {
 if (state.reduced || x == null) return;
 const layer = $("fxLayer");
 if (!layer || layer.childElementCount > 42) return;
-const glyphs = ["💗", "💖", "♥", "💕"];
+const glyphs = ["♥", "♥", "♥", "♥"];
 const n = count || 4;
 for (let i = 0; i < n; i++) {
 const s = document.createElement("span");
@@ -383,7 +383,7 @@ playPop(0.16, 1.35);
 }, { passive: true });
 function setMuted(m) {
 state.muted = m;
-$("btnMute").textContent = m? "🔇": "🔊";
+$("btnMute").textContent = m? "✕": "♪";
 $("soundToggle").checked =!m;
 if (m) { bgm.pause(); heartbeat.pause(); voiceEl.pause();}
 else if (audioUnlocked && state.inGame) {
@@ -475,7 +475,7 @@ if (!first &&!state.reduced) { const f = $("fadeFx"); f.classList.remove("go"); 
 function burst(kind) {
 if (state.reduced) return;
 const layer = $("fxLayer");
-const glyphs = kind === "sparkle"? ["✨", "⭐", "💫"]: ["💗", "💖", "💕", "❤️"];
+const glyphs = kind === "sparkle"? ["✦", "✦", "✦"]: ["♥", "♥", "♥", "♥"];
 for (let i = 0; i < 12; i++) {
 const s = document.createElement("span");
 s.className = kind === "sparkle"? "fx-spark": "fx-heart";
@@ -537,7 +537,7 @@ $("drawerChapter").textContent = full;
 $("menuChapter").textContent = full;
 $("drawerStats").innerHTML = statRowsHTML();
 }
-const FLOAT_LABEL = { favor: (v) => "💗 好感 +" + v, xiuluo: (v) => "🔥 修罗场 +" + v + "%", hot: (v) => "📈 热搜 +" + v,
+const FLOAT_LABEL = { favor: (v) => "♥ 好感 +" + v, xiuluo: (v) => "✸ 修罗场 +" + v + "%", hot: (v) => "↗ 热搜 +" + v,
 lu: (v) => "💔 情敌破防 +" + v + "%", asset: (v) => "💰 资产曝光 +" + v, wall: (v) => "🧱 挖墙角 +" + v + "%"};
 function applyStats(stats) {
 if (!stats) return;
@@ -623,7 +623,7 @@ const q = state.qte; if (!q || q.done) return; q.done = true;
 clearTimeout(q.timer); heartbeat.pause();
 $("qteLayer").classList.add("hidden");
 burst("hearts"); playPop(); vibrate(success? [60, 40, 90]: 40);
-toast(success? "💗 心跳爆表！好感夯爆了": "💗 没关系，她们更爱了");
+toast(success? "♥ 心跳爆表！好感夯爆了": "♥ 没关系，她们更爱了");
 const nodeId = state.nodeId, node = NODES[nodeId];
 state.qte = null; state.suppressTapUntil = Date.now() + 450;
 setTimeout(() => {
@@ -673,7 +673,7 @@ b.className = "choice-btn";
 b.type = "button";
 b.setAttribute("aria-label", "选项" + (idx + 1) + "：" + c.label);
 b.style.animationDelay = state.reduced ? "0s" : (idx * 0.07) + "s";
-b.innerHTML = '<span class="choice-no">' + (idx + 1) + '</span><span class="choice-tx"></span><span class="choice-heart">💗</span>';
+b.innerHTML = '<span class="choice-no">' + (idx + 1) + '</span><span class="choice-tx"></span><span class="choice-heart">♥</span>';
 b.querySelector(".choice-tx").textContent = c.label;
 b.onclick = (e) => { e.stopPropagation();
 if (picked) return;
@@ -796,7 +796,7 @@ hand.style.left = x + "px"; hand.style.top = y + "px";
 layer.appendChild(hand); setTimeout(() => hand.remove(), 950);
 for (let i = 0; i < 8; i++) {
 const s = document.createElement("span");
-s.className = "tap-heart"; s.textContent = i % 2 ? "⭐" : "💫";
+s.className = "tap-heart"; s.textContent = i % 2 ? "✦" : "✦";
 const ang = Math.random() * Math.PI * 2, dist = 50 + Math.random() * 70;
 s.style.left = x + "px"; s.style.top = y + "px"; s.style.fontSize = (18 + Math.random() * 16) + "px";
 s.style.setProperty("--dx", Math.cos(ang) * dist + "px");
@@ -841,7 +841,7 @@ el._rect = { l: r.left + r.width * zone.x / 100 - d / 2, t: r.top + r.height * z
 function updateTouchProgress() {
 const t = state.touch; if (!t) return;
 $("touchProgress").innerHTML = Array.from({ length: t.need }, (_, i) =>
-'<span class="tp-heart' + (i < t.count ? " on" : "") + '">💗</span>').join("");
+'<span class="tp-heart' + (i < t.count ? " on" : "") + '">♥</span>').join("");
 $("btnTouchDone").classList.toggle("ready", t.count >= t.need);
 }
 function startTouch(node, spec) {
@@ -850,7 +850,7 @@ const t = state.touch = { nodeId: node === NODES[state.nodeId] ? state.nodeId : 
 targets: spec.targets, need: spec.need, count: 0, cooldowns: {}, slapped: {}, done: false, dragging: false, lastTrail: 0 };
 touchStats.sessions++;
 const names = spec.targets.map((x) => charInfo(x.who).name).join(" & ");
-$("touchHint").innerHTML = "💗 亲密互动 · 摸摸" + names + (spec.label ? "（" + spec.label + "）" : "") +
+$("touchHint").innerHTML = "♥ 亲密互动 · 摸摸" + names + (spec.label ? "（" + spec.label + "）" : "") +
 '<span class="th-sub">点按 / 拖动光圈 · 摸够 ' + spec.need + " 次继续 · 零惩罚</span>";
 const box = $("touchZones"); box.innerHTML = "";
 const zoneIds = spec.zones || TOUCH_ZONES.map((z) => z.id);
@@ -938,7 +938,7 @@ state.touch = null;
 $("touchLayer").classList.add("hidden");
 heartbeat.pause();
 burst("hearts"); playPop(0.4, 1.05); vibrate(success ? [60, 40, 90] : 40);
-toast(success ? "💗 心跳爆表！好感夯爆了" : "💗 她们更爱了");
+toast(success ? "♥ 心跳爆表！好感夯爆了" : "♥ 她们更爱了");
 if (node) renderChars(node); // 恢复场景服装/表情
 state.suppressTapUntil = Date.now() + 400;
 setTimeout(() => {
@@ -1091,7 +1091,7 @@ const intro = node.intro || node.narration || node.bridge;
 if (intro) specs.push(Object.assign({ kind: "narration", kicker: "✦ 旁白 ✦", bg: node.bg },
 typeof intro === "string" ? { text: intro } : intro));
 const card = node.card || node.introCard;
-if (card && card.who) specs.push({ kind: "heroine", kicker: "💗 女主登场 💗", who: card.who, expr: card.expr,
+if (card && card.who) specs.push({ kind: "heroine", kicker: "♥ 女主登场 ♥", who: card.who, expr: card.expr,
 title: card.title || charInfo(card.who).name, sub: card.sub || card.text || "", bg: node.bg });
 return specs;
 }
@@ -1361,7 +1361,7 @@ advance();
 $("btnAuto").onclick = (e) => { e.stopPropagation(); unlockAudio(); toggleAuto();};
 /* 隐藏 UI：点任意处恢复且不推进剧情 */
 function setHideUI(on) {
-if (on && (state.choicesOpen || state.qte || state.touch || state.chatOpen)) { toast("💗 先做出选择，再隐藏界面"); return; }
+if (on && (state.choicesOpen || state.qte || state.touch || state.chatOpen)) { toast("♥ 先做出选择，再隐藏界面"); return; }
 document.body.classList.toggle("hide-ui", !!on);
 if (on) toast("👁 界面已隐藏 · 点按任意处恢复");
 }
@@ -1515,7 +1515,7 @@ else if (state.skipping) stopSkip();
 else if (state.inGame) togglePanel("menuPanel");
 return;
 }
-if (code === "KeyM") { setMuted(!state.muted); toast(state.muted? "🔇 已静音": "🔊 声音开"); return;}
+if (code === "KeyM") { setMuted(!state.muted); toast(state.muted? "✕ 已静音": "♪ 声音开"); return;}
 if (lightboxOpen()) return;
 if (state.introOpen) { if (code === "Space" || code === "Enter") { e.preventDefault(); closeIntro(); } return; }
 if (state.chatOpen) return;
@@ -1676,7 +1676,7 @@ state.reduced = !!on;
 document.body.classList.toggle("reduced", state.reduced);
 $("reducedToggle").checked = state.reduced;
 savePrefs(); save();
-if (!silent) toast(state.reduced? "🌙 减弱动效：开（粒子/转场关）": "✨ 减弱动效：关");
+if (!silent) toast(state.reduced? "🌙 减弱动效：开（粒子/转场关）": "✦ 减弱动效：关");
 }
 
 /* ---------- UI 绑定 ---------- */

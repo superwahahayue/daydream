@@ -33,13 +33,13 @@
   <header id="hud" class="hidden">
     <div id="hudBar">
       <span class="hud-item hud-chapter" id="hudChapter" title="当前章节">序章</span>
-      <span class="hud-item" title="六人好感">💗<b id="hudFavor">0</b></span>
-      <span class="hud-item" title="修罗场">🔥<b id="hudXiuluo">0</b></span>
-      <span class="hud-item" title="挖墙角进度">🧱<b id="hudWall">0%</b></span>
-      <span class="hud-item hud-ren" title="含人量">🧍<b>999%</b></span>
+      <span class="hud-item" title="六人好感">♥<b id="hudFavor">0</b></span>
+      <span class="hud-item" title="修罗场">✸<b id="hudXiuluo">0</b></span>
+      <span class="hud-item" title="挖墙角进度">⚑<b id="hudWall">0%</b></span>
+      <span class="hud-item hud-ren" title="含人量">人<b>999%</b></span>
       <button class="hud-btn" id="btnDrawer" aria-label="数值详情">数值</button>
       <button class="hud-btn" id="btnBacklog" aria-label="回看">回看</button>
-      <button class="hud-btn" id="btnMute" aria-label="静音开关">🔊</button>
+      <button class="hud-btn" id="btnMute" aria-label="静音开关">♪</button>
       <button class="hud-btn" id="btnMenu" aria-label="菜单">☰</button>
     </div>
   </header>
@@ -66,10 +66,10 @@
       <input type="checkbox" id="reducedToggle"><span class="switch"></span>
       <span class="switch-note">关粒子/转场</span>
     </label>
-    <button class="menu-btn" id="btnSave">💾 手动存档（S）</button>
+    <button class="menu-btn" id="btnSave">手动存档（S）</button>
     <div class="menu-row">
-      <button class="menu-btn" id="btnMenuChapters">📖 章节选择</button>
-      <button class="menu-btn" id="btnMenuGallery">🏆 结局图鉴</button>
+      <button class="menu-btn" id="btnMenuChapters">章节选择</button>
+      <button class="menu-btn" id="btnMenuGallery">结局图鉴</button>
     </div>
     <button class="menu-btn" id="btnRestart">重玩本章</button>
     <button class="menu-btn" id="btnTitle">退出回标题</button>
@@ -96,7 +96,7 @@
   <!-- QTE -->
   <div id="qteLayer" class="hidden">
     <div id="qteHint"></div>
-    <div id="qteHeart">💗</div>
+    <div id="qteHeart">♥</div>
     <svg id="qteRing" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring-bg"/><circle cx="60" cy="60" r="52" class="ring-fg" id="qteRingFg"/></svg>
     <div id="qteBar"><div id="qteBarFill"></div></div>
     <div id="qteTimer"></div>
@@ -120,7 +120,7 @@
     <div id="speakerTag"></div>
     <p id="dialogueText"></p>
     <div id="dialogueFoot">
-      <span class="dlg-tools"><button id="btnReplay" aria-label="重播配音">🔁 配音</button><button id="btnAuto" aria-label="自动播放" aria-pressed="false">▶ 自动</button><button id="btnSkip" aria-label="快进已读">⏩ 快进</button><button id="btnHideUI" aria-label="隐藏界面">👁 隐藏</button></span>
+      <span class="dlg-tools"><button id="btnReplay" aria-label="重播配音">↻ 配音</button><button id="btnAuto" aria-label="自动播放" aria-pressed="false">▶ 自动</button><button id="btnSkip" aria-label="快进已读">» 快进</button><button id="btnHideUI" aria-label="隐藏界面">隐藏</button></span>
       <span id="nextHint">点按继续 ▾</span>
     </div>
   </section>
@@ -146,7 +146,7 @@
     <div id="titleContent">
       <div class="title-kicker"><span class="tk-heart">♥</span> 魅力溢出系统 · 已绑定 <span class="tk-heart">♥</span></div>
       <h1 aria-label="我越拒绝，她们越爱我"><span class="t-line"><span class="t-ch">我</span><span class="t-ch">越</span><span class="t-ch">拒</span><span class="t-ch">绝</span><span class="t-ch t-comma">，</span></span><span class="t-line t-line2"><span class="t-ch">她</span><span class="t-ch">们</span><span class="t-ch">越</span><span class="t-ch">爱</span><span class="t-ch">我</span></span></h1>
-      <div class="title-rule"><span class="tr-line"></span><span class="tr-heart">💗</span><span class="tr-line"></span></div>
+      <div class="title-rule"><span class="tr-line"></span><span class="tr-heart">♥</span><span class="tr-line"></span></div>
       <div class="title-chapter">序章 + 六章 · 全本</div>
       <div class="title-tagline">月薪四千八，严肃躺平。六位大小姐 + 许曼柔，夯爆了。</div>
       <div class="heroine-chips" aria-label="七位女主">
@@ -155,8 +155,8 @@
       <button id="btnStart" class="title-btn primary"><span class="tb-main">▶ 开始游戏</span><span class="tb-sub">从序章《严肃躺平》开始</span></button>
       <button id="btnContinue" class="title-btn hidden"><span class="tb-main">↻ 继续游戏</span><span class="tb-sub">回到上次进度</span></button>
       <div class="title-row">
-        <button id="btnTitleChapters" class="title-btn small">📖 章节选择</button>
-        <button id="btnTitleGallery" class="title-btn small">🏆 结局图鉴</button>
+        <button id="btnTitleChapters" class="title-btn small">章节选择</button>
+        <button id="btnTitleGallery" class="title-btn small">结局图鉴</button>
       </div>
       <label class="switch-row title-switch">成人内容
         <input type="checkbox" id="adultToggle" checked><span class="switch"></span>
@@ -175,7 +175,7 @@
       <div id="endingSub" class="hidden"></div>
       <div id="endingCgWrap" class="hidden">
         <img id="endingCg" alt="">
-        <div id="endingCgFallback" class="hidden"><div class="cg-heart">💞</div><div class="cg-sub">结局 CG · 素材待接入</div></div>
+        <div id="endingCgFallback" class="hidden"><div class="cg-heart">♥</div><div class="cg-sub">结局 CG · 素材待接入</div></div>
       </div>
       <div id="endingFavor"></div>
       <div id="endingStats"></div>
@@ -192,8 +192,8 @@
       </div>
       <button id="btnNextChapter" class="title-btn primary">下一章</button>
       <div class="ending-btn-grid">
-        <button id="btnEndingChapters" class="title-btn">📖 章节选择</button>
-        <button id="btnEndingGallery" class="title-btn">🏆 结局图鉴</button>
+        <button id="btnEndingChapters" class="title-btn">章节选择</button>
+        <button id="btnEndingGallery" class="title-btn">结局图鉴</button>
         <button id="btnEndingTitle" class="title-btn">回标题</button>
         <button id="btnAgain" class="title-btn">重玩本章</button>
       </div>
@@ -242,7 +242,7 @@
       <div id="introKicker"></div>
       <div id="introPortraitWrap" class="hidden"><img id="introPortrait" alt=""></div>
       <h2 id="introTitle"></h2>
-      <div id="introRule"><span></span><em>💗</em><span></span></div>
+      <div id="introRule"><span></span><em>♥</em><span></span></div>
       <p id="introSub"></p>
       <p id="introGoal" class="hidden"></p>
       <div id="introBtns">
@@ -251,7 +251,7 @@
       </div>
     </div>
   </section>
-  <div id="skipBadge" class="hidden">⏩ 快进已读中 · F / 点按停止</div>
+  <div id="skipBadge" class="hidden">» 快进已读中 · F / 点按停止</div>
   <div id="toast" class="hidden"></div>
 </div>
 <script src="data/story.js"></script>
