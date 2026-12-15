@@ -1,0 +1,1368 @@
+{
+ "nodes": {
+  "c401": {
+   "bg": "living",
+   "who": "none",
+   "sp": "",
+   "tx": "三天后。豪宅客厅，行李箱排成一排。海岛之旅，出发。",
+   "expr": "normal",
+   "next": "c402",
+   "chapter": "第四章《旅游艳遇》"
+  },
+  "c402": {
+   "bg": "living",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "旅游？我躺平在家不行吗？五十亿买个宅家自由。",
+   "expr": "normal",
+   "next": "c403"
+  },
+  "c403": {
+   "bg": "living",
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "不行！泳装我都买好了！韦碣哥哥必须去！",
+   "expr": "normal",
+   "fx": "hearts",
+   "next": "c404"
+  },
+  "c404": {
+   "bg": "living",
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "私人海岛，包场。谁敢打扰你，我让谁游回去。",
+   "expr": "cool",
+   "next": "c405"
+  },
+  "c405": {
+   "bg": "living",
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "防晒、晕船药、醒酒汤，我都带了。韦碣，你归我照顾。",
+   "expr": "normal",
+   "tone": "soft",
+   "next": "c406"
+  },
+  "c406": {
+   "bg": "living",
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "我、我带了墨镜和帽子。人多的地方，你站我前面挡着。",
+   "expr": "shy",
+   "tone": "flustered",
+   "next": "c407"
+  },
+  "c407": {
+   "bg": "living",
+   "who": "su",
+   "sp": "苏小满",
+   "tx": "家人们！海岛直播预告！泳装专场，含人量拉满，夯爆了！",
+   "expr": "normal",
+   "dm": [
+    "海岛直播",
+    "含人量拉满",
+    "夯爆了"
+   ],
+   "next": "c408"
+  },
+  "c408": {
+   "bg": "living",
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "旅行合同拟好了。条款一：章韦碣不许被陌生人搭讪。违者，我起诉。",
+   "expr": "cool",
+   "next": "c409"
+  },
+  "c409": {
+   "bg": "living",
+   "who": "xu",
+   "sp": "许曼柔",
+   "tx": "韦碣弟弟，姐姐也去。我老公出差，姐姐一个人闷得慌。",
+   "tx_clean": "姐姐也去，散散心。",
+   "expr": "normal",
+   "tone": "soft",
+   "next": "c410"
+  },
+  "c410": {
+   "bg": "living",
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "许姐姐，你消息还是这么灵通。",
+   "expr": "angry",
+   "next": "c411"
+  },
+  "c411": {
+   "bg": "living",
+   "who": "xu",
+   "sp": "许曼柔",
+   "tx": "姐姐带了炖汤。海边风大，韦碣得补补。",
+   "tx_clean": "姐姐带了炖汤，海边风大。",
+   "expr": "gap",
+   "fx": "hearts",
+   "tone": "soft",
+   "next": "c412"
+  },
+  "c412": {
+   "bg": "living",
+   "who": "sys",
+   "sp": "系统",
+   "tx": "检测到拒绝意图。魅力溢出：你越想宅家，她们越想带你出门。",
+   "expr": "normal",
+   "fx": "stamp",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "next": "c413"
+  },
+  "c413": {
+   "bg": "living",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "行，去。爱你老己，明天见——海岛见。",
+   "expr": "cool",
+   "next": "c414"
+  },
+  "c414": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "碧海蓝天，白沙滩。六位大小姐泳装登场，阳光都自卑了。",
+   "expr": "normal",
+   "next": "c415"
+  },
+  "c415": {
+   "bg": "beach",
+   "who": "su",
+   "sp": "苏小满",
+   "tx": "家人们！！泳装专场开始！榜一大哥看过来！",
+   "expr": "swim",
+   "dm": [
+    "泳装专场",
+    "热搜预定",
+    "大小姐杀疯了"
+   ],
+   "stats": {
+    "hot": 30
+   },
+   "next": "c416"
+  },
+  "c416": {
+   "bg": "beach",
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "韦碣。好看吗？只许说好看。",
+   "expr": "swim",
+   "tone": "soft",
+   "next": "c417"
+  },
+  "c417": {
+   "bg": "beach",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "好看。比五十亿的海景房，还好看。",
+   "expr": "normal",
+   "next": "c418"
+  },
+  "c418": {
+   "bg": "beach",
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "别、别盯着我看！我穿泳装怎么了……你、你过来，帮我挡太阳。",
+   "expr": "shy",
+   "tone": "flustered",
+   "next": "c419"
+  },
+  "c419": {
+   "bg": "beach",
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "韦碣，过来涂防晒。背上你够不着，我帮你。",
+   "expr": "swim",
+   "tone": "soft",
+   "next": "c420"
+  },
+  "c420": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "林晚晴掌心温热，防晒霜一点点抹开。滑动屏幕，涂匀。",
+   "tx_clean": "林晚晴帮他涂防晒。滑动屏幕。",
+   "expr": "gap",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "qte": {
+    "kind": "swipe",
+    "label": "滑动涂防晒"
+   },
+   "next": "c421"
+  },
+  "c421": {
+   "bg": "beach",
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "涂好了。以后你的背，只能我碰。记住了吗？",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c422"
+  },
+  "c422": {
+   "bg": "beach",
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "我也要涂！韦碣哥哥帮我涂胳膊！快快快！",
+   "tx_clean": "我也要涂防晒！帮我涂胳膊！",
+   "expr": "swim",
+   "fx": "hearts",
+   "next": "c423"
+  },
+  "c423": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "唐小棠伸着胳膊，元气满满，眼睛亮晶晶。滑动涂匀。",
+   "tx_clean": "唐小棠伸着胳膊。滑动屏幕。",
+   "expr": "gap",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "qte": {
+    "kind": "swipe",
+    "label": "滑动涂胳膊"
+   },
+   "next": "c424"
+  },
+  "c424": {
+   "bg": "beach",
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "泳装……合同里没写这一条。你、你别看我，看海。",
+   "expr": "shy",
+   "tone": "flustered",
+   "next": "c425"
+  },
+  "c425": {
+   "bg": "beach",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "顾律师，你脸红了。防晒没涂够？",
+   "expr": "normal",
+   "next": "c426"
+  },
+  "c426": {
+   "bg": "beach",
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "闭嘴。……过来，我帮你检查防晒涂匀没有。",
+   "tx_clean": "过来，我帮你检查防晒。",
+   "expr": "gap",
+   "fx": "hearts",
+   "tone": "soft",
+   "next": "c427"
+  },
+  "c427": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "这时，一位金发外国游客走过来，眼睛直勾勾盯着章韦碣。",
+   "expr": "shock",
+   "next": "c428"
+  },
+  "c428": {
+   "bg": "beach",
+   "who": "tourist",
+   "sp": "外国游客",
+   "tx": "Wow! Handsome boy! Can I take a photo with you? You are so charming!",
+   "expr": "love",
+   "dm": [
+    "外国游客搭讪",
+    "魅力溢出国界",
+    "修罗场预警"
+   ],
+   "next": "c429"
+  },
+  "c429": {
+   "bg": "beach",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "啊？我？我就穿个十九块九的沙滩裤。",
+   "expr": "shock",
+   "next": "c430"
+  },
+  "c430": {
+   "bg": "beach",
+   "who": "tourist",
+   "sp": "外国游客",
+   "tx": "Your eyes! Your glasses! I love it! Dinner tonight?",
+   "expr": "love",
+   "fx": "hearts",
+   "next": "c431"
+  },
+  "c431": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "外国游客当众邀约。六位大小姐加许曼柔，眼神齐刷刷杀过来。",
+   "expr": "shock",
+   "dm": [
+    "宣示主权时刻",
+    "七人吃醋",
+    "他完了"
+   ],
+   "choices": [
+    {
+     "label": "严肃拒绝",
+     "next": "c432"
+    },
+    {
+     "label": "曼波咒语",
+     "next": "c434"
+    },
+    {
+     "label": "躲到她们身后",
+     "next": "c436"
+    }
+   ]
+  },
+  "c432": {
+   "bg": "beach",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "Sorry. I am taken. By six. Plus one.",
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "c433"
+  },
+  "c433": {
+   "bg": "beach",
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "听见没？他是我们的。……说得好，奖励你牵手。",
+   "tx_clean": "听见没？他是我们的。",
+   "expr": "love",
+   "fx": "hearts",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "next": "c438"
+  },
+  "c434": {
+   "bg": "beach",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "哈基米南北绿豆，曼波曼波。",
+   "expr": "cool",
+   "next": "c435"
+  },
+  "c435": {
+   "bg": "beach",
+   "who": "tourist",
+   "sp": "外国游客",
+   "tx": "Manbo manbo! So cute! I will follow you online!",
+   "expr": "love",
+   "dm": [
+    "曼波出海",
+    "咒语国际化"
+   ],
+   "stats": {
+    "favor": 9999,
+    "hot": 30
+   },
+   "next": "c438"
+  },
+  "c436": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "章韦碣默默躲到六位大小姐身后，躺平求保护。",
+   "expr": "normal",
+   "next": "c437"
+  },
+  "c437": {
+   "bg": "beach",
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "谁敢抢韦碣哥哥，我第一个不答应！",
+   "expr": "angry",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "next": "c438"
+  },
+  "c438": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "外国游客刚走，旅行团几位美女又围了上来，举着手机要合影。",
+   "expr": "shock",
+   "next": "c439"
+  },
+  "c439": {
+   "bg": "beach",
+   "who": "su",
+   "sp": "苏小满",
+   "tx": "家人们！旅行团美女也来搭讪了！榜一大哥魅力溢出，拦不住！",
+   "expr": "shock",
+   "dm": [
+    "旅行团搭讪",
+    "含人量爆表",
+    "热搜预定"
+   ],
+   "stats": {
+    "hot": 30
+   },
+   "next": "c440"
+  },
+  "c440": {
+   "bg": "beach",
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "不好意思，他晒伤了，需要休息。合影免谈。",
+   "expr": "angry",
+   "next": "c441"
+  },
+  "c441": {
+   "bg": "beach",
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "他、他是我的……我们的！不许拍！",
+   "expr": "angry",
+   "tone": "flustered",
+   "next": "c442"
+  },
+  "c442": {
+   "bg": "beach",
+   "who": "xu",
+   "sp": "许曼柔",
+   "tx": "小姑娘们，姐姐说句公道话——他啊，心里有人了。好几个。",
+   "expr": "smug",
+   "tone": "soft",
+   "next": "c443"
+  },
+  "c443": {
+   "bg": "beach",
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "搭讪已录像。再靠近，我发律师函。",
+   "expr": "cool",
+   "next": "c444"
+  },
+  "c444": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "旅行团美女一步三回头地走了。宣示主权，大获全胜。",
+   "expr": "normal",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c445"
+  },
+  "c445": {
+   "bg": "beach",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我只是来躺平晒太阳的。怎么成景点打卡了。",
+   "expr": "shock",
+   "next": "c446"
+  },
+  "c446": {
+   "bg": "beach",
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "因为你好看。过来，躺我旁边。谁再来，我包下整片海滩。",
+   "expr": "swim",
+   "tone": "soft",
+   "next": "c447"
+  },
+  "c447": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "沙滩排球开赛。苏小满御姐音指挥全场，唐小棠扣杀如炮弹。",
+   "expr": "normal",
+   "next": "c448"
+  },
+  "c448": {
+   "bg": "beach",
+   "who": "su",
+   "sp": "苏小满",
+   "tx": "（御姐音）左路包抄！……（甜妹音）榜一大哥，人家赢了要抱抱哦。",
+   "tx_clean": "赢了要击掌哦。",
+   "expr": "swim",
+   "fx": "hearts",
+   "next": "c449"
+  },
+  "c449": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "章韦碣躺在沙滩椅上当裁判，眼睛一闭，严肃装死。",
+   "expr": "normal",
+   "next": "c450"
+  },
+  "c450": {
+   "bg": "beach",
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "韦碣哥哥装死也这么帅！我赢啦！扑抱！",
+   "tx_clean": "我赢啦！击掌！",
+   "expr": "swim",
+   "fx": "hearts",
+   "next": "c451"
+  },
+  "c451": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "唐小棠扑过来揉头发，沙子蹭了一脸。滑动揉回去。",
+   "tx_clean": "唐小棠扑过来。滑动屏幕。",
+   "expr": "gap",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "qte": {
+    "kind": "swipe",
+    "label": "滑动揉头发"
+   },
+   "next": "c452"
+  },
+  "c452": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "傍晚，游艇出海。海风微咸，夕阳把海面染成金色。",
+   "expr": "normal",
+   "next": "c453"
+  },
+  "c453": {
+   "bg": "beach",
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "这游艇不错。韦碣，站我旁边看夕阳。不许看别人。",
+   "expr": "swim",
+   "tone": "soft",
+   "next": "c454"
+  },
+  "c454": {
+   "bg": "beach",
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "船好晃……我、我抓着你袖子。不是怕，是晕船。",
+   "expr": "shy",
+   "tone": "flustered",
+   "next": "c455"
+  },
+  "c455": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "姜星遥攥紧袖口，整个人贴过来。长按稳住。",
+   "tx_clean": "姜星遥抓着袖子。长按稳住。",
+   "expr": "gap",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "qte": {
+    "kind": "hold",
+    "label": "长按稳住她"
+   },
+   "next": "c456"
+  },
+  "c456": {
+   "bg": "beach",
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "……有你在，我就不怕了。台上我是顶流，台下我只黏你。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c457"
+  },
+  "c457": {
+   "bg": "beach",
+   "who": "xu",
+   "sp": "许曼柔",
+   "tx": "韦碣，姐姐炖了海鲜汤。船上风大，姐姐喂你。",
+   "tx_clean": "姐姐炖了海鲜汤，趁热喝。",
+   "expr": "swim",
+   "fx": "hearts",
+   "tone": "soft",
+   "next": "c458"
+  },
+  "c458": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "许曼柔凑近，成熟妩媚，婚戒闪了一下。点按心跳。",
+   "tx_clean": "许曼柔递过汤。点按心跳。",
+   "expr": "gap",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999,
+    "wall": 5,
+    "xiuluo": 20
+   },
+   "qte": {
+    "kind": "tap",
+    "label": "点按少妇喂汤"
+   },
+   "next": "c459"
+  },
+  "c459": {
+   "bg": "beach",
+   "who": "xu",
+   "sp": "许曼柔",
+   "tx": "你越拒绝，姐姐越上头。……最近总想吐，闻不了海鲜味，奇怪。",
+   "tx_clean": "最近胃口不太好，奇怪。",
+   "expr": "shy",
+   "tone": "soft",
+   "next": "c460"
+  },
+  "c460": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "许曼柔轻轻摸了摸小腹，眼神拉丝，又笑着摇头。",
+   "tx_clean": "许曼柔笑了笑，摇头。",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c461"
+  },
+  "c461": {
+   "bg": "beach",
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "许姐姐，又不舒服？回岛我给你把把脉。",
+   "expr": "normal",
+   "next": "c462"
+  },
+  "c462": {
+   "bg": "beach",
+   "who": "xu",
+   "sp": "许曼柔",
+   "tx": "不用。姐姐心里有数。韦碣，汤好喝吗？",
+   "expr": "love",
+   "tone": "soft",
+   "next": "c463"
+  },
+  "c463": {
+   "bg": "onsen",
+   "who": "none",
+   "sp": "",
+   "tx": "夜幕降临。海岛温泉，雾气缭绕，月光洒在水面上。",
+   "expr": "normal",
+   "next": "c464"
+  },
+  "c464": {
+   "bg": "onsen",
+   "who": "su",
+   "sp": "苏小满",
+   "tx": "家人们！温泉专场！……啊直播间说不能播，我下播啦，私下看！",
+   "expr": "swim",
+   "dm": [
+    "温泉专场",
+    "下播私下看",
+    "含人量拉满"
+   ],
+   "next": "c465"
+  },
+  "c465": {
+   "bg": "onsen",
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "温泉合同：不许偷看，不许……算了，你看我可以。",
+   "expr": "shy",
+   "tone": "flustered",
+   "next": "c466"
+  },
+  "c466": {
+   "bg": "onsen",
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "韦碣，坐我旁边。水温我试过了，刚好。",
+   "expr": "swim",
+   "tone": "soft",
+   "next": "c467"
+  },
+  "c467": {
+   "bg": "onsen",
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "温泉好舒服！韦碣哥哥，我给你捏肩！",
+   "tx_clean": "温泉好舒服！我给你捏肩！",
+   "expr": "swim",
+   "fx": "hearts",
+   "next": "c468"
+  },
+  "c468": {
+   "bg": "onsen",
+   "who": "none",
+   "sp": "",
+   "tx": "雾气中，林晚晴和姜星遥一左一右，悄悄靠近。",
+   "tx_clean": "林晚晴和姜星遥一左一右坐过来。",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c469"
+  },
+  "c469": {
+   "bg": "onsen",
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "韦碣。左边是我。你的心跳，我最懂。",
+   "tx_clean": "韦碣，左边是我。",
+   "expr": "gap",
+   "tone": "soft",
+   "next": "c470"
+  },
+  "c470": {
+   "bg": "onsen",
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "右、右边是我！不许只看她！我……我也想靠着你。",
+   "expr": "shy",
+   "tone": "flustered",
+   "next": "c471",
+   "tx_clean": "右边是我！不许只看她！"
+  },
+  "c471": {
+   "bg": "onsen",
+   "who": "none",
+   "sp": "",
+   "tx": "温柔傲娇，温泉左右包围。耳语一左一右，雾气都变甜了。长按心跳。",
+   "tx_clean": "林晚晴和姜星遥一左一右坐过来，想和你聊天。长按心跳。",
+   "expr": "gap",
+   "fx": "hearts",
+   "dm": [
+    "双人包围！",
+    "温柔傲娇",
+    "温泉左右耳语"
+   ],
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "qte": {
+    "kind": "hold",
+    "label": "长按双人心跳"
+   },
+   "double": {
+    "members": [
+     "lin",
+     "jiang"
+    ],
+    "pair": "温柔傲娇",
+    "cg": "assets/cg/double_onsen.jpg"
+   },
+   "choices": [
+    {
+     "label": "看左边林晚晴",
+     "next": "c472"
+    },
+    {
+     "label": "看右边姜星遥",
+     "next": "c474"
+    },
+    {
+     "label": "全都要",
+     "next": "c476"
+    }
+   ]
+  },
+  "c472": {
+   "bg": "onsen",
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "选我？真乖。以后你的汤、你的心跳，都归我。",
+   "tx_clean": "选我？真乖。",
+   "expr": "love",
+   "fx": "hearts",
+   "tone": "soft",
+   "next": "c473"
+  },
+  "c473": {
+   "bg": "onsen",
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "哼！下次选我！不许偏心！……我才没吃醋。",
+   "expr": "shy",
+   "fx": "hearts",
+   "tone": "flustered",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c479"
+  },
+  "c474": {
+   "bg": "onsen",
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "选、选我？哼，算你有眼光。……再靠紧一点。",
+   "expr": "love",
+   "fx": "hearts",
+   "tone": "soft",
+   "next": "c475"
+  },
+  "c475": {
+   "bg": "onsen",
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "星遥，别独占。韦碣，明天涂防晒，还是我来。",
+   "expr": "love",
+   "fx": "hearts",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c479"
+  },
+  "c476": {
+   "bg": "onsen",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "小孩子才做选择。五十亿的我，全都要。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "double": {
+    "members": [
+     "lin",
+     "jiang"
+    ],
+    "pair": "温柔傲娇",
+    "cg": "assets/cg/double_onsen.jpg",
+    "all": true
+   },
+   "next": "c477"
+  },
+  "c477": {
+   "bg": "onsen",
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "全都要？……胆子肥嘟嘟的。不过，我喜欢。",
+   "expr": "love",
+   "fx": "hearts",
+   "tone": "soft",
+   "next": "c478"
+  },
+  "c478": {
+   "bg": "onsen",
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "那、那就说好了。温柔傲娇，今晚归你。不许反悔！",
+   "expr": "love",
+   "fx": "hearts",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c479",
+   "tx_clean": "说好了，今晚一起聊天。不许反悔！"
+  },
+  "c479": {
+   "bg": "onsen",
+   "who": "none",
+   "sp": "",
+   "tx": "温泉边，许曼柔只泡了泡脚，笑着看他们，不下水。",
+   "expr": "normal",
+   "next": "c480"
+  },
+  "c480": {
+   "bg": "onsen",
+   "who": "xu",
+   "sp": "许曼柔",
+   "tx": "姐姐最近怕凉，就不下水了。韦碣，姐姐在岸上等你。",
+   "expr": "swim",
+   "tone": "soft",
+   "next": "c481"
+  },
+  "c481": {
+   "bg": "onsen",
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "许姐姐，你今天格外安静。",
+   "expr": "normal",
+   "next": "c482"
+  },
+  "c482": {
+   "bg": "onsen",
+   "who": "xu",
+   "sp": "许曼柔",
+   "tx": "安静点好。姐姐心里，装着大事呢。",
+   "tx_clean": "安静点好，散散心。",
+   "expr": "gap",
+   "fx": "hearts",
+   "tone": "soft",
+   "next": "c483"
+  },
+  "c483": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "篝火晚会。烤串滋滋冒油，星星铺满天幕。",
+   "expr": "normal",
+   "next": "c484"
+  },
+  "c484": {
+   "bg": "beach",
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "烤串好啦！韦碣哥哥张嘴，我喂你！",
+   "expr": "swim",
+   "fx": "hearts",
+   "next": "c485"
+  },
+  "c485": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "唐小棠举着烤串凑过来，眼睛亮晶晶。点按心跳。",
+   "tx_clean": "唐小棠递过烤串。点按心跳。",
+   "expr": "gap",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "qte": {
+    "kind": "tap",
+    "label": "点按喂烤串"
+   },
+   "next": "c486"
+  },
+  "c486": {
+   "bg": "beach",
+   "who": "su",
+   "sp": "苏小满",
+   "tx": "家人们！篝火晚会！榜一大哥被六位大小姐包围，夯爆了！",
+   "expr": "swim",
+   "dm": [
+    "篝火晚会",
+    "夯爆了",
+    "含人量爆表"
+   ],
+   "stats": {
+    "hot": 30,
+    "favor": 9999
+   },
+   "next": "c487"
+  },
+  "c487": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "篝火旁，六位大小姐同时伸手，要牵章韦碣的手。",
+   "expr": "shock",
+   "dm": [
+    "六只手！",
+    "牵谁",
+    "修罗场篝火版"
+   ],
+   "choices": [
+    {
+     "label": "全部牵，叠罗汉",
+     "next": "c488"
+    },
+    {
+     "label": "严肃装死",
+     "next": "c490"
+    },
+    {
+     "label": "曼波咒语",
+     "next": "c492"
+    }
+   ]
+  },
+  "c488": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "六只手叠在一起，章韦碣的手在最下面。篝火都脸红了。",
+   "expr": "love",
+   "fx": "hearts",
+   "next": "c489"
+  },
+  "c489": {
+   "bg": "beach",
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "合同补充：手，共享。不许反悔。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c494"
+  },
+  "c490": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "章韦碣往沙滩上一躺，严肃装死。星星真好看。",
+   "expr": "normal",
+   "next": "c491"
+  },
+  "c491": {
+   "bg": "beach",
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "装死也这么稳。心跳我测了，为我们跳的。",
+   "expr": "love",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c494"
+  },
+  "c492": {
+   "bg": "beach",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "哈基米南北绿豆，曼波曼波。",
+   "expr": "cool",
+   "next": "c493"
+  },
+  "c493": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "全员跟着唱，外国游客在远处也跟着曼波。",
+   "expr": "shock",
+   "dm": [
+    "曼波篝火版",
+    "全员被控"
+   ],
+   "stats": {
+    "favor": 9999,
+    "hot": 20
+   },
+   "next": "c494"
+  },
+  "c494": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "这时，海面传来呼救声。一艘小艇漂在远处，没油了。",
+   "expr": "shock",
+   "fx": "shake",
+   "next": "c495"
+  },
+  "c495": {
+   "bg": "beach",
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "救命啊！我陆天骄的艇没油了！谁来救我！",
+   "expr": "cry",
+   "dm": [
+    "陆天骄漂流",
+    "你已急哭",
+    "西装下海"
+   ],
+   "next": "c496"
+  },
+  "c496": {
+   "bg": "beach",
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "哈哈哈！陆天骄穿西装下海！还租艇没油！",
+   "expr": "swim",
+   "next": "c497"
+  },
+  "c497": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "陆天骄西装湿透，抱着救生圈漂流，手机举得老高打电话求救。",
+   "expr": "shock",
+   "next": "c498"
+  },
+  "c498": {
+   "bg": "beach",
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "清晏！救我！我为你租的艇！我穿西装来的！",
+   "expr": "cry",
+   "stats": {
+    "lu": 20
+   },
+   "next": "c499"
+  },
+  "c499": {
+   "bg": "beach",
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "陆天骄，婚约我迟早退。你先学会游泳吧。",
+   "expr": "angry",
+   "next": "c4100"
+  },
+  "c4100": {
+   "bg": "beach",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "派救援艇去吧。别真出事。记我账上。",
+   "expr": "normal",
+   "next": "c4101"
+  },
+  "c4101": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "救援艇出发。工作人员对章韦碣九十度鞠躬：“岛主，马上办！”",
+   "expr": "shock",
+   "fx": "sparkle",
+   "dm": [
+    "岛主？！",
+    "整座岛是他的",
+    "卧虎藏龙"
+   ],
+   "next": "c4102"
+  },
+  "c4102": {
+   "bg": "beach",
+   "who": "su",
+   "sp": "苏小满",
+   "tx": "家人们！！这座岛！这艘游艇！都是榜一大哥的私产！",
+   "expr": "shock",
+   "stats": {
+    "asset": 1,
+    "hot": 50,
+    "favor": 9999
+   },
+   "next": "c4103"
+  },
+  "c4103": {
+   "bg": "beach",
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "难怪你不慌。韦碣，你到底还有多少秘密？",
+   "expr": "love",
+   "fx": "hearts",
+   "next": "c4104"
+  },
+  "c4104": {
+   "bg": "beach",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "不多。五十亿，几栋楼，一座岛，一艘艇。躺平的人生。",
+   "expr": "cool",
+   "next": "c4105"
+  },
+  "c4105": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "陆天骄被捞上岸，湿淋淋地裹着毛巾，破防急哭。",
+   "expr": "cry",
+   "next": "c4106"
+  },
+  "c4106": {
+   "bg": "beach",
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "凭什么！我租艇漂流，他坐拥海岛！三十年河东……",
+   "expr": "cry",
+   "stats": {
+    "lu": 20
+   },
+   "next": "c4107"
+  },
+  "c4107": {
+   "bg": "beach",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "陆天骄裹着毛巾发抖。六位大小姐看着你，等你发话。",
+   "expr": "normal",
+   "choices": [
+    {
+     "label": "请他喝姜汤",
+     "next": "c4108"
+    },
+    {
+     "label": "爱你老己，明天见",
+     "next": "c4110"
+    },
+    {
+     "label": "冷不丁梆梆两拳",
+     "next": "c4112"
+    }
+   ]
+  },
+  "c4108": {
+   "bg": "beach",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "给他姜汤。岛上消费，免单。别感冒。",
+   "expr": "normal",
+   "next": "c4109"
+  },
+  "c4109": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "陆天骄捧着姜汤，哭得更大声了。这叫格局。",
+   "expr": "cry",
+   "dm": [
+    "格局打开",
+    "你已急哭"
+   ],
+   "stats": {
+    "favor": 9999,
+    "lu": 10
+   },
+   "next": "c4114"
+  },
+  "c4110": {
+   "bg": "beach",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "爱你老己，明天见。陆少，回家洗洗睡吧。",
+   "expr": "cool",
+   "next": "c4111"
+  },
+  "c4111": {
+   "bg": "beach",
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "他又无视我！我陆少不要面子的吗！",
+   "expr": "cry",
+   "stats": {
+    "favor": 9999,
+    "lu": 20
+   },
+   "next": "c4114"
+  },
+  "c4112": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "章韦碣冷不丁梆梆两拳，打在沙滩抱枕上。气势拉满。",
+   "expr": "cool",
+   "fx": "shake",
+   "next": "c4113"
+  },
+  "c4113": {
+   "bg": "beach",
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "他生气了！为了我们！夯爆了！",
+   "expr": "love",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999,
+    "lu": 10
+   },
+   "next": "c4114"
+  },
+  "c4114": {
+   "bg": "beach",
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "莫欺少年穷！你们给我等着！阿嚏！",
+   "expr": "cry",
+   "fx": "shake",
+   "next": "c4115"
+  },
+  "c4115": {
+   "bg": "beach",
+   "who": "none",
+   "sp": "",
+   "tx": "陆天骄打着喷嚏被送走。情敌破防值，蹭蹭上涨。",
+   "expr": "normal",
+   "stats": {
+    "lu": 10
+   },
+   "next": "c4116"
+  },
+  "c4116": {
+   "bg": "living",
+   "who": "none",
+   "sp": "",
+   "tx": "回到海岛别墅。月光洒进客厅，六位大小姐围着沙发。",
+   "expr": "normal",
+   "next": "c4117"
+  },
+  "c4117": {
+   "bg": "living",
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "海岛是你的，游艇是你的。你这个人，也是我的。",
+   "expr": "love",
+   "fx": "hearts",
+   "tone": "soft",
+   "next": "c4118"
+  },
+  "c4118": {
+   "bg": "living",
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "明天涂防晒，还是我来。不许找别人。",
+   "expr": "love",
+   "tone": "soft",
+   "next": "c4119"
+  },
+  "c4119": {
+   "bg": "living",
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "温泉的事……不许忘。我的歌，只唱给你。",
+   "expr": "shy",
+   "tone": "soft",
+   "next": "c4120"
+  },
+  "c4120": {
+   "bg": "living",
+   "who": "xu",
+   "sp": "许曼柔",
+   "tx": "韦碣，姐姐今晚睡你隔壁。阳台夜话，老规矩。",
+   "tx_clean": "姐姐住隔壁，有事喊我。",
+   "expr": "gap",
+   "fx": "hearts",
+   "tone": "soft",
+   "next": "c4121"
+  },
+  "c4121": {
+   "bg": "living",
+   "who": "sys",
+   "sp": "系统",
+   "tx": "第四章结算：好感+9999，热搜爆了，资产曝光+1，挖墙角进度+5%。",
+   "expr": "normal",
+   "fx": "stamp",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c4122"
+  },
+  "c4122": {
+   "bg": "living",
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我只是来晒个太阳。怎么岛也曝光了，人也更爱我了。",
+   "expr": "shock",
+   "next": "c4123"
+  },
+  "c4123": {
+   "bg": "living",
+   "who": "none",
+   "sp": "",
+   "tx": "下一章，豪门晚宴。深夜独处，修罗场再升级。",
+   "expr": "normal",
+   "fx": "sparkle",
+   "next": "c501"
+  }
+ }
+}

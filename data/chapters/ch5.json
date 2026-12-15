@@ -1,0 +1,1488 @@
+{
+ "nodes": {
+  "c501": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "豪门晚宴。水晶灯亮得晃眼，长桌尽头，章母端着一碗丝瓜汤，目光如炬。",
+   "expr": "normal",
+   "chapter": "第五章 · 豪门晚宴",
+   "fx": "sparkle",
+   "dm": [
+    "丝瓜汤文学来了",
+    "催婚现场直播"
+   ],
+   "next": "c502"
+  },
+  "c502": {
+   "bg": "banquet",
+   "sp": "章母",
+   "who": "elder",
+   "tx": "韦碣，妈炖了丝瓜汤。喝了这碗汤，今年必须把婚结了。",
+   "expr": "smug",
+   "next": "c503"
+  },
+  "c503": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "妈，我才二十六。这汤……怎么喝出了相亲的味道。",
+   "expr": "normal",
+   "next": "c504"
+  },
+  "c504": {
+   "bg": "banquet",
+   "sp": "章母",
+   "who": "elder",
+   "tx": "丝瓜清热，汤里全是妈的心意。谁先喝，谁就是我儿媳妇。",
+   "expr": "love",
+   "fx": "hearts",
+   "next": "c505"
+  },
+  "c505": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "一句话，满桌亲戚的筷子全停了。这哪是汤，这是豪门入场券。",
+   "expr": "normal",
+   "dm": [
+    "一碗汤定儿媳",
+    "含人量瞬间拉满"
+   ],
+   "next": "c506"
+  },
+  "c506": {
+   "bg": "banquet",
+   "sp": "二舅妈",
+   "who": "none",
+   "tx": "二舅妈嗑着瓜子，上下打量章韦碣的旧西装。",
+   "expr": "smug",
+   "next": "c507"
+  },
+  "c507": {
+   "bg": "banquet",
+   "sp": "二舅妈",
+   "who": "none",
+   "tx": "韦碣啊，听说你工资四千八？这年头，四千八连这桌菜的零头都不够。",
+   "expr": "smug",
+   "next": "c508"
+  },
+  "c508": {
+   "bg": "banquet",
+   "sp": "表哥",
+   "who": "none",
+   "tx": "表哥晃着车钥匙，笑得很大声。",
+   "expr": "smug",
+   "next": "c509"
+  },
+  "c509": {
+   "bg": "banquet",
+   "sp": "表哥",
+   "who": "none",
+   "tx": "我新提的车八十万。韦碣，要不来我公司当保安？月薪五千，比你现在强。",
+   "expr": "smug",
+   "dm": [
+    "势利亲戚登场",
+    "你已急哭预备"
+   ],
+   "next": "c510"
+  },
+  "c510": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "不用了。我躺平挺好，工资四千八，快乐无价。",
+   "expr": "cool",
+   "next": "c511"
+  },
+  "c511": {
+   "bg": "banquet",
+   "sp": "章母",
+   "who": "elder",
+   "tx": "都少说两句。韦碣，汤凉了，赶紧喝，喝完妈给你介绍对象。",
+   "expr": "angry",
+   "next": "c512"
+  },
+  "c512": {
+   "bg": "banquet",
+   "sp": "系统",
+   "who": "sys",
+   "tx": "叮！魅力溢出系统提示：越拒绝，好感涨得越离谱。今晚，修罗场预定。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c513"
+  },
+  "c513": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "这碗丝瓜汤，我该怎么接？",
+   "expr": "normal",
+   "choices": [
+    {
+     "label": "严肃装死，趴桌不动",
+     "next": "c514"
+    },
+    {
+     "label": "端碗就喝，一口闷",
+     "next": "c516"
+    },
+    {
+     "label": "哈基米南北绿豆，曼波曼波",
+     "next": "c518"
+    }
+   ]
+  },
+  "c514": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "我……突然有点困。",
+   "expr": "normal",
+   "next": "c515"
+  },
+  "c515": {
+   "bg": "banquet",
+   "sp": "章母",
+   "who": "elder",
+   "tx": "装死也得结婚！这招你用了八年了！",
+   "expr": "angry",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "dm": [
+    "装死被识破",
+    "亲妈最懂他"
+   ],
+   "next": "c520"
+  },
+  "c516": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "妈炖的汤，必须一口闷。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "c517"
+  },
+  "c517": {
+   "bg": "banquet",
+   "sp": "章母",
+   "who": "elder",
+   "tx": "好儿子！喝了汤，儿媳妇马上到！",
+   "expr": "love",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c520"
+  },
+  "c518": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "哈基米南北绿豆，曼波曼波。",
+   "expr": "cool",
+   "next": "c519"
+  },
+  "c519": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "满桌亲戚不由自主跟着哼。章母的催婚节奏，当场被咒语带偏。",
+   "expr": "normal",
+   "dm": [
+    "曼波曼波！",
+    "催婚被控场"
+   ],
+   "stats": {
+    "favor": 9999,
+    "hot": 30
+   },
+   "next": "c520"
+  },
+  "c520": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "就在这时，宴会厅大门被推开。六道身影，礼服加身，气场全开。",
+   "expr": "normal",
+   "fx": "sparkle",
+   "dm": [
+    "六位大小姐驾到",
+    "礼服杀疯了"
+   ],
+   "next": "c521"
+  },
+  "c521": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "二舅妈的瓜子，掉进了汤里。表哥的车钥匙，不晃了。",
+   "expr": "shock",
+   "next": "c522"
+  },
+  "c522": {
+   "bg": "banquet",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "阿姨好。我是沈清晏。韦碣的领带歪了，我来帮他系。",
+   "expr": "dress",
+   "tx_clean": "阿姨好。我是沈清晏。韦碣，我帮你整理一下领带。",
+   "tone": "soft",
+   "next": "c523"
+  },
+  "c523": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "冷艳总裁当众俯身，指尖擦过他的喉结，系领带的动作慢得像在宣誓主权。",
+   "expr": "dress",
+   "tx_clean": "沈清晏帮他整理领带。长按稳住。",
+   "qte": {
+    "kind": "hold",
+    "label": "长按系领带"
+   },
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "dm": [
+    "总裁亲自系领带",
+    "这距离太近了"
+   ],
+   "next": "c524"
+  },
+  "c524": {
+   "bg": "banquet",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "在公司我骂哭过高管。在你面前，我只想撒娇。……不许躲。",
+   "expr": "gap",
+   "tx_clean": "在公司他们都怕我。在你面前，我最安心。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c525"
+  },
+  "c525": {
+   "bg": "banquet",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "阿姨，我是林晚晴，医生。这碗丝瓜汤，我先替韦碣尝尝温度。",
+   "expr": "dress",
+   "tone": "soft",
+   "next": "c526"
+  },
+  "c526": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "温柔医生舀起一勺，吹凉，递到他唇边，眼神温柔得能溺死人。",
+   "expr": "dress",
+   "tx_clean": "林晚晴把汤递过来。点按喝汤。",
+   "qte": {
+    "kind": "tap",
+    "label": "点按喝汤"
+   },
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "dm": [
+    "喂汤名场面",
+    "占有欲拉满"
+   ],
+   "next": "c527"
+  },
+  "c527": {
+   "bg": "banquet",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "好喝吗？以后你的汤，只能喝我炖的。别人炖的，我会吃醋的。",
+   "expr": "gap",
+   "tx_clean": "好喝吗？以后我常给你炖汤。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c528"
+  },
+  "c528": {
+   "bg": "banquet",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "阿姨好，我是姜星遥。……韦碣，我礼服拉链卡住了，你帮我看看。",
+   "expr": "dress",
+   "tx_clean": "阿姨好，我是姜星遥。韦碣，你陪我去阳台透透气。",
+   "tone": "flustered",
+   "next": "c529"
+  },
+  "c529": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "傲娇大明星拽着他的袖口，躲到他身后，小声嘀咕人好多、她社恐。",
+   "expr": "dress",
+   "tx_clean": "姜星遥站在他身边。长按稳住。",
+   "qte": {
+    "kind": "hold",
+    "label": "长按护住她"
+   },
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20,
+    "hot": 30
+   },
+   "dm": [
+    "明星社恐实锤",
+    "只黏他一个"
+   ],
+   "next": "c530"
+  },
+  "c530": {
+   "bg": "banquet",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "才、才不是黏你。就是……你身边最安全。不许走开。",
+   "expr": "shy",
+   "tx_clean": "你身边最安全。不许走开。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c531"
+  },
+  "c531": {
+   "bg": "banquet",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "阿姨好！我是苏小满，直播间的家人们都在看哦！榜一大哥，牵手！",
+   "expr": "dress",
+   "tone": "soft",
+   "next": "c532"
+  },
+  "c532": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "甜妹主播十指相扣牵住他，脸颊贴过来比心，直播间瞬间沸腾。",
+   "expr": "dress",
+   "tx_clean": "苏小满牵住他的手。长按牵手。",
+   "qte": {
+    "kind": "hold",
+    "label": "长按牵手"
+   },
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20,
+    "hot": 50
+   },
+   "dm": [
+    "直播间炸了",
+    "夯爆了"
+   ],
+   "next": "c533"
+  },
+  "c533": {
+   "bg": "banquet",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "（御姐音）谁敢欺负我榜一大哥，我下播跟他对线。……（甜妹音）阿姨，人家超乖的。",
+   "expr": "gap",
+   "tone": "gap",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c534"
+  },
+  "c534": {
+   "bg": "banquet",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "阿姨好，顾令仪，律师。关于韦碣的婚事，我拟了合同，第七条——他归我管。",
+   "expr": "dress",
+   "tx_clean": "阿姨好，顾令仪，律师。韦碣的事，我都帮他打理。",
+   "tone": "soft",
+   "next": "c535"
+  },
+  "c535": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "禁欲律师摘下金丝眼镜，壁咚在罗马柱边，呼吸近得能听见心跳。",
+   "expr": "dress",
+   "tx_clean": "顾令仪走近一步。点按心跳。",
+   "qte": {
+    "kind": "tap",
+    "label": "点按心跳"
+   },
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "dm": [
+    "律师壁咚",
+    "禁欲系破功"
+   ],
+   "next": "c536"
+  },
+  "c536": {
+   "bg": "banquet",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "看见我摘眼镜样子的，你是第一个。合同终身有效，不许反悔。",
+   "expr": "gap",
+   "tx_clean": "我的事都交给你。说好了，不许反悔。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c537"
+  },
+  "c537": {
+   "bg": "banquet",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "阿姨！我是小棠，韦碣哥哥的青梅！抱抱！让我揉揉头发！",
+   "expr": "dress",
+   "tone": "soft",
+   "next": "c538"
+  },
+  "c538": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "元气青梅扑进怀里揉乱他的头发，虎牙一露，护短气场全开。",
+   "expr": "dress",
+   "tx_clean": "唐小棠扑过来打招呼。滑动屏幕。",
+   "qte": {
+    "kind": "swipe",
+    "label": "滑动揉头发"
+   },
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "dm": [
+    "青梅扑抱",
+    "暗恋十年"
+   ],
+   "next": "c539"
+  },
+  "c539": {
+   "bg": "banquet",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "谁敢说我韦碣哥哥四千八，我第一个不答应！他可是——哼，不告诉你们。",
+   "expr": "angry",
+   "tone": "gap",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c540"
+  },
+  "c540": {
+   "bg": "banquet",
+   "sp": "章母",
+   "who": "elder",
+   "tx": "哎哟，这六个姑娘，一个比一个俊。丝瓜汤就一碗，谁喝？",
+   "expr": "shock",
+   "fx": "sparkle",
+   "next": "c541"
+  },
+  "c541": {
+   "bg": "banquet",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "妈，这碗汤我喝。沈氏集团的嫁妆，我都带来了。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "next": "c542"
+  },
+  "c542": {
+   "bg": "banquet",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "妈，我喝。我能照顾韦碣一辈子，体检报告我都包了。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "next": "c543"
+  },
+  "c543": {
+   "bg": "banquet",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "妈！我、我也喝！我推了三场演唱会，就为这碗汤！",
+   "expr": "shy",
+   "tone": "flustered",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10,
+    "hot": 30
+   },
+   "next": "c544"
+  },
+  "c544": {
+   "bg": "banquet",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "妈！家人们作证，这碗汤我先干为敬！",
+   "expr": "love",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10,
+    "hot": 30
+   },
+   "dm": [
+    "抢汤大战",
+    "全员喊妈"
+   ],
+   "next": "c545"
+  },
+  "c545": {
+   "bg": "banquet",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "妈。合同我都签好了，喝汤只是走个流程。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "next": "c546"
+  },
+  "c546": {
+   "bg": "banquet",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "妈——！我从小就喊您妈，这碗汤必须是我！",
+   "expr": "love",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "next": "c547"
+  },
+  "c547": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "六双手同时伸向一碗丝瓜汤。章母笑得合不拢嘴，亲戚们下巴掉了一地。",
+   "expr": "shock",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 30
+   },
+   "dm": [
+    "六人抢一碗汤",
+    "这含人量绝了"
+   ],
+   "next": "c548"
+  },
+  "c548": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "妈，您这汤……是下了什么蛊吗。",
+   "expr": "shock",
+   "next": "c549"
+  },
+  "c549": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "一碗汤，六个人抢。我怎么办？",
+   "expr": "normal",
+   "choices": [
+    {
+     "label": "再炖六碗，人人有份",
+     "next": "c550"
+    },
+    {
+     "label": "严肃装死，汤遁",
+     "next": "c552"
+    },
+    {
+     "label": "爱你老己，明天见",
+     "next": "c554"
+    }
+   ]
+  },
+  "c550": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "妈，再炖六碗。人人有份，不许抢。",
+   "expr": "cool",
+   "next": "c551"
+  },
+  "c551": {
+   "bg": "banquet",
+   "sp": "章母",
+   "who": "elder",
+   "tx": "好！六碗汤，六个儿媳妇，妈全都要！",
+   "expr": "love",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "dm": [
+    "亲妈全都要",
+    "格局打开了"
+   ],
+   "next": "c556"
+  },
+  "c552": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "我去厨房看看火。你们先聊。",
+   "expr": "normal",
+   "next": "c553"
+  },
+  "c553": {
+   "bg": "banquet",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "跑什么。回来，坐我旁边。",
+   "expr": "gap",
+   "tx_clean": "回来，坐我旁边。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c556"
+  },
+  "c554": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "爱你老己，明天见。我先去阳台透气。",
+   "expr": "cool",
+   "next": "c555"
+  },
+  "c555": {
+   "bg": "banquet",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "不许跑！韦碣哥哥，汤还没喝完呢！",
+   "expr": "love",
+   "stats": {
+    "favor": 9999
+   },
+   "dm": [
+    "爱你老己",
+    "被青梅逮住"
+   ],
+   "next": "c556"
+  },
+  "c556": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "就在这时，宴会厅大屏亮起——集团年度财报发布会，全国直播。",
+   "expr": "normal",
+   "fx": "sparkle",
+   "dm": [
+    "年报直播",
+    "要揭底了"
+   ],
+   "next": "c557"
+  },
+  "c557": {
+   "bg": "banquet",
+   "sp": "主持人",
+   "who": "none",
+   "tx": "主持人声音发颤：本集团实际控制人，持股百分之百，身家——五十亿。",
+   "expr": "shock",
+   "next": "c558"
+  },
+  "c558": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "大屏上，章韦碣的照片缓缓放大。黑框眼镜，红黄条纹领带。",
+   "expr": "shock",
+   "fx": "shake",
+   "next": "c559"
+  },
+  "c559": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "二舅妈的瓜子撒了一桌。表哥的车钥匙，啪嗒掉在地上。",
+   "expr": "shock",
+   "dm": [
+    "五十亿曝光",
+    "亲戚傻眼"
+   ],
+   "next": "c560"
+  },
+  "c560": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "……本来想以四千八的身份跟你们相处。换来的却是疏远。",
+   "expr": "cool",
+   "next": "c561"
+  },
+  "c561": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "不装了。我摊牌了。五十亿，是我。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "stats": {
+    "asset": 1,
+    "favor": 9999,
+    "hot": 50
+   },
+   "next": "c562"
+  },
+  "c562": {
+   "bg": "banquet",
+   "sp": "系统",
+   "who": "sys",
+   "tx": "叮！资产曝光度拉满！卧虎藏龙，今晚全曝光。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "c563"
+  },
+  "c563": {
+   "bg": "banquet",
+   "sp": "二舅妈",
+   "who": "none",
+   "tx": "韦碣啊，二舅妈早就看出来了，你这孩子，打小就出息！",
+   "expr": "love",
+   "next": "c564"
+  },
+  "c564": {
+   "bg": "banquet",
+   "sp": "表哥",
+   "who": "none",
+   "tx": "哥！亲哥！我那八十万的车，给您当玩具车都嫌寒碜！",
+   "expr": "cry",
+   "dm": [
+    "势利亲戚变脸",
+    "预制深情，拉完了"
+   ],
+   "next": "c565"
+  },
+  "c565": {
+   "bg": "banquet",
+   "sp": "章母",
+   "who": "elder",
+   "tx": "五十亿？！儿子，你瞒得妈好苦！……那儿媳妇更得抓紧了！",
+   "expr": "shock",
+   "next": "c566"
+  },
+  "c566": {
+   "bg": "banquet",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "阿姨放心。五十亿也好，四千八也好，我要的都是他这个人。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c567"
+  },
+  "c567": {
+   "bg": "banquet",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "我们早就知道了。喜欢他，从来不是因为钱。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c568"
+  },
+  "c568": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "听见没。这才叫含人量。",
+   "expr": "cool",
+   "dm": [
+    "含人量999%",
+    "夯爆了"
+   ],
+   "next": "c569"
+  },
+  "c569": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "宴会厅门再次被推开。许曼柔一袭旗袍式长裙，扶着微微隆起的小腹，缓缓走来。",
+   "expr": "pregnant",
+   "fx": "hearts",
+   "dm": [
+    "曼柔姐姐来了",
+    "孕肚藏不住了"
+   ],
+   "next": "c570"
+  },
+  "c570": {
+   "bg": "banquet",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "阿姨好。韦碣，姐姐来晚了。这碗丝瓜汤，能给姐姐留一口吗？",
+   "expr": "pregnant",
+   "tx_clean": "阿姨好。韦碣，姐姐来晚了。",
+   "tone": "soft",
+   "next": "c571"
+  },
+  "c571": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "她凑近耳边，声音成熟慵懒，指尖轻轻搭在他手背上。",
+   "expr": "pregnant",
+   "tx_clean": "许曼柔笑着打招呼。点按心跳。",
+   "qte": {
+    "kind": "tap",
+    "label": "点按心跳"
+   },
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 30
+   },
+   "dm": [
+    "少妇姐姐出场",
+    "六人集体警觉"
+   ],
+   "next": "c572"
+  },
+  "c572": {
+   "bg": "banquet",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "宝宝今天踢我了。他好像知道，爸爸在这里。",
+   "expr": "pregnant",
+   "tx_clean": "宝宝今天很乖。他好像知道，你在这里。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c573"
+  },
+  "c573": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "话音未落，一个西装革履的男人大步走进来，满脸得意。",
+   "expr": "smug",
+   "next": "c574"
+  },
+  "c574": {
+   "bg": "banquet",
+   "sp": "曼柔老公",
+   "who": "husband",
+   "tx": "曼柔！我出差回来了！听说你怀孕了？哈哈，我要当爸爸了！",
+   "expr": "smug",
+   "fx": "sparkle",
+   "next": "c575"
+  },
+  "c575": {
+   "bg": "banquet",
+   "sp": "曼柔老公",
+   "who": "husband",
+   "tx": "各位，我老婆怀了我的孩子！今晚双喜临门，我请客！",
+   "expr": "smug",
+   "dm": [
+    "他还得意呢",
+    "大型社死现场"
+   ],
+   "next": "c576"
+  },
+  "c576": {
+   "bg": "banquet",
+   "sp": "曼柔老公",
+   "who": "husband",
+   "tx": "还有你，章韦碣？四千八的邻居？离我老婆远点，听见没？",
+   "expr": "angry",
+   "next": "c577"
+  },
+  "c577": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "……你确定，要当众聊这个？",
+   "expr": "cool",
+   "next": "c578"
+  },
+  "c578": {
+   "bg": "banquet",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "老公——不，前夫。你听好了。",
+   "expr": "cool",
+   "tone": "soft",
+   "next": "c579"
+  },
+  "c579": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "全场安静。许曼柔摘下婚戒，放在长桌上，声音不大，却字字清楚。",
+   "expr": "shock",
+   "fx": "shake",
+   "dm": [
+    "摘婚戒了",
+    "名场面来了"
+   ],
+   "next": "c580"
+  },
+  "c580": {
+   "bg": "banquet",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "孩子，不是你的。是章韦碣的。",
+   "expr": "pregnant",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 30,
+    "hot": 50
+   },
+   "next": "c581"
+  },
+  "c581": {
+   "bg": "banquet",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "你一年回来两次，只给钱，不给陪伴。这婚，我离了。",
+   "expr": "cool",
+   "stats": {
+    "wall": 10,
+    "favor": 9999
+   },
+   "next": "c582"
+  },
+  "c582": {
+   "bg": "banquet",
+   "sp": "系统",
+   "who": "sys",
+   "tx": "叮！挖墙角进度拉满！许曼柔，正式选择章韦碣。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "dm": [
+    "挖墙角拉满",
+    "姐姐选了他"
+   ],
+   "next": "c583"
+  },
+  "c583": {
+   "bg": "banquet",
+   "sp": "曼柔老公",
+   "who": "husband",
+   "tx": "什、什么？！我炫耀了半天，孩子不是我的？！",
+   "expr": "shock",
+   "fx": "shake",
+   "next": "c584"
+  },
+  "c584": {
+   "bg": "banquet",
+   "sp": "曼柔老公",
+   "who": "husband",
+   "tx": "曼柔，你、你不能这样……我的面子……",
+   "expr": "cry",
+   "next": "c585"
+  },
+  "c585": {
+   "bg": "banquet",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "面子是你自己丢的。韦碣，姐姐和宝宝，以后就靠你了。",
+   "expr": "pregnant",
+   "tx_clean": "以后，我和宝宝就靠你了。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c586"
+  },
+  "c586": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "……我躺平的人生，怎么就当爹了。",
+   "expr": "shock",
+   "next": "c587"
+  },
+  "c587": {
+   "bg": "banquet",
+   "sp": "章母",
+   "who": "elder",
+   "tx": "我、我要有孙子了？！曼柔啊，快坐快坐，丝瓜汤给你补补！",
+   "expr": "love",
+   "fx": "hearts",
+   "dm": [
+    "章母乐疯了",
+    "孙子有着落了"
+   ],
+   "next": "c588"
+  },
+  "c588": {
+   "bg": "banquet",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "……怀孕了不起啊。韦碣，今晚我们也谈谈孩子的事。",
+   "expr": "gap",
+   "tx_clean": "韦碣，今晚我们也谈谈以后的事。",
+   "tone": "flustered",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c589"
+  },
+  "c589": {
+   "bg": "banquet",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "危机感拉满。看来，我也得抓紧了。",
+   "expr": "gap",
+   "tx_clean": "看来，我也得抓紧了。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c590"
+  },
+  "c590": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "当爹的消息砸下来，我先说什么？",
+   "expr": "normal",
+   "choices": [
+    {
+     "label": "严肃认领，扶她坐下",
+     "next": "c591"
+    },
+    {
+     "label": "推眼镜，镇定全场",
+     "next": "c593"
+    },
+    {
+     "label": "哈基米南北绿豆，曼波曼波",
+     "next": "c595"
+    }
+   ]
+  },
+  "c591": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "曼柔姐，坐。孩子，我认。你，我也认。",
+   "expr": "cool",
+   "fx": "hearts",
+   "next": "c592"
+  },
+  "c592": {
+   "bg": "banquet",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "……这句话，姐姐等了好久。",
+   "expr": "pregnant",
+   "tx_clean": "这句话，我等了好久。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c597"
+  },
+  "c593": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "都坐下。五十亿养个娃，绰绰有余。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "c594"
+  },
+  "c594": {
+   "bg": "banquet",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "霸气。合同我来拟，抚养条款我全包。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c597"
+  },
+  "c595": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "哈基米南北绿豆，曼波曼波。宝宝，先学这个。",
+   "expr": "cool",
+   "next": "c596"
+  },
+  "c596": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "许曼柔笑出声，摸着小腹。全场紧绷的气氛，瞬间化开。",
+   "expr": "pregnant",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "dm": [
+    "曼波胎教",
+    "全场化了"
+   ],
+   "next": "c597"
+  },
+  "c597": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "这时，陆天骄捧着玫瑰冲进来，西装笔挺，自我感觉良好。",
+   "expr": "smug",
+   "dm": [
+    "陆天骄登场",
+    "傻叉情敌来了"
+   ],
+   "next": "c598"
+  },
+  "c598": {
+   "bg": "banquet",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "清晏！我们两家联姻，今晚就当众宣布吧！我陆少，配你绰绰有余！",
+   "expr": "smug",
+   "fx": "sparkle",
+   "next": "c599"
+  },
+  "c599": {
+   "bg": "banquet",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "陆天骄，你来得正好。婚约，取消。",
+   "expr": "cool",
+   "tone": "soft",
+   "next": "c5100"
+  },
+  "c5100": {
+   "bg": "banquet",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "什、什么？！我可是你的未婚夫！",
+   "expr": "shock",
+   "fx": "shake",
+   "next": "c5101"
+  },
+  "c5101": {
+   "bg": "banquet",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "未婚夫？我的未婚夫，坐在那里喝丝瓜汤。章韦碣，这辈子我只嫁他。",
+   "expr": "love",
+   "tx_clean": "我的心意，早就定了。章韦碣，这辈子我只选他。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20,
+    "lu": 30
+   },
+   "next": "c5102"
+  },
+  "c5102": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "沈清晏当众把婚约文件撕成两半，纸片落在陆天骄头上。",
+   "expr": "shock",
+   "fx": "shake",
+   "dm": [
+    "当众退婚",
+    "陆少破防"
+   ],
+   "next": "c5103"
+  },
+  "c5103": {
+   "bg": "banquet",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "他？！一个四千八的……等等，五十亿？！大屏上那是他？！",
+   "expr": "shock",
+   "next": "c5104"
+  },
+  "c5104": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "陆少，租车公司的催款电话，又打到清晏那儿了。",
+   "expr": "cool",
+   "stats": {
+    "lu": 20
+   },
+   "next": "c5105"
+  },
+  "c5105": {
+   "bg": "banquet",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "家人们，我开直播了。今晚，我要官宣一件事。",
+   "expr": "dress",
+   "fx": "sparkle",
+   "stats": {
+    "favor": 9999,
+    "hot": 50
+   },
+   "next": "c5106"
+  },
+  "c5106": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "直播间人数瞬间破千万。绯闻男友的热搜，还挂在榜上。",
+   "expr": "normal",
+   "dm": [
+    "直播官宣",
+    "热搜要爆"
+   ],
+   "next": "c5107"
+  },
+  "c5107": {
+   "bg": "banquet",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "公司安排的绯闻男友，是假的。我心有所属，属的是章韦碣。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "hot": 50,
+    "xiuluo": 20
+   },
+   "next": "c5108"
+  },
+  "c5108": {
+   "bg": "banquet",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "他拒绝我一百次，我就追一百零一次。这辈子，我赖上他了。",
+   "expr": "gap",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c5109"
+  },
+  "c5109": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "热搜第一：姜星遥官宣。热搜第二：章韦碣到底是谁。热搜第三：丝瓜汤。",
+   "expr": "shock",
+   "stats": {
+    "favor": 9999,
+    "hot": 50
+   },
+   "dm": [
+    "热搜三连爆",
+    "丝瓜汤上热搜"
+   ],
+   "next": "c5110"
+  },
+  "c5110": {
+   "bg": "banquet",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "家人们，我也官宣！榜一大哥，我也要嫁！",
+   "expr": "love",
+   "stats": {
+    "favor": 9999,
+    "hot": 30,
+    "xiuluo": 20
+   },
+   "next": "c5111"
+  },
+  "c5111": {
+   "bg": "banquet",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "我也要！青梅竹马，十年了，该转正了！",
+   "expr": "love",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c5112"
+  },
+  "c5112": {
+   "bg": "banquet",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "合同都拟好了。各位，排队签个字吧。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c5113"
+  },
+  "c5113": {
+   "bg": "banquet",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "韦碣，躲不掉了哦。今晚，必须给个说法。",
+   "expr": "gap",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c5114"
+  },
+  "c5114": {
+   "bg": "banquet",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "姐姐带着宝宝，也要一个名分。韦碣，你说呢？",
+   "expr": "pregnant",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c5115"
+  },
+  "c5115": {
+   "bg": "banquet",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "凭什么！我追了三年，联姻也黄了，绯闻也假了，孩子也不是……",
+   "expr": "cry",
+   "fx": "shake",
+   "stats": {
+    "lu": 30
+   },
+   "next": "c5116"
+  },
+  "c5116": {
+   "bg": "banquet",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "章韦碣！你越拒绝，她们越爱你！这是什么邪修功法！",
+   "expr": "cry",
+   "dm": [
+    "你已急哭",
+    "情敌破防值拉满"
+   ],
+   "next": "c5117"
+  },
+  "c5117": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "陆少，哭完记得把玫瑰带走。别浪费。",
+   "expr": "cool",
+   "next": "c5118"
+  },
+  "c5118": {
+   "bg": "banquet",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "三十年河东，三十年河西，莫欺少年穷——呜呜呜！",
+   "expr": "cry",
+   "next": "c5119"
+  },
+  "c5119": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "tx": "陆天骄哭着跑出宴会厅，玫瑰花瓣撒了一路。曼柔前夫紧随其后，抱头痛哭。",
+   "expr": "cry",
+   "stats": {
+    "lu": 30,
+    "favor": 9999
+   },
+   "dm": [
+    "双双破防",
+    "哭跑名场面"
+   ],
+   "next": "c5120"
+  },
+  "c5120": {
+   "bg": "banquet",
+   "sp": "章母",
+   "who": "elder",
+   "tx": "儿子，七个姑娘，妈这丝瓜汤……炖少了啊。",
+   "expr": "shock",
+   "next": "c5121"
+  },
+  "c5121": {
+   "bg": "banquet",
+   "sp": "系统",
+   "who": "sys",
+   "tx": "叮！第五章结算：五十亿全曝光，挖墙角拉满，退婚官宣齐活。终章预告——六人同时求婚，全国直播！",
+   "expr": "cool",
+   "fx": "sparkle",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 30,
+    "hot": 50
+   },
+   "next": "c5122"
+  },
+  "c5122": {
+   "bg": "living",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "我只是想躺平。怎么就躺成全国新郎了。",
+   "expr": "shock",
+   "next": "c5123"
+  },
+  "c5123": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "窗外烟花升起。七位佳人同时看向他，目光灼灼。求婚之夜，即将到来。",
+   "expr": "love",
+   "fx": "hearts",
+   "dm": [
+    "终章预告",
+    "七人求婚"
+   ],
+   "next": "c601"
+  }
+ }
+}

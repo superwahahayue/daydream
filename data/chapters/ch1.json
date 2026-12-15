@@ -1,0 +1,1282 @@
+{
+ "nodes": {
+  "c101": {
+   "bg": "living",
+   "chapter": "第一章《相亲修罗场》",
+   "expr": "normal",
+   "next": "c102",
+   "sp": "",
+   "tx": "周六中午。章韦碣躺在豪宅沙发上，严肃躺平。手机响了。",
+   "who": "none"
+  },
+  "c102": {
+   "bg": "living",
+   "expr": "normal",
+   "next": "c103",
+   "sp": "章韦碣",
+   "tx": "妈，我真不用相亲。我身边……已经有点挤了。",
+   "who": "zhang"
+  },
+  "c103": {
+   "bg": "living",
+   "expr": "normal",
+   "next": "c104",
+   "sp": "",
+   "tx": "电话那头不听。餐厅订好了，姑娘等着呢。不去，就断绝母子关系三天。",
+   "who": "none"
+  },
+  "c104": {
+   "bg": "living",
+   "expr": "angry",
+   "next": "c105",
+   "sp": "沈清晏",
+   "stats": {
+    "xiuluo": 20
+   },
+   "tone": "cold",
+   "tx": "相亲？跟谁？几点？地址发我。",
+   "who": "shen"
+  },
+  "c105": {
+   "bg": "living",
+   "expr": "shock",
+   "next": "c106",
+   "sp": "唐小棠",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "韦碣哥哥去相亲？！我不同意！暗恋十年的人要被抢了！",
+   "who": "tang"
+  },
+  "c106": {
+   "bg": "living",
+   "expr": "cool",
+   "next": "c107",
+   "sp": "章韦碣",
+   "tx": "都别激动。走个过场，十分钟回来。",
+   "who": "zhang"
+  },
+  "c107": {
+   "bg": "living",
+   "dm": [
+    "相亲修罗场预警",
+    "含人量拉满"
+   ],
+   "expr": "smug",
+   "next": "c108",
+   "sp": "苏小满",
+   "stats": {
+    "hot": 30
+   },
+   "tx": "家人们，榜一大哥要去相亲了。这含人量，我必须直播围观。",
+   "who": "su"
+  },
+  "c108": {
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "c109",
+   "sp": "",
+   "tx": "高档餐厅。章韦碣推门进来，黑框眼镜，普通衬衫，低调得像个路人。",
+   "who": "none"
+  },
+  "c109": {
+   "bg": "restaurant",
+   "expr": "smug",
+   "next": "c110",
+   "sp": "相亲对象",
+   "tx": "你就是章韦碣？先说好，我时间很贵。你一个月赚多少？",
+   "who": "gold"
+  },
+  "c110": {
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "c111",
+   "sp": "章韦碣",
+   "tx": "四千八。税后。",
+   "who": "zhang"
+  },
+  "c111": {
+   "bg": "restaurant",
+   "dm": [
+    "4800警告",
+    "预制相亲开场"
+   ],
+   "expr": "shock",
+   "next": "c112",
+   "sp": "相亲对象",
+   "tx": "四千八？！我一支口红都不止这个数。你怎么好意思出来相亲的？",
+   "who": "gold"
+  },
+  "c112": {
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "c113",
+   "sp": "章韦碣",
+   "tx": "我妈逼的。我也觉得咱俩不合适。",
+   "who": "zhang"
+  },
+  "c113": {
+   "bg": "restaurant",
+   "expr": "smug",
+   "next": "c114",
+   "sp": "相亲对象",
+   "tx": "不合适？是我看不上你。服务员，菜单拿来，什么贵点什么。",
+   "who": "gold"
+  },
+  "c114": {
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "c115",
+   "sp": "",
+   "tx": "她专挑最贵的点：澳洲龙虾、黑松露、八二年的拉菲。眼睛都不眨。",
+   "who": "none"
+  },
+  "c115": {
+   "bg": "restaurant",
+   "expr": "smug",
+   "next": "c116",
+   "sp": "相亲对象",
+   "tx": "这一顿，够你两个月工资了吧？心疼吗？",
+   "who": "gold"
+  },
+  "c116": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "c117",
+   "sp": "章韦碣",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "不心疼。你开心就好。",
+   "who": "zhang"
+  },
+  "c117": {
+   "bg": "restaurant",
+   "choices": [
+    {
+     "label": "严肃拒绝",
+     "next": "c1a01"
+    },
+    {
+     "label": "装穷到底",
+     "next": "c1b01"
+    },
+    {
+     "label": "点最便宜的",
+     "next": "c1c01"
+    }
+   ],
+   "sp": "章韦碣",
+   "tx": "她把菜单推过来，下巴抬得老高。如何呢，又能怎？",
+   "who": "zhang"
+  },
+  "c118": {
+   "bg": "restaurant",
+   "expr": "smug",
+   "next": "c119",
+   "sp": "相亲对象",
+   "tx": "哼，穷鬼。我干哥哥马上就到，让你见识见识什么叫成功人士。",
+   "who": "gold"
+  },
+  "c119": {
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "c120",
+   "sp": "",
+   "tx": "门开了。一个男人大摇大摆进来，脖子上挂着大金链子，车钥匙甩得哗哗响。",
+   "who": "none"
+  },
+  "c120": {
+   "bg": "restaurant",
+   "expr": "smug",
+   "next": "c121",
+   "sp": "干哥哥",
+   "tx": "妹妹，谁欺负你了？就他？月薪四千八的那个？",
+   "who": "bro"
+  },
+  "c121": {
+   "bg": "restaurant",
+   "dm": [
+    "干哥哥装逼现场",
+    "大金链子预警"
+   ],
+   "expr": "smug",
+   "next": "c122",
+   "sp": "干哥哥",
+   "tx": "兄弟，不是我说你。没钱，就别学人家相亲。丢人。",
+   "who": "bro"
+  },
+  "c122": {
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "c123",
+   "sp": "章韦碣",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "嗯，你说得对。",
+   "who": "zhang"
+  },
+  "c123": {
+   "bg": "restaurant",
+   "expr": "smug",
+   "next": "c124",
+   "sp": "干哥哥",
+   "tx": "看见没，这表，二十万。这车钥匙，保时捷。你这辈子都摸不着。",
+   "who": "bro"
+  },
+  "c124": {
+   "bg": "restaurant",
+   "expr": "smug",
+   "next": "c125",
+   "sp": "相亲对象",
+   "tx": "干哥哥最厉害了。不像某些人，浑身上下凑不出一万块。",
+   "who": "gold"
+  },
+  "c125": {
+   "bg": "restaurant",
+   "expr": "normal",
+   "fx": "sparkle",
+   "next": "c126",
+   "sp": "",
+   "tx": "就在这时，餐厅大门被推开。高跟鞋声，整齐得像走红毯。",
+   "who": "none"
+  },
+  "c126": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "c127",
+   "sp": "沈清晏",
+   "stats": {
+    "xiuluo": 30
+   },
+   "tone": "cold",
+   "tx": "谁说他凑不出一万块？",
+   "who": "shen"
+  },
+  "c127": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "c128",
+   "sp": "",
+   "tx": "沈清晏，冷艳总裁，白西装黑裙，气场压得全场不敢喘气。",
+   "who": "none"
+  },
+  "c128": {
+   "bg": "restaurant",
+   "expr": "angry",
+   "next": "c129",
+   "sp": "沈清晏",
+   "tone": "cold",
+   "tx": "陆天骄的未婚妻是我。但我的人，谁都不能欺负。",
+   "who": "shen"
+  },
+  "c129": {
+   "bg": "restaurant",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c130",
+   "sp": "沈清晏",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "gap",
+   "tx": "韦碣……人家想你了嘛。刚才开会，他们都怕我，只有你对我好。",
+   "tx_clean": "韦碣，我开完会就赶过来了。",
+   "who": "shen"
+  },
+  "c130": {
+   "bg": "restaurant",
+   "dm": [
+    "总裁撒娇了！",
+    "反差拉满"
+   ],
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c131",
+   "qte": {
+    "kind": "hold",
+    "label": "长按心跳"
+   },
+   "sp": "",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "tx": "沈清晏挽住他的胳膊，整个人贴过来，撒娇得理直气壮。长按心跳，稳住。",
+   "tx_clean": "沈清晏挽住他的胳膊。长按心跳，稳住。",
+   "who": "none"
+  },
+  "c131": {
+   "bg": "restaurant",
+   "expr": "shock",
+   "next": "c132",
+   "sp": "相亲对象",
+   "tx": "她、她是谁？！你不是月薪四千八吗？！",
+   "who": "gold"
+  },
+  "c132": {
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "c133",
+   "sp": "林晚晴",
+   "tone": "soft",
+   "tx": "让让。韦碣，我炖了丝瓜汤，趁热喝。",
+   "who": "lin"
+  },
+  "c133": {
+   "bg": "restaurant",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c134",
+   "sp": "林晚晴",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "soft",
+   "tx": "张嘴，我喂你。嘴角沾到了，我帮你擦。",
+   "tx_clean": "来，喝口汤，趁热。",
+   "who": "lin"
+  },
+  "c134": {
+   "bg": "restaurant",
+   "dm": [
+    "温柔医生上线",
+    "丝瓜汤虽迟但到"
+   ],
+   "expr": "gap",
+   "next": "c135",
+   "qte": {
+    "kind": "tap",
+    "label": "点按心跳"
+   },
+   "sp": "",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "tx": "林晚晴凑得很近，指尖擦过他的嘴角，又顺手测了测他的心跳。点按心跳。",
+   "tx_clean": "林晚晴把汤递过来。点按心跳。",
+   "who": "none"
+  },
+  "c135": {
+   "bg": "restaurant",
+   "expr": "love",
+   "next": "c136",
+   "sp": "林晚晴",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "soft",
+   "tx": "心跳这么快……是因为我吗？以后你的汤，只能喝我炖的。",
+   "tx_clean": "心跳这么快，是汤太烫了吗？以后常给你炖。",
+   "who": "lin"
+  },
+  "c136": {
+   "bg": "restaurant",
+   "expr": "shy",
+   "next": "c137",
+   "sp": "姜星遥",
+   "stats": {
+    "hot": 40
+   },
+   "tone": "flustered",
+   "tx": "别、别看我！我就是路过！才不是专门来找他的！",
+   "who": "jiang"
+  },
+  "c137": {
+   "bg": "restaurant",
+   "expr": "shy",
+   "next": "c138",
+   "sp": "",
+   "tx": "姜星遥，顶流明星，粉金挑染。此刻躲在章韦碣身后，社恐发作。",
+   "who": "none"
+  },
+  "c138": {
+   "bg": "restaurant",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c139",
+   "sp": "姜星遥",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "soft",
+   "tx": "人太多了……借你肩膀靠一下。不许躲，躲了我跟你急。",
+   "tx_clean": "人太多了，借你肩膀靠一下。",
+   "who": "jiang"
+  },
+  "c139": {
+   "bg": "restaurant",
+   "dm": [
+    "傲娇明星破防",
+    "社恐黏人实锤"
+   ],
+   "expr": "gap",
+   "next": "c140",
+   "qte": {
+    "kind": "hold",
+    "label": "长按稳住"
+   },
+   "sp": "",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "tx": "姜星遥靠在他肩上装睡，睫毛轻轻颤。长按稳住，别吵醒她。",
+   "tx_clean": "姜星遥靠在他肩上。长按稳住。",
+   "who": "none"
+  },
+  "c140": {
+   "bg": "restaurant",
+   "dm": [
+    "直播间爆了",
+    "热搜预定"
+   ],
+   "expr": "love",
+   "next": "c141",
+   "sp": "苏小满",
+   "stats": {
+    "hot": 60
+   },
+   "tx": "家人们！相亲修罗场直播中！榜一大哥被六个大小姐包围啦！",
+   "who": "su"
+  },
+  "c141": {
+   "bg": "restaurant",
+   "expr": "gap",
+   "next": "c142",
+   "sp": "苏小满",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "gap",
+   "tx": "（御姐音）刚才那位，月薪四千八怎么了？他躺平的样子，夯爆了。",
+   "tx_clean": "月薪四千八怎么了？他这样就很好。",
+   "who": "su"
+  },
+  "c142": {
+   "bg": "restaurant",
+   "expr": "love",
+   "fx": "hearts",
+   "next": "c143",
+   "sp": "苏小满",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "soft",
+   "tx": "（秒切甜妹音）榜一大哥，牵手手。脸颊比心，贴贴！",
+   "tx_clean": "榜一大哥，牵手手，比个心！",
+   "who": "su"
+  },
+  "c143": {
+   "bg": "restaurant",
+   "dm": [
+    "甜妹贴贴",
+    "下播御姐音警告"
+   ],
+   "expr": "gap",
+   "next": "c144",
+   "qte": {
+    "kind": "hold",
+    "label": "长按牵手"
+   },
+   "sp": "",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "tx": "苏小满牵住他的手，脸颊贴过来比心。长按牵手，别松开。",
+   "tx_clean": "苏小满牵住他的手比心。长按牵手。",
+   "who": "none"
+  },
+  "c144": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "c145",
+   "sp": "顾令仪",
+   "tone": "cold",
+   "tx": "合同第七条：章韦碣归我管。相亲对象，请出示你的资产证明。",
+   "who": "gu"
+  },
+  "c145": {
+   "bg": "restaurant",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c146",
+   "sp": "顾令仪",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "soft",
+   "tx": "怎么，不敢？……韦碣，别动，我摘眼镜给你看。只给你看。",
+   "tx_clean": "韦碣，你没事吧？我来晚了。",
+   "who": "gu"
+  },
+  "c146": {
+   "bg": "restaurant",
+   "dm": [
+    "禁欲律师破功",
+    "壁咚警告"
+   ],
+   "expr": "gap",
+   "next": "c147",
+   "qte": {
+    "kind": "tap",
+    "label": "点按心跳"
+   },
+   "sp": "",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "tx": "顾令仪壁咚过来，摘下金丝眼镜，距离近得能听见呼吸。点按心跳。",
+   "tx_clean": "顾令仪走近一步。点按心跳。",
+   "who": "none"
+  },
+  "c147": {
+   "bg": "restaurant",
+   "expr": "love",
+   "fx": "hearts",
+   "next": "c148",
+   "sp": "唐小棠",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "韦碣哥哥！我来啦！谁欺负你，我跟谁拼命！",
+   "who": "tang"
+  },
+  "c148": {
+   "bg": "restaurant",
+   "dm": [
+    "青梅扑抱",
+    "暗恋十年杀疯了"
+   ],
+   "expr": "gap",
+   "next": "c149",
+   "qte": {
+    "kind": "swipe",
+    "label": "滑动揉头发"
+   },
+   "sp": "",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "tx": "唐小棠扑进他怀里，揉他的头发，虎牙都笑出来了。滑动屏幕，揉回去。",
+   "tx_clean": "唐小棠扑过来打招呼。滑动屏幕。",
+   "who": "none"
+  },
+  "c149": {
+   "bg": "restaurant",
+   "expr": "love",
+   "next": "c150",
+   "sp": "唐小棠",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "soft",
+   "tx": "暗恋你十年了。相亲？先过我这关！",
+   "tx_clean": "认识你十年了。相亲先过我这关！",
+   "who": "tang"
+  },
+  "c150": {
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "c151",
+   "sp": "",
+   "tx": "最后进门的，是许曼柔。旗袍式连衣裙，珍珠耳环，婚戒在指尖闪了一下。",
+   "who": "none"
+  },
+  "c151": {
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "c152",
+   "sp": "许曼柔",
+   "stats": {
+    "xiuluo": 10
+   },
+   "tone": "soft",
+   "tx": "韦碣弟弟，姐姐听说你相亲，特意来看看。",
+   "who": "xu"
+  },
+  "c152": {
+   "bg": "restaurant",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c153",
+   "sp": "许曼柔",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "soft",
+   "tx": "我老家常年出差，家里冷清。弟弟，你说姐姐该不该来抢人？",
+   "tx_clean": "姐姐路过，来看看你相亲顺不顺利。",
+   "who": "xu"
+  },
+  "c153": {
+   "bg": "restaurant",
+   "dm": [
+    "少妇姐姐登场",
+    "六人集体吃醋"
+   ],
+   "expr": "gap",
+   "next": "c154",
+   "qte": {
+    "kind": "tap",
+    "label": "点按心跳"
+   },
+   "sp": "",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 30
+   },
+   "tx": "许曼柔凑近他耳边，声音成熟妩媚，带着慵懒。点按心跳，别露馅。",
+   "tx_clean": "许曼柔笑着打招呼。点按心跳。",
+   "who": "none"
+  },
+  "c154": {
+   "bg": "restaurant",
+   "expr": "shock",
+   "next": "c155",
+   "sp": "相亲对象",
+   "tx": "这、这都是什么人？！他不是月薪四千八吗？！",
+   "who": "gold"
+  },
+  "c155": {
+   "bg": "restaurant",
+   "dm": [
+    "预制修罗场？",
+    "干哥哥嘴硬"
+   ],
+   "expr": "smug",
+   "next": "c156",
+   "sp": "干哥哥",
+   "tx": "妹妹别慌。肯定是他花钱雇的演员！预制修罗场，懂不懂？",
+   "who": "bro"
+  },
+  "c156": {
+   "bg": "restaurant",
+   "choices": [
+    {
+     "label": "严肃装死",
+     "next": "c1d01"
+    },
+    {
+     "label": "全部哄好",
+     "next": "c1e01"
+    },
+    {
+     "label": "曼波咒语",
+     "next": "c1f01"
+    }
+   ],
+   "sp": "章韦碣",
+   "tx": "七个人围着我。餐厅所有人都在看。怎么办？",
+   "who": "zhang"
+  },
+  "c157": {
+   "bg": "restaurant",
+   "dm": [
+    "餐厅是他的？！",
+    "三年前全款"
+   ],
+   "expr": "shock",
+   "next": "c158",
+   "sp": "系统",
+   "tx": "经理鞠躬：章先生！这家餐厅，是您三年前全款买下的啊！",
+   "who": "sys"
+  },
+  "c158": {
+   "bg": "restaurant",
+   "expr": "shock",
+   "next": "c159",
+   "sp": "干哥哥",
+   "tx": "什、什么？！这餐厅是他的？！",
+   "who": "bro"
+  },
+  "c159": {
+   "bg": "restaurant",
+   "expr": "shock",
+   "next": "c160",
+   "sp": "相亲对象",
+   "tx": "三年前……全款买下这家餐厅？！那他得有多少钱？！",
+   "who": "gold"
+  },
+  "c160": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "c161",
+   "sp": "沈清晏",
+   "stats": {
+    "xiuluo": 20
+   },
+   "tone": "cold",
+   "tx": "不多。五十亿而已。他就是喜欢躺平，工资四千八，图个清净。",
+   "who": "shen"
+  },
+  "c161": {
+   "bg": "restaurant",
+   "dm": [
+    "五十亿揭底",
+    "卧虎藏龙"
+   ],
+   "expr": "shock",
+   "next": "c162",
+   "sp": "",
+   "tx": "全餐厅倒吸一口凉气。月薪四千八，身家五十亿。卧虎藏龙。",
+   "who": "none"
+  },
+  "c162": {
+   "bg": "restaurant",
+   "expr": "love",
+   "fx": "hearts",
+   "next": "c163",
+   "sp": "相亲对象",
+   "tone": "soft",
+   "tx": "韦碣哥哥～刚才都是误会嘛。人家其实，第一眼就喜欢你了。",
+   "tx_clean": "韦碣，刚才都是误会。咱们重新认识一下吧。",
+   "who": "gold"
+  },
+  "c163": {
+   "bg": "restaurant",
+   "expr": "gap",
+   "next": "c164",
+   "sp": "相亲对象",
+   "tone": "soft",
+   "tx": "你看我怎么样？要不，今晚去我家坐坐？我给你做饭。",
+   "tx_clean": "要不改天一起吃个饭？我请客。",
+   "who": "gold"
+  },
+  "c164": {
+   "bg": "restaurant",
+   "choices": [
+    {
+     "label": "严肃拒绝",
+     "next": "c1g01"
+    },
+    {
+     "label": "请她自重",
+     "next": "c1h01"
+    },
+    {
+     "label": "转身就走",
+     "next": "c1i01"
+    }
+   ],
+   "sp": "章韦碣",
+   "tx": "变脸比翻书还快。六位大小姐的眼神，已经能杀人了。",
+   "who": "zhang"
+  },
+  "c165": {
+   "bg": "restaurant",
+   "expr": "angry",
+   "next": "c166",
+   "sp": "干哥哥",
+   "tx": "等、等一下！这顿饭我请！服务员，刷卡！让你们看看什么叫实力！",
+   "who": "bro"
+  },
+  "c166": {
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "c167",
+   "sp": "",
+   "tx": "干哥哥掏出卡，潇洒一刷。POS机沉默了三秒。",
+   "who": "none"
+  },
+  "c167": {
+   "bg": "restaurant",
+   "dm": [
+    "余额不足！",
+    "干哥哥破防"
+   ],
+   "expr": "shock",
+   "next": "c168",
+   "sp": "系统",
+   "tx": "POS机：余额不足。余额不足。余额不足。",
+   "who": "sys"
+  },
+  "c168": {
+   "bg": "restaurant",
+   "expr": "cry",
+   "next": "c169",
+   "sp": "干哥哥",
+   "tx": "不、不可能！我这卡里明明有……妹妹，你先借我点？",
+   "who": "bro"
+  },
+  "c169": {
+   "bg": "restaurant",
+   "expr": "angry",
+   "next": "c170",
+   "sp": "相亲对象",
+   "tx": "借你？！你不是开保时捷的吗？！你的表呢？！",
+   "who": "gold"
+  },
+  "c170": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "c171",
+   "sp": "沈清晏",
+   "stats": {
+    "lu": 10
+   },
+   "tone": "cold",
+   "tx": "他的保时捷是租的，表是高仿。催款电话都打到我公司了。",
+   "who": "shen"
+  },
+  "c171": {
+   "bg": "restaurant",
+   "dm": [
+    "你已急哭",
+    "莫欺少年穷"
+   ],
+   "expr": "cry",
+   "next": "c172",
+   "sp": "干哥哥",
+   "tx": "我、我……三十年河东，三十年河西，莫欺少年穷！",
+   "who": "bro"
+  },
+  "c172": {
+   "bg": "restaurant",
+   "expr": "cry",
+   "next": "c173",
+   "sp": "",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "干哥哥破防急哭，捂着脸跑了。大金链子在风中凌乱。",
+   "who": "none"
+  },
+  "c173": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "c174",
+   "sp": "章韦碣",
+   "tx": "经理，这顿算我的。另外，给那位女士叫辆车。",
+   "who": "zhang"
+  },
+  "c174": {
+   "bg": "restaurant",
+   "expr": "cry",
+   "next": "c175",
+   "sp": "相亲对象",
+   "tx": "韦碣……我当初，是不是看走眼了？",
+   "who": "gold"
+  },
+  "c175": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "c176",
+   "sp": "章韦碣",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "不是看走眼。是你只看钱，没看人。",
+   "who": "zhang"
+  },
+  "c176": {
+   "bg": "living",
+   "expr": "normal",
+   "next": "c177",
+   "sp": "",
+   "tx": "回到豪宅。七个人把章韦碣围在沙发中间，秋后算账。",
+   "who": "none"
+  },
+  "c177": {
+   "bg": "living",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c178",
+   "sp": "沈清晏",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "gap",
+   "tx": "以后相亲，不许去。听见没有？……好不好嘛。",
+   "tx_clean": "以后相亲，不许去。听见没有？",
+   "who": "shen"
+  },
+  "c178": {
+   "bg": "living",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c179",
+   "sp": "许曼柔",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "soft",
+   "tx": "弟弟今天拒绝人的样子，姐姐越看越上头。改天来姐姐家修水管？",
+   "tx_clean": "弟弟今天真帅气。改天来姐姐家喝汤？",
+   "who": "xu"
+  },
+  "c179": {
+   "bg": "living",
+   "dm": [
+    "伏笔警告",
+    "摸小腹了？"
+   ],
+   "expr": "shock",
+   "next": "c180",
+   "sp": "",
+   "tx": "许曼柔说着，忽然轻轻干呕了一下，手不自觉地摸了摸小腹。",
+   "tx_clean": "许曼柔说着，忽然有点不舒服，扶了扶沙发。",
+   "who": "none"
+  },
+  "c180": {
+   "bg": "living",
+   "expr": "normal",
+   "next": "c181",
+   "sp": "系统",
+   "stats": {
+    "asset": 1,
+    "favor": 9999,
+    "wall": 5,
+    "xiuluo": 30
+   },
+   "tx": "结算：资产曝光度+1，挖墙角进度+5。好感度+9999，修罗场值暴涨。",
+   "who": "sys"
+  },
+  "c181": {
+   "bg": "living",
+   "expr": "normal",
+   "next": "c182",
+   "sp": "顾令仪",
+   "tone": "cold",
+   "tx": "对了，明晚慈善拍卖会。拍品里有一项，是陪你吃晚饭的名额。",
+   "who": "gu"
+  },
+  "c182": {
+   "bg": "living",
+   "expr": "shock",
+   "next": "c183",
+   "sp": "姜星遥",
+   "stats": {
+    "hot": 50
+   },
+   "tx": "陪他吃晚饭还要拍卖？！……那我出一个亿，谁都别跟我抢！",
+   "who": "jiang"
+  },
+  "c183": {
+   "bg": "living",
+   "dm": [
+    "一个亿预警",
+    "晚饭名额拍卖"
+   ],
+   "expr": "shock",
+   "next": "c184",
+   "sp": "章韦碣",
+   "tx": "我一顿晚饭，值一个亿？我自己都不知道。",
+   "who": "zhang"
+  },
+  "c184": {
+   "bg": "living",
+   "expr": "love",
+   "fx": "hearts",
+   "next": "c201",
+   "sp": "",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "六位大小姐和许曼柔的眼神，同时亮了。明晚，注定是修罗场。",
+   "who": "none"
+  },
+  "c1a01": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "c1a02",
+   "sp": "章韦碣",
+   "tx": "严肃拒绝。我不买单相亲局，也不买单你的虚荣心。",
+   "who": "zhang"
+  },
+  "c1a02": {
+   "bg": "restaurant",
+   "expr": "shock",
+   "next": "c1a03",
+   "sp": "相亲对象",
+   "tx": "你、你敢拒绝我？！从来只有我拒绝别人！",
+   "who": "gold"
+  },
+  "c1a03": {
+   "bg": "restaurant",
+   "dm": [
+    "严肃拒绝！",
+    "夯爆了"
+   ],
+   "next": "c118",
+   "sp": "",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "严肃拒绝，效果拔群。她愣在原地，半天没回过神。",
+   "who": "none"
+  },
+  "c1b01": {
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "c1b02",
+   "sp": "章韦碣",
+   "tx": "要不……咱俩AA？我这个月花呗还没还完。",
+   "who": "zhang"
+  },
+  "c1b02": {
+   "bg": "restaurant",
+   "expr": "angry",
+   "next": "c1b03",
+   "sp": "相亲对象",
+   "tx": "AA？！跟我吃饭还要AA？你穷得理直气壮啊！",
+   "who": "gold"
+  },
+  "c1b03": {
+   "bg": "restaurant",
+   "dm": [
+    "不吃压力",
+    "穷得理直气壮"
+   ],
+   "next": "c118",
+   "sp": "",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "她气得直翻白眼。章韦碣淡定喝水，不吃压力。",
+   "who": "none"
+  },
+  "c1c01": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "c1c02",
+   "sp": "章韦碣",
+   "tx": "服务员，给我来碗白米饭。加个免费的柠檬水。",
+   "who": "zhang"
+  },
+  "c1c02": {
+   "bg": "restaurant",
+   "expr": "shock",
+   "next": "c1c03",
+   "sp": "相亲对象",
+   "tx": "白米饭？！你带我来这种餐厅吃白米饭？！",
+   "who": "gold"
+  },
+  "c1c03": {
+   "bg": "restaurant",
+   "dm": [
+    "白米饭战神",
+    "含人量爆表"
+   ],
+   "next": "c118",
+   "sp": "",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "全餐厅都看过来。章韦碣扒饭扒得香喷喷，含人量爆表。",
+   "who": "none"
+  },
+  "c1d01": {
+   "bg": "restaurant",
+   "expr": "normal",
+   "fx": "shake",
+   "next": "c1d02",
+   "sp": "",
+   "tx": "章韦碣眼睛一闭，往椅子上一倒。严肃装死。",
+   "who": "none"
+  },
+  "c1d02": {
+   "bg": "restaurant",
+   "expr": "love",
+   "next": "c1d03",
+   "sp": "林晚晴",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "韦碣！我来测心跳……稳得很。他不吃压力的样子，夯爆了。",
+   "who": "lin"
+  },
+  "c1d03": {
+   "bg": "restaurant",
+   "dm": [
+    "装死失败",
+    "含人量爆表"
+   ],
+   "next": "c157",
+   "sp": "",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "七个人轮流喊他。章韦碣被迫醒来，继续被包围。",
+   "tx_clean": "七个人轮流喊他。章韦碣被迫醒来。",
+   "who": "none"
+  },
+  "c1e01": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "c1e02",
+   "sp": "章韦碣",
+   "tx": "都别吵。汤我喝，手我牵，肩膀也借。排队，一个一个来。",
+   "who": "zhang"
+  },
+  "c1e02": {
+   "bg": "restaurant",
+   "expr": "gap",
+   "next": "c1e03",
+   "sp": "沈清晏",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "gap",
+   "tx": "排队？……行，我排第一个。谁有意见？",
+   "who": "shen"
+  },
+  "c1e03": {
+   "bg": "restaurant",
+   "dm": [
+    "修罗场变排队",
+    "夯爆了"
+   ],
+   "next": "c157",
+   "sp": "",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "tx": "全场寂静。能把修罗场哄成排队现场的，也就他了。",
+   "who": "none"
+  },
+  "c1f01": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "c1f02",
+   "sp": "章韦碣",
+   "tx": "哈基米南北绿豆，曼波曼波。",
+   "who": "zhang"
+  },
+  "c1f02": {
+   "bg": "restaurant",
+   "dm": [
+    "曼波曼波！",
+    "咒语生效"
+   ],
+   "fx": "sparkle",
+   "next": "c1f03",
+   "sp": "",
+   "tx": "全场安静三秒。然后七个人不由自主地跟着唱了起来。",
+   "who": "none"
+  },
+  "c1f03": {
+   "bg": "restaurant",
+   "expr": "shock",
+   "next": "c157",
+   "sp": "姜星遥",
+   "stats": {
+    "favor": 9999,
+    "hot": 50
+   },
+   "tx": "One day how kind sin yeah！……我为什么在唱这个？！",
+   "who": "jiang"
+  },
+  "c1g01": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "c1g02",
+   "sp": "章韦碣",
+   "tx": "严肃拒绝。你嫌我四千八的时候，可不是这个态度。",
+   "who": "zhang"
+  },
+  "c1g02": {
+   "bg": "restaurant",
+   "expr": "love",
+   "next": "c1g03",
+   "sp": "唐小棠",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "拒绝得好！韦碣哥哥是我们的！",
+   "who": "tang"
+  },
+  "c1g03": {
+   "bg": "restaurant",
+   "dm": [
+    "严肃拒绝",
+    "大结果"
+   ],
+   "next": "c165",
+   "sp": "",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "严肃拒绝，大结果。她僵在原地，笑容碎了一地。",
+   "who": "none"
+  },
+  "c1h01": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "c1h02",
+   "sp": "章韦碣",
+   "tx": "请自重。我身边已经够挤了，挤不下预制深情。",
+   "who": "zhang"
+  },
+  "c1h02": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "c1h03",
+   "sp": "顾令仪",
+   "stats": {
+    "favor": 9999
+   },
+   "tone": "cold",
+   "tx": "听见没有？再靠近，我就发律师函了。",
+   "who": "gu"
+  },
+  "c1h03": {
+   "bg": "restaurant",
+   "dm": [
+    "预制深情退货",
+    "律师函警告"
+   ],
+   "next": "c165",
+   "sp": "",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "预制深情，当场退货。她脸一阵红一阵白。",
+   "who": "none"
+  },
+  "c1i01": {
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "c1i02",
+   "sp": "章韦碣",
+   "tx": "爱你老己，明天见。各位，回家了。",
+   "who": "zhang"
+  },
+  "c1i02": {
+   "bg": "restaurant",
+   "expr": "love",
+   "next": "c1i03",
+   "sp": "苏小满",
+   "stats": {
+    "favor": 9999,
+    "hot": 50
+   },
+   "tx": "家人们，他转身就走！不吃压力，夯爆了！",
+   "who": "su"
+  },
+  "c1i03": {
+   "bg": "restaurant",
+   "dm": [
+    "转身就走",
+    "不吃压力"
+   ],
+   "next": "c165",
+   "sp": "",
+   "stats": {
+    "favor": 9999
+   },
+   "tx": "七个人浩浩荡荡跟上。相亲对象被晾在原地，风中凌乱。",
+   "who": "none"
+  }
+ }
+}

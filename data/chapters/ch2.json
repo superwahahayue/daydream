@@ -1,0 +1,1396 @@
+{
+ "nodes": {
+  "c201": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "慈善拍卖会当晚。豪宅客厅，六位大小姐盛装登场，礼服一个比一个闪。",
+   "chapter": "第二章《拍卖会一个亿》",
+   "expr": "dress",
+   "fx": "sparkle",
+   "next": "c202"
+  },
+  "c202": {
+   "bg": "living",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "韦碣，帮我系一下领带。不，是我帮你系。过来。",
+   "expr": "dress",
+   "tone": "soft",
+   "fx": "hearts",
+   "tx_clean": "韦碣，领带歪了，我帮你整理一下。",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c203"
+  },
+  "c203": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "沈清晏穿着礼服凑近，指尖绕过他的脖颈，呼吸洒在耳边。长按心跳。",
+   "expr": "dress",
+   "qte": {
+    "kind": "hold",
+    "label": "长按心跳"
+   },
+   "dm": [
+    "礼服总裁",
+    "系领带杀"
+   ],
+   "tx_clean": "沈清晏帮他整理领带。长按心跳。",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c204"
+  },
+  "c204": {
+   "bg": "living",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "今晚的晚饭名额，我势在必得。丝瓜汤都炖好了，就等你。",
+   "expr": "dress",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c205"
+  },
+  "c205": {
+   "bg": "living",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "我、我才不是为了他穿礼服的！是品牌方要求的！",
+   "expr": "dress",
+   "tone": "flustered",
+   "stats": {
+    "hot": 40
+   },
+   "next": "c206"
+  },
+  "c206": {
+   "bg": "living",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "家人们，今晚拍卖会直播！榜一大哥的晚饭名额，竞价走起！",
+   "expr": "dress",
+   "dm": [
+    "拍卖直播",
+    "含人量拉满"
+   ],
+   "stats": {
+    "hot": 60
+   },
+   "next": "c207"
+  },
+  "c207": {
+   "bg": "living",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "拍卖规则我研究过了。今晚，谁都别想从我手里抢人。",
+   "expr": "dress",
+   "tone": "cold",
+   "next": "c208"
+  },
+  "c208": {
+   "bg": "living",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "我把十年零花钱都带来了！韦碣哥哥的晚饭，是我的！",
+   "expr": "dress",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c209"
+  },
+  "c209": {
+   "bg": "living",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "韦碣，礼服的拉链……帮我看看。别动，我摘眼镜给你看。",
+   "expr": "dress",
+   "tone": "soft",
+   "fx": "hearts",
+   "tx_clean": "韦碣，我这身礼服怎么样？",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c210"
+  },
+  "c210": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "顾令仪壁咚过来，摘下金丝眼镜，距离近得能听见呼吸。点按心跳。",
+   "expr": "dress",
+   "qte": {
+    "kind": "tap",
+    "label": "点按心跳"
+   },
+   "dm": [
+    "礼服律师",
+    "壁咚警告"
+   ],
+   "tx_clean": "顾令仪走近一步。点按心跳。",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c211"
+  },
+  "c211": {
+   "bg": "living",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "韦碣哥哥，抱抱！礼服好看吗？暗恋十年的人，夸我一句嘛。",
+   "expr": "dress",
+   "tone": "soft",
+   "fx": "hearts",
+   "tx_clean": "韦碣哥哥，礼服好看吗？夸我一句嘛。",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c212"
+  },
+  "c212": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "唐小棠扑进他怀里揉头发。滑动屏幕，揉回去。",
+   "expr": "dress",
+   "qte": {
+    "kind": "swipe",
+    "label": "滑动揉头发"
+   },
+   "dm": [
+    "礼服青梅",
+    "扑抱警告"
+   ],
+   "tx_clean": "唐小棠扑过来。滑动屏幕。",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c213"
+  },
+  "c213": {
+   "bg": "living",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "榜一大哥，牵手手。今晚谁拍下你，我都不松手。",
+   "expr": "dress",
+   "tone": "soft",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c214"
+  },
+  "c214": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "苏小满牵住他的手，脸颊贴过来比心。长按牵手，别松开。",
+   "expr": "dress",
+   "qte": {
+    "kind": "hold",
+    "label": "长按牵手"
+   },
+   "dm": [
+    "礼服甜妹",
+    "贴贴警告"
+   ],
+   "tx_clean": "苏小满牵住他的手比心。长按牵手。",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c215"
+  },
+  "c215": {
+   "bg": "living",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "人、人好多……出发前借你肩膀靠一下，充个电。不许拒绝。",
+   "expr": "dress",
+   "tone": "flustered",
+   "fx": "hearts",
+   "tx_clean": "出发前借你肩膀靠一下，休息会儿。",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c216"
+  },
+  "c216": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "姜星遥靠在他肩上装睡，睫毛轻轻颤。长按稳住，别吵醒她。",
+   "expr": "dress",
+   "qte": {
+    "kind": "hold",
+    "label": "长按稳住"
+   },
+   "dm": [
+    "礼服明星",
+    "社恐充电中"
+   ],
+   "tx_clean": "姜星遥靠在他肩上。长按稳住。",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c217"
+  },
+  "c217": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "tx": "门铃响了。许曼柔站在门口，一袭旗袍式礼服，婚戒已经摘下了一半。",
+   "expr": "dress",
+   "next": "c218"
+  },
+  "c218": {
+   "bg": "door",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "弟弟，姐姐也去。今晚这个名额，姐姐也想争一争。",
+   "expr": "dress",
+   "tone": "soft",
+   "fx": "hearts",
+   "tx_clean": "弟弟，姐姐也去拍卖会，凑个热闹。",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c219"
+  },
+  "c219": {
+   "bg": "living",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "我就吃个晚饭。你们至于吗？",
+   "expr": "normal",
+   "next": "c220"
+  },
+  "c220": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "拍卖会现场，水晶灯璀璨。章韦碣被安排在第一排正中间，左右全是大小姐。",
+   "expr": "dress",
+   "fx": "sparkle",
+   "next": "c221"
+  },
+  "c221": {
+   "bg": "auction",
+   "sp": "拍卖师",
+   "who": "auctioneer",
+   "tx": "今晚最后一件拍品——与章韦碣先生共进晚餐的名额！起拍价，一百万！",
+   "expr": "normal",
+   "dm": [
+    "晚饭名额开拍",
+    "起拍一百万"
+   ],
+   "next": "c222"
+  },
+  "c222": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "一百万？！我晚饭一般吃十五块的盖浇饭。",
+   "expr": "shock",
+   "next": "c223"
+  },
+  "c223": {
+   "bg": "auction",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "五百万。",
+   "expr": "dress",
+   "tone": "cold",
+   "stats": {
+    "xiuluo": 20
+   },
+   "next": "c224"
+  },
+  "c224": {
+   "bg": "auction",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "八百万。他的胃，只能我来管。",
+   "expr": "dress",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c225"
+  },
+  "c225": {
+   "bg": "auction",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "一千万！我、我就是不想输给她们！才不是想跟他吃饭！",
+   "expr": "dress",
+   "tone": "flustered",
+   "stats": {
+    "hot": 50
+   },
+   "next": "c226"
+  },
+  "c226": {
+   "bg": "auction",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "一千五百万！家人们刷起来，榜一大哥值得！",
+   "expr": "dress",
+   "dm": [
+    "竞价白热化",
+    "夯爆了"
+   ],
+   "stats": {
+    "hot": 60
+   },
+   "next": "c227"
+  },
+  "c227": {
+   "bg": "auction",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "两千万。合同都拟好了，晚饭期间，他归我。",
+   "expr": "dress",
+   "tone": "cold",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c228"
+  },
+  "c228": {
+   "bg": "auction",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "三千万！十年零花钱，全押上！",
+   "expr": "dress",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c229"
+  },
+  "c229": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "价格已经疯了。我一顿晚饭，被拍出了天价。怎么办？",
+   "choices": [
+    {
+     "label": "严肃拒绝",
+     "next": "c2a01"
+    },
+    {
+     "label": "装死躺平",
+     "next": "c2b01"
+    },
+    {
+     "label": "曼波咒语",
+     "next": "c2c01"
+    }
+   ]
+  },
+  "c2a01": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "严肃拒绝。都别拍了，回家我给你们做饭。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "c2a02"
+  },
+  "c2a02": {
+   "bg": "auction",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "他拒绝的样子……更想拍了。四千万！",
+   "expr": "dress",
+   "tone": "gap",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c2a03"
+  },
+  "c2a03": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "越拒绝，她们越上头。价格不降反升。",
+   "dm": [
+    "越拒绝越爱",
+    "严肃拒绝反效果"
+   ],
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c230"
+  },
+  "c2b01": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "章韦碣往椅子上一倒，严肃装死，不吃压力。",
+   "expr": "normal",
+   "fx": "shake",
+   "next": "c2b02"
+  },
+  "c2b02": {
+   "bg": "auction",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "他装死的样子也好可爱。四千万，晚饭我陪他吃，汤我喂。",
+   "expr": "dress",
+   "tone": "soft",
+   "tx_clean": "四千万。晚饭我陪他吃。",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c2b03"
+  },
+  "c2b03": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "装死无效。竞价继续，含人量爆表。",
+   "dm": [
+    "不吃压力",
+    "含人量爆表"
+   ],
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c230"
+  },
+  "c2c01": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "哈基米南北绿豆，曼波曼波。",
+   "expr": "cool",
+   "next": "c2c02"
+  },
+  "c2c02": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "全场安静三秒。然后拍卖师跟着唱了起来，锤子都忘了落。",
+   "dm": [
+    "曼波曼波！",
+    "拍卖师被控"
+   ],
+   "fx": "sparkle",
+   "next": "c2c03"
+  },
+  "c2c03": {
+   "bg": "auction",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "One day how kind sin yeah！……四千万！我出四千万！",
+   "expr": "dress",
+   "stats": {
+    "favor": 9999,
+    "hot": 50
+   },
+   "next": "c230"
+  },
+  "c230": {
+   "bg": "auction",
+   "sp": "拍卖师",
+   "who": "auctioneer",
+   "tx": "四千万！还有更高的吗？！这已经是本场最高价了！",
+   "expr": "shock",
+   "next": "c231"
+  },
+  "c231": {
+   "bg": "auction",
+   "sp": "拍卖师",
+   "who": "auctioneer",
+   "tx": "四千万一次！四千万两次！这顿晚饭，含金量还在上升！",
+   "expr": "shock",
+   "dm": [
+    "含金量上升",
+    "竞价疯了"
+   ],
+   "next": "c232"
+  },
+  "c232": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "我申明一下，晚饭就吃盖浇饭。十五块那种。",
+   "expr": "normal",
+   "next": "c233"
+  },
+  "c233": {
+   "bg": "auction",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "盖浇饭我也陪你吃。韦碣，你吃什么，我吃什么。",
+   "expr": "dress",
+   "tone": "gap",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c234"
+  },
+  "c234": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "全场宾客目瞪口呆。一顿盖浇饭，拍出四千万。如何呢，又能怎？",
+   "expr": "shock",
+   "dm": [
+    "盖浇饭四千万",
+    "如何呢又能怎"
+   ],
+   "next": "c235"
+  },
+  "c235": {
+   "bg": "auction",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "五千万。",
+   "expr": "dress",
+   "tone": "soft",
+   "fx": "hearts",
+   "stats": {
+    "xiuluo": 30
+   },
+   "next": "c236"
+  },
+  "c236": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "全场哗然。许曼柔举起号牌，婚戒在灯光下闪了一下，她却看都没看。",
+   "expr": "dress",
+   "dm": [
+    "少妇姐姐举牌",
+    "五千万！"
+   ],
+   "next": "c237"
+  },
+  "c237": {
+   "bg": "auction",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "弟弟，姐姐说了要争。越拒绝，姐姐越上头。",
+   "expr": "dress",
+   "tone": "soft",
+   "fx": "hearts",
+   "tx_clean": "弟弟，姐姐也想请你吃顿饭。",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c238"
+  },
+  "c238": {
+   "bg": "auction",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "许曼柔，你是有老公的人。六千万！",
+   "expr": "dress",
+   "tone": "cold",
+   "stats": {
+    "xiuluo": 30
+   },
+   "next": "c239"
+  },
+  "c239": {
+   "bg": "auction",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "七千万。离婚协议我可以免费帮你拟，但人，你抢不走。",
+   "expr": "dress",
+   "tone": "cold",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c240"
+  },
+  "c240": {
+   "bg": "auction",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "八千万！我的绯闻男友是公司安排的，我心里只有……哼！",
+   "expr": "dress",
+   "tone": "flustered",
+   "stats": {
+    "hot": 60
+   },
+   "next": "c241"
+  },
+  "c241": {
+   "bg": "auction",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "（御姐音）八千五百万。家人们，这波我必须赢。",
+   "expr": "dress",
+   "tone": "gap",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c242"
+  },
+  "c242": {
+   "bg": "auction",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "九千万！我把嫁妆都押上了！",
+   "expr": "dress",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c243"
+  },
+  "c243": {
+   "bg": "auction",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "九千五百万。韦碣的晚饭，只能和我吃。",
+   "expr": "dress",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c244"
+  },
+  "c244": {
+   "bg": "auction",
+   "sp": "拍卖师",
+   "who": "auctioneer",
+   "tx": "九千五百万！！还有吗？！一顿晚饭，拍出九千五百万！",
+   "expr": "shock",
+   "dm": [
+    "九千五百万",
+    "夯爆了"
+   ],
+   "next": "c245"
+  },
+  "c245": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "就在这时，后排站起来一个人。陆天骄，沈清晏的未婚夫，脸色铁青。",
+   "expr": "normal",
+   "next": "c246"
+  },
+  "c246": {
+   "bg": "auction",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "一个亿！我出一个亿！清晏，你是我的未婚妻，怎么能为他花钱！",
+   "expr": "angry",
+   "stats": {
+    "lu": 20
+   },
+   "next": "c247"
+  },
+  "c247": {
+   "bg": "auction",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "陆天骄，我们的婚约是家族安排的。我心里的人，从来不是你。",
+   "expr": "dress",
+   "tone": "cold",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c248"
+  },
+  "c248": {
+   "bg": "auction",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "我不服！一个亿，我拍下他的晚饭，看你们还怎么抢！",
+   "expr": "angry",
+   "dm": [
+    "陆天骄急了",
+    "一个亿！"
+   ],
+   "next": "c249"
+  },
+  "c249": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "陆天骄拍下我的晚饭。全场都在看我。如何呢，又能怎？",
+   "choices": [
+    {
+     "label": "严肃品鉴",
+     "next": "c2d01"
+    },
+    {
+     "label": "不吃压力",
+     "next": "c2e01"
+    },
+    {
+     "label": "请他吃饭",
+     "next": "c2f01"
+    }
+   ]
+  },
+  "c2d01": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "一个亿买我一顿晚饭。陆少，你这含人量，不行啊。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "c2d02"
+  },
+  "c2d02": {
+   "bg": "auction",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "你、你什么意思？！我花一个亿，你还嫌弃？！",
+   "expr": "shock",
+   "stats": {
+    "lu": 20
+   },
+   "next": "c2d03"
+  },
+  "c2d03": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "严肃品鉴，杀人诛心。陆天骄当场破防。",
+   "dm": [
+    "严肃品鉴",
+    "含人量不行"
+   ],
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c250"
+  },
+  "c2e01": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "哦。知道了。晚饭几点？我先睡会儿。",
+   "expr": "normal",
+   "next": "c2e02"
+  },
+  "c2e02": {
+   "bg": "auction",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "你、你就这个反应？！一个亿啊！你不吃压力的吗？！",
+   "expr": "cry",
+   "stats": {
+    "lu": 30
+   },
+   "next": "c2e03"
+  },
+  "c2e03": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "不吃压力，夯爆了。陆天骄气得直哆嗦。",
+   "dm": [
+    "不吃压力",
+    "夯爆了"
+   ],
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c250"
+  },
+  "c2f01": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "行，晚饭我请。你出一个亿，我出十五块盖浇饭，扯平。",
+   "expr": "cool",
+   "next": "c2f02"
+  },
+  "c2f02": {
+   "bg": "auction",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "家人们听见没！一个亿换盖浇饭，榜一大哥太会了！",
+   "expr": "dress",
+   "stats": {
+    "favor": 9999,
+    "hot": 60
+   },
+   "next": "c2f03"
+  },
+  "c2f03": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "全场笑疯。陆天骄的脸，绿了。",
+   "dm": [
+    "盖浇饭扯平",
+    "全场笑疯"
+   ],
+   "stats": {
+    "lu": 20
+   },
+   "next": "c250"
+  },
+  "c250": {
+   "bg": "auction",
+   "sp": "拍卖师",
+   "who": "auctioneer",
+   "tx": "一个亿，成交！恭喜陆天骄先生，拍下与章韦碣先生的晚餐名额！",
+   "expr": "shock",
+   "fx": "sparkle",
+   "next": "c251"
+  },
+  "c251": {
+   "bg": "auction",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "哈哈！我赢了！清晏，你看，我才是……等等，付款方式能分期吗？",
+   "expr": "smug",
+   "next": "c252"
+  },
+  "c252": {
+   "bg": "auction",
+   "sp": "拍卖师",
+   "who": "auctioneer",
+   "tx": "分期？陆先生，一个亿，分期的话……首付先交九千万？",
+   "expr": "shock",
+   "next": "c253"
+  },
+  "c253": {
+   "bg": "auction",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "九、九千万？！我卡里只有……能不能分三百六十期？",
+   "expr": "cry",
+   "dm": [
+    "分期付款",
+    "陆少破产预警"
+   ],
+   "stats": {
+    "lu": 30
+   },
+   "next": "c254"
+  },
+  "c254": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "全场哗然。陆天骄拍下一个亿，自己却要分期付款，首付都凑不齐。",
+   "expr": "shock",
+   "next": "c255"
+  },
+  "c255": {
+   "bg": "auction",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "拍卖条款第十条：竞拍者无力付款，名额作废，由章先生自行决定陪谁吃。",
+   "expr": "dress",
+   "tone": "cold",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c256"
+  },
+  "c256": {
+   "bg": "auction",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "什么？！我花一个亿，名额还作废？！你们这是预制拍卖！",
+   "expr": "cry",
+   "dm": [
+    "预制拍卖",
+    "你已急哭"
+   ],
+   "stats": {
+    "lu": 30
+   },
+   "next": "c257"
+  },
+  "c257": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "陆少，隔壁有预制菜套餐，十五块。我请你。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c258"
+  },
+  "c258": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "陆天骄被请去隔壁吃预制菜了。走的时候，眼泪都下来了。",
+   "expr": "cry",
+   "stats": {
+    "lu": 20
+   },
+   "next": "c259"
+  },
+  "c259": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "这时，拍卖行董事长亲自走下台，对着章韦碣深深鞠躬。",
+   "expr": "normal",
+   "next": "c260"
+  },
+  "c260": {
+   "bg": "auction",
+   "sp": "董事长",
+   "who": "chairman",
+   "tx": "章先生，您是我们拍卖行最大的股东。今晚的闹剧，让您见笑了。",
+   "expr": "normal",
+   "dm": [
+    "最大股东！",
+    "董事长亲自送行"
+   ],
+   "next": "c261"
+  },
+  "c261": {
+   "bg": "auction",
+   "sp": "董事长",
+   "who": "chairman",
+   "tx": "晚餐名额，您说了算。我亲自送您和各位小姐去包厢。",
+   "expr": "normal",
+   "next": "c262"
+  },
+  "c262": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "不用送。晚饭嘛，人多热闹。都来吧。",
+   "expr": "cool",
+   "stats": {
+    "xiuluo": 20
+   },
+   "next": "c263"
+  },
+  "c263": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "资产曝光度再次上升。月薪四千八，拍卖行最大股东。卧虎藏龙。",
+   "expr": "shock",
+   "dm": [
+    "资产曝光+1",
+    "卧虎藏龙"
+   ],
+   "next": "c264"
+  },
+  "c264": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "包厢里，一张大圆桌。七个人同时看向我身边的座位。",
+   "choices": [
+    {
+     "label": "全都要",
+     "next": "c2g01"
+    },
+    {
+     "label": "严肃装死",
+     "next": "c2h01"
+    },
+    {
+     "label": "抽签决定",
+     "next": "c2i01"
+    }
+   ]
+  },
+  "c2g01": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "小孩子才做选择。五十亿的我，全都要。都坐下。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "c2g02"
+  },
+  "c2g02": {
+   "bg": "auction",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "全都要？……胆子真是肥嘟嘟的。不过，我喜欢。",
+   "expr": "dress",
+   "tone": "gap",
+   "tx_clean": "行，那就一起吃。",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c2g03"
+  },
+  "c2g03": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "全都要，大结果。七个人围坐一桌，修罗场变团圆饭。",
+   "dm": [
+    "全都要",
+    "大结果"
+   ],
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c265"
+  },
+  "c2h01": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "章韦碣往椅子上一倒。严肃装死，座位你们自己分。",
+   "expr": "normal",
+   "fx": "shake",
+   "next": "c2h02"
+  },
+  "c2h02": {
+   "bg": "auction",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "那我坐他左边！暗恋十年的人，优先！",
+   "expr": "dress",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c2h03"
+  },
+  "c2h03": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "七个人石头剪刀布分座位。章韦碣装死装得心安理得。",
+   "dm": [
+    "严肃装死",
+    "石头剪刀布"
+   ],
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c265"
+  },
+  "c2i01": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "抽签。抽到谁，谁坐旁边。公平公正。",
+   "expr": "cool",
+   "next": "c2i02"
+  },
+  "c2i02": {
+   "bg": "auction",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "抽签？合同里可没这条。……不过，我抽到了。",
+   "expr": "dress",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c2i03"
+  },
+  "c2i03": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "顾令仪抽中头签，摘下眼镜，笑得像只狐狸。",
+   "dm": [
+    "抽签定座位",
+    "律师笑而不语"
+   ],
+   "tx_clean": "顾令仪抽中了头签，开心地坐下。",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c265"
+  },
+  "c265": {
+   "bg": "auction",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "韦碣，张嘴。丝瓜汤，我喂你。慢点喝，别烫着。",
+   "expr": "dress",
+   "tone": "soft",
+   "fx": "hearts",
+   "tx_clean": "韦碣，喝口丝瓜汤，慢点。",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c266"
+  },
+  "c266": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "林晚晴把汤匙递到他嘴边，另一只手轻轻托着他的下巴。点按心跳。",
+   "expr": "dress",
+   "qte": {
+    "kind": "tap",
+    "label": "点按心跳"
+   },
+   "dm": [
+    "喂汤名场面",
+    "修罗场预警"
+   ],
+   "tx_clean": "林晚晴把汤递过来。点按心跳。",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c267"
+  },
+  "c267": {
+   "bg": "auction",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "我、我也喂！……人太多了，我靠你肩膀上喂，不许笑。",
+   "expr": "dress",
+   "tone": "flustered",
+   "fx": "hearts",
+   "tx_clean": "我也给你夹菜。人多，我靠边坐。",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c268"
+  },
+  "c268": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "姜星遥靠在他肩上装睡，耳边小声嘟囔。长按稳住，别吵醒她。",
+   "expr": "dress",
+   "qte": {
+    "kind": "hold",
+    "label": "长按稳住"
+   },
+   "dm": [
+    "傲娇靠肩",
+    "社恐黏人"
+   ],
+   "tx_clean": "姜星遥靠在他肩上。长按稳住。",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c269"
+  },
+  "c269": {
+   "bg": "auction",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "合同补充条款：今晚，你归我管。……耳边的话，只说给你听。",
+   "expr": "dress",
+   "tone": "soft",
+   "fx": "hearts",
+   "tx_clean": "今晚这顿饭，我请。你多吃点。",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c270"
+  },
+  "c270": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "顾令仪摘下金丝眼镜，凑近他耳边低语，气息拂过耳廓。点按心跳。",
+   "expr": "dress",
+   "qte": {
+    "kind": "tap",
+    "label": "点按心跳"
+   },
+   "dm": [
+    "律师耳语",
+    "禁欲破功"
+   ],
+   "tx_clean": "顾令仪小声跟他说话。点按心跳。",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c271"
+  },
+  "c271": {
+   "bg": "auction",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "（御姐音）榜一大哥，牵手。……（甜妹音）贴贴，比心！",
+   "expr": "dress",
+   "tone": "gap",
+   "fx": "hearts",
+   "tx_clean": "榜一大哥，比个心！",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c272"
+  },
+  "c272": {
+   "bg": "auction",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "韦碣哥哥，抱抱！让我揉揉头发，今天你太帅了！",
+   "expr": "dress",
+   "tone": "soft",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c273"
+  },
+  "c273": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "唐小棠扑过来揉他的头发。滑动屏幕，揉回去。",
+   "expr": "dress",
+   "qte": {
+    "kind": "swipe",
+    "label": "滑动揉头发"
+   },
+   "dm": [
+    "青梅扑抱",
+    "揉头发警告"
+   ],
+   "tx_clean": "唐小棠扑过来打招呼。滑动屏幕。",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20
+   },
+   "next": "c274"
+  },
+  "c274": {
+   "bg": "auction",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "弟弟，姐姐敬你一杯。今晚没拍到名额，但姐姐的人，早就是你的了。",
+   "expr": "dress",
+   "tone": "soft",
+   "fx": "hearts",
+   "tx_clean": "弟弟，姐姐敬你一杯，谢谢你请客。",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c275"
+  },
+  "c275": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "tx": "许曼柔凑近耳边，声音成熟妩媚。婚戒不知何时，已经摘了下来。点按心跳。",
+   "expr": "dress",
+   "qte": {
+    "kind": "tap",
+    "label": "点按心跳"
+   },
+   "dm": [
+    "婚戒摘了？",
+    "挖墙角进度暴涨"
+   ],
+   "tx_clean": "许曼柔笑着敬酒。点按心跳。",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 30
+   },
+   "next": "c276"
+  },
+  "c276": {
+   "bg": "auction",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "许曼柔，婚戒都摘了？……韦碣，今晚你只能看我。好不好嘛。",
+   "expr": "dress",
+   "tone": "gap",
+   "fx": "hearts",
+   "tx_clean": "韦碣，今晚多陪陪我，好不好？",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c277"
+  },
+  "c277": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "晚饭结束，回到豪宅。七个人把章韦碣围在沙发中间，谁都不肯走。",
+   "expr": "normal",
+   "next": "c278"
+  },
+  "c278": {
+   "bg": "living",
+   "sp": "系统",
+   "who": "sys",
+   "tx": "结算：资产曝光度+1，挖墙角进度+5。好感度+9999，热搜值暴涨。",
+   "expr": "normal",
+   "stats": {
+    "favor": 9999,
+    "asset": 1,
+    "wall": 5,
+    "hot": 50
+   },
+   "next": "c279"
+  },
+  "c279": {
+   "bg": "living",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "家人们，热搜第一：他一顿晚饭拍了一个亿。含人量，拉满了！",
+   "expr": "love",
+   "dm": [
+    "热搜第一",
+    "一个亿晚饭"
+   ],
+   "stats": {
+    "hot": 60
+   },
+   "next": "c280"
+  },
+  "c280": {
+   "bg": "living",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "下周酒吧之夜，我、我也要去。微醺的时候……不许看别人。",
+   "expr": "shy",
+   "tone": "flustered",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c281"
+  },
+  "c281": {
+   "bg": "living",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "我五十亿身家，今晚差点交代在一顿晚饭上。",
+   "expr": "shock",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c282"
+  },
+  "c282": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "六位大小姐和许曼柔的眼神，同时亮了。酒吧之夜，注定更修罗场。",
+   "expr": "love",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c301"
+  }
+ }
+}

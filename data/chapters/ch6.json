@@ -1,0 +1,1461 @@
+{
+ "nodes": {
+  "c601": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "全国直播。婚礼殿堂，鲜花如海。弹幕刷屏：今天，七位佳人同时求婚！",
+   "expr": "normal",
+   "chapter": "终章 · 六人同时求婚",
+   "fx": "sparkle",
+   "dm": [
+    "全国直播抢婚",
+    "历史性一刻"
+   ],
+   "next": "c602"
+  },
+  "c602": {
+   "bg": "wedding",
+   "sp": "系统",
+   "who": "sys",
+   "tx": "叮！终章开启。越拒绝越被爱，今天，拒绝不了了。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 30,
+    "hot": 50
+   },
+   "next": "c603"
+  },
+  "c603": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "我穿着西装站在这里，感觉像在做梦。五十亿，买不来一个清净。",
+   "expr": "shock",
+   "next": "c604"
+  },
+  "c604": {
+   "bg": "wedding",
+   "sp": "章母",
+   "who": "elder",
+   "tx": "儿子，妈的丝瓜汤都炖好了。七个儿媳妇，妈认了！",
+   "expr": "love",
+   "fx": "hearts",
+   "next": "c605"
+  },
+  "c605": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "殿堂门口，一个熟悉的身影穿着保安制服，站得笔直。",
+   "expr": "shock",
+   "next": "c606"
+  },
+  "c606": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "章总！我是陆天骄，今天起，我是您婚礼的保安！月薪十万，我干了！",
+   "expr": "normal",
+   "fx": "sparkle",
+   "dm": [
+    "陆天骄当保安",
+    "月薪十万真香"
+   ],
+   "next": "c607"
+  },
+  "c607": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "陆少，你这转变得……挺快啊。",
+   "expr": "shock",
+   "next": "c608"
+  },
+  "c608": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "打不过就加入！章总，往后谁敢抢婚，我第一个上！",
+   "expr": "cool",
+   "stats": {
+    "lu": 10,
+    "favor": 9999
+   },
+   "next": "c609"
+  },
+  "c609": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "弹幕笑疯：情敌变保安，这含人量，谁看了不迷糊。",
+   "expr": "normal",
+   "dm": [
+    "含人量拉满",
+    "夯爆了"
+   ],
+   "next": "c610"
+  },
+  "c610": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "音乐响起。七道身影，婚纱与礼服交相辉映，缓步走来。",
+   "expr": "wedding",
+   "fx": "hearts",
+   "dm": [
+    "七人婚纱登场",
+    "美到窒息"
+   ],
+   "next": "c611"
+  },
+  "c611": {
+   "bg": "wedding",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "韦碣。我沈清晏，这辈子只低过一次头——就是现在。嫁给我，好吗？",
+   "expr": "wedding",
+   "tx_clean": "韦碣，这辈子我只选你。嫁给我，好吗？",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "next": "c612"
+  },
+  "c612": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "冷艳总裁单膝跪地，钻戒举过头顶，眼眶微红，撒娇与霸气并存。",
+   "expr": "wedding",
+   "tx_clean": "沈清晏举起钻戒。长按接过。",
+   "qte": {
+    "kind": "hold",
+    "label": "长按接过钻戒"
+   },
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "dm": [
+    "总裁求婚",
+    "反差拉满"
+   ],
+   "next": "c613"
+  },
+  "c613": {
+   "bg": "wedding",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "在公司我说了算。在家里，你说了算。……抱抱我，好不好嘛。",
+   "expr": "gap",
+   "tx_clean": "以后家里，你说了算。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c614"
+  },
+  "c614": {
+   "bg": "wedding",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "韦碣，我是医生，见过太多心跳。只有你的，我想听一辈子。",
+   "expr": "wedding",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "next": "c615"
+  },
+  "c615": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "温柔医生把听诊器贴在他胸口，凑近耳边，声音轻得像羽毛。",
+   "expr": "wedding",
+   "tx_clean": "林晚晴笑着看他。点按心跳。",
+   "qte": {
+    "kind": "tap",
+    "label": "点按心跳"
+   },
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "dm": [
+    "听心跳求婚",
+    "占有欲温柔版"
+   ],
+   "next": "c616"
+  },
+  "c616": {
+   "bg": "wedding",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "心跳这么快，是因为我。以后，只能为我跳这么快。嫁给我。",
+   "expr": "gap",
+   "tx_clean": "以后，我陪你一辈子。嫁给我。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c617"
+  },
+  "c617": {
+   "bg": "wedding",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "韦碣！我推了全国巡演，穿着婚纱来抢婚了！你敢拒绝试试！",
+   "expr": "wedding",
+   "tone": "flustered",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10,
+    "hot": 50
+   },
+   "next": "c618"
+  },
+  "c618": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "傲娇明星拽着他的袖口，躲开镜头，小声说人好多、只想靠着他。",
+   "expr": "wedding",
+   "tx_clean": "姜星遥站在他身边。长按稳住。",
+   "qte": {
+    "kind": "hold",
+    "label": "长按护住她"
+   },
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "dm": [
+    "明星抢婚",
+    "社恐黏人"
+   ],
+   "next": "c619"
+  },
+  "c619": {
+   "bg": "wedding",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "才、才不是非你不可。就是……没有你，我睡不着。嫁给我嘛。",
+   "expr": "shy",
+   "tx_clean": "没有你，我不习惯。嫁给我嘛。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c620"
+  },
+  "c620": {
+   "bg": "wedding",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "榜一大哥！家人们作证，今天我苏小满，要把你娶回家！",
+   "expr": "wedding",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10,
+    "hot": 50
+   },
+   "next": "c621"
+  },
+  "c621": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "甜妹主播牵住他的手十指相扣，脸颊贴过来比心，直播间礼物刷爆。",
+   "expr": "wedding",
+   "tx_clean": "苏小满牵住他的手。长按牵手。",
+   "qte": {
+    "kind": "hold",
+    "label": "长按牵手"
+   },
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "dm": [
+    "直播求婚",
+    "礼物刷爆"
+   ],
+   "next": "c622"
+  },
+  "c622": {
+   "bg": "wedding",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "（御姐音）下播我带飞全场。……（甜妹音）上播，我只带你一个。嫁给我！",
+   "expr": "gap",
+   "tone": "gap",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c623"
+  },
+  "c623": {
+   "bg": "wedding",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "韦碣，合同最后一页：终身伴侣条款。签字，或者我壁咚到你签。",
+   "expr": "wedding",
+   "tx_clean": "韦碣，终身伴侣条款。签字吧。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "next": "c624"
+  },
+  "c624": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "禁欲律师摘下金丝眼镜，壁咚在花墙边，距离近得能听见呼吸。",
+   "expr": "wedding",
+   "tx_clean": "顾令仪走近一步。点按心跳。",
+   "qte": {
+    "kind": "tap",
+    "label": "点按心跳"
+   },
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "dm": [
+    "律师壁咚求婚",
+    "禁欲破功"
+   ],
+   "next": "c625"
+  },
+  "c625": {
+   "bg": "wedding",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "我的秘密、我的人生，都交给你守。嫁给我，合同终身有效。",
+   "expr": "gap",
+   "tx_clean": "我的人生，交给你。嫁给我。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c626"
+  },
+  "c626": {
+   "bg": "wedding",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "韦碣哥哥！暗恋你十年了，今天我穿婚纱来讨名分了！",
+   "expr": "wedding",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "next": "c627"
+  },
+  "c627": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "元气青梅扑进怀里揉乱他的头发，眼泪汪汪，虎牙咬着嘴唇。",
+   "expr": "wedding",
+   "tx_clean": "唐小棠扑过来。滑动屏幕。",
+   "qte": {
+    "kind": "swipe",
+    "label": "滑动揉头发"
+   },
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "dm": [
+    "青梅求婚",
+    "十年暗恋"
+   ],
+   "next": "c628"
+  },
+  "c628": {
+   "bg": "wedding",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "谁欺负你我跟谁拼命。你要是不要我，我就哭给你看。嫁给我！",
+   "expr": "cry",
+   "tx_clean": "嫁给我，好不好。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c629"
+  },
+  "c629": {
+   "bg": "wedding",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "韦碣，姐姐带着宝宝，也来求婚了。我们娘俩，赖上你了。",
+   "expr": "pregnant",
+   "tx_clean": "韦碣，我带着宝宝，也来求婚了。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 10
+   },
+   "next": "c630"
+  },
+  "c630": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "成熟姐姐扶着孕肚，把他的手轻轻放在小腹上，宝宝恰好踢了一下。",
+   "expr": "pregnant",
+   "tx_clean": "许曼柔笑着摸摸小腹。点按感受。",
+   "qte": {
+    "kind": "tap",
+    "label": "感受胎动"
+   },
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "dm": [
+    "带娃求婚",
+    "宝宝踢了"
+   ],
+   "next": "c631"
+  },
+  "c631": {
+   "bg": "wedding",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "宝宝说，爸爸，娶妈妈吧。姐姐这辈子，只选你。",
+   "expr": "pregnant",
+   "tx_clean": "这辈子，我只选你。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c632"
+  },
+  "c632": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "七枚钻戒同时举起。全国观众屏住呼吸。章韦碣推了推眼镜。",
+   "expr": "shock",
+   "fx": "sparkle",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 30,
+    "hot": 50
+   },
+   "dm": [
+    "七枚钻戒",
+    "名场面"
+   ],
+   "next": "c633"
+  },
+  "c633": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "七个人同时求婚，我先稳住场面——",
+   "expr": "normal",
+   "choices": [
+    {
+     "label": "严肃装死，缓一缓",
+     "next": "c634"
+    },
+    {
+     "label": "全部抱抱，一个不落",
+     "next": "c636"
+    },
+    {
+     "label": "哈基米南北绿豆，曼波曼波",
+     "next": "c638"
+    }
+   ]
+  },
+  "c634": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "我……先躺一下。心跳太快了。",
+   "expr": "normal",
+   "next": "c635"
+  },
+  "c635": {
+   "bg": "wedding",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "躺我怀里。我给你测心跳，测一辈子。",
+   "expr": "gap",
+   "tx_clean": "我陪你缓一缓。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c640"
+  },
+  "c636": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "都过来。抱抱，人人有份。",
+   "expr": "cool",
+   "fx": "hearts",
+   "next": "c637"
+  },
+  "c637": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "七人轮流扑进怀里，弹幕刷屏：这含人量，夯爆了。",
+   "expr": "normal",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 20,
+    "hot": 30
+   },
+   "dm": [
+    "含人量爆表",
+    "夯爆了"
+   ],
+   "next": "c640"
+  },
+  "c638": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "哈基米南北绿豆，曼波曼波。先唱一首，压压惊。",
+   "expr": "cool",
+   "next": "c639"
+  },
+  "c639": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "七位新娘跟着哼，婚礼殿堂秒变合唱现场，全国观众一起曼波。",
+   "expr": "normal",
+   "fx": "sparkle",
+   "stats": {
+    "favor": 9999,
+    "hot": 50
+   },
+   "dm": [
+    "曼波曼波！",
+    "全国合唱"
+   ],
+   "next": "c640"
+  },
+  "c640": {
+   "bg": "wedding",
+   "sp": "章母",
+   "who": "elder",
+   "tx": "儿子，妈问你，婚礼怎么办？",
+   "expr": "normal",
+   "choices": [
+    {
+     "label": "中式大办，丝瓜汤管够",
+     "next": "c641"
+    },
+    {
+     "label": "海岛婚礼，包下整座岛",
+     "next": "c643"
+    },
+    {
+     "label": "爱你老己，简单领证",
+     "next": "c645"
+    }
+   ]
+  },
+  "c641": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "中式大办。妈的丝瓜汤，管够。",
+   "expr": "cool",
+   "next": "c642"
+  },
+  "c642": {
+   "bg": "wedding",
+   "sp": "章母",
+   "who": "elder",
+   "tx": "好！妈炖一百碗，全国观众一人一碗！",
+   "expr": "love",
+   "fx": "hearts",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c647"
+  },
+  "c643": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "包座海岛。五十亿，够花。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "next": "c644"
+  },
+  "c644": {
+   "bg": "wedding",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "海岛！我要穿婚纱在海边唱歌，只唱给你听。",
+   "expr": "love",
+   "tx_clean": "海岛婚礼，我只唱给你听。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999,
+    "hot": 30
+   },
+   "next": "c647"
+  },
+  "c645": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "爱你老己。简单领证，回家躺平。",
+   "expr": "cool",
+   "next": "c646"
+  },
+  "c646": {
+   "bg": "wedding",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "领证可以。蜜月，我安排。……不许拒绝。",
+   "expr": "gap",
+   "tx_clean": "蜜月我安排。不许拒绝。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c647"
+  },
+  "c647": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "章总，保安陆天骄请示：婚礼安保，怎么安排？",
+   "expr": "normal",
+   "choices": [
+    {
+     "label": "月薪十万，好好干",
+     "next": "c648"
+    },
+    {
+     "label": "站岗C位，给你镜头",
+     "next": "c650"
+    },
+    {
+     "label": "先喝碗丝瓜汤压压惊",
+     "next": "c652"
+    }
+   ]
+  },
+  "c648": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "月薪十万，好好干。干得好，年终奖翻倍。",
+   "expr": "cool",
+   "next": "c649"
+  },
+  "c649": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "谢谢章总！我陆天骄，这辈子跟定您了！",
+   "expr": "love",
+   "stats": {
+    "favor": 9999
+   },
+   "dm": [
+    "保安真香",
+    "月薪十万"
+   ],
+   "next": "c654"
+  },
+  "c650": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "站C位。全国直播，给你镜头。",
+   "expr": "cool",
+   "next": "c651"
+  },
+  "c651": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "C位？！章总，您就是我亲哥！",
+   "expr": "cry",
+   "stats": {
+    "favor": 9999
+   },
+   "dm": [
+    "情敌变迷弟",
+    "你已急哭变感动哭"
+   ],
+   "next": "c654"
+  },
+  "c652": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "先喝碗我妈的丝瓜汤，压压惊。",
+   "expr": "normal",
+   "next": "c653"
+  },
+  "c653": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "这汤……喝完我感觉，我也能娶到媳妇了！",
+   "expr": "shock",
+   "stats": {
+    "favor": 9999
+   },
+   "dm": [
+    "丝瓜汤文学",
+    "保安也想结婚"
+   ],
+   "next": "c654"
+  },
+  "c654": {
+   "bg": "wedding",
+   "sp": "系统",
+   "who": "sys",
+   "tx": "叮！最终选择时刻。选谁，都是好结局。零惩罚，放心选。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 30
+   },
+   "next": "c655"
+  },
+  "c655": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "越拒绝，她们越爱我。今天，我不拒绝了。我选——",
+   "expr": "cool",
+   "fx": "hearts",
+   "dm": [
+    "最终选择",
+    "全员屏息"
+   ],
+   "next": "c656"
+  },
+  "c656": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "章韦碣深吸一口气，看向七位佳人。",
+   "expr": "cool",
+   "choices": [
+    {
+     "label": "选沈清晏——冷艳总裁只对你撒娇",
+     "next": "c657"
+    },
+    {
+     "label": "选林晚晴——温柔医生占有欲拉满",
+     "next": "c664"
+    },
+    {
+     "label": "选姜星遥——傲娇明星只黏你",
+     "next": "c671"
+    },
+    {
+     "label": "选苏小满——甜妹主播御姐音只给你",
+     "next": "c678"
+    },
+    {
+     "label": "选顾令仪——禁欲律师秘密全交给你",
+     "next": "c685"
+    },
+    {
+     "label": "选唐小棠——青梅竹马十年转正",
+     "next": "c692"
+    },
+    {
+     "label": "选许曼柔——成熟姐姐带娃嫁给你",
+     "next": "c699"
+    },
+    {
+     "label": "全都要——七人一起，修罗场我全扛",
+     "next": "c6106"
+    }
+   ]
+  },
+  "c657": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "清晏。我选你。",
+   "expr": "cool",
+   "fx": "hearts",
+   "next": "c658"
+  },
+  "c658": {
+   "bg": "wedding",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "……真的？韦碣，我等这句话，等了好久。",
+   "expr": "wedding",
+   "tx_clean": "真的？韦碣，我等了好久。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c659"
+  },
+  "c659": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "专属CG：婚纱总裁扑进他怀里，钻石耳钉闪着光，冷艳全无，只剩小女人。",
+   "expr": "wedding",
+   "tx_clean": "沈清晏笑着扑进他怀里。",
+   "fx": "hearts",
+   "dm": [
+    "专属CG",
+    "冰山融化"
+   ],
+   "next": "c660"
+  },
+  "c660": {
+   "bg": "wedding",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "婚后，公司我管，家里你管。……晚上帮我吹头发，不许躲。",
+   "expr": "gap",
+   "tx_clean": "婚后，晚上陪我聊天，不许躲。",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c661"
+  },
+  "c661": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "婚后小剧场：总裁开会骂哭高管，回家秒变撒娇怪，系着围裙等他吃饭。",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c662"
+  },
+  "c662": {
+   "bg": "living",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "五十亿娶了个总裁。躺平的人生，彻底躺赢了。",
+   "expr": "cool",
+   "next": "c663"
+  },
+  "c663": {
+   "bg": "living",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "韦碣，这辈子，你都是我的。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "ending": {
+    "id": "shen",
+    "title": "沈清晏 · 冰山只为你融化",
+    "sub": "总裁的撒娇，只给你一个人",
+    "cg": "assets/cg/ending_shen.jpg"
+   },
+   "next": "END"
+  },
+  "c664": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "晚晴。我选你。",
+   "expr": "cool",
+   "fx": "hearts",
+   "next": "c665"
+  },
+  "c665": {
+   "bg": "wedding",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "我就知道。你的心跳，早就告诉我了。",
+   "expr": "wedding",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c666"
+  },
+  "c666": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "专属CG：婚纱医生喂他喝汤，指尖擦过嘴角，眼下泪痣温柔得要命。",
+   "expr": "wedding",
+   "fx": "hearts",
+   "dm": [
+    "专属CG",
+    "喂汤名场面"
+   ],
+   "next": "c667"
+  },
+  "c667": {
+   "bg": "wedding",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "以后你的汤、你的人、你的心跳，都只能是我的。记住了吗？",
+   "expr": "gap",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c668"
+  },
+  "c668": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "婚后小剧场：她每天给他炖汤测心跳，微笑黑化赶走所有桃花。",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c669"
+  },
+  "c669": {
+   "bg": "living",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "被医生老婆管着，五十亿也得按时睡觉。",
+   "expr": "cool",
+   "next": "c670"
+  },
+  "c670": {
+   "bg": "living",
+   "sp": "林晚晴",
+   "who": "lin",
+   "tx": "韦碣，一辈子这么长，你只能陪我。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "ending": {
+    "id": "lin",
+    "title": "林晚晴 · 你的心跳归我",
+    "sub": "温柔是她，占有欲也是她",
+    "cg": "assets/cg/ending_lin.jpg"
+   },
+   "next": "END"
+  },
+  "c671": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "星遥。我选你。",
+   "expr": "cool",
+   "fx": "hearts",
+   "next": "c672"
+  },
+  "c672": {
+   "bg": "wedding",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "哼，算你有眼光。……韦碣，我好开心。",
+   "expr": "wedding",
+   "tone": "flustered",
+   "stats": {
+    "favor": 9999,
+    "hot": 50
+   },
+   "next": "c673"
+  },
+  "c673": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "专属CG：婚纱明星靠在他肩上装睡，星星耳饰闪烁，睫毛轻轻颤。",
+   "expr": "wedding",
+   "fx": "hearts",
+   "dm": [
+    "专属CG",
+    "靠肩装睡"
+   ],
+   "next": "c674"
+  },
+  "c674": {
+   "bg": "wedding",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "以后我开演唱会，你坐第一排。晚上怕黑，你陪我。不许拒绝。",
+   "expr": "gap",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c675"
+  },
+  "c675": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "婚后小剧场：顶流下台秒变黏人精，躲在他身后躲镜头，只对他撒娇。",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c676"
+  },
+  "c676": {
+   "bg": "living",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "娶了个顶流。热搜，从此住我家了。",
+   "expr": "cool",
+   "next": "c677"
+  },
+  "c677": {
+   "bg": "living",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "tx": "韦碣，我心有所属，属你一辈子。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "ending": {
+    "id": "jiang",
+    "title": "姜星遥 · 顶流只为你停留",
+    "sub": "舞台再大，不如你身边",
+    "cg": "assets/cg/ending_jiang.jpg"
+   },
+   "next": "END"
+  },
+  "c678": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "小满。我选你。",
+   "expr": "cool",
+   "fx": "hearts",
+   "next": "c679"
+  },
+  "c679": {
+   "bg": "wedding",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "家人们！榜一大哥转正成老公了！礼物刷起来！",
+   "expr": "wedding",
+   "stats": {
+    "favor": 9999,
+    "hot": 50
+   },
+   "next": "c680"
+  },
+  "c680": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "专属CG：婚纱甜妹牵着他的手脸颊比心，双丸子头配婚纱，甜度爆表。",
+   "expr": "wedding",
+   "fx": "hearts",
+   "dm": [
+    "专属CG",
+    "脸颊比心"
+   ],
+   "next": "c681"
+  },
+  "c681": {
+   "bg": "wedding",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "（御姐音）以后谁欺负你，我带飞对线。……（甜妹音）老公，贴贴。",
+   "expr": "gap",
+   "tone": "gap",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c682"
+  },
+  "c682": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "婚后小剧场：她直播带货，他躺平当背景板，弹幕天天喊姐夫。",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c683"
+  },
+  "c683": {
+   "bg": "living",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "五十亿榜一大哥，娶了主播。含人量，拉满了。",
+   "expr": "cool",
+   "next": "c684"
+  },
+  "c684": {
+   "bg": "living",
+   "sp": "苏小满",
+   "who": "su",
+   "tx": "韦碣，这辈子我只带你一个。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "ending": {
+    "id": "su",
+    "title": "苏小满 · 榜一大哥转正了",
+    "sub": "下播毒舌，上播只甜你",
+    "cg": "assets/cg/ending_su.jpg"
+   },
+   "next": "END"
+  },
+  "c685": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "令仪。我选你。",
+   "expr": "cool",
+   "fx": "hearts",
+   "next": "c686"
+  },
+  "c686": {
+   "bg": "wedding",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "合同生效。韦碣，你归我管，终身。",
+   "expr": "wedding",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c687"
+  },
+  "c687": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "专属CG：婚纱律师摘下金丝眼镜壁咚他，锁骨链轻晃，禁欲全破功。",
+   "expr": "wedding",
+   "fx": "hearts",
+   "dm": [
+    "专属CG",
+    "摘眼镜"
+   ],
+   "next": "c688"
+  },
+  "c688": {
+   "bg": "wedding",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "我的秘密、我的手办、我的人生，都交给你守。不许告诉别人。",
+   "expr": "gap",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c689"
+  },
+  "c689": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "婚后小剧场：她白天法庭杀伐，晚上宅家追番，窝在他怀里看动画。",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c690"
+  },
+  "c690": {
+   "bg": "living",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "娶了律师老婆。五十亿的合同，她全包了。",
+   "expr": "cool",
+   "next": "c691"
+  },
+  "c691": {
+   "bg": "living",
+   "sp": "顾令仪",
+   "who": "gu",
+   "tx": "韦碣，第七条：爱你，终身有效。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "ending": {
+    "id": "gu",
+    "title": "顾令仪 · 合同终身有效",
+    "sub": "摘下眼镜，只给你看",
+    "cg": "assets/cg/ending_gu.jpg"
+   },
+   "next": "END"
+  },
+  "c692": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "小棠。我选你。",
+   "expr": "cool",
+   "fx": "hearts",
+   "next": "c693"
+  },
+  "c693": {
+   "bg": "wedding",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "韦碣哥哥！十年了！我终于转正了！",
+   "expr": "wedding",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c694"
+  },
+  "c694": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "专属CG：婚纱青梅扑进他怀里揉头发，虎牙一露，眼泪笑出来。",
+   "expr": "wedding",
+   "fx": "hearts",
+   "dm": [
+    "专属CG",
+    "扑抱揉头发"
+   ],
+   "next": "c695"
+  },
+  "c695": {
+   "bg": "wedding",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "以后谁欺负你，我跟谁拼命。你要是不要我，我就哭给你看。",
+   "expr": "gap",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c696"
+  },
+  "c696": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "婚后小剧场：她还是爱揉他头发，他还是躺平，青梅竹马甜成日常。",
+   "expr": "gap",
+   "fx": "hearts",
+   "next": "c697"
+  },
+  "c697": {
+   "bg": "living",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "被青梅欺负十年，娶回家继续被欺负。值了。",
+   "expr": "cool",
+   "next": "c698"
+  },
+  "c698": {
+   "bg": "living",
+   "sp": "唐小棠",
+   "who": "tang",
+   "tx": "韦碣哥哥，这辈子，你都是我的。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "ending": {
+    "id": "tang",
+    "title": "唐小棠 · 十年暗恋开花了",
+    "sub": "欺负你十年，护你一辈子",
+    "cg": "assets/cg/ending_tang.jpg"
+   },
+   "next": "END"
+  },
+  "c699": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "曼柔姐。我选你，还有宝宝。",
+   "expr": "cool",
+   "fx": "hearts",
+   "next": "c6100"
+  },
+  "c6100": {
+   "bg": "wedding",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "韦碣……姐姐这辈子，最对的决定就是选你。",
+   "expr": "pregnant",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c6101"
+  },
+  "c6101": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "专属CG：孕期婚纱的她扶着小腹靠在他怀里，珍珠耳环温柔，母性拉满。",
+   "expr": "pregnant",
+   "fx": "hearts",
+   "dm": [
+    "专属CG",
+    "带娃婚纱"
+   ],
+   "next": "c6102"
+  },
+  "c6102": {
+   "bg": "wedding",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "宝宝出生那天，你第一个抱。姐姐和宝宝，一辈子赖着你。",
+   "expr": "pregnant",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c6103"
+  },
+  "c6103": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "婚后小剧场：宝宝出生，章母炖丝瓜汤庆祝，前夫在门外哭，保安陆天骄把他请走。",
+   "expr": "pregnant",
+   "fx": "hearts",
+   "next": "c6104"
+  },
+  "c6104": {
+   "bg": "living",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "躺平当爹，五十亿养娃。人生，圆满了。",
+   "expr": "cool",
+   "next": "c6105"
+  },
+  "c6105": {
+   "bg": "living",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "韦碣，姐姐爱你。宝宝也爱你。",
+   "expr": "love",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "ending": {
+    "id": "xu",
+    "title": "许曼柔 · 姐姐和宝宝都归你",
+    "sub": "摘下婚戒，选对了人",
+    "cg": "assets/cg/ending_xu.jpg"
+   },
+   "next": "END"
+  },
+  "c6106": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "我全都要。修罗场，我全扛。",
+   "expr": "cool",
+   "fx": "sparkle",
+   "stats": {
+    "favor": 9999,
+    "xiuluo": 50,
+    "hot": 50
+   },
+   "next": "c6107"
+  },
+  "c6107": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "tx": "全场沸腾！七位新娘同时扑过来，全国弹幕刷屏：夯爆了！这含人量！",
+   "expr": "wedding",
+   "fx": "hearts",
+   "dm": [
+    "全都要！",
+    "夯爆了",
+    "含人量999%"
+   ],
+   "next": "c6108"
+  },
+  "c6108": {
+   "bg": "wedding",
+   "sp": "沈清晏",
+   "who": "shen",
+   "tx": "全都要？胆子肥嘟嘟的。不过，我喜欢。",
+   "expr": "wedding",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c6109"
+  },
+  "c6109": {
+   "bg": "wedding",
+   "sp": "许曼柔",
+   "who": "xu",
+   "tx": "姐姐带着宝宝，也加入。以后家里，热闹了。",
+   "expr": "pregnant",
+   "tone": "soft",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c6110"
+  },
+  "c6110": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "tx": "婚后小剧场：带娃修罗场天天上演，七人抢着抱娃，章母丝瓜汤炖到手软。",
+   "expr": "pregnant",
+   "fx": "hearts",
+   "dm": [
+    "带娃修罗场",
+    "丝瓜汤管够"
+   ],
+   "next": "c6111"
+  },
+  "c6111": {
+   "bg": "living",
+   "sp": "陆天骄",
+   "who": "lu",
+   "tx": "报告章总！保安陆天骄月薪十万，誓死守护这个家！",
+   "expr": "cool",
+   "stats": {
+    "favor": 9999
+   },
+   "next": "c6112"
+  },
+  "c6112": {
+   "bg": "living",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "tx": "越拒绝，她们越爱我。躺平的人生，躺成了人生赢家。",
+   "expr": "cool",
+   "fx": "hearts",
+   "ending": {
+    "id": "all",
+    "title": "全员结局 · 修罗场我全扛",
+    "sub": "七位佳人，一个家",
+    "cg": "assets/cg/ending_all.jpg"
+   },
+   "next": "END"
+  }
+ }
+}
