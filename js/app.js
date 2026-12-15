@@ -100,6 +100,29 @@ const v = state.flags[spec.flag];
 return (spec.map && spec.map[v]) || spec.default || fallback;
 }
 function nodeTextByFlag(n) { return flagText(n && n.txByFlag, null); }
+/* v9真分支:累计计数器存flags(旧存档兼容),routes条件门按旗标/计数/数值/主导风格分流 */
+function condMet(cond) {
+if (!cond) return true;
+if (cond.default) return true;
+if (cond.flag) return cond.eq === undefined ? !!state.flags[cond.flag] : state.flags[cond.flag] === cond.eq;
+if (cond.counter) return (Number(state.flags[cond.counter]) || 0) >= (cond.gte || 1);
+if (cond.stat) return (Number(state.stats[cond.stat]) || 0) >= (cond.gte || 0);
+if (cond.dominant) { const ks = cond.dominant; let best = ks[0];
+  for (const k of ks) if ((Number(state.flags[k]) || 0) > (Number(state.flags[best]) || 0)) best = k;
+  return best === cond.eq && (Number(state.flags[best]) || 0) > 0; }
+return false;
+}
+function resolveNext(node) {
+if (!node) return null;
+if (Array.isArray(node.routes)) for (const r of node.routes) if (condMet(r.if)) return r.next;
+return node.next || null;
+}
+function routeTargets(node) {
+const out = [];
+if (node && node.next) out.push(node.next);
+if (node && Array.isArray(node.routes)) for (const r of node.routes) if (r.next) out.push(r.next);
+return out;
+}
 
 /* ---------- 章节推断 ---------- */
 function chapterNameOf(node) { // node.chapter 出现时取其名（字符串为主，容忍数字/对象）
@@ -344,7 +367,7 @@ for (let i = 0; i < 24 && cur && cur !== "END" && count < PREFETCH_AHEAD; i++) {
 const n = NODES[cur]; if (!n) break;
 let nexts = [];
 if (n.choices) nexts = n.choices.map((c) => c.next);
-else if (n.next) nexts = [n.next];
+else nexts = routeTargets(n);
 for (const nx of nexts) {
 if (nx && nx !== "END" && !seen.has(nx) && count < PREFETCH_AHEAD) { seen.add(nx); preloadVoice(nx); count++; }
 }
@@ -359,7 +382,7 @@ if (nn.bg) { const im = new Image(); im.decoding = "async"; im.src = "assets/bg/
 const who = nn.who && nn.who !== "none" ? nn.who : null;
 if (who) { const u = charCandidates(who, costumeExpr(nn, who, nn.expr || "normal"))[0];
 if (u) { const im2 = new Image(); im2.decoding = "async"; im2.src = u; } }
-c2 = nn.choices ? nn.choices[0].next : nn.next;
+c2 = nn.choices ? nn.choices[0].next : resolveNext(nn);
 }
 } catch (e) {}
 }
@@ -663,6 +686,8 @@ let delay = 0;
 for (const [k, v] of Object.entries(stats)) {
 if (!(k in state.stats)) continue;
 state.stats[k] += v;
+if (k === "wall") state.stats[k] = Math.min(100, state.stats[k]);
+if (k === "asset") state.stats[k] = Math.min(7, state.stats[k]);
 if (FLOAT_LABEL[k]) floater(FLOAT_LABEL[k](v), k!== "favor", delay);
 delay += 420;
 }
@@ -782,6 +807,8 @@ let list = (node.choices || []).map((c) => Object.assign({}, c));
 list = list.filter((c) => {
 if (c.onlyIfFlag && !state.flags[c.onlyIfFlag]) return false;
 if (c.hideIfFlag && state.flags[c.hideIfFlag]) return false;
+if (c.onlyIf && !condMet(c.onlyIf)) return false;
+if (c.hideIf && condMet(c.hideIf)) return false;
 return true;
 });
 for (const c of list) {
@@ -821,13 +848,17 @@ b.className = "choice-btn" + (c.overload ? " overload" : "");
 b.type = "button";
 b.setAttribute("aria-label", "选项" + (idx + 1) + "：" + c.label);
 b.style.animationDelay = state.reduced ? "0s" : (idx * 0.07) + "s";
-b.innerHTML = '<span class="choice-no">' + (idx + 1) + '</span><span class="choice-tx"></span><span class="choice-heart">♥</span>';
+b.innerHTML = '<span class="choice-no">' + (idx + 1) + '</span><span class="choice-main"><span class="choice-tx"></span>' + (c.hint ? '<span class="choice-hint"></span>' : '') + '</span><span class="choice-heart">♥</span>';
 b.querySelector(".choice-tx").textContent = c.label;
+if (c.hint) b.querySelector(".choice-hint").textContent = "↳ " + c.hint;
 b.onclick = (e) => { e.stopPropagation();
 if (picked) return;
 if (seqAtShow !== state.sceneSeq || nodeIdAtShow !== state.nodeId) return; // 过期回调拦截
 picked = true;
 if (c.set) { Object.assign(state.flags, c.set); if (c.set.photo) { try { localStorage.setItem(ALBUM_KEY, c.set.photo); } catch (err) {} } }
+if (c.add) for (const [k, v] of Object.entries(c.add)) state.flags[k] = (Number(state.flags[k]) || 0) + v;
+if (c.stats) applyStats(c.stats);
+if (c.memory) { toast("✦ " + c.memory); state.backlog.push({ sp: "✦", tx: c.memory }); }
 if (c.rescue) { state.rescueUsed++; toast("✦ 救场成功！修罗场降温，好感照涨"); applyStats({ favor: 999 }); }
 if (!e.detail) playPop(0.42, 1.1); // 键盘/程序点击无 pointerdown，补音效
 vibrate([35, 30, 55]); burst("hearts");
@@ -1388,7 +1419,7 @@ unlockChatContacts(id, node);
 if (INBOX_GROUP.includes(id)) {
 if (state.inbox.done[id]) { state.chatState = null; save(); next(); return; } // 已回过：直接推进
 if (!state.inbox.pending.includes(id)) state.inbox.pending.push(id);
-state.chatState = { mode: "inbox", nodeId: id, returnNode: node.next || id };
+state.chatState = { mode: "inbox", nodeId: id, returnNode: resolveNext(node) || id };
 save(); updateHUD();
 window.MeinvChat.openInbox(inboxItems(), (pickedId) => {
 if (!pickedId) { state.chatState = null; save(); updateHUD(); next(); return; } // 稍后读
@@ -1519,7 +1550,7 @@ function goto(id) { if (id === "END") return showEnding(); enter(id, true);}
 function advance() {
 const node = NODES[state.nodeId]; if (!node) return;
 if (node.choices) { showChoices(node); return;}
-if (node.next) goto(node.next);
+const nx = resolveNext(node); if (nx) goto(nx);
 }
 function onStageTap(e) {
 if (!state.inGame || state.overlay || state.cgOpen || state.qte || state.choicesOpen || state.introOpen || state.chatOpen) return;
@@ -1652,7 +1683,7 @@ if (!state.skipping) return;
 const n = NODES[state.nodeId];
 if (!n || state.qte || state.choicesOpen || state.cgOpen || n.choices || n.qte ||!state.currentWasRead) { stopSkip(true); return;}
 if (state.typing) { finishTyping(); return;}
-if (n.next) goto(n.next); else stopSkip(true);
+const snx = resolveNext(n); if (snx) goto(snx); else stopSkip(true);
 }, 110);
 }
 function toggleSkip() { state.skipping? stopSkip(): startSkip();}
@@ -2061,6 +2092,6 @@ window.MEINV = { state, goto, enter, startGame, startChapter, openOverlay, close
 loadGallery, unlockEnding, CHAPTERS, ENDINGS, toggleSkip, stopSkip, manualSave, setReduced,
 toggleAuto, setAuto, isAuto: () => autoPlaying, setHideUI, openLightbox, closeLightbox,
 charCandidates, costumeExpr, playVoice, playVoiceFile, playPop, applyStats, voiceStats, fxStats,
-showChoices, resolveChoices, save, loadSave, touchReact, updateHUD, openInboxLater, rescueAvailable, showSysTip, touchStats, touchSpecOf, endTouch, showIntro, closeIntro,
+showChoices, resolveChoices, resolveNext, condMet, save, loadSave, touchReact, updateHUD, openInboxLater, rescueAvailable, showSysTip, touchStats, touchSpecOf, endTouch, showIntro, closeIntro,
 setIntroCards: (v) => { window.MEINV_INTRO_CARDS = !!v; },
-overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "zwj-v8-rework"};
+overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "zwj-v9-branch"};

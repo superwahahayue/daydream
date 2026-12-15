@@ -1460,3 +1460,12 @@ body.reduced .ticker-track{animation:none}
 
 /* v8收件箱灰锁 */
 .hud-btn.inbox-locked{opacity:.55;filter:grayscale(1)}
+
+/* v9选择后果提示 */
+.choice-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.choice-hint{font-size:12px;line-height:1.3;opacity:.72;font-weight:600}
+.choice-btn.picked .choice-hint{opacity:.95}
+@media(max-width:699px){.choice-hint{font-size:11px}}
+/* v9选项入场防溢出:弹入缩放封顶,手机留边 */
+@keyframes choicePop{0%{opacity:0;transform:translateY(18px) scale(.96)}70%{opacity:1;transform:translateY(-2px) scale(1.005)}100%{opacity:1;transform:none}}
+@media(max-width:699px){#choices{padding:6px 8px}}

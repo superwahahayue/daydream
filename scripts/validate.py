@@ -39,7 +39,7 @@ KNOWN_FIELDS = {"bg", "chapter", "choices", "dm", "double", "ending", "expr", "f
                 "touch", "chat", "card", "introCard", "chapterCard", "intro",
                 "narration", "bridge", "sysTip", "system", "tip", "cg",
                 # 评审整改：flag 回调 / 救场选择
-                "txByFlag", "rescueChoice"}
+                "txByFlag", "rescueChoice", "routes"}
 # 必须标成年年龄的角色（六位大小姐 + 许曼柔 + 男主）
 AGE_REQUIRED = {"shen", "lin", "jiang", "su", "gu", "tang", "zhang", "xu"}
 # 六章新增角色：有 characters 条目时建议标年龄
@@ -137,6 +137,11 @@ for nid, n in nodes.items():
     targets = []
     if n.get("next"):
         targets.append(n["next"])
+    for r in n.get("routes") or []:
+        if not isinstance(r, dict) or not r.get("next"):
+            errors.append(f"{nid}: bad route {r!r}")
+        else:
+            targets.append(r["next"])
     if isinstance(n.get("rescueChoice"), dict) and n["rescueChoice"].get("next"):
         targets.append(n["rescueChoice"]["next"])
     for c in choices or []:
@@ -165,6 +170,9 @@ while stack:
     n = nodes[cur]
     if n.get("next"):
         stack.append(n["next"])
+    for r in n.get("routes") or []:
+        if isinstance(r, dict) and r.get("next"):
+            stack.append(r["next"])
     rc = n.get("rescueChoice")
     if isinstance(rc, dict) and rc.get("next"):
         stack.append(rc["next"])
@@ -217,6 +225,11 @@ for nid, n in nodes.items():
         if isinstance(c, dict):
             if "set" in c and not isinstance(c["set"], dict):
                 errors.append(f"{nid}: bad choice set {c!r}")
+            if "add" in c and not isinstance(c["add"], dict):
+                errors.append(f"{nid}: bad choice add {c!r}")
+            for k in (c.get("stats") or {}):
+                if k not in STATS:
+                    errors.append(f"{nid}: bad choice stats key {k!r}")
             if "labelByFlag" in c and not (isinstance(c["labelByFlag"], dict)
                                            and c["labelByFlag"].get("flag")):
                 errors.append(f"{nid}: bad choice labelByFlag {c!r}")

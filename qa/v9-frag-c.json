@@ -1,0 +1,1749 @@
+{
+  "c431": [
+    {
+      "style": "cold",
+      "target": "shen",
+      "memory": "她记住了：他的软饭，她包一辈子",
+      "hint": "软饭基金已开户",
+      "stats": {
+        "favor": 999,
+        "xiuluo": 10,
+        "hot": 20
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "游客掏出翻译软件，循环播放软饭。",
+          "fx": "shake",
+          "dm": [
+            "翻译软件都听懂了"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "沈清晏当场转账：软饭基金，月结。",
+          "fx": "hearts",
+          "dm": [
+            "霸总包饭",
+            "宣示主权"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "gap",
+          "tone": "soft",
+          "tx": "她把备注改成：他的饭票，终身。",
+          "fx": "hearts",
+          "dm": [
+            "饭票终身制"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "none",
+      "memory": "她们记住了：脸谱一抹，游客变粉丝",
+      "hint": "脸谱明信片上架",
+      "stats": {
+        "favor": 599,
+        "hot": 30,
+        "xiuluo": 10
+      },
+      "nodes": [
+        {
+          "sp": "外国游客",
+          "who": "tourist",
+          "expr": "love",
+          "tone": "flustered",
+          "tx": "游客举起手机，要学京剧脸谱妆。",
+          "fx": "sparkle",
+          "dm": [
+            "文化输出了"
+          ]
+        },
+        {
+          "sp": "苏小满",
+          "who": "su",
+          "expr": "shock",
+          "tone": "gap",
+          "tx": "苏小满开直播：家人们，涨粉了！",
+          "fx": "sparkle",
+          "dm": [
+            "直播间爆了"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "脸谱照片被做成海岛明信片。",
+          "fx": "sparkle",
+          "dm": [
+            "明信片同款"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "tang",
+      "memory": "她记住了：她站他左手边，笑最甜",
+      "hint": "保镖站位已定",
+      "stats": {
+        "favor": 888,
+        "xiuluo": 20
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "cool",
+          "tx": "七位保镖同时掏墨镜，站成扇形。",
+          "fx": "shake",
+          "dm": [
+            "保镖天团"
+          ]
+        },
+        {
+          "sp": "唐小棠",
+          "who": "tang",
+          "expr": "smug",
+          "tone": "gap",
+          "tx": "唐小棠敬礼：报告，游客已撤退！",
+          "fx": "sparkle",
+          "dm": [
+            "小棠立功"
+          ]
+        },
+        {
+          "sp": "唐小棠",
+          "who": "tang",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "合影里她站我左手边，笑最甜。",
+          "fx": "hearts",
+          "dm": [
+            "左手边是她"
+          ]
+        }
+      ]
+    }
+  ],
+  "c471": [
+    {
+      "style": "flirt",
+      "target": "lin",
+      "memory": "她记住了：今晚梦里，也先看她",
+      "hint": "林晚晴先手枕头",
+      "stats": {
+        "favor": 999,
+        "xiuluo": 20,
+        "wall": 5
+      },
+      "nodes": [
+        {
+          "sp": "林晚晴",
+          "who": "lin",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "林晚晴把毛巾叠成枕头，塞我颈后。",
+          "fx": "hearts",
+          "dm": [
+            "温柔暴击"
+          ]
+        },
+        {
+          "sp": "姜星遥",
+          "who": "jiang",
+          "expr": "shy",
+          "tone": "flustered",
+          "tx": "姜星遥鼓腮：枕头也要双份！我的呢？",
+          "fx": "shake",
+          "dm": [
+            "傲娇吃醋"
+          ]
+        },
+        {
+          "sp": "林晚晴",
+          "who": "lin",
+          "expr": "gap",
+          "tone": "soft",
+          "tx": "林晚晴耳语：今晚梦里，也先看我。",
+          "fx": "hearts",
+          "dm": [
+            "梦里先看她"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "jiang",
+      "memory": "她记住了：婚礼上，她要唱完整首歌",
+      "hint": "婚礼歌单预订",
+      "stats": {
+        "favor": 999,
+        "xiuluo": 20,
+        "hot": 20
+      },
+      "nodes": [
+        {
+          "sp": "姜星遥",
+          "who": "jiang",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "姜星遥哼着新歌，水面冒起小泡泡。",
+          "fx": "hearts",
+          "dm": [
+            "温泉演唱会"
+          ]
+        },
+        {
+          "sp": "林晚晴",
+          "who": "lin",
+          "expr": "gap",
+          "tone": "soft",
+          "tx": "林晚晴轻笑：歌词里，怎么全是他？",
+          "fx": "hearts",
+          "dm": [
+            "歌词藏不住"
+          ]
+        },
+        {
+          "sp": "姜星遥",
+          "who": "jiang",
+          "expr": "shy",
+          "tone": "flustered",
+          "tx": "她红着脸改口：婚礼上，我再唱完整。",
+          "fx": "hearts",
+          "dm": [
+            "婚礼献唱预订"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "other",
+      "target": "none",
+      "memory": "她们记住了：全都要席位，仅此一位",
+      "hint": "全都要立牌",
+      "stats": {
+        "favor": 1299,
+        "xiuluo": 30
+      },
+      "nodes": [
+        {
+          "sp": "章韦碣",
+          "who": "zhang",
+          "expr": "cool",
+          "tone": "cold",
+          "tx": "我往中间一躺，水花溅成爱心形。",
+          "fx": "hearts",
+          "dm": [
+            "水花都是爱心"
+          ]
+        },
+        {
+          "sp": "林晚晴",
+          "who": "lin",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "两人同时按住我肩：不许再加人！",
+          "fx": "shake",
+          "dm": [
+            "左右夹击"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "温泉边立牌：全都要席位，仅此一位。",
+          "fx": "stamp",
+          "dm": [
+            "席位已锁定"
+          ]
+        }
+      ]
+    }
+  ],
+  "c487": [
+    {
+      "style": "flirt",
+      "target": "gu",
+      "memory": "她记住了：C位归他，余生归她",
+      "hint": "合照摆上迎宾台",
+      "stats": {
+        "favor": 999,
+        "xiuluo": 20
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "快门没停，六只手越叠越高。",
+          "fx": "shake",
+          "dm": [
+            "手越叠越高"
+          ]
+        },
+        {
+          "sp": "顾令仪",
+          "who": "gu",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "顾令仪低声：C位归你，余生归我。",
+          "fx": "hearts",
+          "dm": [
+            "合同式表白"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "这张照片，后来摆在婚礼迎宾台。",
+          "fx": "sparkle",
+          "dm": [
+            "迎宾台C位照"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "cold",
+      "target": "none",
+      "memory": "她们记住了：他往边上挪，她们跟到边上",
+      "hint": "边框做成爱心",
+      "stats": {
+        "favor": 777,
+        "xiuluo": 20,
+        "hot": 20
+      },
+      "nodes": [
+        {
+          "sp": "章韦碣",
+          "who": "zhang",
+          "expr": "normal",
+          "tone": "cold",
+          "tx": "我往边上挪，六个人跟着挪成斜线。",
+          "fx": "shake",
+          "dm": [
+            "他逃她追"
+          ]
+        },
+        {
+          "sp": "苏小满",
+          "who": "su",
+          "expr": "shock",
+          "tone": "gap",
+          "tx": "苏小满喊：家人们，他逃她追！",
+          "fx": "sparkle",
+          "dm": [
+            "直播金句"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "照片裁不掉我，她们把边框做成爱心。",
+          "fx": "hearts",
+          "dm": [
+            "裁不掉的爱"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "none",
+      "memory": "她们记住了：曼波合照，婚礼也要跳",
+      "hint": "曼波头像置顶",
+      "stats": {
+        "favor": 888,
+        "hot": 30,
+        "xiuluo": 10
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "我躺下摆曼波，她们围圈学猫叫。",
+          "fx": "shake",
+          "dm": [
+            "曼波曼波"
+          ]
+        },
+        {
+          "sp": "唐小棠",
+          "who": "tang",
+          "expr": "gap",
+          "tone": "gap",
+          "tx": "唐小棠笑倒：这姿势，婚礼也要！",
+          "fx": "hearts",
+          "dm": [
+            "婚礼保留节目"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "曼波合照成了群聊置顶头像。",
+          "fx": "sparkle",
+          "dm": [
+            "群头像已换"
+          ]
+        }
+      ]
+    }
+  ],
+  "c4107": [
+    {
+      "style": "cold",
+      "target": "lu",
+      "memory": "他记住了：端盘子入职，也是下场历练",
+      "hint": "陆天骄入职纪念",
+      "stats": {
+        "favor": 555,
+        "lu": 20
+      },
+      "nodes": [
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "cry",
+          "tone": "flustered",
+          "tx": "陆天骄掏出简历，学历写着能屈能伸。",
+          "fx": "shake",
+          "dm": [
+            "简历很诚实"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "cool",
+          "tone": "cold",
+          "tx": "沈清晏点头：端盘子，也算下场历练。",
+          "fx": "sparkle",
+          "dm": [
+            "大小姐批准"
+          ]
+        },
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "gap",
+          "tone": "gap",
+          "tx": "他把名片贴手机壳：入职纪念日。",
+          "fx": "stamp",
+          "dm": [
+            "名片贴上了"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "lu",
+      "memory": "他记住了：震动模式，成了他的专属铃声",
+      "hint": "震动铃声上线",
+      "stats": {
+        "favor": 444,
+        "lu": 10,
+        "hot": 20
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "他抖出节奏，沙滩椅跟着打拍子。",
+          "fx": "shake",
+          "dm": [
+            "自带节拍器"
+          ]
+        },
+        {
+          "sp": "姜星遥",
+          "who": "jiang",
+          "expr": "gap",
+          "tone": "gap",
+          "tx": "姜星遥录视频：新歌伴奏，就用这个。",
+          "fx": "sparkle",
+          "dm": [
+            "伴奏有着落了"
+          ]
+        },
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "cry",
+          "tone": "flustered",
+          "tx": "震动模式成了他的专属铃声。",
+          "fx": "shake",
+          "dm": [
+            "铃声很贴切"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "other",
+      "target": "lu",
+      "memory": "他记住了：救命之恩，婚礼上还",
+      "hint": "陆天骄欠救场一次",
+      "stats": {
+        "favor": 666,
+        "lu": 30
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "工作人员推来烘干机，他钻进去转圈。",
+          "fx": "shake",
+          "dm": [
+            "烘干中勿扰"
+          ]
+        },
+        {
+          "sp": "唐小棠",
+          "who": "tang",
+          "expr": "smug",
+          "tone": "gap",
+          "tx": "唐小棠挥机票：慢走不送，记得想我们。",
+          "fx": "sparkle",
+          "dm": [
+            "单程票已送达"
+          ]
+        },
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "gap",
+          "tone": "gap",
+          "tx": "他临走鞠躬：救命之恩，婚礼还。",
+          "fx": "stamp",
+          "dm": [
+            "婚礼还人情"
+          ]
+        }
+      ]
+    }
+  ],
+  "s829": [
+    {
+      "style": "cold",
+      "target": "none",
+      "memory": "她们记住了：出发名单上，他是重点保护",
+      "hint": "重点保护对象",
+      "stats": {
+        "favor": 666,
+        "xiuluo": 10
+      },
+      "nodes": [
+        {
+          "sp": "章韦碣",
+          "who": "zhang",
+          "expr": "normal",
+          "tone": "cold",
+          "tx": "我把行李箱当枕头，当场躺平。",
+          "fx": "shake",
+          "dm": [
+            "躺平出发"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "七个人围圈分工，连防晒都排了班。",
+          "fx": "sparkle",
+          "dm": [
+            "防晒排班表"
+          ]
+        },
+        {
+          "sp": "苏小满",
+          "who": "su",
+          "expr": "gap",
+          "tone": "gap",
+          "tx": "出发名单上，我的备注是重点保护。",
+          "fx": "hearts",
+          "dm": [
+            "重点保护"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "su",
+      "memory": "她记住了：最亮那套泳装，塞进他箱子",
+      "hint": "泳装已偷塞",
+      "stats": {
+        "favor": 777,
+        "hot": 20,
+        "xiuluo": 10
+      },
+      "nodes": [
+        {
+          "sp": "苏小满",
+          "who": "su",
+          "expr": "gap",
+          "tone": "gap",
+          "tx": "苏小满举起三套泳装，挨个比划。",
+          "fx": "sparkle",
+          "dm": [
+            "过目环节"
+          ]
+        },
+        {
+          "sp": "林晚晴",
+          "who": "lin",
+          "expr": "cool",
+          "tone": "soft",
+          "tx": "林晚晴按住她：过目可以，直播不行。",
+          "fx": "shake",
+          "dm": [
+            "温柔拦截"
+          ]
+        },
+        {
+          "sp": "苏小满",
+          "who": "su",
+          "expr": "love",
+          "tone": "flustered",
+          "tx": "她偷偷把最亮那套，塞进我箱子。",
+          "fx": "hearts",
+          "dm": [
+            "偷塞成功"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "lin",
+      "memory": "她记住了：飞机上，他被夹在正中间",
+      "hint": "座位夹心已定",
+      "stats": {
+        "favor": 999,
+        "xiuluo": 20
+      },
+      "nodes": [
+        {
+          "sp": "林晚晴",
+          "who": "lin",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "林晚晴拿出防晒，掌心先焐热了。",
+          "fx": "hearts",
+          "dm": [
+            "掌心焐热"
+          ]
+        },
+        {
+          "sp": "姜星遥",
+          "who": "jiang",
+          "expr": "shy",
+          "tone": "flustered",
+          "tx": "姜星遥举手：我涂右边，她涂左边！",
+          "fx": "shake",
+          "dm": [
+            "左右分工"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "飞机座位图上，我被夹在正中间。",
+          "fx": "stamp",
+          "dm": [
+            "夹心座位"
+          ]
+        }
+      ]
+    }
+  ],
+  "c513": [
+    {
+      "style": "cold",
+      "target": "none",
+      "memory": "她们记住了：这杯汤，成了传家保温杯",
+      "hint": "传家保温杯",
+      "stats": {
+        "favor": 555,
+        "hot": 20
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "保温杯刚盖严，酸菜味飘满宴会厅。",
+          "fx": "shake",
+          "dm": [
+            "酸菜味飘香"
+          ]
+        },
+        {
+          "sp": "章母",
+          "who": "elder",
+          "expr": "angry",
+          "tone": "gap",
+          "tx": "章母掏手机：链接呢？妈团购十个。",
+          "fx": "sparkle",
+          "dm": [
+            "妈要团购"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "这杯汤，后来成了传家保温杯。",
+          "fx": "stamp",
+          "dm": [
+            "传家宝加一"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "none",
+      "memory": "她们记住了：长辈群改名丝瓜汤夸夸群",
+      "hint": "夸夸群成立",
+      "stats": {
+        "favor": 777,
+        "xiuluo": 10
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "三大碗排成排，长辈们齐齐举勺。",
+          "fx": "sparkle",
+          "dm": [
+            "长辈齐举勺"
+          ]
+        },
+        {
+          "sp": "许曼柔",
+          "who": "xu",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "许曼柔轻笑：小坏蛋，孝心也这么张扬。",
+          "fx": "hearts",
+          "dm": [
+            "姐姐夸夸"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "长辈群改名：丝瓜汤夸夸群。",
+          "fx": "sparkle",
+          "dm": [
+            "群名已改"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "gu",
+      "memory": "她记住了：五亿估值，签收人写他",
+      "hint": "菜单印他名字",
+      "stats": {
+        "favor": 999,
+        "asset": 1,
+        "xiuluo": 10
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "主厨端着计算器，估值一路飙升。",
+          "fx": "shake",
+          "dm": [
+            "估值飙升"
+          ]
+        },
+        {
+          "sp": "顾令仪",
+          "who": "gu",
+          "expr": "cool",
+          "tone": "soft",
+          "tx": "顾令仪递合同：五亿，签收人写你。",
+          "fx": "stamp",
+          "dm": [
+            "合同已递"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "菜单第一页，印着我的名字。",
+          "fx": "sparkle",
+          "dm": [
+            "菜单C位"
+          ]
+        }
+      ]
+    }
+  ],
+  "c549": [
+    {
+      "style": "cold",
+      "target": "none",
+      "memory": "她们记住了：一块钱成交，差价她们补齐",
+      "hint": "汤的发票上墙",
+      "stats": {
+        "favor": 666,
+        "xiuluo": 20
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "竞拍锤落下，一块钱成交全场。",
+          "fx": "shake",
+          "dm": [
+            "一块成交"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "cool",
+          "tone": "cold",
+          "tx": "六个人同时转账：差价我们补齐。",
+          "fx": "sparkle",
+          "dm": [
+            "差价已补"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "这碗汤的发票，裱在客厅墙上。",
+          "fx": "stamp",
+          "dm": [
+            "发票上墙"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "none",
+      "memory": "她们记住了：白开水叫韦碣特调",
+      "hint": "韦碣特调诞生",
+      "stats": {
+        "favor": 555,
+        "hot": 30,
+        "xiuluo": 20
+      },
+      "nodes": [
+        {
+          "sp": "章韦碣",
+          "who": "zhang",
+          "expr": "cool",
+          "tone": "cold",
+          "tx": "我抱锅喝白开水，她们围着数我喉结。",
+          "fx": "shake",
+          "dm": [
+            "养生修罗场"
+          ]
+        },
+        {
+          "sp": "苏小满",
+          "who": "su",
+          "expr": "shock",
+          "tone": "gap",
+          "tx": "苏小满直播：家人们，养生修罗场！",
+          "fx": "sparkle",
+          "dm": [
+            "直播爆了"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "白开水被她们命名：韦碣特调。",
+          "fx": "hearts",
+          "dm": [
+            "特调命名"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "tang",
+      "memory": "她记住了：第一勺，是她喂到的",
+      "hint": "婚礼游戏样板",
+      "stats": {
+        "favor": 999,
+        "xiuluo": 30
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "十秒倒计时，六把勺子同时伸来。",
+          "fx": "shake",
+          "dm": [
+            "六勺齐发"
+          ]
+        },
+        {
+          "sp": "唐小棠",
+          "who": "tang",
+          "expr": "love",
+          "tone": "gap",
+          "tx": "唐小棠抢先喂到：第一勺，我的！",
+          "fx": "hearts",
+          "dm": [
+            "第一勺是她"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "计时器照片，成了婚礼游戏样板。",
+          "fx": "sparkle",
+          "dm": [
+            "婚礼游戏预订"
+          ]
+        }
+      ]
+    }
+  ],
+  "c590": [
+    {
+      "style": "cold",
+      "target": "xu",
+      "memory": "她记住了：医院名字，等她亲自题字",
+      "hint": "医院等她题字",
+      "stats": {
+        "favor": 999,
+        "asset": 1
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "医院图纸秒出，产房带海景阳台。",
+          "fx": "sparkle",
+          "dm": [
+            "海景产房"
+          ]
+        },
+        {
+          "sp": "许曼柔",
+          "who": "xu",
+          "expr": "pregnant",
+          "tone": "soft",
+          "tx": "许曼柔摸小腹：宝宝，你爸真离谱。",
+          "fx": "hearts",
+          "dm": [
+            "宝宝听见了"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "医院名字留空，等她亲自题字。",
+          "fx": "stamp",
+          "dm": [
+            "题字权归她"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "xu",
+      "memory": "她记住了：书签上写着我们一起学",
+      "hint": "书签留话",
+      "stats": {
+        "favor": 777,
+        "xiuluo": 10
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "育儿书翻到第一页，全场自动静音。",
+          "fx": "shake",
+          "dm": [
+            "全场静音"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "gap",
+          "tone": "soft",
+          "tx": "沈清晏低声：静音可以，心跳不许停。",
+          "fx": "hearts",
+          "dm": [
+            "心跳不许停"
+          ]
+        },
+        {
+          "sp": "许曼柔",
+          "who": "xu",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "书签夹着她写的话：我们一起学。",
+          "fx": "hearts",
+          "dm": [
+            "一起学"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "xu",
+      "memory": "她记住了：干妈名单，排满一整页",
+      "hint": "干妈编制满员",
+      "stats": {
+        "favor": 888,
+        "xiuluo": 20,
+        "hot": 20
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "干妈们扫码太快，收款音效连成歌。",
+          "fx": "shake",
+          "dm": [
+            "收款成歌"
+          ]
+        },
+        {
+          "sp": "顾令仪",
+          "who": "gu",
+          "expr": "cool",
+          "tone": "soft",
+          "tx": "顾令仪记账：份子钱，按年分红。",
+          "fx": "stamp",
+          "dm": [
+            "账本已开"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "宝宝的干妈名单，排满一整页。",
+          "fx": "sparkle",
+          "dm": [
+            "干妈满员"
+          ]
+        }
+      ]
+    }
+  ],
+  "r09": [
+    {
+      "style": "flirt",
+      "target": "shen",
+      "memory": "她记住了：不用解释，站她这边就好",
+      "hint": "散场先挽她",
+      "stats": {
+        "favor": 999,
+        "xiuluo": 10,
+        "wall": 5
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "我刚开口，沈清晏先递来热毛巾。",
+          "fx": "hearts",
+          "dm": [
+            "热毛巾先到"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "她低声：不用解释，站我这边就好。",
+          "fx": "hearts",
+          "dm": [
+            "站位已定"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "散场时她挽我，先走的红毯。",
+          "fx": "sparkle",
+          "dm": [
+            "先走红毯"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "xu",
+      "memory": "她记住了：平安符，塞进他口袋",
+      "hint": "平安符随身",
+      "stats": {
+        "favor": 999,
+        "xiuluo": 10
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "许曼柔拉我到窗边，月光落在肩上。",
+          "fx": "hearts",
+          "dm": [
+            "月光窗边"
+          ]
+        },
+        {
+          "sp": "许曼柔",
+          "who": "xu",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "她笑：姐姐信你，宝宝也信你。",
+          "fx": "hearts",
+          "dm": [
+            "姐姐信你"
+          ]
+        },
+        {
+          "sp": "许曼柔",
+          "who": "xu",
+          "expr": "gap",
+          "tone": "soft",
+          "tx": "她把平安符，塞进我口袋。",
+          "fx": "sparkle",
+          "dm": [
+            "平安符入袋"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "other",
+      "target": "none",
+      "memory": "她们记住了：他说的，都算数",
+      "hint": "群公告已更新",
+      "stats": {
+        "favor": 1111,
+        "xiuluo": 20
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "七个人围圈，我讲一句她们点头一次。",
+          "fx": "shake",
+          "dm": [
+            "点头如捣蒜"
+          ]
+        },
+        {
+          "sp": "顾令仪",
+          "who": "gu",
+          "expr": "cool",
+          "tone": "soft",
+          "tx": "顾令仪总结：解释通过，全员留档。",
+          "fx": "stamp",
+          "dm": [
+            "全员留档"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "群聊公告更新：他说的，都算数。",
+          "fx": "sparkle",
+          "dm": [
+            "公告生效"
+          ]
+        }
+      ]
+    }
+  ],
+  "c633": [
+    {
+      "style": "cold",
+      "target": "lu",
+      "memory": "他记住了：排班表，他倒背如流",
+      "hint": "排班协议生效",
+      "stats": {
+        "favor": 666,
+        "lu": 20,
+        "xiuluo": 10
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "打印机狂吐协议，纸页飞成雪花。",
+          "fx": "shake",
+          "dm": [
+            "纸页飞雪"
+          ]
+        },
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "gap",
+          "tone": "gap",
+          "tx": "陆天骄抱着排班表：我倒背如流！",
+          "fx": "sparkle",
+          "dm": [
+            "背诵达人"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "协议最后一行：他躺平，她们轮班爱。",
+          "fx": "hearts",
+          "dm": [
+            "轮班爱"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "su",
+      "memory": "她记住了：大师档期，她先约",
+      "hint": "日历涂满他名字",
+      "stats": {
+        "favor": 777,
+        "hot": 30,
+        "xiuluo": 30
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "时间管理大师刚喊完，七个闹钟齐响。",
+          "fx": "shake",
+          "dm": [
+            "闹钟齐响"
+          ]
+        },
+        {
+          "sp": "苏小满",
+          "who": "su",
+          "expr": "gap",
+          "tone": "gap",
+          "tx": "苏小满举牌：大师，档期我先约！",
+          "fx": "sparkle",
+          "dm": [
+            "档期先约"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "日历被她们涂满，全是我的名字。",
+          "fx": "hearts",
+          "dm": [
+            "日历满员"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "jiang",
+      "memory": "她记住了：先给她戴，婚礼她唱歌",
+      "hint": "戒指刻七爱心",
+      "stats": {
+        "favor": 1299,
+        "xiuluo": 20
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "七枚鸽子蛋闪到，摄影师戴上墨镜。",
+          "fx": "sparkle",
+          "dm": [
+            "闪到戴墨镜"
+          ]
+        },
+        {
+          "sp": "姜星遥",
+          "who": "jiang",
+          "expr": "love",
+          "tone": "flustered",
+          "tx": "姜星遥伸手：先给我戴，婚礼我唱歌。",
+          "fx": "hearts",
+          "dm": [
+            "先戴戒指"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "戒指盒内侧，刻着七个小爱心。",
+          "fx": "hearts",
+          "dm": [
+            "七个爱心"
+          ]
+        }
+      ]
+    }
+  ],
+  "s819": [
+    {
+      "style": "cold",
+      "target": "shen",
+      "memory": "她记住了：闹钟改名婚礼不许睡过",
+      "hint": "闹钟已改名",
+      "stats": {
+        "favor": 777,
+        "xiuluo": 10
+      },
+      "nodes": [
+        {
+          "sp": "章韦碣",
+          "who": "zhang",
+          "expr": "normal",
+          "tone": "cold",
+          "tx": "我手机扣桌上，群聊刷出九十九条。",
+          "fx": "shake",
+          "dm": [
+            "九十九条"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "cool",
+          "tone": "cold",
+          "tx": "沈清晏发定位：迟到，我亲自来接。",
+          "fx": "sparkle",
+          "dm": [
+            "亲自来接"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "闹钟被她改名：婚礼，不许睡过。",
+          "fx": "stamp",
+          "dm": [
+            "闹钟改名"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "lin",
+      "memory": "她记住了：明天，只看她",
+      "hint": "置顶明天见",
+      "stats": {
+        "favor": 888,
+        "hot": 20,
+        "xiuluo": 20
+      },
+      "nodes": [
+        {
+          "sp": "苏小满",
+          "who": "su",
+          "expr": "shock",
+          "tone": "gap",
+          "tx": "苏小满秒回语音，尖叫震得窗帘抖。",
+          "fx": "shake",
+          "dm": [
+            "尖叫震窗帘"
+          ]
+        },
+        {
+          "sp": "林晚晴",
+          "who": "lin",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "林晚晴发婚纱照：明天，只看我。",
+          "fx": "hearts",
+          "dm": [
+            "只看她"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "群聊置顶：明天见，谁迟到谁唱歌。",
+          "fx": "sparkle",
+          "dm": [
+            "迟到唱歌"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "tang",
+      "memory": "她记住了：新郎，是她们接走的",
+      "hint": "车队提前上热搜",
+      "stats": {
+        "favor": 1111,
+        "hot": 30,
+        "xiuluo": 20
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "定位刚发，楼下同时响起七声喇叭。",
+          "fx": "shake",
+          "dm": [
+            "七声喇叭"
+          ]
+        },
+        {
+          "sp": "唐小棠",
+          "who": "tang",
+          "expr": "gap",
+          "tone": "gap",
+          "tx": "唐小棠探头喊：上车！新郎我们接！",
+          "fx": "hearts",
+          "dm": [
+            "新郎被接走"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "车队绕城一圈，热搜提前爆了。",
+          "fx": "sparkle",
+          "dm": [
+            "热搜提前爆"
+          ]
+        }
+      ]
+    }
+  ],
+  "c640": [
+    {
+      "style": "other",
+      "target": "tang",
+      "memory": "她记住了：中式大办，她负责添汤",
+      "hint": "喜帖印菜谱",
+      "stats": {
+        "favor": 888,
+        "hot": 20
+      },
+      "nodes": [
+        {
+          "sp": "章母",
+          "who": "elder",
+          "expr": "love",
+          "tone": "gap",
+          "tx": "章母掏出大锅，丝瓜汤香飘十里。",
+          "fx": "sparkle",
+          "dm": [
+            "香飘十里"
+          ]
+        },
+        {
+          "sp": "唐小棠",
+          "who": "tang",
+          "expr": "gap",
+          "tone": "gap",
+          "tx": "唐小棠举碗：中式大办，我负责添汤！",
+          "fx": "hearts",
+          "dm": [
+            "添汤担当"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "喜帖背面，印着丝瓜汤菜谱。",
+          "fx": "stamp",
+          "dm": [
+            "喜帖菜谱"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "jiang",
+      "memory": "她记住了：沙滩舞台C位，只给他躺",
+      "hint": "海岛舞台留C位",
+      "stats": {
+        "favor": 999,
+        "xiuluo": 10
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "海岛地图展开，姜星遥圈住整片海。",
+          "fx": "sparkle",
+          "dm": [
+            "圈住整片海"
+          ]
+        },
+        {
+          "sp": "姜星遥",
+          "who": "jiang",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "她哼起婚礼歌，海浪自动打拍。",
+          "fx": "hearts",
+          "dm": [
+            "海浪打拍"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "沙滩舞台留了C位，只给我躺。",
+          "fx": "hearts",
+          "dm": [
+            "躺平C位"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "cold",
+      "target": "shen",
+      "memory": "她记住了：领证照片，她先红了眼",
+      "hint": "蜜月她安排",
+      "stats": {
+        "favor": 999,
+        "xiuluo": 10
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "领证窗口刚开，沈清晏已包下整层。",
+          "fx": "shake",
+          "dm": [
+            "包下整层"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "gap",
+          "tone": "soft",
+          "tx": "她递笔：简单可以，蜜月不能简单。",
+          "fx": "hearts",
+          "dm": [
+            "蜜月不简单"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "结婚证照片，她笑得最先红眼。",
+          "fx": "hearts",
+          "dm": [
+            "先红眼"
+          ]
+        }
+      ]
+    }
+  ],
+  "c647": [
+    {
+      "style": "cold",
+      "target": "lu",
+      "memory": "他记住了：安保名单第一行，是他",
+      "hint": "安保名单第一行",
+      "stats": {
+        "favor": 666,
+        "lu": 30
+      },
+      "nodes": [
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "smug",
+          "tone": "gap",
+          "tx": "陆天骄立正敬礼，皮鞋擦得反光。",
+          "fx": "sparkle",
+          "dm": [
+            "敬礼反光"
+          ]
+        },
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "gap",
+          "tone": "flustered",
+          "tx": "他小声问：年终奖，能换婚礼请柬吗？",
+          "fx": "hearts",
+          "dm": [
+            "想要请柬"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "安保名单第一行，写着他的名字。",
+          "fx": "stamp",
+          "dm": [
+            "名单第一行"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "lu",
+      "memory": "他记住了：站岗照，成了婚礼纪念卡",
+      "hint": "保安界顶流",
+      "stats": {
+        "favor": 555,
+        "lu": 20,
+        "hot": 30
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "直播镜头推近，他站C位摆出造型。",
+          "fx": "sparkle",
+          "dm": [
+            "C位造型"
+          ]
+        },
+        {
+          "sp": "苏小满",
+          "who": "su",
+          "expr": "shock",
+          "tone": "gap",
+          "tx": "苏小满解说：家人们，保安界顶流！",
+          "fx": "sparkle",
+          "dm": [
+            "顶流保安"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "他的站岗照，成了婚礼纪念卡。",
+          "fx": "stamp",
+          "dm": [
+            "纪念卡同款"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "lu",
+      "memory": "他记住了：喝了汤，就是自家人",
+      "hint": "自家人认证",
+      "stats": {
+        "favor": 777,
+        "lu": 30
+      },
+      "nodes": [
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "shock",
+          "tone": "gap",
+          "tx": "他捧碗一饮而尽，眼睛亮成灯泡。",
+          "fx": "sparkle",
+          "dm": [
+            "眼睛亮了"
+          ]
+        },
+        {
+          "sp": "章母",
+          "who": "elder",
+          "expr": "love",
+          "tone": "gap",
+          "tx": "章母点头：喝了汤，就是自家人。",
+          "fx": "hearts",
+          "dm": [
+            "自家人"
+          ]
+        },
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "smug",
+          "tone": "gap",
+          "tx": "他拍胸脯：婚礼安保，包在我身上。",
+          "fx": "stamp",
+          "dm": [
+            "安保包了"
+          ]
+        }
+      ]
+    }
+  ]
+}

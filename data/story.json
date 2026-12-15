@@ -124,7 +124,7 @@
   "a05": {
    "bg": "breakfast",
    "expr": "normal",
-   "next": "p35",
+   "next": "x9p32a1",
    "sp": "章韦碣",
    "stats": {
     "favor": 999,
@@ -160,7 +160,7 @@
     "这哥太能吃了",
     "夯爆了"
    ],
-   "next": "p35",
+   "next": "x9p32b1",
    "sp": "",
    "tx": "直播间破百万。热搜：他把六份早餐全吃了。",
    "who": "none"
@@ -189,7 +189,7 @@
   "c03": {
    "bg": "breakfast",
    "expr": "gap",
-   "next": "p35",
+   "next": "x9p32c1",
    "sp": "姜星遥",
    "tx": "One day how kind sin yeah！",
    "who": "jiang"
@@ -338,21 +338,51 @@
      "next": "c1a01",
      "set": {
       "chop": "gold"
-     }
+     },
+     "add": {
+      "style_cold": 1,
+      "pick_c117_0": 1
+     },
+     "stats": {
+      "favor": 999,
+      "xiuluo": 8
+     },
+     "memory": "她记住了：无，相亲对象记住了被拒绝",
+     "hint": "拒绝贵菜爽翻邻桌"
     },
     {
      "label": "另一双先摆着，等她干哥哥",
      "next": "c1b01",
      "set": {
       "chop": "bro"
-     }
+     },
+     "add": {
+      "style_tease": 1,
+      "pick_c117_1": 1
+     },
+     "stats": {
+      "favor": 1099,
+      "xiuluo": 10
+     },
+     "memory": "她记住了：无，她记住了那双等人的筷子",
+     "hint": "筷子摆出了鸿门宴"
     },
     {
      "label": "两双都自己用，白饭左右开弓",
      "next": "c1c01",
      "set": {
       "chop": "self"
-     }
+     },
+     "add": {
+      "pick_c117_2": 1
+     },
+     "stats": {
+      "favor": 1199,
+      "xiuluo": 9,
+      "hot": 20
+     },
+     "memory": "她记住了：无，全餐厅记住了白饭双筷",
+     "hint": "白饭吃出满汉全席气势"
     }
    ],
    "sp": "章韦碣",
@@ -769,15 +799,44 @@
    "choices": [
     {
      "label": "扫码点七份15元猪脚饭",
-     "next": "c1d01"
+     "next": "c1d01",
+     "add": {
+      "pick_c156_0": 1
+     },
+     "stats": {
+      "favor": 1699,
+      "xiuluo": 20
+     },
+     "memory": "她记住了：七份猪脚饭她吃得最香",
+     "hint": "猪脚饭收服七位大小姐"
     },
     {
      "label": "全场我买单，谁先闭嘴坐我旁边",
-     "next": "c1e01"
+     "next": "c1e01",
+     "add": {
+      "style_flirt": 1,
+      "flirt_shen": 1,
+      "pick_c156_1": 1
+     },
+     "stats": {
+      "favor": 1799,
+      "xiuluo": 25
+     },
+     "memory": "她记住了：她抢到了他旁边的位置",
+     "hint": "闭嘴坐旁边成了新规矩"
     },
     {
      "label": "低头剥虾分七个盘子，雨露均沾",
-     "next": "c1f01"
+     "next": "c1f01",
+     "add": {
+      "pick_c156_2": 1
+     },
+     "stats": {
+      "favor": 1699,
+      "xiuluo": 22
+     },
+     "memory": "她记住了：他剥的虾她舍不得吃",
+     "hint": "七盘虾剥出修罗场"
     }
    ],
    "rescueChoice": {
@@ -865,15 +924,49 @@
    "choices": [
     {
      "label": "冷处理：严肃拒绝",
-     "next": "c1g01"
+     "next": "c1g01",
+     "add": {
+      "style_cold": 1,
+      "cold_tang": 1,
+      "pick_c164_0": 1
+     },
+     "stats": {
+      "favor": 1699,
+      "xiuluo": 15
+     },
+     "memory": "她记住了：他严肃拒绝了变脸的人",
+     "hint": "拒绝得全餐厅鼓掌"
     },
     {
      "label": "挑逗：请她自重",
-     "next": "c1h01"
+     "next": "c1h01",
+     "add": {
+      "style_tease": 1,
+      "tease_gu": 1,
+      "pick_c164_1": 1
+     },
+     "stats": {
+      "favor": 1799,
+      "xiuluo": 16
+     },
+     "memory": "她记住了：他说挤不下预制深情",
+     "hint": "预制深情成了新梗"
     },
     {
      "label": "反撩：转身就走",
-     "next": "c1i01"
+     "next": "c1i01",
+     "add": {
+      "style_flirt": 1,
+      "flirt_su": 1,
+      "pick_c164_2": 1
+     },
+     "stats": {
+      "favor": 1899,
+      "xiuluo": 18,
+      "hot": 30
+     },
+     "memory": "她记住了：他转身就走毫不留恋",
+     "hint": "转身走出全场心跳"
     }
    ],
    "sp": "章韦碣",
@@ -1030,7 +1123,7 @@
     "严肃拒绝！",
     "夯爆了"
    ],
-   "next": "c118",
+   "next": "x9c117a1",
    "sp": "",
    "stats": {
     "favor": 1999
@@ -1049,7 +1142,7 @@
   "c1b02": {
    "bg": "restaurant",
    "expr": "angry",
-   "next": "c118",
+   "next": "x9c117b1",
    "sp": "相亲对象",
    "tx": "AA？跟我吃饭还要AA？穷得理直气壮！",
    "who": "gold"
@@ -1065,7 +1158,7 @@
   "c1c02": {
    "bg": "restaurant",
    "expr": "shock",
-   "next": "c118",
+   "next": "x9c117c1",
    "sp": "相亲对象",
    "tx": "白米饭？带我来这种餐厅吃白米饭？",
    "who": "gold"
@@ -1096,7 +1189,7 @@
     "装死失败",
     "含人量爆表"
    ],
-   "next": "c157",
+   "next": "x9c156a1",
    "sp": "",
    "stats": {
     "favor": 1999
@@ -1116,7 +1209,7 @@
   "c1e02": {
    "bg": "restaurant",
    "expr": "gap",
-   "next": "c157",
+   "next": "x9c156b1",
    "sp": "沈清晏",
    "stats": {
     "favor": 1999
@@ -1140,7 +1233,7 @@
     "咒语生效"
    ],
    "fx": "sparkle",
-   "next": "c157",
+   "next": "x9c156c1",
    "sp": "",
    "tx": "七个人夹起虾看向彼此。火药味和虾味。",
    "who": "none"
@@ -1171,7 +1264,7 @@
     "严肃拒绝",
     "大结果"
    ],
-   "next": "c165",
+   "next": "x9c164a1",
    "sp": "",
    "stats": {
     "favor": 1999
@@ -1190,7 +1283,7 @@
   "c1h02": {
    "bg": "restaurant",
    "expr": "cool",
-   "next": "c165",
+   "next": "x9c164b1",
    "sp": "顾令仪",
    "stats": {
     "favor": 1999
@@ -1210,7 +1303,7 @@
   "c1i02": {
    "bg": "restaurant",
    "expr": "gap",
-   "next": "c165",
+   "next": "x9c164c1",
    "sp": "苏小满",
    "stats": {
     "favor": 1999,
@@ -1492,21 +1585,54 @@
      "next": "c2a01",
      "set": {
       "auction": "stop"
-     }
+     },
+     "add": {
+      "style_cold": 1,
+      "cold_shen": 1,
+      "pick_c229_0": 1
+     },
+     "stats": {
+      "favor": 1554,
+      "xiuluo": 6
+     },
+     "memory": "她记住了：他喊停时，先去给她倒水",
+     "hint": "号牌背面留了字"
     },
     {
      "label": "挑逗：加码，我自己加一千万",
      "next": "c2b01",
      "set": {
       "auction": "raise"
-     }
+     },
+     "add": {
+      "style_tease": 1,
+      "tease_lin": 1,
+      "pick_c229_1": 1
+     },
+     "stats": {
+      "favor": 1332,
+      "hot": 8
+     },
+     "memory": "她记住了：他说她的汤要现熬才行",
+     "hint": "围裙号先占上了"
     },
     {
      "label": "反撩：捐晚饭，成交钱全捐",
      "next": "c2c01",
      "set": {
       "auction": "donate"
-     }
+     },
+     "add": {
+      "style_flirt": 1,
+      "flirt_su": 1,
+      "pick_c229_2": 1
+     },
+     "stats": {
+      "favor": 1110,
+      "hot": 12
+     },
+     "memory": "她记住了：他把天价晚饭捐成了直播",
+     "hint": "捐款牌排第一"
     }
    ],
    "sp": "章韦碣",
@@ -1696,15 +1822,45 @@
        "stop": "严肃品鉴（凭证上写着喊停）"
       }
      },
-     "next": "c2d01"
+     "next": "c2d01",
+     "add": {
+      "style_tease": 1,
+      "pick_c249_0": 1
+     },
+     "stats": {
+      "lu": 14,
+      "hot": 6
+     },
+     "memory": "他记住了：一个亿，只换来三分品鉴",
+     "hint": "小本本记仇了"
     },
     {
      "label": "不吃压力",
-     "next": "c2e01"
+     "next": "c2e01",
+     "add": {
+      "style_cold": 1,
+      "pick_c249_1": 1
+     },
+     "stats": {
+      "favor": 888,
+      "lu": 12
+     },
+     "memory": "他记住了：他喊了三声，没人理他",
+     "hint": "凭证上写了勿扰"
     },
     {
      "label": "请他吃饭",
-     "next": "c2f01"
+     "next": "c2f01",
+     "add": {
+      "style_flirt": 1,
+      "pick_c249_2": 1
+     },
+     "stats": {
+      "lu": 10,
+      "hot": 6
+     },
+     "memory": "他记住了：十五块，备注陆少专座",
+     "hint": "鸡腿都安排了"
     }
    ],
    "sp": "章韦碣",
@@ -1865,15 +2021,65 @@
    "choices": [
     {
      "label": "全都要",
-     "next": "c2g01"
+     "next": "c2g01",
+     "add": {
+      "style_flirt": 1,
+      "pick_c264_0": 1
+     },
+     "stats": {
+      "favor": 1332,
+      "xiuluo": 12
+     },
+     "memory": "全场记住了：他把椅子排成了一排",
+     "hint": "座位表变团圆饭"
     },
     {
      "label": "严肃装死",
-     "next": "c2h01"
+     "next": "c2h01",
+     "add": {
+      "style_cold": 1,
+      "cold_tang": 1,
+      "pick_c264_1": 1
+     },
+     "stats": {
+      "favor": 1443,
+      "xiuluo": 7
+     },
+     "memory": "她记住了：他装死时，她盖的外套",
+     "hint": "口袋多了座位号"
     },
     {
      "label": "抽签决定",
-     "next": "c2i01"
+     "next": "c2i01",
+     "add": {
+      "style_tease": 1,
+      "tease_gu": 1,
+      "pick_c264_2": 1
+     },
+     "stats": {
+      "favor": 1332,
+      "hot": 7
+     },
+     "memory": "她记住了：抽签这事，她要取消",
+     "hint": "签背面写了长期"
+    },
+    {
+     "label": "✦隐藏：座位拍卖，一块起拍",
+     "next": "h9c2641",
+     "onlyIf": {
+      "counter": "style_cold",
+      "gte": 4
+     },
+     "hint": "冷处理攒出来的专属解法",
+     "memory": "她记住了：你把修罗场拍成了生意",
+     "stats": {
+      "favor": 1999,
+      "xiuluo": 20,
+      "hot": 10
+     },
+     "add": {
+      "hidden_pick": 1
+     }
     }
    ],
    "sp": "章韦碣",
@@ -2086,7 +2292,7 @@
     "越拒绝越爱",
     "严肃拒绝反效果"
    ],
-   "next": "c230",
+   "next": "x9c229a1",
    "sp": "",
    "stats": {
     "favor": 3999,
@@ -2107,7 +2313,7 @@
   "c2b02": {
    "bg": "auction",
    "expr": "dress",
-   "next": "c230",
+   "next": "x9c229b1",
    "sp": "林晚晴",
    "stats": {
     "favor": 3999
@@ -2131,7 +2337,7 @@
     "拍卖师被控"
    ],
    "fx": "sparkle",
-   "next": "c230",
+   "next": "x9c229c1",
    "sp": "",
    "tx": "全场安静。捐一亿晚饭？锤子忘了落。",
    "who": "none"
@@ -2162,7 +2368,7 @@
     "严肃品鉴",
     "含人量不行"
    ],
-   "next": "c250",
+   "next": "x9c249a1",
    "sp": "",
    "stats": {
     "favor": 3999
@@ -2181,7 +2387,7 @@
   "c2e02": {
    "bg": "auction",
    "expr": "cry",
-   "next": "c250",
+   "next": "x9c249b1",
    "sp": "陆天骄",
    "stats": {
     "lu": 30
@@ -2200,7 +2406,7 @@
   "c2f02": {
    "bg": "auction",
    "expr": "dress",
-   "next": "c250",
+   "next": "x9c249c1",
    "sp": "苏小满",
    "stats": {
     "favor": 3999,
@@ -2236,7 +2442,7 @@
     "全都要",
     "大结果"
    ],
-   "next": "c265",
+   "next": "x9c264a1",
    "sp": "",
    "stats": {
     "favor": 3999,
@@ -2258,7 +2464,7 @@
    "bg": "auction",
    "expr": "dress",
    "fx": "hearts",
-   "next": "c265",
+   "next": "x9c264b1",
    "sp": "唐小棠",
    "stats": {
     "favor": 3999
@@ -2277,7 +2483,7 @@
   "c2i02": {
    "bg": "auction",
    "expr": "dress",
-   "next": "c265",
+   "next": "x9c264c1",
    "sp": "顾令仪",
    "stats": {
     "favor": 3999
@@ -2396,15 +2602,45 @@
    "choices": [
     {
      "label": "扔吹风机：吹干再滚，别弄湿地板",
-     "next": "c3102"
+     "next": "c3102",
+     "add": {
+      "style_tease": 1,
+      "pick_c3101_0": 1
+     },
+     "stats": {
+      "lu": 13,
+      "hot": 5
+     },
+     "memory": "他记住了：吹风机给了他追光",
+     "hint": "头发吹成鸡窝"
     },
     {
      "label": "切《好运来》送他退场",
-     "next": "c3104"
+     "next": "c3104",
+     "add": {
+      "style_tease": 1,
+      "pick_c3101_1": 1
+     },
+     "stats": {
+      "lu": 14,
+      "hot": 5
+     },
+     "memory": "他记住了：好运来是他的退场曲",
+     "hint": "退场秀上热搜"
     },
     {
      "label": "转他200块打车费买毛巾",
-     "next": "c3106"
+     "next": "c3106",
+     "add": {
+      "style_flirt": 1,
+      "pick_c3101_2": 1
+     },
+     "stats": {
+      "lu": 12,
+      "hot": 7
+     },
+     "memory": "他记住了：两百块到账，响彻酒吧",
+     "hint": "纸巾擦泪了"
     }
    ],
    "expr": "normal",
@@ -2425,7 +2661,7 @@
    "bg": "bar",
    "expr": "love",
    "fx": "hearts",
-   "next": "c3108",
+   "next": "x9c3101a1",
    "sp": "唐小棠",
    "stats": {
     "favor": 5999,
@@ -2445,7 +2681,7 @@
   "c3105": {
    "bg": "bar",
    "expr": "cry",
-   "next": "c3108",
+   "next": "x9c3101b1",
    "sp": "陆天骄",
    "stats": {
     "favor": 5999,
@@ -2470,7 +2706,7 @@
     "你已急哭"
    ],
    "expr": "cry",
-   "next": "c3108",
+   "next": "x9c3101c1",
    "sp": "",
    "stats": {
     "favor": 5999,
@@ -2528,15 +2764,48 @@
    "choices": [
     {
      "label": "全部一起扶",
-     "next": "c3114"
+     "next": "c3114",
+     "add": {
+      "style_flirt": 1,
+      "pick_c3113_0": 1
+     },
+     "stats": {
+      "favor": 1332,
+      "xiuluo": 12
+     },
+     "memory": "全场记住了：六抬大轿，保安敬礼",
+     "hint": "抬轿排班表"
     },
     {
      "label": "婉拒：自己走，躺平",
-     "next": "c3116"
+     "next": "c3116",
+     "add": {
+      "style_cold": 1,
+      "cold_shen": 1,
+      "pick_c3113_1": 1
+     },
+     "stats": {
+      "favor": 1665,
+      "hot": 7
+     },
+     "memory": "她记住了：他走直线，越走越歪",
+     "hint": "高跟鞋脱了"
     },
     {
      "label": "让许曼柔扶",
-     "next": "c3118"
+     "next": "c3118",
+     "add": {
+      "style_tease": 1,
+      "tease_xu": 1,
+      "pick_c3113_2": 1
+     },
+     "stats": {
+      "favor": 1443,
+      "hot": 9,
+      "xiuluo": 9
+     },
+     "memory": "她记住了：他靠她肩上睡着了",
+     "hint": "姐姐扶够了吧"
     },
     {
      "label": "让递杯的人扶回家",
@@ -2548,7 +2817,17 @@
        "feed": "让喂酒的人轮流扶回家"
       }
      },
-     "next": "r06"
+     "next": "r06",
+     "add": {
+      "style_flirt": 1,
+      "pick_c3113_3": 1
+     },
+     "stats": {
+      "favor": 1221,
+      "xiuluo": 11
+     },
+     "memory": "全场记住了：扶人也要排班一周",
+     "hint": "排班表写满了"
     }
    ],
    "dm": [
@@ -2573,7 +2852,7 @@
   "c3115": {
    "bg": "door_night",
    "expr": "shock",
-   "next": "c3120",
+   "next": "x9c3113a1",
    "sp": "苏小满",
    "stats": {
     "favor": 5999,
@@ -2595,7 +2874,7 @@
    "bg": "door_night",
    "expr": "gap",
    "fx": "hearts",
-   "next": "c3120",
+   "next": "x9c3113b1",
    "sp": "沈清晏",
    "stats": {
     "favor": 5999
@@ -2621,7 +2900,7 @@
     "少妇姐姐被防"
    ],
    "expr": "angry",
-   "next": "c3120",
+   "next": "x9c3113c1",
    "sp": "",
    "stats": {
     "favor": 5999,
@@ -2769,15 +3048,48 @@
    "choices": [
     {
      "label": "严肃装死",
-     "next": "c322"
+     "next": "c322",
+     "add": {
+      "style_cold": 1,
+      "cold_lin": 1,
+      "pick_c321_0": 1
+     },
+     "stats": {
+      "favor": 1554,
+      "xiuluo": 5
+     },
+     "memory": "她记住了：他装睡时，她数了心跳",
+     "hint": "吵醒他赔汤"
     },
     {
      "label": "推眼镜，不说话",
-     "next": "c324"
+     "next": "c324",
+     "add": {
+      "style_tease": 1,
+      "tease_shen": 1,
+      "pick_c321_1": 1
+     },
+     "stats": {
+      "favor": 1332,
+      "hot": 7
+     },
+     "memory": "她记住了：他一言不发，气场两米八",
+     "hint": "吉他弦崩了"
     },
     {
      "label": "哈基米南北绿豆，曼波曼波",
-     "next": "c326"
+     "next": "c326",
+     "add": {
+      "style_flirt": 1,
+      "flirt_jiang": 1,
+      "pick_c321_2": 1
+     },
+     "stats": {
+      "favor": 1221,
+      "hot": 9
+     },
+     "memory": "她记住了：曼波要唱得比原唱甜",
+     "hint": "黄毛成伴奏了"
     }
    ],
    "expr": "shock",
@@ -2798,7 +3110,7 @@
    "bg": "bar",
    "expr": "love",
    "fx": "hearts",
-   "next": "c328",
+   "next": "x9c321a1",
    "sp": "林晚晴",
    "stats": {
     "favor": 5999
@@ -2818,7 +3130,7 @@
   "c325": {
    "bg": "bar",
    "expr": "angry",
-   "next": "c328",
+   "next": "x9c321b1",
    "sp": "沈清晏",
    "stats": {
     "favor": 5999,
@@ -2842,7 +3154,7 @@
     "咒语跨界生效"
    ],
    "expr": "shock",
-   "next": "c328",
+   "next": "x9c321c1",
    "sp": "",
    "stats": {
     "favor": 5999,
@@ -3059,20 +3371,72 @@
      "next": "c351",
      "set": {
       "drink": "all"
-     }
+     },
+     "add": {
+      "style_cold": 1,
+      "cold_su": 1,
+      "pick_c350_0": 1
+     },
+     "stats": {
+      "favor": 1110,
+      "xiuluo": 12
+     },
+     "memory": "她记住了：六个空杯，排成一排拍照",
+     "hint": "谁的最好喝"
     },
     {
      "label": "挑逗：只喝可乐",
      "next": "c353",
      "set": {
       "drink": "cola"
-     }
+     },
+     "add": {
+      "style_tease": 1,
+      "tease_lin": 1,
+      "pick_c350_1": 1
+     },
+     "stats": {
+      "favor": 1554,
+      "hot": 8
+     },
+     "memory": "她记住了：可乐要她开的才甜",
+     "hint": "拉环套手指了"
     },
     {
      "label": "反撩：让她们喂",
      "next": "c355",
      "set": {
       "drink": "feed"
+     },
+     "add": {
+      "style_flirt": 1,
+      "flirt_shen": 1,
+      "pick_c350_2": 1
+     },
+     "stats": {
+      "favor": 1332,
+      "hot": 11,
+      "xiuluo": 8
+     },
+     "memory": "她记住了：第七杯，她抢先喂了",
+     "hint": "喂酒排班表"
+    },
+    {
+     "label": "✦隐藏：反撩全场，酒杯排成心形",
+     "next": "h9c3501",
+     "onlyIf": {
+      "counter": "style_flirt",
+      "gte": 4
+     },
+     "hint": "反撩攒出来的专属解法",
+     "memory": "她记住了：你反撩时眼里有光",
+     "stats": {
+      "favor": 1999,
+      "xiuluo": 25,
+      "hot": 15
+     },
+     "add": {
+      "hidden_pick": 1
      }
     }
    ],
@@ -3098,7 +3462,7 @@
   "c352": {
    "bg": "bar",
    "expr": "shock",
-   "next": "c357",
+   "next": "x9c350a1",
    "sp": "苏小满",
    "stats": {
     "favor": 5999,
@@ -3119,7 +3483,7 @@
    "bg": "bar",
    "expr": "love",
    "fx": "hearts",
-   "next": "c357",
+   "next": "x9c350b1",
    "sp": "林晚晴",
    "stats": {
     "favor": 5999
@@ -3139,7 +3503,7 @@
    "bg": "bar",
    "expr": "love",
    "fx": "hearts",
-   "next": "c357",
+   "next": "x9c350c1",
    "sp": "",
    "stats": {
     "favor": 5999,
@@ -3709,15 +4073,45 @@
    "choices": [
     {
      "label": "递名片：缺个端盘子的，月薪四千八",
-     "next": "c4108"
+     "next": "c4108",
+     "add": {
+      "style_cold": 1,
+      "pick_c4107_0": 1
+     },
+     "stats": {
+      "favor": 555,
+      "lu": 20
+     },
+     "memory": "他记住了：端盘子入职，也是下场历练",
+     "hint": "陆天骄入职纪念"
     },
     {
      "label": "挪远沙滩椅：你抖得像震动模式",
-     "next": "c4110"
+     "next": "c4110",
+     "add": {
+      "style_tease": 1,
+      "pick_c4107_1": 1
+     },
+     "stats": {
+      "favor": 444,
+      "lu": 10,
+      "hot": 20
+     },
+     "memory": "他记住了：震动模式，成了他的专属铃声",
+     "hint": "震动铃声上线"
     },
     {
      "label": "打赏十万扶他去烘干+单程机票",
-     "next": "c4112"
+     "next": "c4112",
+     "add": {
+      "pick_c4107_2": 1
+     },
+     "stats": {
+      "favor": 666,
+      "lu": 30
+     },
+     "memory": "他记住了：救命之恩，婚礼上还",
+     "hint": "陆天骄欠救场一次"
     }
    ],
    "expr": "normal",
@@ -3740,7 +4134,7 @@
     "你已急哭"
    ],
    "expr": "cry",
-   "next": "c4114",
+   "next": "x9c4107a1",
    "sp": "陆天骄",
    "stats": {
     "favor": 7999,
@@ -3770,7 +4164,7 @@
   "c4111": {
    "bg": "beach",
    "expr": "cry",
-   "next": "c4114",
+   "next": "x9c4107b1",
    "sp": "陆天骄",
    "stats": {
     "favor": 7999,
@@ -3792,7 +4186,7 @@
    "bg": "beach",
    "expr": "love",
    "fx": "hearts",
-   "next": "c4114",
+   "next": "x9c4107c1",
    "sp": "唐小棠",
    "stats": {
     "favor": 7999,
@@ -4024,15 +4418,49 @@
    "choices": [
     {
      "label": "中式英语：No money, I eat soft rice",
-     "next": "c432"
+     "next": "c432",
+     "add": {
+      "style_cold": 1,
+      "cold_shen": 1,
+      "pick_c431_0": 1
+     },
+     "stats": {
+      "favor": 999,
+      "xiuluo": 10,
+      "hot": 20
+     },
+     "memory": "她记住了：他的软饭，她包一辈子",
+     "hint": "软饭基金已开户"
     },
     {
      "label": "防晒霜抹成京剧脸谱：我过敏",
-     "next": "c434"
+     "next": "c434",
+     "add": {
+      "style_tease": 1,
+      "pick_c431_1": 1
+     },
+     "stats": {
+      "favor": 599,
+      "hot": 30,
+      "xiuluo": 10
+     },
+     "memory": "她们记住了：脸谱一抹，游客变粉丝",
+     "hint": "脸谱明信片上架"
     },
     {
      "label": "一手牵一个：这七位都是我保镖",
-     "next": "c436"
+     "next": "c436",
+     "add": {
+      "style_flirt": 1,
+      "flirt_tang": 1,
+      "pick_c431_2": 1
+     },
+     "stats": {
+      "favor": 888,
+      "xiuluo": 20
+     },
+     "memory": "她记住了：她站他左手边，笑最甜",
+     "hint": "保镖站位已定"
     }
    ],
    "dm": [
@@ -4058,7 +4486,7 @@
    "bg": "beach",
    "expr": "love",
    "fx": "hearts",
-   "next": "c438",
+   "next": "x9c431a1",
    "sp": "沈清晏",
    "stats": {
     "favor": 7999,
@@ -4083,7 +4511,7 @@
     "咒语国际化"
    ],
    "expr": "love",
-   "next": "c438",
+   "next": "x9c431b1",
    "sp": "外国游客",
    "stats": {
     "favor": 7999,
@@ -4103,7 +4531,7 @@
   "c437": {
    "bg": "beach",
    "expr": "angry",
-   "next": "c438",
+   "next": "x9c431c1",
    "sp": "唐小棠",
    "stats": {
     "favor": 7999,
@@ -4394,15 +4822,48 @@
    "choices": [
     {
      "label": "看左边林晚晴",
-     "next": "c472"
+     "next": "c472",
+     "add": {
+      "style_flirt": 1,
+      "flirt_lin": 1,
+      "pick_c471_0": 1
+     },
+     "stats": {
+      "favor": 999,
+      "xiuluo": 20,
+      "wall": 5
+     },
+     "memory": "她记住了：今晚梦里，也先看她",
+     "hint": "林晚晴先手枕头"
     },
     {
      "label": "看右边姜星遥",
-     "next": "c474"
+     "next": "c474",
+     "add": {
+      "style_flirt": 1,
+      "flirt_jiang": 1,
+      "pick_c471_1": 1
+     },
+     "stats": {
+      "favor": 999,
+      "xiuluo": 20,
+      "hot": 20
+     },
+     "memory": "她记住了：婚礼上，她要唱完整首歌",
+     "hint": "婚礼歌单预订"
     },
     {
      "label": "全都要",
-     "next": "c476"
+     "next": "c476",
+     "add": {
+      "pick_c471_2": 1
+     },
+     "stats": {
+      "favor": 1299,
+      "xiuluo": 30
+     },
+     "memory": "她们记住了：全都要席位，仅此一位",
+     "hint": "全都要立牌"
     }
    ],
    "dm": [
@@ -4446,7 +4907,7 @@
    "bg": "onsen",
    "expr": "shy",
    "fx": "hearts",
-   "next": "c479",
+   "next": "x9c471a1",
    "sp": "姜星遥",
    "stats": {
     "favor": 7999
@@ -4469,7 +4930,7 @@
    "bg": "onsen",
    "expr": "love",
    "fx": "hearts",
-   "next": "c479",
+   "next": "x9c471b1",
    "sp": "林晚晴",
    "stats": {
     "favor": 7999
@@ -4510,7 +4971,7 @@
    "bg": "onsen",
    "expr": "love",
    "fx": "hearts",
-   "next": "c479",
+   "next": "x9c471c1",
    "sp": "姜星遥",
    "stats": {
     "favor": 7999
@@ -4594,20 +5055,70 @@
      "next": "c488",
      "set": {
       "photo": "center"
-     }
+     },
+     "add": {
+      "style_flirt": 1,
+      "flirt_gu": 1,
+      "pick_c487_0": 1
+     },
+     "stats": {
+      "favor": 999,
+      "xiuluo": 20
+     },
+     "memory": "她记住了：C位归他，余生归她",
+     "hint": "合照摆上迎宾台"
     },
     {
      "label": "站边上，严肃装死",
      "next": "c490",
      "set": {
       "photo": "edge"
-     }
+     },
+     "add": {
+      "style_cold": 1,
+      "pick_c487_1": 1
+     },
+     "stats": {
+      "favor": 777,
+      "xiuluo": 20,
+      "hot": 20
+     },
+     "memory": "她们记住了：他往边上挪，她们跟到边上",
+     "hint": "边框做成爱心"
     },
     {
      "label": "躺沙滩中间，曼波合照",
      "next": "c492",
      "set": {
       "photo": "lying"
+     },
+     "add": {
+      "style_tease": 1,
+      "pick_c487_2": 1
+     },
+     "stats": {
+      "favor": 888,
+      "hot": 30,
+      "xiuluo": 10
+     },
+     "memory": "她们记住了：曼波合照，婚礼也要跳",
+     "hint": "曼波头像置顶"
+    },
+    {
+     "label": "✦隐藏：挑逗站位，躺她们中间",
+     "next": "h9c4871",
+     "onlyIf": {
+      "counter": "style_tease",
+      "gte": 5
+     },
+     "hint": "挑逗攒出来的专属站位",
+     "memory": "她记住了：合照里你躺得理直气壮",
+     "stats": {
+      "favor": 1999,
+      "xiuluo": 20
+     },
+     "add": {
+      "hidden_pick": 1
      }
     }
    ],
@@ -4633,7 +5144,7 @@
   "c489": {
    "bg": "beach",
    "expr": "love",
-   "next": "r07",
+   "next": "x9c487a1",
    "sp": "顾令仪",
    "stats": {
     "favor": 7999,
@@ -4646,7 +5157,7 @@
   "c490": {
    "bg": "beach",
    "expr": "normal",
-   "next": "r07",
+   "next": "x9c487b1",
    "sp": "",
    "tx": "我站合照最边上装死。六个人全挤过来。",
    "who": "none"
@@ -4654,7 +5165,7 @@
   "c492": {
    "bg": "beach",
    "expr": "cool",
-   "next": "r07",
+   "next": "x9c487c1",
    "sp": "章韦碣",
    "tx": "哈基米南北绿豆，曼波曼波。",
    "who": "zhang"
@@ -4990,21 +5501,53 @@
      "next": "c514",
      "set": {
       "soup": "playdead"
-     }
+     },
+     "add": {
+      "style_cold": 1,
+      "pick_c513_0": 1
+     },
+     "stats": {
+      "favor": 555,
+      "hot": 20
+     },
+     "memory": "她们记住了：这杯汤，成了传家保温杯",
+     "hint": "传家保温杯"
     },
     {
      "label": "挑逗：给长辈盛满三大碗",
      "next": "c516",
      "set": {
       "soup": "drink"
-     }
+     },
+     "add": {
+      "style_tease": 1,
+      "pick_c513_1": 1
+     },
+     "stats": {
+      "favor": 777,
+      "xiuluo": 10
+     },
+     "memory": "她们记住了：长辈群改名丝瓜汤夸夸群",
+     "hint": "夸夸群成立"
     },
     {
      "label": "反撩：主厨估值五亿记账上",
      "next": "c518",
      "set": {
       "soup": "mantra"
-     }
+     },
+     "add": {
+      "style_flirt": 1,
+      "flirt_gu": 1,
+      "pick_c513_2": 1
+     },
+     "stats": {
+      "favor": 999,
+      "xiuluo": 10,
+      "hot": 1
+     },
+     "memory": "她记住了：五亿估值，签收人写他",
+     "hint": "菜单印他名字"
     }
    ],
    "expr": "normal",
@@ -5027,7 +5570,7 @@
     "亲妈最懂他"
    ],
    "expr": "angry",
-   "next": "c520",
+   "next": "x9c513a1",
    "sp": "章母",
    "stats": {
     "favor": 9999,
@@ -5040,7 +5583,7 @@
    "bg": "banquet",
    "expr": "cool",
    "fx": "sparkle",
-   "next": "c520",
+   "next": "x9c513b1",
    "sp": "章韦碣",
    "tx": "我给长辈盛满三大碗：尊老爱幼，先干为敬。",
    "who": "zhang"
@@ -5048,7 +5591,7 @@
   "c518": {
    "bg": "banquet",
    "expr": "cool",
-   "next": "c520",
+   "next": "x9c513c1",
    "sp": "章韦碣",
    "tx": "我打响指：叫主厨估值五亿，记我账上。",
    "who": "zhang"
@@ -5341,15 +5884,64 @@
        "playdead": "听林晚晴的：再炖六碗"
       }
      },
-     "next": "c550"
+     "next": "c550",
+     "add": {
+      "style_cold": 1,
+      "pick_c549_0": 1
+     },
+     "stats": {
+      "favor": 666,
+      "xiuluo": 20
+     },
+     "memory": "她们记住了：一块钱成交，差价她们补齐",
+     "hint": "汤的发票上墙"
     },
     {
      "label": "挑逗：端走整锅喝白开水",
-     "next": "c552"
+     "next": "c552",
+     "add": {
+      "style_tease": 1,
+      "pick_c549_1": 1
+     },
+     "stats": {
+      "favor": 555,
+      "hot": 30,
+      "xiuluo": 20
+     },
+     "memory": "她们记住了：白开水叫韦碣特调",
+     "hint": "韦碣特调诞生"
     },
     {
      "label": "反撩：一人一勺十秒喂赢",
-     "next": "c554"
+     "next": "c554",
+     "add": {
+      "style_flirt": 1,
+      "flirt_tang": 1,
+      "pick_c549_2": 1
+     },
+     "stats": {
+      "favor": 999,
+      "xiuluo": 30
+     },
+     "memory": "她记住了：第一勺，是她喂到的",
+     "hint": "婚礼游戏样板"
+    },
+    {
+     "label": "✦隐藏：冷处理：一人一碗，排队领汤",
+     "next": "h9c5491",
+     "onlyIf": {
+      "counter": "style_cold",
+      "gte": 8
+     },
+     "hint": "冷处理攒出来的救场法",
+     "memory": "章母记住了：儿子冷着脸把汤分匀了",
+     "stats": {
+      "favor": 2999,
+      "xiuluo": 15
+     },
+     "add": {
+      "hidden_pick": 1
+     }
     }
    ],
    "expr": "normal",
@@ -5373,7 +5965,7 @@
    ],
    "expr": "love",
    "fx": "hearts",
-   "next": "c556",
+   "next": "x9c549a1",
    "sp": "章母",
    "stats": {
     "favor": 9999,
@@ -5385,7 +5977,7 @@
   "c552": {
    "bg": "banquet",
    "expr": "normal",
-   "next": "c556",
+   "next": "x9c549b1",
    "sp": "章韦碣",
    "tx": "我端走锅：汤归我。你们喝白开水养生。",
    "who": "zhang"
@@ -5393,7 +5985,7 @@
   "c554": {
    "bg": "banquet",
    "expr": "cool",
-   "next": "c556",
+   "next": "x9c549c1",
    "sp": "章韦碣",
    "tx": "我分勺子：限时十秒，喂到嘴里算赢。",
    "who": "zhang"
@@ -5744,15 +6336,49 @@
    "choices": [
     {
      "label": "冷处理：计算器建妇产医院",
-     "next": "c591"
+     "next": "c591",
+     "add": {
+      "style_cold": 1,
+      "cold_xu": 1,
+      "pick_c590_0": 1
+     },
+     "stats": {
+      "favor": 999,
+      "hot": 1
+     },
+     "memory": "她记住了：医院名字，等她亲自题字",
+     "hint": "医院等她题字"
     },
     {
      "label": "挑逗：育儿书全员静音",
-     "next": "c593"
+     "next": "c593",
+     "add": {
+      "style_tease": 1,
+      "tease_xu": 1,
+      "pick_c590_1": 1
+     },
+     "stats": {
+      "favor": 777,
+      "xiuluo": 10
+     },
+     "memory": "她记住了：书签上写着我们一起学",
+     "hint": "书签留话"
     },
     {
      "label": "反撩：干妈编制份子钱扫码",
-     "next": "c595"
+     "next": "c595",
+     "add": {
+      "style_flirt": 1,
+      "flirt_xu": 1,
+      "pick_c590_2": 1
+     },
+     "stats": {
+      "favor": 888,
+      "xiuluo": 20,
+      "hot": 20
+     },
+     "memory": "她记住了：干妈名单，排满一整页",
+     "hint": "干妈编制满员"
     }
    ],
    "expr": "normal",
@@ -5772,7 +6398,7 @@
   "c592": {
    "bg": "banquet",
    "expr": "pregnant",
-   "next": "r09",
+   "next": "x9c590a1",
    "sp": "许曼柔",
    "stats": {
     "favor": 9999
@@ -5785,7 +6411,7 @@
    "bg": "banquet",
    "expr": "cool",
    "fx": "sparkle",
-   "next": "r09",
+   "next": "x9c590b1",
    "sp": "章韦碣",
    "tx": "我掏育儿书：全员静音，违者罚躺平。",
    "who": "zhang"
@@ -5793,7 +6419,7 @@
   "c595": {
    "bg": "banquet",
    "expr": "cool",
-   "next": "r09",
+   "next": "x9c590c1",
    "sp": "章韦碣",
    "tx": "我看向六位：喜提干妈编制，份子钱扫码。",
    "who": "zhang"
@@ -6503,15 +7129,67 @@
    "choices": [
     {
      "label": "冷处理：打印排班协议",
-     "next": "c634"
+     "next": "c634",
+     "add": {
+      "style_cold": 1,
+      "pick_c633_0": 1
+     },
+     "stats": {
+      "favor": 666,
+      "lu": 20,
+      "xiuluo": 10
+     },
+     "memory": "他记住了：排班表，他倒背如流",
+     "hint": "排班协议生效"
     },
     {
      "label": "挑逗：别逼我当时间管理大师",
-     "next": "c636"
+     "next": "c636",
+     "add": {
+      "style_tease": 1,
+      "tease_su": 1,
+      "pick_c633_1": 1
+     },
+     "stats": {
+      "favor": 777,
+      "hot": 30,
+      "xiuluo": 30
+     },
+     "memory": "她记住了：大师档期，她先约",
+     "hint": "日历涂满他名字"
     },
     {
      "label": "反撩：掏七枚鸽子蛋",
-     "next": "c638"
+     "next": "c638",
+     "add": {
+      "style_flirt": 1,
+      "flirt_jiang": 1,
+      "pick_c633_2": 1
+     },
+     "stats": {
+      "favor": 1299,
+      "xiuluo": 20
+     },
+     "memory": "她记住了：先给她戴，婚礼她唱歌",
+     "hint": "戒指刻七爱心"
+    },
+    {
+     "label": "✦隐藏：反撩全场：先求婚的人先抱",
+     "next": "h9c6331",
+     "onlyIf": {
+      "counter": "style_flirt",
+      "gte": 8
+     },
+     "hint": "反撩攒出来的终局解法",
+     "memory": "她记住了：你把求婚变成了拥抱排队",
+     "stats": {
+      "favor": 3999,
+      "xiuluo": 30,
+      "hot": 20
+     },
+     "add": {
+      "hidden_pick": 1
+     }
     }
    ],
    "expr": "normal",
@@ -6530,7 +7208,7 @@
   "c635": {
    "bg": "wedding",
    "expr": "gap",
-   "next": "c623",
+   "next": "x9c633a1",
    "sp": "陆天骄",
    "stats": {
     "favor": 9999
@@ -6556,7 +7234,7 @@
    ],
    "expr": "normal",
    "fx": "hearts",
-   "next": "c623",
+   "next": "x9c633b1",
    "sp": "系统",
    "stats": {
     "favor": 9999,
@@ -6582,7 +7260,7 @@
    ],
    "expr": "normal",
    "fx": "sparkle",
-   "next": "c623",
+   "next": "x9c633c1",
    "sp": "",
    "stats": {
     "favor": 9999,
@@ -6599,21 +7277,52 @@
      "next": "c641",
      "set": {
       "wedding": "chinese"
-     }
+     },
+     "add": {
+      "pick_c640_0": 1
+     },
+     "stats": {
+      "favor": 888,
+      "hot": 20
+     },
+     "memory": "她记住了：中式大办，她负责添汤",
+     "hint": "喜帖印菜谱"
     },
     {
      "label": "海岛婚礼，包下整座岛",
      "next": "c643",
      "set": {
       "wedding": "island"
-     }
+     },
+     "add": {
+      "style_flirt": 1,
+      "flirt_jiang": 1,
+      "pick_c640_1": 1
+     },
+     "stats": {
+      "favor": 999,
+      "xiuluo": 10
+     },
+     "memory": "她记住了：沙滩舞台C位，只给他躺",
+     "hint": "海岛舞台留C位"
     },
     {
      "label": "爱你老己，简单领证",
      "next": "c645",
      "set": {
       "wedding": "simple"
-     }
+     },
+     "add": {
+      "style_cold": 1,
+      "cold_shen": 1,
+      "pick_c640_2": 1
+     },
+     "stats": {
+      "favor": 999,
+      "xiuluo": 10
+     },
+     "memory": "她记住了：领证照片，她先红了眼",
+     "hint": "蜜月她安排"
     }
    ],
    "expr": "normal",
@@ -6633,7 +7342,7 @@
    "bg": "wedding",
    "expr": "love",
    "fx": "hearts",
-   "next": "c647",
+   "next": "x9c640a1",
    "sp": "章母",
    "stats": {
     "favor": 9999
@@ -6653,7 +7362,7 @@
   "c644": {
    "bg": "wedding",
    "expr": "love",
-   "next": "c647",
+   "next": "x9c640b1",
    "sp": "姜星遥",
    "stats": {
     "favor": 9999,
@@ -6674,7 +7383,7 @@
   "c646": {
    "bg": "wedding",
    "expr": "gap",
-   "next": "c647",
+   "next": "x9c640c1",
    "sp": "沈清晏",
    "stats": {
     "favor": 9999
@@ -6691,21 +7400,52 @@
      "next": "c648",
      "set": {
       "security": "salary"
-     }
+     },
+     "add": {
+      "style_cold": 1,
+      "pick_c647_0": 1
+     },
+     "stats": {
+      "favor": 666,
+      "lu": 30
+     },
+     "memory": "他记住了：安保名单第一行，是他",
+     "hint": "安保名单第一行"
     },
     {
      "label": "站岗C位，给你镜头",
      "next": "c650",
      "set": {
       "security": "cpos"
-     }
+     },
+     "add": {
+      "style_tease": 1,
+      "pick_c647_1": 1
+     },
+     "stats": {
+      "favor": 555,
+      "lu": 20,
+      "hot": 30
+     },
+     "memory": "他记住了：站岗照，成了婚礼纪念卡",
+     "hint": "保安界顶流"
     },
     {
      "label": "先喝碗丝瓜汤压压惊",
      "next": "c652",
      "set": {
       "security": "soup"
-     }
+     },
+     "add": {
+      "style_flirt": 1,
+      "pick_c647_2": 1
+     },
+     "stats": {
+      "favor": 777,
+      "lu": 30
+     },
+     "memory": "他记住了：喝了汤，就是自家人",
+     "hint": "自家人认证"
     }
    ],
    "expr": "normal",
@@ -6728,7 +7468,7 @@
     "月薪十万"
    ],
    "expr": "love",
-   "next": "r10",
+   "next": "x9c647a1",
    "sp": "陆天骄",
    "stats": {
     "favor": 9999
@@ -6751,7 +7491,7 @@
     "你已急哭变感动哭"
    ],
    "expr": "cry",
-   "next": "r10",
+   "next": "x9c647b1",
    "sp": "陆天骄",
    "stats": {
     "favor": 9999
@@ -6774,7 +7514,7 @@
     "保安也想结婚"
    ],
    "expr": "shock",
-   "next": "r10",
+   "next": "x9c647c1",
    "sp": "陆天骄",
    "stats": {
     "favor": 9999
@@ -6806,7 +7546,48 @@
    "next": "c656",
    "sp": "章韦碣",
    "tx": "越拒绝她们越爱我。今天不拒绝了。我选——",
-   "who": "zhang"
+   "who": "zhang",
+   "routes": [
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_cold"
+     },
+     "next": "g9fincold1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_tease"
+     },
+     "next": "g9fintease1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_flirt"
+     },
+     "next": "g9finflirt1"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "c656"
+    }
+   ]
   },
   "c656": {
    "bg": "wedding",
@@ -7589,7 +8370,7 @@
   },
   "d05": {
    "bg": "door",
-   "next": "p45",
+   "next": "x9p43a1",
    "sp": "",
    "stats": {
     "favor": 999,
@@ -7622,7 +8403,7 @@
    "bg": "door",
    "expr": "gap",
    "fx": "hearts",
-   "next": "p45",
+   "next": "x9p43b1",
    "sp": "林晚晴",
    "stats": {
     "favor": 999
@@ -7654,7 +8435,7 @@
     "夯爆了"
    ],
    "fx": "hearts",
-   "next": "p45",
+   "next": "x9p43c1",
    "sp": "",
    "stats": {
     "favor": 999,
@@ -7700,15 +8481,49 @@
    "choices": [
     {
      "label": "装不知道",
-     "next": "g06"
+     "next": "g06",
+     "add": {
+      "style_cold": 1,
+      "cold_gu": 1,
+      "pick_g05_0": 1
+     },
+     "stats": {
+      "favor": 1665,
+      "hot": 6
+     },
+     "memory": "她记住了：他转身下楼，买了冰水",
+     "hint": "拖鞋都穿反了"
     },
     {
      "label": "严肃品鉴",
-     "next": "g08"
+     "next": "g08",
+     "add": {
+      "style_tease": 1,
+      "tease_gu": 1,
+      "pick_g05_1": 1
+     },
+     "stats": {
+      "favor": 1221,
+      "hot": 12
+     },
+     "memory": "她记住了：他品鉴得太认真了",
+     "hint": "不许品鉴第二遍"
     },
     {
      "label": "帮她保密",
-     "next": "g10"
+     "next": "g10",
+     "add": {
+      "style_flirt": 1,
+      "flirt_gu": 1,
+      "pick_g05_2": 1
+     },
+     "stats": {
+      "favor": 1332,
+      "hot": 10,
+      "wall": 6
+     },
+     "memory": "她记住了：发誓的人，先脸红了",
+     "hint": "被堵在门口了"
     }
    ],
    "expr": "normal",
@@ -7733,7 +8548,7 @@
    ],
    "expr": "love",
    "fx": "hearts",
-   "next": "g12",
+   "next": "x9g05a1",
    "sp": "顾令仪",
    "stats": {
     "favor": 3999
@@ -7746,7 +8561,7 @@
    "bg": "door_night",
    "expr": "cool",
    "fx": "sparkle",
-   "next": "g12",
+   "next": "x9g05b1",
    "sp": "章韦碣",
    "tx": "严肃品鉴。这个频率，确实放松用。",
    "who": "zhang"
@@ -7754,7 +8569,7 @@
   "g10": {
    "bg": "door_night",
    "expr": "normal",
-   "next": "g12",
+   "next": "x9g05c1",
    "sp": "章韦碣",
    "tx": "放心，我嘴严。五十亿秘密都守得住。",
    "who": "zhang"
@@ -7781,11 +8596,30 @@
    "choices": [
     {
      "label": "推门进去，听他骂完",
-     "next": "o01"
+     "next": "x9i01a1",
+     "add": {
+      "pick_i01_0": 1
+     },
+     "stats": {
+      "favor": 499,
+      "wall": 2
+     },
+     "memory": "她记住了：无，他推门时全组都抬了头",
+     "hint": "老板的火先烧向全场"
     },
     {
      "label": "门口站三秒，想想我的五十亿",
-     "next": "i02"
+     "next": "i02",
+     "add": {
+      "style_cold": 1,
+      "pick_i01_1": 1
+     },
+     "stats": {
+      "favor": 699,
+      "hot": 10
+     },
+     "memory": "她记住了：无，他在门口站出了大佬气场",
+     "hint": "三秒站出全场压迫感"
     }
    ],
    "fx": "sparkle",
@@ -7795,7 +8629,7 @@
   },
   "i02": {
    "bg": "office",
-   "next": "o01",
+   "next": "x9i01b1",
    "sp": "章韦碣",
    "tx": "三年背锅加班扣绩效，我图啥？图他嗓门大？",
    "who": "zhang"
@@ -8993,7 +9827,48 @@
    "sp": "沈清晏",
    "tone": "soft",
    "tx": "相亲对象好看吗？说实话。",
-   "who": "shen"
+   "who": "shen",
+   "routes": [
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_cold"
+     },
+     "next": "g9m42cold1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_tease"
+     },
+     "next": "g9m42tease1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_flirt"
+     },
+     "next": "g9m42flirt1"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "c201"
+    }
+   ]
   },
   "m47": {
    "bg": "door_night",
@@ -9119,7 +9994,48 @@
    "sp": "顾令仪",
    "tone": "soft",
    "tx": "一个亿。章先生，你的账户我又查到一页。",
-   "who": "gu"
+   "who": "gu",
+   "routes": [
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_cold"
+     },
+     "next": "g9m47cold1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_tease"
+     },
+     "next": "g9m47tease1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_flirt"
+     },
+     "next": "g9m47flirt1"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "c301"
+    }
+   ]
   },
   "m52": {
    "bg": "door_night",
@@ -9245,7 +10161,48 @@
    "sp": "姜星遥",
    "tone": "gap",
    "tx": "今晚护我的样子，帅爆了。热搜爆了。",
-   "who": "jiang"
+   "who": "jiang",
+   "routes": [
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_cold"
+     },
+     "next": "g9m52cold1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_tease"
+     },
+     "next": "g9m52tease1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_flirt"
+     },
+     "next": "g9m52flirt1"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "c401"
+    }
+   ]
   },
   "m57": {
    "bg": "door_night",
@@ -9371,7 +10328,48 @@
    "sp": "林晚晴",
    "tone": "soft",
    "tx": "海岛晒伤了吧？明天我来涂药。",
-   "who": "lin"
+   "who": "lin",
+   "routes": [
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_cold"
+     },
+     "next": "g9m57cold1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_tease"
+     },
+     "next": "g9m57tease1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_flirt"
+     },
+     "next": "g9m57flirt1"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "c501"
+    }
+   ]
   },
   "m62": {
    "bg": "door_night",
@@ -9696,21 +10694,50 @@
      "next": "o09",
      "set": {
       "boss": "endure"
-     }
+     },
+     "add": {
+      "style_cold": 1,
+      "pick_o08_0": 1
+     },
+     "stats": {
+      "favor": 799,
+      "wall": 3
+     },
+     "memory": "她记住了：无，老板记住了他那个冷笑",
+     "hint": "冷笑让老板先慌了"
     },
     {
      "label": "当场回怼，火力全开",
      "next": "o12",
      "set": {
       "boss": "retort"
-     }
+     },
+     "add": {
+      "pick_o08_1": 1
+     },
+     "stats": {
+      "favor": 999,
+      "hot": 20
+     },
+     "memory": "她记住了：无，全组记住了他敢回怼",
+     "hint": "回怼爽翻全办公室"
     },
     {
      "label": "辞职信拍桌上",
      "next": "o15",
      "set": {
       "boss": "resign"
-     }
+     },
+     "add": {
+      "pick_o08_2": 1
+     },
+     "stats": {
+      "favor": 1199,
+      "hot": 25,
+      "wall": 4
+     },
+     "memory": "她记住了：无，辞职信被同事拍了照",
+     "hint": "辞职信直接封神"
     }
    ],
    "sp": "",
@@ -9742,7 +10769,7 @@
   "o11": {
    "bg": "office",
    "expr": "shock",
-   "next": "o18",
+   "next": "x9o08a1",
    "sp": "老板",
    "tx": "你笑什么？有话好好说，别这么笑！",
    "who": "boss"
@@ -9759,7 +10786,7 @@
   "o13": {
    "bg": "office",
    "expr": "normal",
-   "next": "o18",
+   "next": "x9o08b1",
    "sp": "章韦碣",
    "tx": "锅是你的功是你的，错全是我的。谁爱上谁上！",
    "who": "zhang"
@@ -9775,7 +10802,7 @@
   "o16": {
    "bg": "office",
    "expr": "cool",
-   "next": "o18",
+   "next": "x9o08c1",
    "sp": "章韦碣",
    "tx": "不干了。辞职信写好了，工资结清。",
    "who": "zhang"
@@ -9899,21 +10926,54 @@
      "next": "r01",
      "set": {
       "refusal": "flip"
-     }
+     },
+     "add": {
+      "style_cold": 1,
+      "cold_shen": 1,
+      "pick_o30_0": 1
+     },
+     "stats": {
+      "favor": 1299,
+      "xiuluo": 8
+     },
+     "memory": "她记住了：他扣下手机转身就走",
+     "hint": "她破例追上来拦人"
     },
     {
      "label": "挑逗：名片画躺平小人推回去",
      "next": "r02",
      "set": {
       "refusal": "doodle"
-     }
+     },
+     "add": {
+      "style_tease": 1,
+      "tease_shen": 1,
+      "pick_o30_1": 1
+     },
+     "stats": {
+      "favor": 1499,
+      "xiuluo": 10
+     },
+     "memory": "她记住了：名片上的躺平小人被她收好",
+     "hint": "躺平小人被她珍藏"
     },
     {
      "label": "反撩：加可以，你先求我",
      "next": "o31",
      "set": {
       "refusal": "direct"
-     }
+     },
+     "add": {
+      "style_flirt": 1,
+      "flirt_shen": 1,
+      "pick_o30_2": 1
+     },
+     "stats": {
+      "favor": 1699,
+      "xiuluo": 12
+     },
+     "memory": "她记住了：他让她说句好听的才加",
+     "hint": "总裁被反将一军"
     }
    ],
    "expr": "gap",
@@ -9925,7 +10985,7 @@
   "o31": {
    "bg": "door",
    "expr": "normal",
-   "next": "o32",
+   "next": "x9o30c1",
    "sp": "章韦碣",
    "tx": "加可以。沈总先说句好听的。",
    "who": "zhang"
@@ -10017,7 +11077,7 @@
   "o38": {
    "bg": "door",
    "expr": "normal",
-   "next": "o39",
+   "next": "x9v201a1",
    "sp": "章韦碣",
    "tx": "不用。我壮得像头牛。",
    "who": "zhang"
@@ -10102,7 +11162,7 @@
   "o46": {
    "bg": "banquet",
    "expr": "normal",
-   "next": "o47",
+   "next": "x9v301a1",
    "sp": "章韦碣",
    "tx": "合影不拍，微信不加。赶着躺平。",
    "who": "zhang"
@@ -10181,7 +11241,7 @@
   "o53": {
    "bg": "banquet",
    "expr": "normal",
-   "next": "o54",
+   "next": "x9v401a1",
    "sp": "章韦碣",
    "tx": "不露脸，不见面。榜一已下线。",
    "who": "zhang"
@@ -10259,7 +11319,7 @@
   "o60": {
    "bg": "office",
    "expr": "cool",
-   "next": "o61",
+   "next": "x9v501a1",
    "sp": "章韦碣",
    "tx": "查我？顾律师很闲吗？",
    "who": "zhang"
@@ -10332,7 +11392,7 @@
   "o67": {
    "bg": "door",
    "expr": "normal",
-   "next": "o68",
+   "next": "x9v601a1",
    "sp": "章韦碣",
    "tx": "五岁的话，也算数？",
    "who": "zhang"
@@ -10397,7 +11457,7 @@
   "o73": {
    "bg": "door",
    "expr": "normal",
-   "next": "o74",
+   "next": "x9v701a1",
    "sp": "章韦碣",
    "tx": "谢谢姐姐。我一个人躺平就够了。",
    "who": "zhang"
@@ -10684,15 +11744,46 @@
    "choices": [
     {
      "label": "严肃装死",
-     "next": "a01"
+     "next": "a01",
+     "add": {
+      "style_cold": 1,
+      "pick_p32_0": 1
+     },
+     "stats": {
+      "favor": 1399,
+      "xiuluo": 18
+     },
+     "memory": "她记住了：他装死躲过了早餐局",
+     "hint": "装死装出六双眼睛盯着"
     },
     {
      "label": "全部吃光",
-     "next": "b01"
+     "next": "b01",
+     "add": {
+      "pick_p32_1": 1
+     },
+     "stats": {
+      "favor": 1699,
+      "xiuluo": 20,
+      "hot": 40
+     },
+     "memory": "她记住了：他把六份早餐全吃光",
+     "hint": "六份早餐换六份心动"
     },
     {
      "label": "哈基米南北绿豆，曼波曼波",
-     "next": "c01"
+     "next": "c01",
+     "add": {
+      "style_tease": 1,
+      "pick_p32_2": 1
+     },
+     "stats": {
+      "favor": 1599,
+      "xiuluo": 22,
+      "hot": 50
+     },
+     "memory": "她记住了：他唱曼波把全场带偏",
+     "hint": "曼波成了早餐暗号"
     }
    ],
    "expr": "shock",
@@ -10762,15 +11853,47 @@
    "choices": [
     {
      "label": "冷不丁梆梆两拳",
-     "next": "d01"
+     "next": "d01",
+     "add": {
+      "pick_p43_0": 1
+     },
+     "stats": {
+      "favor": 1299,
+      "xiuluo": 10,
+      "lu": 8
+     },
+     "memory": "她记住了：无，陆天骄记住了那两拳",
+     "hint": "两拳打在抱枕上也封神"
     },
     {
      "label": "爱你老己，明天见",
-     "next": "e01"
+     "next": "e01",
+     "add": {
+      "style_cold": 1,
+      "pick_p43_1": 1
+     },
+     "stats": {
+      "favor": 1499,
+      "xiuluo": 12,
+      "lu": 10
+     },
+     "memory": "她记住了：他说爱你老己明天见",
+     "hint": "转身睡觉气疯对手"
     },
     {
      "label": "我将全职在家研究……",
-     "next": "f01"
+     "next": "f01",
+     "add": {
+      "style_flirt": 1,
+      "pick_p43_2": 1
+     },
+     "stats": {
+      "favor": 1799,
+      "xiuluo": 20,
+      "lu": 6
+     },
+     "memory": "她记住了：他要全职研究被包围",
+     "hint": "大小姐们当场报名"
     }
    ],
    "expr": "normal",
@@ -10856,7 +11979,48 @@
    "next": "c101",
    "sp": "",
    "tx": "序章结束。项目刚开局，明天相亲局见。",
-   "who": "none"
+   "who": "none",
+   "routes": [
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_cold"
+     },
+     "next": "g9p56cold1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_tease"
+     },
+     "next": "g9p56tease1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_flirt"
+     },
+     "next": "g9p56flirt1"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "c101"
+    }
+   ]
   },
   "q01": {
    "bg": "living",
@@ -11181,7 +12345,7 @@
   "r01": {
    "bg": "door",
    "expr": "cool",
-   "next": "o32",
+   "next": "x9o30a1",
    "sp": "章韦碣",
    "tx": "手机扣桌上。不加。我回家躺平。",
    "who": "zhang"
@@ -11189,7 +12353,7 @@
   "r02": {
    "bg": "door",
    "expr": "cool",
-   "next": "o32",
+   "next": "x9o30b1",
    "sp": "章韦碣",
    "tx": "微信没有。躺平小人，送你。",
    "who": "zhang"
@@ -11258,7 +12422,7 @@
   "r06": {
    "bg": "door_night",
    "fx": "hearts",
-   "next": "c3120",
+   "next": "x9c3113d1",
    "sp": "",
    "tx": "递杯的人扶着他，稳稳当当。其他人跟在后面，酸得冒泡，又谁都不肯先走。",
    "who": "none"
@@ -11312,21 +12476,53 @@
      "next": "r09a",
      "set": {
       "explain": "shen"
-     }
+     },
+     "add": {
+      "style_flirt": 1,
+      "flirt_shen": 1,
+      "pick_r09_0": 1
+     },
+     "stats": {
+      "favor": 999,
+      "xiuluo": 10,
+      "wall": 5
+     },
+     "memory": "她记住了：不用解释，站她这边就好",
+     "hint": "散场先挽她"
     },
     {
      "label": "私下跟许曼柔解释",
      "next": "r09b",
      "set": {
       "explain": "xu"
-     }
+     },
+     "add": {
+      "style_flirt": 1,
+      "flirt_xu": 1,
+      "pick_r09_1": 1
+     },
+     "stats": {
+      "favor": 999,
+      "xiuluo": 10
+     },
+     "memory": "她记住了：平安符，塞进他口袋",
+     "hint": "平安符随身"
     },
     {
      "label": "七个人一起解释，一个不落",
      "next": "r09c",
      "set": {
       "explain": "all"
-     }
+     },
+     "add": {
+      "pick_r09_2": 1
+     },
+     "stats": {
+      "favor": 1111,
+      "xiuluo": 20
+     },
+     "memory": "她们记住了：他说的，都算数",
+     "hint": "群公告已更新"
     }
    ],
    "expr": "cool",
@@ -11337,7 +12533,7 @@
   "r09a": {
    "bg": "banquet",
    "expr": "gap",
-   "next": "c597",
+   "next": "x9r09a1",
    "sp": "沈清晏",
    "tx": "解释不用。你认她，我也认你。陪我加班。",
    "who": "shen"
@@ -11345,7 +12541,7 @@
   "r09b": {
    "bg": "banquet",
    "expr": "gap",
-   "next": "c597",
+   "next": "x9r09b1",
    "sp": "许曼柔",
    "tx": "小坏蛋姐姐都懂。宝宝也懂。记一辈子。",
    "who": "xu"
@@ -11353,7 +12549,7 @@
   "r09c": {
    "bg": "banquet",
    "fx": "hearts",
-   "next": "c597",
+   "next": "x9r09c1",
    "sp": "",
    "tx": "七个人围圈听解释。好感又涨一圈。",
    "who": "none"
@@ -11377,7 +12573,22 @@
      "retort": "r10_retort"
     }
    },
-   "who": "shen"
+   "who": "shen",
+   "routes": [
+    {
+     "if": {
+      "stat": "lu",
+      "gte": 300
+     },
+     "next": "g9lu1"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "c654"
+    }
+   ]
   },
   "v6a101": {
    "bg": "restaurant",
@@ -11871,15 +13082,43 @@
    "choices": [
     {
      "label": "看左边沈清晏",
-     "next": "w06"
+     "next": "w06",
+     "add": {
+      "pick_w05_0": 1
+     },
+     "stats": {
+      "favor": 1599,
+      "xiuluo": 15
+     },
+     "memory": "她记住了：他先看了左边",
+     "hint": "右边那位记仇了"
     },
     {
      "label": "看右边顾令仪",
-     "next": "w08"
+     "next": "w08",
+     "add": {
+      "pick_w05_1": 1
+     },
+     "stats": {
+      "favor": 1599,
+      "xiuluo": 15
+     },
+     "memory": "她记住了：他先看了右边",
+     "hint": "左边那位记仇了"
     },
     {
      "label": "全都要",
-     "next": "w10"
+     "next": "w10",
+     "add": {
+      "style_flirt": 1,
+      "pick_w05_2": 1
+     },
+     "stats": {
+      "favor": 1999,
+      "xiuluo": 25
+     },
+     "memory": "她记住了：他说全都要",
+     "hint": "双姝同时记住了这句话"
     }
    ],
    "dm": [
@@ -11936,7 +13175,7 @@
    ],
    "expr": "gap",
    "fx": "hearts",
-   "next": "w13",
+   "next": "x9w05a1",
    "sp": "顾令仪",
    "stats": {
     "favor": 999
@@ -11949,7 +13188,7 @@
    "bg": "door_night",
    "expr": "gap",
    "fx": "hearts",
-   "next": "w13",
+   "next": "x9w05b1",
    "sp": "顾令仪",
    "tone": "cold",
    "tx": "选我？秘密守得住的人，靠谱。",
@@ -11981,7 +13220,7 @@
    ],
    "expr": "gap",
    "fx": "hearts",
-   "next": "w13",
+   "next": "x9w05c1",
    "sp": "沈清晏",
    "stats": {
     "favor": 999
@@ -12198,15 +13437,45 @@
    "choices": [
     {
      "label": "严肃认领",
-     "next": "z07"
+     "next": "z07",
+     "add": {
+      "pick_z06_0": 1
+     },
+     "stats": {
+      "favor": 1799,
+      "xiuluo": 18
+     },
+     "memory": "她记住了：他第一时间严肃认领",
+     "hint": "认领的话被她记进心里"
     },
     {
      "label": "装死",
-     "next": "z09"
+     "next": "z09",
+     "add": {
+      "style_cold": 1,
+      "pick_z06_1": 1
+     },
+     "stats": {
+      "favor": 1399,
+      "xiuluo": 20
+     },
+     "memory": "她记住了：他装死躲验孕棒",
+     "hint": "装死也躲不过六个人"
     },
     {
      "label": "哈基米南北绿豆，曼波曼波",
-     "next": "z11"
+     "next": "z11",
+     "add": {
+      "style_tease": 1,
+      "pick_z06_2": 1
+     },
+     "stats": {
+      "favor": 1599,
+      "xiuluo": 22,
+      "hot": 30
+     },
+     "memory": "她记住了：他用曼波化解验孕危机",
+     "hint": "曼波再救场一次"
     }
    ],
    "expr": "shock",
@@ -12227,7 +13496,7 @@
    "bg": "living",
    "expr": "gap",
    "fx": "hearts",
-   "next": "z13",
+   "next": "x9z06a1",
    "sp": "沈清晏",
    "stats": {
     "favor": 999
@@ -12239,7 +13508,7 @@
   "z09": {
    "bg": "living",
    "expr": "normal",
-   "next": "z13",
+   "next": "x9z06b1",
    "sp": "章韦碣",
    "tx": "我装死。你们吵完叫我。",
    "who": "zhang"
@@ -12248,7 +13517,7 @@
    "bg": "living",
    "expr": "cool",
    "fx": "sparkle",
-   "next": "z13",
+   "next": "x9z06c1",
    "sp": "章韦碣",
    "tx": "哈基米南北绿豆，曼波曼波。",
    "who": "zhang"
@@ -12285,15 +13554,48 @@
    "choices": [
     {
      "label": "冷处理：不用，我壮得像头牛",
-     "next": "o38"
+     "next": "o38",
+     "add": {
+      "style_cold": 1,
+      "cold_lin": 1,
+      "pick_v201_0": 1
+     },
+     "stats": {
+      "favor": 1099,
+      "xiuluo": 7
+     },
+     "memory": "她记住了：他说自己壮得像头牛",
+     "hint": "医生破例追着送汤"
     },
     {
      "label": "挑逗：汤可以喝，微信免了",
-     "next": "v202"
+     "next": "v202",
+     "add": {
+      "style_tease": 1,
+      "tease_lin": 1,
+      "pick_v201_1": 1
+     },
+     "stats": {
+      "favor": 1299,
+      "xiuluo": 9
+     },
+     "memory": "她记住了：他只要汤不要微信",
+     "hint": "汤被喝出心跳声"
     },
     {
      "label": "反撩：姐姐喂我，我就加",
-     "next": "v203"
+     "next": "v203",
+     "add": {
+      "style_flirt": 1,
+      "flirt_lin": 1,
+      "pick_v201_2": 1
+     },
+     "stats": {
+      "favor": 1599,
+      "xiuluo": 11
+     },
+     "memory": "她记住了：他说姐姐喂才加微信",
+     "hint": "姐姐真端起了勺子"
     }
    ],
    "expr": "shock",
@@ -12304,7 +13606,7 @@
   "v202": {
    "bg": "door",
    "expr": "normal",
-   "next": "o39",
+   "next": "x9v201b1",
    "sp": "章韦碣",
    "tx": "汤可以喝。微信，免了。",
    "who": "zhang"
@@ -12312,7 +13614,7 @@
   "v203": {
    "bg": "door",
    "expr": "normal",
-   "next": "o39",
+   "next": "x9v201c1",
    "sp": "章韦碣",
    "tx": "姐姐喂我，我就加。",
    "who": "zhang"
@@ -12340,15 +13642,51 @@
    "choices": [
     {
      "label": "冷处理：合影不拍，微信不加",
-     "next": "o46"
+     "next": "o46",
+     "add": {
+      "style_cold": 1,
+      "cold_jiang": 1,
+      "pick_v301_0": 1
+     },
+     "stats": {
+      "favor": 1199,
+      "xiuluo": 8,
+      "hot": 20
+     },
+     "memory": "她记住了：他拒绝合影还赶着躺平",
+     "hint": "明星破例追到电梯口"
     },
     {
      "label": "挑逗：八千万先开发票",
-     "next": "v302"
+     "next": "v302",
+     "add": {
+      "style_tease": 1,
+      "tease_jiang": 1,
+      "pick_v301_1": 1
+     },
+     "stats": {
+      "favor": 1399,
+      "xiuluo": 10,
+      "hot": 30
+     },
+     "memory": "她记住了：他让她给八千万开发票",
+     "hint": "八千万被开成发票梗"
     },
     {
      "label": "反撩：追得上我，再说",
-     "next": "v303"
+     "next": "v303",
+     "add": {
+      "style_flirt": 1,
+      "flirt_jiang": 1,
+      "pick_v301_2": 1
+     },
+     "stats": {
+      "favor": 1699,
+      "xiuluo": 12,
+      "hot": 35
+     },
+     "memory": "她记住了：他说追得上再说",
+     "hint": "她真踩着高跟追了上来"
     }
    ],
    "expr": "shock",
@@ -12359,7 +13697,7 @@
   "v302": {
    "bg": "banquet",
    "expr": "normal",
-   "next": "o47",
+   "next": "x9v301b1",
    "sp": "章韦碣",
    "tx": "八千万？先给我开发票。",
    "who": "zhang"
@@ -12367,7 +13705,7 @@
   "v303": {
    "bg": "banquet",
    "expr": "normal",
-   "next": "o47",
+   "next": "x9v301c1",
    "sp": "章韦碣",
    "tx": "你追得上我，再说。",
    "who": "zhang"
@@ -12377,15 +13715,51 @@
    "choices": [
     {
      "label": "冷处理：不露脸不见面，榜一下线",
-     "next": "o53"
+     "next": "o53",
+     "add": {
+      "style_cold": 1,
+      "cold_su": 1,
+      "pick_v401_0": 1
+     },
+     "stats": {
+      "favor": 1199,
+      "xiuluo": 8,
+      "hot": 30
+     },
+     "memory": "她记住了：榜一当面宣布下线",
+     "hint": "她关了美颜追着喊"
     },
     {
      "label": "挑逗：榜一退网了，我是路人甲",
-     "next": "v402"
+     "next": "v402",
+     "add": {
+      "style_tease": 1,
+      "tease_su": 1,
+      "pick_v401_1": 1
+     },
+     "stats": {
+      "favor": 1399,
+      "xiuluo": 10,
+      "hot": 40
+     },
+     "memory": "她记住了：他自称路人甲",
+     "hint": "路人甲被弹幕扒穿"
     },
     {
      "label": "反撩：压低帽子，装路人",
-     "next": "v403"
+     "next": "v403",
+     "add": {
+      "style_flirt": 1,
+      "flirt_su": 1,
+      "pick_v401_2": 1
+     },
+     "stats": {
+      "favor": 1599,
+      "xiuluo": 12,
+      "hot": 45
+     },
+     "memory": "她记住了：他压低帽子躲镜头",
+     "hint": "她伸手摘了他的帽子"
     }
    ],
    "expr": "shock",
@@ -12396,7 +13770,7 @@
   "v402": {
    "bg": "banquet",
    "expr": "normal",
-   "next": "o54",
+   "next": "x9v401b1",
    "sp": "章韦碣",
    "tx": "榜一退网了。我是路人甲。",
    "who": "zhang"
@@ -12404,7 +13778,7 @@
   "v403": {
    "bg": "banquet",
    "expr": "normal",
-   "next": "o54",
+   "next": "x9v401c1",
    "sp": "章韦碣",
    "tx": "帽子压低。装路人，我专业。",
    "who": "zhang"
@@ -12414,15 +13788,48 @@
    "choices": [
     {
      "label": "冷处理：查我？律师很闲吗",
-     "next": "o60"
+     "next": "o60",
+     "add": {
+      "style_cold": 1,
+      "cold_gu": 1,
+      "pick_v501_0": 1
+     },
+     "stats": {
+      "favor": 1199,
+      "xiuluo": 8
+     },
+     "memory": "她记住了：他问她律师是不是很闲",
+     "hint": "律师破例放下合同追问"
     },
     {
      "label": "挑逗：你图啥？图我四千八",
-     "next": "v502"
+     "next": "v502",
+     "add": {
+      "style_tease": 1,
+      "tease_gu": 1,
+      "pick_v501_1": 1
+     },
+     "stats": {
+      "favor": 1499,
+      "xiuluo": 10
+     },
+     "memory": "她记住了：他问她图他四千八什么",
+     "hint": "禁欲律师被问脸红"
     },
     {
      "label": "反撩：合同不签，只想躺平",
-     "next": "v503"
+     "next": "v503",
+     "add": {
+      "style_flirt": 1,
+      "flirt_gu": 1,
+      "pick_v501_2": 1
+     },
+     "stats": {
+      "favor": 1699,
+      "xiuluo": 12
+     },
+     "memory": "她记住了：他说躺平的人不打官司",
+     "hint": "她把合同改成了约饭"
     }
    ],
    "expr": "shock",
@@ -12433,7 +13840,7 @@
   "v502": {
    "bg": "office",
    "expr": "normal",
-   "next": "o61",
+   "next": "x9v501b1",
    "sp": "章韦碣",
    "tx": "你图啥？图我四千八？",
    "who": "zhang"
@@ -12441,7 +13848,7 @@
   "v503": {
    "bg": "office",
    "expr": "normal",
-   "next": "o61",
+   "next": "x9v501c1",
    "sp": "章韦碣",
    "tx": "合同不签。躺平的人不打官司。",
    "who": "zhang"
@@ -12469,15 +13876,48 @@
    "choices": [
     {
      "label": "冷处理：五岁的话也算数？",
-     "next": "o67"
+     "next": "o67",
+     "add": {
+      "style_cold": 1,
+      "cold_tang": 1,
+      "pick_v601_0": 1
+     },
+     "stats": {
+      "favor": 1099,
+      "xiuluo": 7
+     },
+     "memory": "她记住了：他问五岁的话算不算数",
+     "hint": "青梅掏出童年证据"
     },
     {
      "label": "挑逗：婚约从长计议，先吃煎饼",
-     "next": "v602"
+     "next": "v602",
+     "add": {
+      "style_tease": 1,
+      "tease_tang": 1,
+      "pick_v601_1": 1
+     },
+     "stats": {
+      "favor": 1299,
+      "xiuluo": 9
+     },
+     "memory": "她记住了：婚约被他排在煎饼后面",
+     "hint": "煎饼摊成了定情现场"
     },
     {
      "label": "反撩：我现在只想躺平",
-     "next": "v603"
+     "next": "v603",
+     "add": {
+      "style_flirt": 1,
+      "flirt_tang": 1,
+      "pick_v601_2": 1
+     },
+     "stats": {
+      "favor": 1499,
+      "xiuluo": 11
+     },
+     "memory": "她记住了：他说只想躺平",
+     "hint": "她说躺平也要躺她旁边"
     }
    ],
    "expr": "shock",
@@ -12488,7 +13928,7 @@
   "v602": {
    "bg": "door",
    "expr": "normal",
-   "next": "o68",
+   "next": "x9v601b1",
    "sp": "章韦碣",
    "tx": "婚约从长计议。先吃煎饼。",
    "who": "zhang"
@@ -12496,7 +13936,7 @@
   "v603": {
    "bg": "door",
    "expr": "normal",
-   "next": "o68",
+   "next": "x9v601c1",
    "sp": "章韦碣",
    "tx": "我现在只想躺平，真的。",
    "who": "zhang"
@@ -12506,15 +13946,48 @@
    "choices": [
     {
      "label": "冷处理：谢谢姐姐，我一个人够了",
-     "next": "o73"
+     "next": "o73",
+     "add": {
+      "style_cold": 1,
+      "cold_xu": 1,
+      "pick_v701_0": 1
+     },
+     "stats": {
+      "favor": 1099,
+      "xiuluo": 7
+     },
+     "memory": "她记住了：他说一个人躺平就够了",
+     "hint": "姐姐把汤放在了门口"
     },
     {
      "label": "挑逗：汤收下，人免了",
-     "next": "v702"
+     "next": "v702",
+     "add": {
+      "style_tease": 1,
+      "tease_xu": 1,
+      "pick_v701_1": 1
+     },
+     "stats": {
+      "favor": 1299,
+      "xiuluo": 9
+     },
+     "memory": "她记住了：他收汤不收人",
+     "hint": "姐姐笑着把汤多盛一碗"
     },
     {
      "label": "反撩：姐姐，我不回消息的",
-     "next": "v703"
+     "next": "v703",
+     "add": {
+      "style_flirt": 1,
+      "flirt_xu": 1,
+      "pick_v701_2": 1
+     },
+     "stats": {
+      "favor": 1499,
+      "xiuluo": 11
+     },
+     "memory": "她记住了：他说自己不回消息",
+     "hint": "姐姐说她可以上门催"
     }
    ],
    "expr": "shock",
@@ -12525,7 +13998,7 @@
   "v702": {
    "bg": "door",
    "expr": "normal",
-   "next": "o74",
+   "next": "x9v701b1",
    "sp": "章韦碣",
    "tx": "汤收下。人，就免了。",
    "who": "zhang"
@@ -12533,7 +14006,7 @@
   "v703": {
    "bg": "door",
    "expr": "normal",
-   "next": "o74",
+   "next": "x9v701c1",
    "sp": "章韦碣",
    "tx": "姐姐，我这人不回消息的。",
    "who": "zhang"
@@ -12700,15 +14173,47 @@
    "choices": [
     {
      "label": "冷处理：坐中间，谁都不靠",
-     "next": "c220"
+     "next": "x9s823a1",
+     "add": {
+      "style_cold": 1,
+      "pick_s823_0": 1
+     },
+     "stats": {
+      "favor": 999,
+      "xiuluo": 11
+     },
+     "memory": "全场记住了：中间座，谁都不挨",
+     "hint": "左右号牌都留字"
     },
     {
      "label": "挑逗：坐顾令仪旁边看合同",
-     "next": "s824"
+     "next": "s824",
+     "add": {
+      "style_tease": 1,
+      "tease_gu": 1,
+      "pick_s823_1": 1
+     },
+     "stats": {
+      "favor": 1332,
+      "hot": 8
+     },
+     "memory": "她记住了：附加条款被他看到了",
+     "hint": "长期条款曝光"
     },
     {
      "label": "反撩：坐沈清晏旁边系领带",
-     "next": "s825"
+     "next": "s825",
+     "add": {
+      "style_flirt": 1,
+      "flirt_shen": 1,
+      "pick_s823_2": 1
+     },
+     "stats": {
+      "favor": 1443,
+      "hot": 9
+     },
+     "memory": "她记住了：领带系成了蝴蝶结",
+     "hint": "全场都看得见"
     }
    ]
   },
@@ -12718,7 +14223,7 @@
    "sp": "顾令仪",
    "expr": "gap",
    "tx": "坐我旁边？合同看仔细，别走神。",
-   "next": "c220"
+   "next": "x9s823b1"
   },
   "s825": {
    "bg": "auction",
@@ -12726,7 +14231,7 @@
    "sp": "沈清晏",
    "expr": "gap",
    "tx": "坐我旁边？领带，我帮你系。",
-   "next": "c220"
+   "next": "x9s823c1"
   },
   "s819": {
    "bg": "living",
@@ -12737,15 +14242,50 @@
    "choices": [
     {
      "label": "冷处理：都别吵，我先睡",
-     "next": "s821"
+     "next": "s821",
+     "add": {
+      "style_cold": 1,
+      "cold_shen": 1,
+      "pick_s819_0": 1
+     },
+     "stats": {
+      "favor": 777,
+      "xiuluo": 10
+     },
+     "memory": "她记住了：闹钟改名婚礼不许睡过",
+     "hint": "闹钟已改名"
     },
     {
      "label": "挑逗：明天见，别迟到",
-     "next": "s822"
+     "next": "s822",
+     "add": {
+      "style_tease": 1,
+      "tease_lin": 1,
+      "pick_s819_1": 1
+     },
+     "stats": {
+      "favor": 888,
+      "hot": 20,
+      "xiuluo": 20
+     },
+     "memory": "她记住了：明天，只看她",
+     "hint": "置顶明天见"
     },
     {
      "label": "反撩：定位发了，来接我",
-     "next": "c601"
+     "next": "x9s819c1",
+     "add": {
+      "style_flirt": 1,
+      "flirt_tang": 1,
+      "pick_s819_2": 1
+     },
+     "stats": {
+      "favor": 1111,
+      "hot": 30,
+      "xiuluo": 20
+     },
+     "memory": "她记住了：新郎，是她们接走的",
+     "hint": "车队提前上热搜"
     }
    ]
   },
@@ -12758,15 +14298,49 @@
    "choices": [
     {
      "label": "冷处理：继续喝可乐",
-     "next": "c389"
+     "next": "x9s826a1",
+     "add": {
+      "style_cold": 1,
+      "cold_shen": 1,
+      "pick_s826_0": 1
+     },
+     "stats": {
+      "favor": 1554,
+      "xiuluo": 5
+     },
+     "memory": "她记住了：他喝可乐的样子最稳",
+     "hint": "她也换可乐了"
     },
     {
      "label": "挑逗：让姜星遥再唱一句",
-     "next": "s827"
+     "next": "s827",
+     "add": {
+      "style_tease": 1,
+      "tease_jiang": 1,
+      "pick_s826_1": 1
+     },
+     "stats": {
+      "favor": 1443,
+      "hot": 10
+     },
+     "memory": "她记住了：只唱一句，他还要安可",
+     "hint": "话筒塞手里了"
     },
     {
      "label": "反撩：牵沈清晏的手宣示",
-     "next": "s828"
+     "next": "s828",
+     "add": {
+      "style_flirt": 1,
+      "flirt_shen": 1,
+      "pick_s826_2": 1
+     },
+     "stats": {
+      "favor": 1554,
+      "hot": 11,
+      "wall": 5
+     },
+     "memory": "她记住了：十指扣紧，举给全场看",
+     "hint": "掌心有了印子"
     }
    ]
   },
@@ -12776,7 +14350,7 @@
    "sp": "姜星遥",
    "expr": "gap",
    "tx": "再唱？只唱给你听，别人不许听。",
-   "next": "c389"
+   "next": "x9s826b1"
   },
   "s828": {
    "bg": "bar",
@@ -12784,7 +14358,7 @@
    "sp": "沈清晏",
    "expr": "gap",
    "tx": "牵我的手？胆子大了。今晚别松开。",
-   "next": "c389"
+   "next": "x9s826c1"
   },
   "s829": {
    "bg": "living",
@@ -12795,15 +14369,48 @@
    "choices": [
     {
      "label": "冷处理：我躺平，你们随意",
-     "next": "c403"
+     "next": "x9s829a1",
+     "add": {
+      "style_cold": 1,
+      "pick_s829_0": 1
+     },
+     "stats": {
+      "favor": 666,
+      "xiuluo": 10
+     },
+     "memory": "她们记住了：出发名单上，他是重点保护",
+     "hint": "重点保护对象"
     },
     {
      "label": "挑逗：泳装先给我过目",
-     "next": "s830"
+     "next": "s830",
+     "add": {
+      "style_tease": 1,
+      "tease_su": 1,
+      "pick_s829_1": 1
+     },
+     "stats": {
+      "favor": 777,
+      "hot": 20,
+      "xiuluo": 10
+     },
+     "memory": "她记住了：最亮那套泳装，塞进他箱子",
+     "hint": "泳装已偷塞"
     },
     {
      "label": "反撩：谁涂防晒谁坐我旁边",
-     "next": "s831"
+     "next": "s831",
+     "add": {
+      "style_flirt": 1,
+      "flirt_lin": 1,
+      "pick_s829_2": 1
+     },
+     "stats": {
+      "favor": 999,
+      "xiuluo": 20
+     },
+     "memory": "她记住了：飞机上，他被夹在正中间",
+     "hint": "座位夹心已定"
     }
    ]
   },
@@ -12813,7 +14420,7 @@
    "sp": "苏小满",
    "expr": "gap",
    "tx": "过目？家人们，他主动了！直播预告！",
-   "next": "c403"
+   "next": "x9s829b1"
   },
   "s831": {
    "bg": "living",
@@ -12821,7 +14428,7 @@
    "sp": "林晚晴",
    "expr": "gap",
    "tx": "防晒我涂。座位，我预订了。",
-   "next": "c403"
+   "next": "x9s829c1"
   },
   "s821": {
    "bg": "living",
@@ -12829,7 +14436,7 @@
    "sp": "沈清晏",
    "expr": "gap",
    "tx": "睡？明天婚礼，你敢迟到试试。",
-   "next": "c601"
+   "next": "x9s819a1"
   },
   "s822": {
    "bg": "living",
@@ -12837,7 +14444,5112 @@
    "sp": "苏小满",
    "expr": "gap",
    "tx": "家人们！他说明天见！全员上头！",
-   "next": "c601"
+   "next": "x9s819b1"
+  },
+  "x9c117a1": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "邻桌大哥竖起大拇指，默默点赞。",
+   "next": "x9c117a2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "邻桌都爽了"
+   ]
+  },
+  "x9c117a2": {
+   "bg": "restaurant",
+   "sp": "相亲对象",
+   "who": "gold",
+   "expr": "angry",
+   "tx": "你等着！我干哥哥马上就到！",
+   "next": "x9c117a3",
+   "tone": "flustered",
+   "fx": "shake",
+   "dm": [
+    "她搬救兵了"
+   ]
+  },
+  "x9c117a3": {
+   "bg": "restaurant",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "让他来。筷子都给他备好了。",
+   "next": "c118",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "稳如老狗"
+   ]
+  },
+  "x9c117b1": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "筷子摆得端正，像在等贵客。",
+   "next": "x9c117b2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "鸿门宴既视感"
+   ]
+  },
+  "x9c117b2": {
+   "bg": "restaurant",
+   "sp": "相亲对象",
+   "who": "gold",
+   "expr": "shock",
+   "tx": "你还真等他？你不怕吗？",
+   "next": "x9c117b3",
+   "tone": "flustered",
+   "fx": "shock",
+   "dm": [
+    "她先慌了"
+   ]
+  },
+  "x9c117b3": {
+   "bg": "restaurant",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "怕什么。AA的局，谁来都一样。",
+   "next": "c118",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "AA到底"
+   ]
+  },
+  "x9c117c1": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我左右开弓，白饭吃得喷香。",
+   "next": "x9c117c2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "白饭封神"
+   ]
+  },
+  "x9c117c2": {
+   "bg": "restaurant",
+   "sp": "相亲对象",
+   "who": "gold",
+   "expr": "angry",
+   "tx": "吃白饭还这么香？你故意的！",
+   "next": "x9c117c3",
+   "tone": "flustered",
+   "fx": "shake",
+   "dm": [
+    "她破防了"
+   ]
+  },
+  "x9c117c3": {
+   "bg": "restaurant",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "香不香，看跟谁吃。显然不是你。",
+   "next": "c118",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "杀人诛心"
+   ]
+  },
+  "x9c156a1": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "卤蛋一人一个，分得明明白白。",
+   "next": "x9c156a2",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "雨露均沾"
+   ]
+  },
+  "x9c156a2": {
+   "bg": "restaurant",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "gap",
+   "tx": "猪脚饭比法餐好吃！我说的！",
+   "next": "x9c156a3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "明星真香了"
+   ]
+  },
+  "x9c156a3": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "经理小跑过来，腰弯成了虾米。",
+   "next": "c157",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "经理要揭晓了"
+   ]
+  },
+  "x9c156b1": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "剩下六个人，眼睛都瞪圆了。",
+   "next": "x9c156b2",
+   "tone": "soft",
+   "fx": "shock",
+   "dm": [
+    "六人破防"
+   ]
+  },
+  "x9c156b2": {
+   "bg": "restaurant",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "gap",
+   "tx": "我也闭嘴了！我坐另一边！",
+   "next": "x9c156b3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "青梅抢座"
+   ]
+  },
+  "x9c156b3": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "经理擦着汗小跑过来，连连鞠躬。",
+   "next": "c157",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "经理要揭晓了"
+   ]
+  },
+  "x9c156c1": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "虾仁排成一排，像在列队检阅。",
+   "next": "x9c156c2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "虾仁列队"
+   ]
+  },
+  "x9c156c2": {
+   "bg": "restaurant",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "shy",
+   "tx": "剥虾的手真稳。心跳也是。",
+   "next": "x9c156c3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "医生心动了"
+   ]
+  },
+  "x9c156c3": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "经理捧着账单过来，笑得谄媚。",
+   "next": "c157",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "经理要揭晓了"
+   ]
+  },
+  "x9c164a1": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "邻桌掌声响起，像在看爽剧。",
+   "next": "x9c164a2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "全场鼓掌"
+   ]
+  },
+  "x9c164a2": {
+   "bg": "restaurant",
+   "sp": "相亲对象",
+   "who": "gold",
+   "expr": "cry",
+   "tx": "韦碣哥哥，我错了还不行吗？",
+   "next": "x9c164a3",
+   "tone": "flustered",
+   "fx": "shock",
+   "dm": [
+    "她服软了"
+   ]
+  },
+  "x9c164a3": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "干哥哥掏出卡，硬着头皮站起来。",
+   "next": "c165",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "救兵要刷卡了"
+   ]
+  },
+  "x9c164b1": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "苏小满笑出声，弹幕刷屏预制。",
+   "next": "x9c164b2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "弹幕造梗"
+   ]
+  },
+  "x9c164b2": {
+   "bg": "restaurant",
+   "sp": "相亲对象",
+   "who": "gold",
+   "expr": "shock",
+   "tx": "预、预制深情？你骂人真高级！",
+   "next": "x9c164b3",
+   "tone": "flustered",
+   "fx": "shock",
+   "dm": [
+    "她被骂懵了"
+   ]
+  },
+  "x9c164b3": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "干哥哥举起卡，嗓门先壮胆。",
+   "next": "c165",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "救兵要刷卡了"
+   ]
+  },
+  "x9c164c1": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "七位大小姐起身，齐刷刷跟上。",
+   "next": "x9c164c2",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "全员跟随"
+   ]
+  },
+  "x9c164c2": {
+   "bg": "restaurant",
+   "sp": "相亲对象",
+   "who": "gold",
+   "expr": "cry",
+   "tx": "别走啊！我请客！我真请客！",
+   "next": "x9c164c3",
+   "tone": "flustered",
+   "fx": "shock",
+   "dm": [
+    "她追悔莫及"
+   ]
+  },
+  "x9c164c3": {
+   "bg": "restaurant",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "干哥哥追上来，卡举得老高。",
+   "next": "c165",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "救兵要刷卡了"
+   ]
+  },
+  "x9c229a1": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "cool",
+   "tx": "我把号牌扣在桌上，转身去倒水。",
+   "next": "x9c229a2",
+   "fx": "sparkle",
+   "dm": [
+    "喊停了？",
+    "真不拍了"
+   ]
+  },
+  "x9c229a2": {
+   "bg": "auction",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "她第一次离席，追到茶水间堵我。",
+   "next": "x9c229a3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "女王破例了"
+   ]
+  },
+  "x9c229a3": {
+   "bg": "auction",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "love",
+   "tx": "号牌塞回我手里，背面写着回家吃饭。",
+   "next": "c230",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "她记住了"
+   ]
+  },
+  "x9c229b1": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "我举杯朝她晃晃：汤，要现熬的。",
+   "next": "x9c229b2",
+   "fx": "sparkle",
+   "dm": [
+    "开始挑逗了"
+   ]
+  },
+  "x9c229b2": {
+   "bg": "auction",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "shy",
+   "tx": "她耳根一下红了，号牌都举反了。",
+   "next": "x9c229b3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "晚晴破防"
+   ]
+  },
+  "x9c229b3": {
+   "bg": "auction",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "love",
+   "tx": "她小声说：今晚就熬，你别想跑。",
+   "next": "c230",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "汤局定下了"
+   ]
+  },
+  "x9c229c1": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "镜头全转过来，对准十五块盖浇饭。",
+   "next": "x9c229c2",
+   "fx": "shake",
+   "dm": [
+    "全场懵了"
+   ]
+  },
+  "x9c229c2": {
+   "bg": "auction",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "shock",
+   "tx": "她反手开直播：家人们，捐款冲呀！",
+   "next": "x9c229c3",
+   "tone": "flustered",
+   "fx": "sparkle",
+   "dm": [
+    "小满反将一军"
+   ]
+  },
+  "x9c229c3": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "gap",
+   "tx": "捐款牌第一名，写着章韦碣的晚饭。",
+   "next": "c230",
+   "fx": "stamp",
+   "dm": [
+    "慈善名场面"
+   ]
+  },
+  "x9c249a1": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "我掏出小本本，认真给他打了三分。",
+   "next": "x9c249a2",
+   "fx": "sparkle",
+   "dm": [
+    "严肃品鉴"
+   ]
+  },
+  "x9c249a2": {
+   "bg": "auction",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "cry",
+   "tx": "他抢过本子，越看脸色越发绿。",
+   "next": "x9c249a3",
+   "fx": "shake",
+   "dm": [
+    "陆少破防"
+   ]
+  },
+  "x9c249a3": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "gap",
+   "tx": "本子最后一页写着：下次带盖浇饭。",
+   "next": "c250",
+   "dm": [
+    "杀人诛心"
+   ]
+  },
+  "x9c249b1": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我真趴在桌上，呼吸均匀睡着了。",
+   "next": "x9c249b2",
+   "dm": [
+    "真睡了？"
+   ]
+  },
+  "x9c249b2": {
+   "bg": "auction",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "shock",
+   "tx": "他喊我三声，大小姐们齐齐比嘘。",
+   "next": "x9c249b3",
+   "fx": "shake",
+   "dm": [
+    "没人理他"
+   ]
+  },
+  "x9c249b3": {
+   "bg": "auction",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "她收走凭证，写上两个字：勿扰。",
+   "next": "c250",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "女王护睡"
+   ]
+  },
+  "x9c249c1": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "cool",
+   "tx": "我扫码付十五块，备注陆少专座。",
+   "next": "x9c249c2",
+   "fx": "sparkle",
+   "dm": [
+    "反手请客"
+   ]
+  },
+  "x9c249c2": {
+   "bg": "auction",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "shock",
+   "tx": "他盯着到账提醒，半天憋不出话。",
+   "next": "x9c249c3",
+   "dm": [
+    "被反将了"
+   ]
+  },
+  "x9c249c3": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "gap",
+   "tx": "店老板回消息：陆少那份加鸡腿。",
+   "next": "c250",
+   "fx": "hearts",
+   "dm": [
+    "老板会来事"
+   ]
+  },
+  "x9c264a1": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "cool",
+   "tx": "我把左右椅子全拉开，排成一排。",
+   "next": "x9c264a2",
+   "fx": "sparkle",
+   "dm": [
+    "全都要！"
+   ]
+  },
+  "x9c264a2": {
+   "bg": "auction",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "gap",
+   "tx": "她抢坐中间，还嘴硬说只是顺路。",
+   "next": "x9c264a3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "星遥抢C位"
+   ]
+  },
+  "x9c264a3": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "座位表被拍下，群名改成团圆饭。",
+   "next": "c265",
+   "fx": "hearts",
+   "dm": [
+    "修罗场变团圆"
+   ]
+  },
+  "x9c264b1": {
+   "bg": "auction",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "love",
+   "tx": "她把外套盖我脸上，小声说睡吧。",
+   "next": "x9c264b2",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "小棠好温柔"
+   ]
+  },
+  "x9c264b2": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "gap",
+   "tx": "左右两边，为谁坐哪又吵起来。",
+   "next": "x9c264b3",
+   "fx": "shake",
+   "dm": [
+    "装死也修罗"
+   ]
+  },
+  "x9c264b3": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "我醒来时，口袋多了七张座位号。",
+   "next": "c265",
+   "fx": "sparkle",
+   "dm": [
+    "全被预定了"
+   ]
+  },
+  "x9c264c1": {
+   "bg": "auction",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "gap",
+   "tx": "她把签筒换成合同筒，一本正经。",
+   "next": "x9c264c2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "合同筒来了"
+   ]
+  },
+  "x9c264c2": {
+   "bg": "auction",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "shy",
+   "tx": "抽中之后，她耳尖红得藏不住。",
+   "next": "x9c264c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "令仪破防"
+   ]
+  },
+  "x9c264c3": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "签塞进我口袋，背面写着不用抽。",
+   "next": "c265",
+   "fx": "hearts",
+   "dm": [
+    "下次她坐"
+   ]
+  },
+  "x9c3101a1": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "cool",
+   "tx": "吹风机一插电，全场给他打追光。",
+   "next": "x9c3101a2",
+   "fx": "sparkle",
+   "dm": [
+    "追光安排"
+   ]
+  },
+  "x9c3101a2": {
+   "bg": "bar",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "cry",
+   "tx": "他头发吹成鸡窝，气势矮半截。",
+   "next": "x9c3101a3",
+   "fx": "shake",
+   "dm": [
+    "鸡窝头"
+   ]
+  },
+  "x9c3101a3": {
+   "bg": "bar",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "love",
+   "tx": "她笑出声：电费记得自己交啊。",
+   "next": "c3108",
+   "fx": "hearts",
+   "dm": [
+    "小棠补刀"
+   ]
+  },
+  "x9c3101b1": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "cool",
+   "tx": "DJ真切了歌，大小姐们跟着拍手。",
+   "next": "x9c3101b2",
+   "fx": "sparkle",
+   "dm": [
+    "好运来"
+   ]
+  },
+  "x9c3101b2": {
+   "bg": "bar",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "cry",
+   "tx": "他踩着节拍，退也不是进也不是。",
+   "next": "x9c3101b3",
+   "fx": "shake",
+   "dm": [
+    "进退两难"
+   ]
+  },
+  "x9c3101b3": {
+   "bg": "bar",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "shock",
+   "tx": "她直播标题：陆少好运退场秀。",
+   "next": "c3108",
+   "fx": "sparkle",
+   "dm": [
+    "退场秀"
+   ]
+  },
+  "x9c3101c1": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "cool",
+   "tx": "到账语音响彻酒吧：两百元。",
+   "next": "x9c3101c2",
+   "fx": "sparkle",
+   "dm": [
+    "到账两百"
+   ]
+  },
+  "x9c3101c2": {
+   "bg": "bar",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "shock",
+   "tx": "他想退回，手抖点成了收款。",
+   "next": "x9c3101c3",
+   "fx": "shake",
+   "dm": [
+    "手抖收款"
+   ]
+  },
+  "x9c3101c3": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "gap",
+   "tx": "毛巾没买，他先买纸巾擦泪。",
+   "next": "c3108",
+   "dm": [
+    "先擦泪"
+   ]
+  },
+  "x9c3113a1": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "六个人分工，抬得比轿子还稳。",
+   "next": "x9c3113a2",
+   "fx": "hearts",
+   "dm": [
+    "六抬大轿"
+   ]
+  },
+  "x9c3113a2": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "gap",
+   "tx": "门口保安敬礼：章总，您慢走。",
+   "next": "x9c3113a3",
+   "fx": "sparkle",
+   "dm": [
+    "排面拉满"
+   ]
+  },
+  "x9c3113a3": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "群里置顶：下次抬轿，轮流排班。",
+   "next": "c3120",
+   "fx": "hearts",
+   "dm": [
+    "排班表"
+   ]
+  },
+  "x9c3113b1": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我走直线给她们看，越走越歪。",
+   "next": "x9c3113b2",
+   "dm": [
+    "逞强走直线"
+   ]
+  },
+  "x9c3113b2": {
+   "bg": "door_night",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "她脱了高跟鞋，陪我慢慢走。",
+   "next": "x9c3113b3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "女王破例"
+   ]
+  },
+  "x9c3113b3": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "路灯下影子贴一起，她没躲开。",
+   "next": "c3120",
+   "fx": "hearts",
+   "dm": [
+    "影子贴贴"
+   ]
+  },
+  "x9c3113c1": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "许曼柔扶稳我，香水味很淡。",
+   "next": "x9c3113c2",
+   "fx": "hearts",
+   "dm": [
+    "姐姐扶稳"
+   ]
+  },
+  "x9c3113c2": {
+   "bg": "door_night",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "angry",
+   "tx": "她酸了：姐姐，你扶够了吧。",
+   "next": "x9c3113c3",
+   "tone": "cold",
+   "fx": "shake",
+   "dm": [
+    "清晏吃醋"
+   ]
+  },
+  "x9c3113c3": {
+   "bg": "door_night",
+   "sp": "许曼柔",
+   "who": "xu",
+   "expr": "gap",
+   "tx": "她笑：他靠我肩上，睡着了。",
+   "next": "c3120",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "姐姐反将"
+   ]
+  },
+  "x9c3113d1": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "扶我的人换手，其他人立刻递水。",
+   "next": "x9c3113d2",
+   "fx": "hearts",
+   "dm": [
+    "轮流扶"
+   ]
+  },
+  "x9c3113d2": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "gap",
+   "tx": "没轮到的人，酸得排队跟拍。",
+   "next": "x9c3113d3",
+   "fx": "shake",
+   "dm": [
+    "酸得跟拍"
+   ]
+  },
+  "x9c3113d3": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "到家门口，排班表已写满一周。",
+   "next": "c3120",
+   "fx": "hearts",
+   "dm": [
+    "一周排班"
+   ]
+  },
+  "x9c321a1": {
+   "bg": "bar",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "love",
+   "tx": "她把外套盖我腿上，动作很轻。",
+   "next": "x9c321a2",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "晚晴护短"
+   ]
+  },
+  "x9c321a2": {
+   "bg": "bar",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "angry",
+   "tx": "她瞪黄毛：吵醒他，你赔汤。",
+   "next": "x9c321a3",
+   "tone": "cold",
+   "fx": "shake",
+   "dm": [
+    "赔汤警告"
+   ]
+  },
+  "x9c321a3": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "gap",
+   "tx": "我装睡听见，她偷偷数我心跳。",
+   "next": "c328",
+   "fx": "hearts",
+   "dm": [
+    "数心跳了"
+   ]
+  },
+  "x9c321b1": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "cool",
+   "tx": "全场安静三秒，酒杯都不敢响。",
+   "next": "x9c321b2",
+   "fx": "sparkle",
+   "dm": [
+    "气场全开"
+   ]
+  },
+  "x9c321b2": {
+   "bg": "bar",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "她站我身后，像女王护着短。",
+   "next": "x9c321b3",
+   "tone": "cold",
+   "fx": "hearts",
+   "dm": [
+    "女王护短"
+   ]
+  },
+  "x9c321b3": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "黄毛脸涨红，吉他弦崩了一根。",
+   "next": "c328",
+   "fx": "shake",
+   "dm": [
+    "黄毛破防"
+   ]
+  },
+  "x9c321c1": {
+   "bg": "bar",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "gap",
+   "tx": "她跟着曼波唱，甜得不像话。",
+   "next": "x9c321c2",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "星遥跟唱"
+   ]
+  },
+  "x9c321c2": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "黄毛慌忙找调，越找越跑偏。",
+   "next": "x9c321c3",
+   "fx": "shake",
+   "dm": [
+    "调跑了"
+   ]
+  },
+  "x9c321c3": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "gap",
+   "tx": "全场喊安可，他成了伴奏小弟。",
+   "next": "c328",
+   "fx": "sparkle",
+   "dm": [
+    "伴奏小弟"
+   ]
+  },
+  "x9c350a1": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "cool",
+   "tx": "我把六个空杯排成一排，拍了照。",
+   "next": "x9c350a2",
+   "fx": "sparkle",
+   "dm": [
+    "六杯全干"
+   ]
+  },
+  "x9c350a2": {
+   "bg": "bar",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "shock",
+   "tx": "她直播间礼物刷屏，标题都改了。",
+   "next": "x9c350a3",
+   "fx": "sparkle",
+   "dm": [
+    "直播爆了"
+   ]
+  },
+  "x9c350a3": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "gap",
+   "tx": "六个人同时问：谁的那杯最好喝？",
+   "next": "c357",
+   "fx": "hearts",
+   "dm": [
+    "送命题来了"
+   ]
+  },
+  "x9c350b1": {
+   "bg": "bar",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "normal",
+   "tx": "我把可乐递给她：你开的才甜。",
+   "next": "x9c350b2",
+   "fx": "hearts",
+   "dm": [
+    "只喝可乐"
+   ]
+  },
+  "x9c350b2": {
+   "bg": "bar",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "shy",
+   "tx": "她耳根发红，开罐喷出小气泡。",
+   "next": "x9c350b3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "晚晴破防"
+   ]
+  },
+  "x9c350b3": {
+   "bg": "bar",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "love",
+   "tx": "她把拉环套我手指：先占个位。",
+   "next": "c357",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "占位成功"
+   ]
+  },
+  "x9c350c1": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "第七杯递来，我张嘴等着投喂。",
+   "next": "x9c350c2",
+   "fx": "hearts",
+   "dm": [
+    "躺平被喂"
+   ]
+  },
+  "x9c350c2": {
+   "bg": "bar",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "她抢先一步，酒杯贴到我唇边。",
+   "next": "x9c350c3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "女王抢喂"
+   ]
+  },
+  "x9c350c3": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "gap",
+   "tx": "其他人记下顺序，今晚排班喂。",
+   "next": "c357",
+   "fx": "sparkle",
+   "dm": [
+    "排班表来了"
+   ]
+  },
+  "x9c4107a1": {
+   "bg": "beach",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "cry",
+   "tx": "陆天骄掏出简历，学历写着能屈能伸。",
+   "next": "x9c4107a2",
+   "tone": "flustered",
+   "fx": "shake",
+   "dm": [
+    "简历很诚实"
+   ]
+  },
+  "x9c4107a2": {
+   "bg": "beach",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "cool",
+   "tx": "沈清晏点头：端盘子，也算下场历练。",
+   "next": "x9c4107a3",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "大小姐批准"
+   ]
+  },
+  "x9c4107a3": {
+   "bg": "beach",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "gap",
+   "tx": "他把名片贴手机壳：入职纪念日。",
+   "next": "c4114",
+   "tone": "gap",
+   "fx": "stamp",
+   "dm": [
+    "名片贴上了"
+   ]
+  },
+  "x9c4107b1": {
+   "bg": "beach",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "他抖出节奏，沙滩椅跟着打拍子。",
+   "next": "x9c4107b2",
+   "fx": "shake",
+   "dm": [
+    "自带节拍器"
+   ]
+  },
+  "x9c4107b2": {
+   "bg": "beach",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "gap",
+   "tx": "姜星遥录视频：新歌伴奏，就用这个。",
+   "next": "x9c4107b3",
+   "tone": "gap",
+   "fx": "sparkle",
+   "dm": [
+    "伴奏有着落了"
+   ]
+  },
+  "x9c4107b3": {
+   "bg": "beach",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "cry",
+   "tx": "震动模式成了他的专属铃声。",
+   "next": "c4114",
+   "tone": "flustered",
+   "fx": "shake",
+   "dm": [
+    "铃声很贴切"
+   ]
+  },
+  "x9c4107c1": {
+   "bg": "beach",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "工作人员推来烘干机，他钻进去转圈。",
+   "next": "x9c4107c2",
+   "fx": "shake",
+   "dm": [
+    "烘干中勿扰"
+   ]
+  },
+  "x9c4107c2": {
+   "bg": "beach",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "smug",
+   "tx": "唐小棠挥机票：慢走不送，记得想我们。",
+   "next": "x9c4107c3",
+   "tone": "gap",
+   "fx": "sparkle",
+   "dm": [
+    "单程票已送达"
+   ]
+  },
+  "x9c4107c3": {
+   "bg": "beach",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "gap",
+   "tx": "他临走鞠躬：救命之恩，婚礼还。",
+   "next": "c4114",
+   "tone": "gap",
+   "fx": "stamp",
+   "dm": [
+    "婚礼还人情"
+   ]
+  },
+  "x9c431a1": {
+   "bg": "beach",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "游客掏出翻译软件，循环播放软饭。",
+   "next": "x9c431a2",
+   "fx": "shake",
+   "dm": [
+    "翻译软件都听懂了"
+   ]
+  },
+  "x9c431a2": {
+   "bg": "beach",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "love",
+   "tx": "沈清晏当场转账：软饭基金，月结。",
+   "next": "x9c431a3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "霸总包饭",
+    "宣示主权"
+   ]
+  },
+  "x9c431a3": {
+   "bg": "beach",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "她把备注改成：他的饭票，终身。",
+   "next": "c438",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "饭票终身制"
+   ]
+  },
+  "x9c431b1": {
+   "bg": "beach",
+   "sp": "外国游客",
+   "who": "tourist",
+   "expr": "love",
+   "tx": "游客举起手机，要学京剧脸谱妆。",
+   "next": "x9c431b2",
+   "tone": "flustered",
+   "fx": "sparkle",
+   "dm": [
+    "文化输出了"
+   ]
+  },
+  "x9c431b2": {
+   "bg": "beach",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "shock",
+   "tx": "苏小满开直播：家人们，涨粉了！",
+   "next": "x9c431b3",
+   "tone": "gap",
+   "fx": "sparkle",
+   "dm": [
+    "直播间爆了"
+   ]
+  },
+  "x9c431b3": {
+   "bg": "beach",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "脸谱照片被做成海岛明信片。",
+   "next": "c438",
+   "fx": "sparkle",
+   "dm": [
+    "明信片同款"
+   ]
+  },
+  "x9c431c1": {
+   "bg": "beach",
+   "sp": "",
+   "who": "none",
+   "expr": "cool",
+   "tx": "七位保镖同时掏墨镜，站成扇形。",
+   "next": "x9c431c2",
+   "fx": "shake",
+   "dm": [
+    "保镖天团"
+   ]
+  },
+  "x9c431c2": {
+   "bg": "beach",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "smug",
+   "tx": "唐小棠敬礼：报告，游客已撤退！",
+   "next": "x9c431c3",
+   "tone": "gap",
+   "fx": "sparkle",
+   "dm": [
+    "小棠立功"
+   ]
+  },
+  "x9c431c3": {
+   "bg": "beach",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "love",
+   "tx": "合影里她站我左手边，笑最甜。",
+   "next": "c438",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "左手边是她"
+   ]
+  },
+  "x9c471a1": {
+   "bg": "onsen",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "love",
+   "tx": "林晚晴把毛巾叠成枕头，塞我颈后。",
+   "next": "x9c471a2",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "温柔暴击"
+   ]
+  },
+  "x9c471a2": {
+   "bg": "onsen",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "shy",
+   "tx": "姜星遥鼓腮：枕头也要双份！我的呢？",
+   "next": "x9c471a3",
+   "tone": "flustered",
+   "fx": "shake",
+   "dm": [
+    "傲娇吃醋"
+   ]
+  },
+  "x9c471a3": {
+   "bg": "onsen",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "gap",
+   "tx": "林晚晴耳语：今晚梦里，也先看我。",
+   "next": "c479",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "梦里先看她"
+   ]
+  },
+  "x9c471b1": {
+   "bg": "onsen",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "love",
+   "tx": "姜星遥哼着新歌，水面冒起小泡泡。",
+   "next": "x9c471b2",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "温泉演唱会"
+   ]
+  },
+  "x9c471b2": {
+   "bg": "onsen",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "gap",
+   "tx": "林晚晴轻笑：歌词里，怎么全是他？",
+   "next": "x9c471b3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "歌词藏不住"
+   ]
+  },
+  "x9c471b3": {
+   "bg": "onsen",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "shy",
+   "tx": "她红着脸改口：婚礼上，我再唱完整。",
+   "next": "c479",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "婚礼献唱预订"
+   ]
+  },
+  "x9c471c1": {
+   "bg": "onsen",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "我往中间一躺，水花溅成爱心形。",
+   "next": "x9c471c2",
+   "tone": "cold",
+   "fx": "hearts",
+   "dm": [
+    "水花都是爱心"
+   ]
+  },
+  "x9c471c2": {
+   "bg": "onsen",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "love",
+   "tx": "两人同时按住我肩：不许再加人！",
+   "next": "x9c471c3",
+   "tone": "soft",
+   "fx": "shake",
+   "dm": [
+    "左右夹击"
+   ]
+  },
+  "x9c471c3": {
+   "bg": "onsen",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "温泉边立牌：全都要席位，仅此一位。",
+   "next": "c479",
+   "fx": "stamp",
+   "dm": [
+    "席位已锁定"
+   ]
+  },
+  "x9c487a1": {
+   "bg": "beach",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "快门没停，六只手越叠越高。",
+   "next": "x9c487a2",
+   "fx": "shake",
+   "dm": [
+    "手越叠越高"
+   ]
+  },
+  "x9c487a2": {
+   "bg": "beach",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "love",
+   "tx": "顾令仪低声：C位归你，余生归我。",
+   "next": "x9c487a3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "合同式表白"
+   ]
+  },
+  "x9c487a3": {
+   "bg": "beach",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "这张照片，后来摆在婚礼迎宾台。",
+   "next": "r07",
+   "fx": "sparkle",
+   "dm": [
+    "迎宾台C位照"
+   ]
+  },
+  "x9c487b1": {
+   "bg": "beach",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "normal",
+   "tx": "我往边上挪，六个人跟着挪成斜线。",
+   "next": "x9c487b2",
+   "tone": "cold",
+   "fx": "shake",
+   "dm": [
+    "他逃她追"
+   ]
+  },
+  "x9c487b2": {
+   "bg": "beach",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "shock",
+   "tx": "苏小满喊：家人们，他逃她追！",
+   "next": "x9c487b3",
+   "tone": "gap",
+   "fx": "sparkle",
+   "dm": [
+    "直播金句"
+   ]
+  },
+  "x9c487b3": {
+   "bg": "beach",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "照片裁不掉我，她们把边框做成爱心。",
+   "next": "r07",
+   "fx": "hearts",
+   "dm": [
+    "裁不掉的爱"
+   ]
+  },
+  "x9c487c1": {
+   "bg": "beach",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "我躺下摆曼波，她们围圈学猫叫。",
+   "next": "x9c487c2",
+   "fx": "shake",
+   "dm": [
+    "曼波曼波"
+   ]
+  },
+  "x9c487c2": {
+   "bg": "beach",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "gap",
+   "tx": "唐小棠笑倒：这姿势，婚礼也要！",
+   "next": "x9c487c3",
+   "tone": "gap",
+   "fx": "hearts",
+   "dm": [
+    "婚礼保留节目"
+   ]
+  },
+  "x9c487c3": {
+   "bg": "beach",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "曼波合照成了群聊置顶头像。",
+   "next": "r07",
+   "fx": "sparkle",
+   "dm": [
+    "群头像已换"
+   ]
+  },
+  "x9c513a1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "保温杯刚盖严，酸菜味飘满宴会厅。",
+   "next": "x9c513a2",
+   "fx": "shake",
+   "dm": [
+    "酸菜味飘香"
+   ]
+  },
+  "x9c513a2": {
+   "bg": "banquet",
+   "sp": "章母",
+   "who": "elder",
+   "expr": "angry",
+   "tx": "章母掏手机：链接呢？妈团购十个。",
+   "next": "x9c513a3",
+   "tone": "gap",
+   "fx": "sparkle",
+   "dm": [
+    "妈要团购"
+   ]
+  },
+  "x9c513a3": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "这杯汤，后来成了传家保温杯。",
+   "next": "c520",
+   "fx": "stamp",
+   "dm": [
+    "传家宝加一"
+   ]
+  },
+  "x9c513b1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "三大碗排成排，长辈们齐齐举勺。",
+   "next": "x9c513b2",
+   "fx": "sparkle",
+   "dm": [
+    "长辈齐举勺"
+   ]
+  },
+  "x9c513b2": {
+   "bg": "banquet",
+   "sp": "许曼柔",
+   "who": "xu",
+   "expr": "love",
+   "tx": "许曼柔轻笑：小坏蛋，孝心也这么张扬。",
+   "next": "x9c513b3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "姐姐夸夸"
+   ]
+  },
+  "x9c513b3": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "长辈群改名：丝瓜汤夸夸群。",
+   "next": "c520",
+   "fx": "sparkle",
+   "dm": [
+    "群名已改"
+   ]
+  },
+  "x9c513c1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "主厨端着计算器，估值一路飙升。",
+   "next": "x9c513c2",
+   "fx": "shake",
+   "dm": [
+    "估值飙升"
+   ]
+  },
+  "x9c513c2": {
+   "bg": "banquet",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "cool",
+   "tx": "顾令仪递合同：五亿，签收人写你。",
+   "next": "x9c513c3",
+   "tone": "soft",
+   "fx": "stamp",
+   "dm": [
+    "合同已递"
+   ]
+  },
+  "x9c513c3": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "菜单第一页，印着我的名字。",
+   "next": "c520",
+   "fx": "sparkle",
+   "dm": [
+    "菜单C位"
+   ]
+  },
+  "x9c549a1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "竞拍锤落下，一块钱成交全场。",
+   "next": "x9c549a2",
+   "fx": "shake",
+   "dm": [
+    "一块成交"
+   ]
+  },
+  "x9c549a2": {
+   "bg": "banquet",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "cool",
+   "tx": "六个人同时转账：差价我们补齐。",
+   "next": "x9c549a3",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "差价已补"
+   ]
+  },
+  "x9c549a3": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "这碗汤的发票，裱在客厅墙上。",
+   "next": "c556",
+   "fx": "stamp",
+   "dm": [
+    "发票上墙"
+   ]
+  },
+  "x9c549b1": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "我抱锅喝白开水，她们围着数我喉结。",
+   "next": "x9c549b2",
+   "tone": "cold",
+   "fx": "shake",
+   "dm": [
+    "养生修罗场"
+   ]
+  },
+  "x9c549b2": {
+   "bg": "banquet",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "shock",
+   "tx": "苏小满直播：家人们，养生修罗场！",
+   "next": "x9c549b3",
+   "tone": "gap",
+   "fx": "sparkle",
+   "dm": [
+    "直播爆了"
+   ]
+  },
+  "x9c549b3": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "白开水被她们命名：韦碣特调。",
+   "next": "c556",
+   "fx": "hearts",
+   "dm": [
+    "特调命名"
+   ]
+  },
+  "x9c549c1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "十秒倒计时，六把勺子同时伸来。",
+   "next": "x9c549c2",
+   "fx": "shake",
+   "dm": [
+    "六勺齐发"
+   ]
+  },
+  "x9c549c2": {
+   "bg": "banquet",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "love",
+   "tx": "唐小棠抢先喂到：第一勺，我的！",
+   "next": "x9c549c3",
+   "tone": "gap",
+   "fx": "hearts",
+   "dm": [
+    "第一勺是她"
+   ]
+  },
+  "x9c549c3": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "计时器照片，成了婚礼游戏样板。",
+   "next": "c556",
+   "fx": "sparkle",
+   "dm": [
+    "婚礼游戏预订"
+   ]
+  },
+  "x9c590a1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "医院图纸秒出，产房带海景阳台。",
+   "next": "x9c590a2",
+   "fx": "sparkle",
+   "dm": [
+    "海景产房"
+   ]
+  },
+  "x9c590a2": {
+   "bg": "banquet",
+   "sp": "许曼柔",
+   "who": "xu",
+   "expr": "pregnant",
+   "tx": "许曼柔摸小腹：宝宝，你爸真离谱。",
+   "next": "x9c590a3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "宝宝听见了"
+   ]
+  },
+  "x9c590a3": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "医院名字留空，等她亲自题字。",
+   "next": "r09",
+   "fx": "stamp",
+   "dm": [
+    "题字权归她"
+   ]
+  },
+  "x9c590b1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "育儿书翻到第一页，全场自动静音。",
+   "next": "x9c590b2",
+   "fx": "shake",
+   "dm": [
+    "全场静音"
+   ]
+  },
+  "x9c590b2": {
+   "bg": "banquet",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "沈清晏低声：静音可以，心跳不许停。",
+   "next": "x9c590b3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "心跳不许停"
+   ]
+  },
+  "x9c590b3": {
+   "bg": "banquet",
+   "sp": "许曼柔",
+   "who": "xu",
+   "expr": "love",
+   "tx": "书签夹着她写的话：我们一起学。",
+   "next": "r09",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "一起学"
+   ]
+  },
+  "x9c590c1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "干妈们扫码太快，收款音效连成歌。",
+   "next": "x9c590c2",
+   "fx": "shake",
+   "dm": [
+    "收款成歌"
+   ]
+  },
+  "x9c590c2": {
+   "bg": "banquet",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "cool",
+   "tx": "顾令仪记账：份子钱，按年分红。",
+   "next": "x9c590c3",
+   "tone": "soft",
+   "fx": "stamp",
+   "dm": [
+    "账本已开"
+   ]
+  },
+  "x9c590c3": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "宝宝的干妈名单，排满一整页。",
+   "next": "r09",
+   "fx": "sparkle",
+   "dm": [
+    "干妈满员"
+   ]
+  },
+  "x9c633a1": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "打印机狂吐协议，纸页飞成雪花。",
+   "next": "x9c633a2",
+   "fx": "shake",
+   "dm": [
+    "纸页飞雪"
+   ]
+  },
+  "x9c633a2": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "gap",
+   "tx": "陆天骄抱着排班表：我倒背如流！",
+   "next": "x9c633a3",
+   "tone": "gap",
+   "fx": "sparkle",
+   "dm": [
+    "背诵达人"
+   ]
+  },
+  "x9c633a3": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "协议最后一行：他躺平，她们轮班爱。",
+   "next": "c623",
+   "fx": "hearts",
+   "dm": [
+    "轮班爱"
+   ]
+  },
+  "x9c633b1": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "时间管理大师刚喊完，七个闹钟齐响。",
+   "next": "x9c633b2",
+   "fx": "shake",
+   "dm": [
+    "闹钟齐响"
+   ]
+  },
+  "x9c633b2": {
+   "bg": "wedding",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "gap",
+   "tx": "苏小满举牌：大师，档期我先约！",
+   "next": "x9c633b3",
+   "tone": "gap",
+   "fx": "sparkle",
+   "dm": [
+    "档期先约"
+   ]
+  },
+  "x9c633b3": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "日历被她们涂满，全是我的名字。",
+   "next": "c623",
+   "fx": "hearts",
+   "dm": [
+    "日历满员"
+   ]
+  },
+  "x9c633c1": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "七枚鸽子蛋闪到，摄影师戴上墨镜。",
+   "next": "x9c633c2",
+   "fx": "sparkle",
+   "dm": [
+    "闪到戴墨镜"
+   ]
+  },
+  "x9c633c2": {
+   "bg": "wedding",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "love",
+   "tx": "姜星遥伸手：先给我戴，婚礼我唱歌。",
+   "next": "x9c633c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "先戴戒指"
+   ]
+  },
+  "x9c633c3": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "戒指盒内侧，刻着七个小爱心。",
+   "next": "c623",
+   "fx": "hearts",
+   "dm": [
+    "七个爱心"
+   ]
+  },
+  "x9c640a1": {
+   "bg": "wedding",
+   "sp": "章母",
+   "who": "elder",
+   "expr": "love",
+   "tx": "章母掏出大锅，丝瓜汤香飘十里。",
+   "next": "x9c640a2",
+   "tone": "gap",
+   "fx": "sparkle",
+   "dm": [
+    "香飘十里"
+   ]
+  },
+  "x9c640a2": {
+   "bg": "wedding",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "gap",
+   "tx": "唐小棠举碗：中式大办，我负责添汤！",
+   "next": "x9c640a3",
+   "tone": "gap",
+   "fx": "hearts",
+   "dm": [
+    "添汤担当"
+   ]
+  },
+  "x9c640a3": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "喜帖背面，印着丝瓜汤菜谱。",
+   "next": "c647",
+   "fx": "stamp",
+   "dm": [
+    "喜帖菜谱"
+   ]
+  },
+  "x9c640b1": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "海岛地图展开，姜星遥圈住整片海。",
+   "next": "x9c640b2",
+   "fx": "sparkle",
+   "dm": [
+    "圈住整片海"
+   ]
+  },
+  "x9c640b2": {
+   "bg": "wedding",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "love",
+   "tx": "她哼起婚礼歌，海浪自动打拍。",
+   "next": "x9c640b3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "海浪打拍"
+   ]
+  },
+  "x9c640b3": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "沙滩舞台留了C位，只给我躺。",
+   "next": "c647",
+   "fx": "hearts",
+   "dm": [
+    "躺平C位"
+   ]
+  },
+  "x9c640c1": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "领证窗口刚开，沈清晏已包下整层。",
+   "next": "x9c640c2",
+   "fx": "shake",
+   "dm": [
+    "包下整层"
+   ]
+  },
+  "x9c640c2": {
+   "bg": "wedding",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "她递笔：简单可以，蜜月不能简单。",
+   "next": "x9c640c3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "蜜月不简单"
+   ]
+  },
+  "x9c640c3": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "结婚证照片，她笑得最先红眼。",
+   "next": "c647",
+   "fx": "hearts",
+   "dm": [
+    "先红眼"
+   ]
+  },
+  "x9c647a1": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "smug",
+   "tx": "陆天骄立正敬礼，皮鞋擦得反光。",
+   "next": "x9c647a2",
+   "tone": "gap",
+   "fx": "sparkle",
+   "dm": [
+    "敬礼反光"
+   ]
+  },
+  "x9c647a2": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "gap",
+   "tx": "他小声问：年终奖，能换婚礼请柬吗？",
+   "next": "x9c647a3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "想要请柬"
+   ]
+  },
+  "x9c647a3": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "安保名单第一行，写着他的名字。",
+   "next": "r10",
+   "fx": "stamp",
+   "dm": [
+    "名单第一行"
+   ]
+  },
+  "x9c647b1": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "直播镜头推近，他站C位摆出造型。",
+   "next": "x9c647b2",
+   "fx": "sparkle",
+   "dm": [
+    "C位造型"
+   ]
+  },
+  "x9c647b2": {
+   "bg": "wedding",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "shock",
+   "tx": "苏小满解说：家人们，保安界顶流！",
+   "next": "x9c647b3",
+   "tone": "gap",
+   "fx": "sparkle",
+   "dm": [
+    "顶流保安"
+   ]
+  },
+  "x9c647b3": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "他的站岗照，成了婚礼纪念卡。",
+   "next": "r10",
+   "fx": "stamp",
+   "dm": [
+    "纪念卡同款"
+   ]
+  },
+  "x9c647c1": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "shock",
+   "tx": "他捧碗一饮而尽，眼睛亮成灯泡。",
+   "next": "x9c647c2",
+   "tone": "gap",
+   "fx": "sparkle",
+   "dm": [
+    "眼睛亮了"
+   ]
+  },
+  "x9c647c2": {
+   "bg": "wedding",
+   "sp": "章母",
+   "who": "elder",
+   "expr": "love",
+   "tx": "章母点头：喝了汤，就是自家人。",
+   "next": "x9c647c3",
+   "tone": "gap",
+   "fx": "hearts",
+   "dm": [
+    "自家人"
+   ]
+  },
+  "x9c647c3": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "smug",
+   "tx": "他拍胸脯：婚礼安保，包在我身上。",
+   "next": "r10",
+   "tone": "gap",
+   "fx": "stamp",
+   "dm": [
+    "安保包了"
+   ]
+  },
+  "x9g05a1": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我转身下楼，买了两瓶冰水回来。",
+   "next": "x9g05a2",
+   "dm": [
+    "装不知道"
+   ]
+  },
+  "x9g05a2": {
+   "bg": "door_night",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "gap",
+   "tx": "她开门追出来，拖鞋都穿反了。",
+   "next": "x9g05a3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "她破例追人"
+   ]
+  },
+  "x9g05a3": {
+   "bg": "door_night",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "shy",
+   "tx": "她接过冰水：今晚的事，忘一半。",
+   "next": "g12",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "只忘一半"
+   ]
+  },
+  "x9g05b1": {
+   "bg": "door_night",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "我点头：肩颈放松，手法很专业。",
+   "next": "x9g05b2",
+   "fx": "sparkle",
+   "dm": [
+    "严肃品鉴"
+   ]
+  },
+  "x9g05b2": {
+   "bg": "door_night",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "shy",
+   "tx": "她耳根红透，金丝眼镜又歪了。",
+   "next": "x9g05b3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "令仪破防"
+   ]
+  },
+  "x9g05b3": {
+   "bg": "door_night",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "gap",
+   "tx": "她把按摩仪藏身后：不许看第二遍。",
+   "next": "g12",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "藏不住了"
+   ]
+  },
+  "x9g05c1": {
+   "bg": "door_night",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "normal",
+   "tx": "我举手发誓，嘴比保险柜还严。",
+   "next": "x9g05c2",
+   "fx": "sparkle",
+   "dm": [
+    "保密宣言"
+   ]
+  },
+  "x9g05c2": {
+   "bg": "door_night",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "gap",
+   "tx": "她凑近检查：那你脸红什么？",
+   "next": "x9g05c3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "被反将一军"
+   ]
+  },
+  "x9g05c3": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "我被堵在门口，反而先招了。",
+   "next": "g12",
+   "fx": "hearts",
+   "dm": [
+    "先招了"
+   ]
+  },
+  "x9i01a1": {
+   "bg": "office",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我推门进去，工牌晃得像投降旗。",
+   "next": "x9i01a2",
+   "tone": "soft",
+   "fx": "shake",
+   "dm": [
+    "推门即修罗场"
+   ]
+  },
+  "x9i01a2": {
+   "bg": "office",
+   "sp": "老板",
+   "who": "boss",
+   "expr": "angry",
+   "tx": "都看什么？晨会！把头给我低下！",
+   "next": "x9i01a3",
+   "tone": "cold",
+   "fx": "shake",
+   "dm": [
+    "老板无差别开火"
+   ]
+  },
+  "x9i01a3": {
+   "bg": "office",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "全组低头装忙，键盘敲出火星子。",
+   "next": "o01",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "同事演技拉满"
+   ]
+  },
+  "x9i01b1": {
+   "bg": "office",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "一秒想存款，两秒想辞职信。",
+   "next": "x9i01b2",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "三秒想完人生"
+   ]
+  },
+  "x9i01b2": {
+   "bg": "office",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "玻璃门里，老板拍桌的手停住了。",
+   "next": "x9i01b3",
+   "tone": "flustered",
+   "fx": "shock",
+   "dm": [
+    "老板被气场镇住"
+   ]
+  },
+  "x9i01b3": {
+   "bg": "office",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "第三秒，我推门。气势先到。",
+   "next": "o01",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "人未到势先到"
+   ]
+  },
+  "x9o08a1": {
+   "bg": "office",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "会议室空调忽然冷了三度。",
+   "next": "x9o08a2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "冷笑带空调效果"
+   ]
+  },
+  "x9o08a2": {
+   "bg": "office",
+   "sp": "老板",
+   "who": "boss",
+   "expr": "shock",
+   "tx": "你、你是不是早有准备？说！",
+   "next": "x9o08a3",
+   "tone": "flustered",
+   "fx": "shake",
+   "dm": [
+    "老板先破防了"
+   ]
+  },
+  "x9o08a3": {
+   "bg": "office",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "我摸出手机。准备？三年份的。",
+   "next": "o18",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "大的要来了"
+   ]
+  },
+  "x9o08b1": {
+   "bg": "office",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "同事的笔掉了，没人敢去捡。",
+   "next": "x9o08b2",
+   "tone": "soft",
+   "fx": "shake",
+   "dm": [
+    "全场不敢呼吸"
+   ]
+  },
+  "x9o08b2": {
+   "bg": "office",
+   "sp": "老板",
+   "who": "boss",
+   "expr": "angry",
+   "tx": "反了你了！保安呢？保安！",
+   "next": "x9o08b3",
+   "tone": "cold",
+   "fx": "shake",
+   "dm": [
+    "老板喊外援"
+   ]
+  },
+  "x9o08b3": {
+   "bg": "office",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "喊吧。正好让大家看场大的。",
+   "next": "o18",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "大的要来了"
+   ]
+  },
+  "x9o08c1": {
+   "bg": "office",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "辞职信在桌上转了三圈才停。",
+   "next": "x9o08c2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "辞职信自带特效"
+   ]
+  },
+  "x9o08c2": {
+   "bg": "office",
+   "sp": "老板",
+   "who": "boss",
+   "expr": "smug",
+   "tx": "装什么装？你离了这儿吃土！",
+   "next": "x9o08c3",
+   "tone": "cold",
+   "fx": "shake",
+   "dm": [
+    "老板还在嘴硬"
+   ]
+  },
+  "x9o08c3": {
+   "bg": "office",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "吃土？我先给你看看菜单。",
+   "next": "o18",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "大的要来了"
+   ]
+  },
+  "x9o30a1": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我转身就走，黑车齐刷刷让路。",
+   "next": "x9o30a2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "走出总裁待遇"
+   ]
+  },
+  "x9o30a2": {
+   "bg": "door",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "站住。三年没人敢这么晾我。",
+   "next": "x9o30a3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "冰山破例追人"
+   ]
+  },
+  "x9o30a3": {
+   "bg": "door",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "cool",
+   "tx": "条件你开。微信，我今天必须加。",
+   "next": "o32",
+   "tone": "cold",
+   "fx": "hearts",
+   "dm": [
+    "她先让步了"
+   ]
+  },
+  "x9o30b1": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "躺平小人画得潦草，还翘着二郎腿。",
+   "next": "x9o30b2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "小人比本人嚣张"
+   ]
+  },
+  "x9o30b2": {
+   "bg": "door",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "shy",
+   "tx": "……画得真丑。我收下了。",
+   "next": "x9o30b3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "嘴硬手很诚实"
+   ]
+  },
+  "x9o30b3": {
+   "bg": "door",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "小人归我。条件呢？你开。",
+   "next": "o32",
+   "tone": "cold",
+   "fx": "hearts",
+   "dm": [
+    "她被小人拿捏"
+   ]
+  },
+  "x9o30c1": {
+   "bg": "door",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "说句好听的。不难吧，沈总？",
+   "next": "x9o30c2",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "反客为主了"
+   ]
+  },
+  "x9o30c2": {
+   "bg": "door",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "shy",
+   "tx": "韦碣……哥哥？这样够好听吗？",
+   "next": "x9o30c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "总裁喊哥哥了"
+   ]
+  },
+  "x9o30c3": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "保镖集体低头，假装没听见。",
+   "next": "o32",
+   "tone": "soft",
+   "fx": "shock",
+   "dm": [
+    "保镖求生欲拉满"
+   ]
+  },
+  "x9p32a1": {
+   "bg": "breakfast",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我闭眼装死，呼吸都不敢重。",
+   "next": "x9p32a2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "装死专业户"
+   ]
+  },
+  "x9p32a2": {
+   "bg": "breakfast",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "gap",
+   "tx": "家人们，他装死！心跳一百二！",
+   "next": "x9p32a3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "直播拆穿了"
+   ]
+  },
+  "x9p32a3": {
+   "bg": "breakfast",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "cool",
+   "tx": "装吧。醒了，六份都得吃。",
+   "next": "p35",
+   "tone": "cold",
+   "fx": "hearts",
+   "dm": [
+    "律师下通牒"
+   ]
+  },
+  "x9p32b1": {
+   "bg": "breakfast",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "最后一口粥下肚，我打了个嗝。",
+   "next": "x9p32b2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "吃播封神"
+   ]
+  },
+  "x9p32b2": {
+   "bg": "breakfast",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "gap",
+   "tx": "我的三明治你吃最干净！对吧？",
+   "next": "x9p32b3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "开始邀功了"
+   ]
+  },
+  "x9p32b3": {
+   "bg": "breakfast",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "粥是我空运的。他先喝的我的。",
+   "next": "p35",
+   "tone": "cold",
+   "fx": "hearts",
+   "dm": [
+    "修罗场开打"
+   ]
+  },
+  "x9p32c1": {
+   "bg": "breakfast",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "六个人跟着晃，早餐差点洒了。",
+   "next": "x9p32c2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "全员被控"
+   ]
+  },
+  "x9p32c2": {
+   "bg": "breakfast",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "gap",
+   "tx": "韦碣哥哥唱歌，我能听一辈子！",
+   "next": "x9p32c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "青梅上头了"
+   ]
+  },
+  "x9p32c3": {
+   "bg": "breakfast",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "shy",
+   "tx": "心率过速。不是病，是心动。",
+   "next": "p35",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "医生确诊心动"
+   ]
+  },
+  "x9p43a1": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "抱枕飞出去，砸中陆天骄的皮鞋。",
+   "next": "x9p43a2",
+   "tone": "soft",
+   "fx": "shake",
+   "dm": [
+    "抱枕立大功"
+   ]
+  },
+  "x9p43a2": {
+   "bg": "door",
+   "sp": "前女友",
+   "who": "ex",
+   "expr": "shock",
+   "tx": "你、你什么时候这么硬气了？",
+   "next": "x9p43a3",
+   "tone": "flustered",
+   "fx": "shock",
+   "dm": [
+    "前女友看傻了"
+   ]
+  },
+  "x9p43a3": {
+   "bg": "door",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "四千八的工资，五十亿的底气。",
+   "next": "p45",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "底气拉满"
+   ]
+  },
+  "x9p43b1": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "门关上，门外两个人面面相觑。",
+   "next": "x9p43b2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "关门谢客"
+   ]
+  },
+  "x9p43b2": {
+   "bg": "door",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "angry",
+   "tx": "他就这么睡了？他凭什么睡？",
+   "next": "x9p43b3",
+   "tone": "flustered",
+   "fx": "shake",
+   "dm": [
+    "陆天骄破防"
+   ]
+  },
+  "x9p43b3": {
+   "bg": "door",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "凭他四千八，也有人抢着要。",
+   "next": "p45",
+   "tone": "cold",
+   "fx": "hearts",
+   "dm": [
+    "总裁护短"
+   ]
+  },
+  "x9p43c1": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "门口安静三秒，然后炸了。",
+   "next": "x9p43c2",
+   "tone": "soft",
+   "fx": "shock",
+   "dm": [
+    "全场炸锅"
+   ]
+  },
+  "x9p43c2": {
+   "bg": "door",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "gap",
+   "tx": "研究我！我先报名！不许插队！",
+   "next": "x9p43c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "明星抢名额"
+   ]
+  },
+  "x9p43c3": {
+   "bg": "door",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "四千八的我，值得你们这样？",
+   "next": "p45",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "明知故问"
+   ]
+  },
+  "x9r09a1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我刚开口，沈清晏先递来热毛巾。",
+   "next": "x9r09a2",
+   "fx": "hearts",
+   "dm": [
+    "热毛巾先到"
+   ]
+  },
+  "x9r09a2": {
+   "bg": "banquet",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "love",
+   "tx": "她低声：不用解释，站我这边就好。",
+   "next": "x9r09a3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "站位已定"
+   ]
+  },
+  "x9r09a3": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "散场时她挽我，先走的红毯。",
+   "next": "c597",
+   "fx": "sparkle",
+   "dm": [
+    "先走红毯"
+   ]
+  },
+  "x9r09b1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "许曼柔拉我到窗边，月光落在肩上。",
+   "next": "x9r09b2",
+   "fx": "hearts",
+   "dm": [
+    "月光窗边"
+   ]
+  },
+  "x9r09b2": {
+   "bg": "banquet",
+   "sp": "许曼柔",
+   "who": "xu",
+   "expr": "love",
+   "tx": "她笑：姐姐信你，宝宝也信你。",
+   "next": "x9r09b3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "姐姐信你"
+   ]
+  },
+  "x9r09b3": {
+   "bg": "banquet",
+   "sp": "许曼柔",
+   "who": "xu",
+   "expr": "gap",
+   "tx": "她把平安符，塞进我口袋。",
+   "next": "c597",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "平安符入袋"
+   ]
+  },
+  "x9r09c1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "七个人围圈，我讲一句她们点头一次。",
+   "next": "x9r09c2",
+   "fx": "shake",
+   "dm": [
+    "点头如捣蒜"
+   ]
+  },
+  "x9r09c2": {
+   "bg": "banquet",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "cool",
+   "tx": "顾令仪总结：解释通过，全员留档。",
+   "next": "x9r09c3",
+   "tone": "soft",
+   "fx": "stamp",
+   "dm": [
+    "全员留档"
+   ]
+  },
+  "x9r09c3": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "群聊公告更新：他说的，都算数。",
+   "next": "c597",
+   "fx": "sparkle",
+   "dm": [
+    "公告生效"
+   ]
+  },
+  "x9w05a1": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我看向左边，右边气压骤降。",
+   "next": "x9w05a2",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "修罗场气压预警"
+   ]
+  },
+  "x9w05a2": {
+   "bg": "door_night",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "shy",
+   "tx": "看够了吗？今晚你归我管。",
+   "next": "x9w05a3",
+   "tone": "cold",
+   "fx": "hearts",
+   "dm": [
+    "冰山宣示主权"
+   ]
+  },
+  "x9w05a3": {
+   "bg": "door_night",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "gap",
+   "tx": "归你？合同上可没这一条。",
+   "next": "w13",
+   "tone": "cold",
+   "fx": "hearts",
+   "dm": [
+    "律师不服"
+   ]
+  },
+  "x9w05b1": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我看向右边，左边目光如刀。",
+   "next": "x9w05b2",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "修罗场气压预警"
+   ]
+  },
+  "x9w05b2": {
+   "bg": "door_night",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "shy",
+   "tx": "秘密我守。你的心，也归我守。",
+   "next": "x9w05b3",
+   "tone": "cold",
+   "fx": "hearts",
+   "dm": [
+    "律师宣示主权"
+   ]
+  },
+  "x9w05b3": {
+   "bg": "door_night",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "守心？先过我这关再说。",
+   "next": "w13",
+   "tone": "cold",
+   "fx": "hearts",
+   "dm": [
+    "总裁不服"
+   ]
+  },
+  "x9w05c1": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "走廊灯闪了一下，像在起哄。",
+   "next": "x9w05c2",
+   "tone": "soft",
+   "fx": "shock",
+   "dm": [
+    "灯都看不下去了"
+   ]
+  },
+  "x9w05c2": {
+   "bg": "door_night",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "gap",
+   "tx": "全都要？胃口不小，章先生。",
+   "next": "x9w05c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "律师被撩到了"
+   ]
+  },
+  "x9w05c3": {
+   "bg": "door_night",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "shy",
+   "tx": "那就看你……管不管得住我们。",
+   "next": "w13",
+   "tone": "cold",
+   "fx": "hearts",
+   "dm": [
+    "双姝一起上"
+   ]
+  },
+  "x9z06a1": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "全场安静，六双眼睛看着我。",
+   "next": "x9z06a2",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "担当感拉满"
+   ]
+  },
+  "x9z06a2": {
+   "bg": "living",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "gap",
+   "tx": "认领也得排队！我排二十年了！",
+   "next": "x9z06a3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "青梅急了"
+   ]
+  },
+  "x9z06a3": {
+   "bg": "living",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "shock",
+   "tx": "等下等下！这棒子好像是道具！",
+   "next": "z13",
+   "tone": "flustered",
+   "fx": "shock",
+   "dm": [
+    "真相要来了"
+   ]
+  },
+  "x9z06b1": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我闭眼装死，沙发陷下去一块。",
+   "next": "x9z06b2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "装死再就业"
+   ]
+  },
+  "x9z06b2": {
+   "bg": "living",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "gap",
+   "tx": "装死？热搜标题我都写好了！",
+   "next": "x9z06b3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "明星不放过他"
+   ]
+  },
+  "x9z06b3": {
+   "bg": "living",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "shock",
+   "tx": "家人们别吵！这棒子是道具啊！",
+   "next": "z13",
+   "tone": "flustered",
+   "fx": "shock",
+   "dm": [
+    "真相要来了"
+   ]
+  },
+  "x9z06c1": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我唱着曼波，六个人忘了吵架。",
+   "next": "x9z06c2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "咒语又生效"
+   ]
+  },
+  "x9z06c2": {
+   "bg": "living",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "gap",
+   "tx": "心率正常。慌的只有我们几个。",
+   "next": "x9z06c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "医生看穿了"
+   ]
+  },
+  "x9z06c3": {
+   "bg": "living",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "shock",
+   "tx": "停停停！这棒子测啥都两道杠！",
+   "next": "z13",
+   "tone": "flustered",
+   "fx": "shock",
+   "dm": [
+    "真相要来了"
+   ]
+  },
+  "x9v201a1": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我转身走，步子迈得虎虎生风。",
+   "next": "x9v201a2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "壮牛本牛"
+   ]
+  },
+  "x9v201a2": {
+   "bg": "door",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "gap",
+   "tx": "牛也得喝汤！你给我站住！",
+   "next": "x9v201a3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "温柔医生急了"
+   ]
+  },
+  "x9v201a3": {
+   "bg": "door",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "shy",
+   "tx": "我炖了一早上……不许浪费。",
+   "next": "o39",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "汤里全是心意"
+   ]
+  },
+  "x9v201b1": {
+   "bg": "door",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "normal",
+   "tx": "汤我喝。微信真免了，医生。",
+   "next": "x9v201b2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "只收汤不收人"
+   ]
+  },
+  "x9v201b2": {
+   "bg": "door",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "shy",
+   "tx": "喝慢点……烫。我吹吹？",
+   "next": "x9v201b3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "医生亲自吹汤"
+   ]
+  },
+  "x9v201b3": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "护士路过，笑得肩膀直抖。",
+   "next": "o39",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "护士嗑到了"
+   ]
+  },
+  "x9v201c1": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "走廊安静了。护士的笔停在半空。",
+   "next": "x9v201c2",
+   "tone": "soft",
+   "fx": "shock",
+   "dm": [
+    "全走廊听见了"
+   ]
+  },
+  "x9v201c2": {
+   "bg": "door",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "shy",
+   "tx": "你、你真敢说……张嘴。",
+   "next": "x9v201c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "她真喂了"
+   ]
+  },
+  "x9v201c3": {
+   "bg": "door",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "姐姐喂的汤，果然甜一点。",
+   "next": "o39",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "反撩成功"
+   ]
+  },
+  "x9v301a1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我绕开她走，电梯门正好打开。",
+   "next": "x9v301a2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "走得毫不留恋"
+   ]
+  },
+  "x9v301a2": {
+   "bg": "banquet",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "gap",
+   "tx": "喂！我追出来了，你还跑？",
+   "next": "x9v301a3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "明星亲自追人"
+   ]
+  },
+  "x9v301a3": {
+   "bg": "banquet",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "angry",
+   "tx": "合影不要，微信不要，你要啥？",
+   "next": "o47",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "傲娇破防了"
+   ]
+  },
+  "x9v301b1": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "抬头写躺平。税号我背给你。",
+   "next": "x9v301b2",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "发票梗拉满"
+   ]
+  },
+  "x9v301b2": {
+   "bg": "banquet",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "shock",
+   "tx": "你真让我开？你、你等着！",
+   "next": "x9v301b3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "明星被整不会了"
+   ]
+  },
+  "x9v301b3": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "经纪人在旁边憋笑憋出内伤。",
+   "next": "o47",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "经纪人先破防"
+   ]
+  },
+  "x9v301c1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我慢悠悠走，她高跟鞋哒哒追。",
+   "next": "x9v301c2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "追人现场直播"
+   ]
+  },
+  "x9v301c2": {
+   "bg": "banquet",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "shy",
+   "tx": "追上了！现在能说了吧？",
+   "next": "x9v301c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "她真追上来了"
+   ]
+  },
+  "x9v301c3": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "追得上人，追不上我的心。",
+   "next": "o47",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "反将一军"
+   ]
+  },
+  "x9v401a1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我转身走，镜头追着我拍。",
+   "next": "x9v401a2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "下线也自带镜头"
+   ]
+  },
+  "x9v401a2": {
+   "bg": "banquet",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "gap",
+   "tx": "家人们他真走！榜一别跑！",
+   "next": "x9v401a3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "主播急了"
+   ]
+  },
+  "x9v401a3": {
+   "bg": "banquet",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "shy",
+   "tx": "美颜我关了！这样够真诚吧？",
+   "next": "o54",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "破例关美颜"
+   ]
+  },
+  "x9v401b1": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "normal",
+   "tx": "路人甲路过。借过，谢谢。",
+   "next": "x9v401b2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "装路人装到底"
+   ]
+  },
+  "x9v401b2": {
+   "bg": "banquet",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "shock",
+   "tx": "路人甲刷八千万？家人们评评理！",
+   "next": "x9v401b3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "弹幕全是证据"
+   ]
+  },
+  "x9v401b3": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "弹幕刷屏：甲哥，别装了。",
+   "next": "o54",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "弹幕不给面子"
+   ]
+  },
+  "x9v401c1": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "帽檐压到鼻尖，我只看得见地。",
+   "next": "x9v401c2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "帽子封印颜值"
+   ]
+  },
+  "x9v401c2": {
+   "bg": "banquet",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "gap",
+   "tx": "帽子摘了！家人们看，这张脸！",
+   "next": "x9v401c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "她上手了"
+   ]
+  },
+  "x9v401c3": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "摘我帽子，得对我负责。",
+   "next": "o54",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "反将一军"
+   ]
+  },
+  "x9v501a1": {
+   "bg": "office",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我起身就走，合同留在桌上。",
+   "next": "x9v501a2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "合同被晾了"
+   ]
+  },
+  "x9v501a2": {
+   "bg": "office",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "gap",
+   "tx": "站住。我的时间按分钟收费。",
+   "next": "x9v501a3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "律师追出来了"
+   ]
+  },
+  "x9v501a3": {
+   "bg": "office",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "shy",
+   "tx": "但你的事……我免费查到底。",
+   "next": "o61",
+   "tone": "cold",
+   "fx": "hearts",
+   "dm": [
+    "破例免费了"
+   ]
+  },
+  "x9v501b1": {
+   "bg": "office",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "图我四千八？顾律师眼光独特。",
+   "next": "x9v501b2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "四千八的魅力"
+   ]
+  },
+  "x9v501b2": {
+   "bg": "office",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "shy",
+   "tx": "我图的是……证据。你别笑。",
+   "next": "x9v501b3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "律师耳朵红了"
+   ]
+  },
+  "x9v501b3": {
+   "bg": "office",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "她推眼镜的手，第一次抖了。",
+   "next": "o61",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "眼镜都慌了"
+   ]
+  },
+  "x9v501c1": {
+   "bg": "office",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "normal",
+   "tx": "官司不打。躺平才是正经事。",
+   "next": "x9v501c2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "躺平即正义"
+   ]
+  },
+  "x9v501c2": {
+   "bg": "office",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "gap",
+   "tx": "那我改合同。改成……陪我吃饭。",
+   "next": "x9v501c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "律师改条款了"
+   ]
+  },
+  "x9v501c3": {
+   "bg": "office",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "吃饭可以。加班免谈，顾律师。",
+   "next": "o61",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "反将一军"
+   ]
+  },
+  "x9v601a1": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我抽回袖子，她拽得更紧了。",
+   "next": "x9v601a2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "袖子被扣押"
+   ]
+  },
+  "x9v601a2": {
+   "bg": "door",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "gap",
+   "tx": "算！我有证据！你看这张照片！",
+   "next": "x9v601a3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "童年证据来了"
+   ]
+  },
+  "x9v601a3": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "照片里两个小人，拉着钩。",
+   "next": "o68",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "拉钩为证"
+   ]
+  },
+  "x9v601b1": {
+   "bg": "door",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "normal",
+   "tx": "煎饼加蛋。婚约，吃完再议。",
+   "next": "x9v601b2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "煎饼优先"
+   ]
+  },
+  "x9v601b2": {
+   "bg": "door",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "shy",
+   "tx": "那我喂你吃。吃完不许赖！",
+   "next": "x9v601b3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "青梅喂煎饼"
+   ]
+  },
+  "x9v601b3": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "摊主大爷笑得像在看偶像剧。",
+   "next": "o68",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "大爷嗑到了"
+   ]
+  },
+  "x9v601c1": {
+   "bg": "door",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "normal",
+   "tx": "躺平是我的人生大事。真的。",
+   "next": "x9v601c2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "躺平宣言"
+   ]
+  },
+  "x9v601c2": {
+   "bg": "door",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "gap",
+   "tx": "那躺我旁边。我给你扇风！",
+   "next": "x9v601c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "青梅接招了"
+   ]
+  },
+  "x9v601c3": {
+   "bg": "door",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "扇风可以。婚约……先扇着。",
+   "next": "o68",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "反被拿捏"
+   ]
+  },
+  "x9v701a1": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我关上门，汤香从门缝钻进来。",
+   "next": "x9v701a2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "汤香攻城"
+   ]
+  },
+  "x9v701a2": {
+   "bg": "door",
+   "sp": "许曼柔",
+   "who": "xu",
+   "expr": "gap",
+   "tx": "汤放门口了。凉了姐姐可要生气。",
+   "next": "x9v701a3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "姐姐留汤了"
+   ]
+  },
+  "x9v701a3": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "三分钟后，我还是把汤端了进来。",
+   "next": "o74",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "真香定律"
+   ]
+  },
+  "x9v701b1": {
+   "bg": "door",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "normal",
+   "tx": "汤我收。人，姐姐请回吧。",
+   "next": "x9v701b2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "收汤不收人"
+   ]
+  },
+  "x9v701b2": {
+   "bg": "door",
+   "sp": "许曼柔",
+   "who": "xu",
+   "expr": "shy",
+   "tx": "人不要，汤多喝一碗总行吧？",
+   "next": "x9v701b3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "姐姐加量了"
+   ]
+  },
+  "x9v701b3": {
+   "bg": "door",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "第二碗端来，热气糊了我眼镜。",
+   "next": "o74",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "眼镜先投降"
+   ]
+  },
+  "x9v701c1": {
+   "bg": "door",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "我不回消息。姐姐别白费劲。",
+   "next": "x9v701c2",
+   "tone": "soft",
+   "fx": "sparkle",
+   "dm": [
+    "已读乱回预警"
+   ]
+  },
+  "x9v701c2": {
+   "bg": "door",
+   "sp": "许曼柔",
+   "who": "xu",
+   "expr": "gap",
+   "tx": "不回？那姐姐上门催，行不行？",
+   "next": "x9v701c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "姐姐反将一军"
+   ]
+  },
+  "x9v701c3": {
+   "bg": "door",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "shock",
+   "tx": "上、上门就不必了。我回，我回。",
+   "next": "o74",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "他先慌了"
+   ]
+  },
+  "x9s823a1": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "cool",
+   "tx": "我把外套搭中间座，谁都不挨着。",
+   "next": "x9s823a2",
+   "fx": "sparkle",
+   "dm": [
+    "坐中间"
+   ]
+  },
+  "x9s823a2": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "gap",
+   "tx": "两边同时递水，杯子轻轻碰上。",
+   "next": "x9s823a3",
+   "fx": "shake",
+   "dm": [
+    "左右开弓"
+   ]
+  },
+  "x9s823a3": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "左右号牌都写着：坐我这边。",
+   "next": "c220",
+   "fx": "hearts",
+   "dm": [
+    "都被预定"
+   ]
+  },
+  "x9s823b1": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我真低头看合同，看到最后一页。",
+   "next": "x9s823b2",
+   "dm": [
+    "真看合同"
+   ]
+  },
+  "x9s823b2": {
+   "bg": "auction",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "shy",
+   "tx": "她一把抽走：附加条款不许看。",
+   "next": "x9s823b3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "令仪破防"
+   ]
+  },
+  "x9s823b3": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "gap",
+   "tx": "附加条款写着：他坐我旁边，长期。",
+   "next": "c220",
+   "fx": "sparkle",
+   "dm": [
+    "长期条款"
+   ]
+  },
+  "x9s823c1": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "我仰头任她系，呼吸放得很慢。",
+   "next": "x9s823c2",
+   "fx": "hearts",
+   "dm": [
+    "任她系领带"
+   ]
+  },
+  "x9s823c2": {
+   "bg": "auction",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "她手指一抖，领带系成蝴蝶结。",
+   "next": "x9s823c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "女王手抖"
+   ]
+  },
+  "x9s823c3": {
+   "bg": "auction",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "love",
+   "tx": "她不解开：就这样，全场都看得见。",
+   "next": "c220",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "宣示主权"
+   ]
+  },
+  "x9s819a1": {
+   "bg": "living",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "normal",
+   "tx": "我手机扣桌上，群聊刷出九十九条。",
+   "next": "x9s819a2",
+   "tone": "cold",
+   "fx": "shake",
+   "dm": [
+    "九十九条"
+   ]
+  },
+  "x9s819a2": {
+   "bg": "living",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "cool",
+   "tx": "沈清晏发定位：迟到，我亲自来接。",
+   "next": "x9s819a3",
+   "tone": "cold",
+   "fx": "sparkle",
+   "dm": [
+    "亲自来接"
+   ]
+  },
+  "x9s819a3": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "闹钟被她改名：婚礼，不许睡过。",
+   "next": "c601",
+   "fx": "stamp",
+   "dm": [
+    "闹钟改名"
+   ]
+  },
+  "x9s819b1": {
+   "bg": "living",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "shock",
+   "tx": "苏小满秒回语音，尖叫震得窗帘抖。",
+   "next": "x9s819b2",
+   "tone": "gap",
+   "fx": "shake",
+   "dm": [
+    "尖叫震窗帘"
+   ]
+  },
+  "x9s819b2": {
+   "bg": "living",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "love",
+   "tx": "林晚晴发婚纱照：明天，只看我。",
+   "next": "x9s819b3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "只看她"
+   ]
+  },
+  "x9s819b3": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "群聊置顶：明天见，谁迟到谁唱歌。",
+   "next": "c601",
+   "fx": "sparkle",
+   "dm": [
+    "迟到唱歌"
+   ]
+  },
+  "x9s819c1": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "expr": "shock",
+   "tx": "定位刚发，楼下同时响起七声喇叭。",
+   "next": "x9s819c2",
+   "fx": "shake",
+   "dm": [
+    "七声喇叭"
+   ]
+  },
+  "x9s819c2": {
+   "bg": "living",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "gap",
+   "tx": "唐小棠探头喊：上车！新郎我们接！",
+   "next": "x9s819c3",
+   "tone": "gap",
+   "fx": "hearts",
+   "dm": [
+    "新郎被接走"
+   ]
+  },
+  "x9s819c3": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "车队绕城一圈，热搜提前爆了。",
+   "next": "c601",
+   "fx": "sparkle",
+   "dm": [
+    "热搜提前爆"
+   ]
+  },
+  "x9s826a1": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "cool",
+   "tx": "我吸管没停，还给可乐加了冰。",
+   "next": "x9s826a2",
+   "dm": [
+    "继续喝可乐"
+   ]
+  },
+  "x9s826a2": {
+   "bg": "bar",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "她看我淡定，肩膀慢慢松下来。",
+   "next": "x9s826a3",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "她安心了"
+   ]
+  },
+  "x9s826a3": {
+   "bg": "bar",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "love",
+   "tx": "她把酒换成可乐：跟你一样。",
+   "next": "c389",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "跟你一样"
+   ]
+  },
+  "x9s826b1": {
+   "bg": "bar",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "gap",
+   "tx": "她贴耳唱一句，气息有点烫。",
+   "next": "x9s826b2",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "贴耳唱"
+   ]
+  },
+  "x9s826b2": {
+   "bg": "bar",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "shy",
+   "tx": "唱完她耳红：不许点第二首。",
+   "next": "x9s826b3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "星遥破防"
+   ]
+  },
+  "x9s826b3": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "gap",
+   "tx": "我说安可，她把话筒塞我手里。",
+   "next": "c389",
+   "fx": "sparkle",
+   "dm": [
+    "安可成功"
+   ]
+  },
+  "x9s826c1": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "cool",
+   "tx": "我十指扣紧，举起来给全场看。",
+   "next": "x9s826c2",
+   "fx": "sparkle",
+   "dm": [
+    "宣示主权"
+   ]
+  },
+  "x9s826c2": {
+   "bg": "bar",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "她瞪我一眼，手却握得更紧。",
+   "next": "x9s826c3",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "口嫌体正直"
+   ]
+  },
+  "x9s826c3": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "love",
+   "tx": "戒指没戴，掌心先有了印子。",
+   "next": "c389",
+   "fx": "hearts",
+   "dm": [
+    "掌心印子"
+   ]
+  },
+  "x9s829a1": {
+   "bg": "living",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "normal",
+   "tx": "我把行李箱当枕头，当场躺平。",
+   "next": "x9s829a2",
+   "tone": "cold",
+   "fx": "shake",
+   "dm": [
+    "躺平出发"
+   ]
+  },
+  "x9s829a2": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "七个人围圈分工，连防晒都排了班。",
+   "next": "x9s829a3",
+   "fx": "sparkle",
+   "dm": [
+    "防晒排班表"
+   ]
+  },
+  "x9s829a3": {
+   "bg": "living",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "gap",
+   "tx": "出发名单上，我的备注是重点保护。",
+   "next": "c403",
+   "tone": "gap",
+   "fx": "hearts",
+   "dm": [
+    "重点保护"
+   ]
+  },
+  "x9s829b1": {
+   "bg": "living",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "gap",
+   "tx": "苏小满举起三套泳装，挨个比划。",
+   "next": "x9s829b2",
+   "tone": "gap",
+   "fx": "sparkle",
+   "dm": [
+    "过目环节"
+   ]
+  },
+  "x9s829b2": {
+   "bg": "living",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "cool",
+   "tx": "林晚晴按住她：过目可以，直播不行。",
+   "next": "x9s829b3",
+   "tone": "soft",
+   "fx": "shake",
+   "dm": [
+    "温柔拦截"
+   ]
+  },
+  "x9s829b3": {
+   "bg": "living",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "love",
+   "tx": "她偷偷把最亮那套，塞进我箱子。",
+   "next": "c403",
+   "tone": "flustered",
+   "fx": "hearts",
+   "dm": [
+    "偷塞成功"
+   ]
+  },
+  "x9s829c1": {
+   "bg": "living",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "love",
+   "tx": "林晚晴拿出防晒，掌心先焐热了。",
+   "next": "x9s829c2",
+   "tone": "soft",
+   "fx": "hearts",
+   "dm": [
+    "掌心焐热"
+   ]
+  },
+  "x9s829c2": {
+   "bg": "living",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "shy",
+   "tx": "姜星遥举手：我涂右边，她涂左边！",
+   "next": "x9s829c3",
+   "tone": "flustered",
+   "fx": "shake",
+   "dm": [
+    "左右分工"
+   ]
+  },
+  "x9s829c3": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "飞机座位图上，我被夹在正中间。",
+   "next": "c403",
+   "fx": "stamp",
+   "dm": [
+    "夹心座位"
+   ]
+  },
+  "g9p56cold1": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "深夜，七个头像同时亮起。又同时熄灭。",
+   "next": "g9p56cold2"
+  },
+  "g9p56cold2": {
+   "bg": "living",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "他越不回，我越睡不着。迪化了。",
+   "next": "g9p56cold3",
+   "tone": "soft"
+  },
+  "g9p56cold3": {
+   "bg": "living",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！冷处理路线：全员脑补进度+1。",
+   "next": "c101",
+   "fx": "hearts"
+  },
+  "g9p56tease1": {
+   "bg": "living",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "love",
+   "tx": "韦碣哥哥今天逗我三次！我记小本本了！",
+   "next": "g9p56tease2",
+   "tone": "gap"
+  },
+  "g9p56tease2": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "小本本第一页：他挑逗我，等于喜欢我。",
+   "next": "g9p56tease3"
+  },
+  "g9p56tease3": {
+   "bg": "living",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！挑逗路线：破防倒计时开启。",
+   "next": "c101",
+   "fx": "hearts"
+  },
+  "g9p56flirt1": {
+   "bg": "living",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "gap",
+   "tx": "反撩我？合同里没这条。我先脸红为敬。",
+   "next": "g9p56flirt2",
+   "tone": "flustered"
+  },
+  "g9p56flirt2": {
+   "bg": "living",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "律师连夜起草《反反撩条款》，写到一半撕了。",
+   "next": "g9p56flirt3"
+  },
+  "g9p56flirt3": {
+   "bg": "living",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！反撩路线：她们开始反将你。",
+   "next": "c101",
+   "fx": "hearts"
+  },
+  "g9m42cold1": {
+   "bg": "door_night",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "相亲局你越冷，我越确定：你在守身。",
+   "next": "g9m42cold2",
+   "tone": "soft"
+  },
+  "g9m42cold2": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "她把相亲餐厅买了。理由：封存案发现场。",
+   "next": "g9m42cold3"
+  },
+  "g9m42cold3": {
+   "bg": "door_night",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！迪化线：沈清晏提前破防。",
+   "next": "c201",
+   "fx": "hearts"
+  },
+  "g9m42tease1": {
+   "bg": "door_night",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "love",
+   "tx": "总逗我。心跳报告我都替你藏好了。",
+   "next": "g9m42tease2",
+   "tone": "soft"
+  },
+  "g9m42tease2": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "报告结论栏，她亲手写：心动过速，归我管。",
+   "next": "g9m42tease3"
+  },
+  "g9m42tease3": {
+   "bg": "door_night",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！挑逗线：林晚晴专属事件提前。",
+   "next": "c201",
+   "fx": "hearts"
+  },
+  "g9m42flirt1": {
+   "bg": "door_night",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "shock",
+   "tx": "反撩我？明天热搜我亲自买。",
+   "next": "g9m42flirt2",
+   "tone": "flustered"
+  },
+  "g9m42flirt2": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "热搜词条：#他反撩我#，她小号点赞三连。",
+   "next": "g9m42flirt3"
+  },
+  "g9m42flirt3": {
+   "bg": "door_night",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！反撩线：姜星遥开始反将。",
+   "next": "c201",
+   "fx": "hearts"
+  },
+  "g9m47cold1": {
+   "bg": "door_night",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "gap",
+   "tx": "拍卖会你越喊停，我越想查到底。",
+   "next": "g9m47cold2",
+   "tone": "soft"
+  },
+  "g9m47cold2": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "她查到信托一角，合上电脑：守口如瓶。",
+   "next": "g9m47cold3"
+  },
+  "g9m47cold3": {
+   "bg": "door_night",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！迪化线：资产秘密有人替你守。",
+   "next": "c301",
+   "fx": "hearts"
+  },
+  "g9m47tease1": {
+   "bg": "door_night",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "love",
+   "tx": "哥哥总逗我，直播间都磕疯了。",
+   "next": "g9m47tease2",
+   "tone": "gap"
+  },
+  "g9m47tease2": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "弹幕刷屏：榜一逗主播，天经地义。",
+   "next": "g9m47tease3"
+  },
+  "g9m47tease3": {
+   "bg": "door_night",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！挑逗线：苏小满提前上头。",
+   "next": "c301",
+   "fx": "hearts"
+  },
+  "g9m47flirt1": {
+   "bg": "door_night",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "shock",
+   "tx": "反撩总裁？明天董事会，你坐我旁边。",
+   "next": "g9m47flirt2",
+   "tone": "flustered"
+  },
+  "g9m47flirt2": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "座位牌连夜重做：章韦碣，董事长旁。",
+   "next": "g9m47flirt3"
+  },
+  "g9m47flirt3": {
+   "bg": "door_night",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！反撩线：沈清晏当众站队。",
+   "next": "c301",
+   "fx": "hearts"
+  },
+  "g9m52cold1": {
+   "bg": "door_night",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "gap",
+   "tx": "酒吧你越低调，粉丝越磕。没救了。",
+   "next": "g9m52cold2",
+   "tone": "soft"
+  },
+  "g9m52cold2": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "超话连夜建好：冷处理夫妇，置顶。",
+   "next": "g9m52cold3"
+  },
+  "g9m52cold3": {
+   "bg": "door_night",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！迪化线：全网替你脑补。",
+   "next": "c401",
+   "fx": "hearts"
+  },
+  "g9m52tease1": {
+   "bg": "door_night",
+   "sp": "许曼柔",
+   "who": "xu",
+   "expr": "love",
+   "tx": "总逗姐姐。汤都炖出心跳声了。",
+   "next": "g9m52tease2",
+   "tone": "soft"
+  },
+  "g9m52tease2": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "她摘下婚戒擦了擦，又戴回去。快了。",
+   "next": "g9m52tease3"
+  },
+  "g9m52tease3": {
+   "bg": "door_night",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！挑逗线：许曼柔心意提前。",
+   "next": "c401",
+   "fx": "hearts"
+  },
+  "g9m52flirt1": {
+   "bg": "door_night",
+   "sp": "林晚晴",
+   "who": "lin",
+   "expr": "shock",
+   "tx": "反撩医生？海岛体检，我亲自做。",
+   "next": "g9m52flirt2",
+   "tone": "flustered"
+  },
+  "g9m52flirt2": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "体检表加了一项：心跳，测一整天。",
+   "next": "g9m52flirt3"
+  },
+  "g9m52flirt3": {
+   "bg": "door_night",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！反撩线：林晚晴反将一军。",
+   "next": "c401",
+   "fx": "hearts"
+  },
+  "g9m57cold1": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "海岛回来，七个人同时改了微信备注。",
+   "next": "g9m57cold2"
+  },
+  "g9m57cold2": {
+   "bg": "door_night",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "love",
+   "tx": "备注：我未来老公，冷处理专用。",
+   "next": "g9m57cold3",
+   "tone": "gap"
+  },
+  "g9m57cold3": {
+   "bg": "door_night",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！迪化线：晚宴站位已内定。",
+   "next": "c501",
+   "fx": "hearts"
+  },
+  "g9m57tease1": {
+   "bg": "door_night",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "逗了我一路。晚宴上，我先表白。",
+   "next": "g9m57tease2",
+   "tone": "soft"
+  },
+  "g9m57tease2": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "她把退婚协议和表白稿，放进同一文件袋。",
+   "next": "g9m57tease3"
+  },
+  "g9m57tease3": {
+   "bg": "door_night",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！挑逗线：沈清晏抢先表白。",
+   "next": "c501",
+   "fx": "hearts"
+  },
+  "g9m57flirt1": {
+   "bg": "door_night",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "shock",
+   "tx": "反撩律师？晚宴我替你挡酒挡亲戚。",
+   "next": "g9m57flirt2",
+   "tone": "flustered"
+  },
+  "g9m57flirt2": {
+   "bg": "door_night",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "她备好三套话术：护夫专用，滴水不漏。",
+   "next": "g9m57flirt3"
+  },
+  "g9m57flirt3": {
+   "bg": "door_night",
+   "sp": "系统",
+   "who": "sys",
+   "expr": "normal",
+   "tx": "叮！反撩线：顾令仪晚宴救场。",
+   "next": "c501",
+   "fx": "hearts"
+  },
+  "h9c2641": {
+   "bg": "auction",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "我身边座位，一块起拍。价高者坐。",
+   "next": "h9c2642"
+  },
+  "h9c2642": {
+   "bg": "auction",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "shock",
+   "tx": "一千万。谁跟我抢，收购谁。",
+   "next": "h9c2643",
+   "tone": "cold"
+  },
+  "h9c2643": {
+   "bg": "auction",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "拍卖师愣住：今晚第二场拍卖，开始。",
+   "next": "c265",
+   "fx": "sparkle"
+  },
+  "h9c3501": {
+   "bg": "bar",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "六杯酒排成心形。谁的心跳最快，谁赢。",
+   "next": "h9c3502"
+  },
+  "h9c3502": {
+   "bg": "bar",
+   "sp": "姜星遥",
+   "who": "jiang",
+   "expr": "shock",
+   "tx": "我心跳一百八！这局我赢定了！",
+   "next": "h9c3503",
+   "tone": "flustered"
+  },
+  "h9c3503": {
+   "bg": "bar",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "全酒吧举起手机。热搜预定。",
+   "next": "c357",
+   "fx": "sparkle"
+  },
+  "h9c4871": {
+   "bg": "beach",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "站什么站。躺中间，你们围一圈。",
+   "next": "h9c4872"
+  },
+  "h9c4872": {
+   "bg": "beach",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "love",
+   "tx": "韦碣哥哥躺好！我枕你胳膊边边！",
+   "next": "h9c4873",
+   "tone": "gap"
+  },
+  "h9c4873": {
+   "bg": "beach",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "快门连闪。这张合照，封神了。",
+   "next": "r07",
+   "fx": "sparkle"
+  },
+  "h9c5491": {
+   "bg": "banquet",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "都坐好。一人一碗，排队领汤。",
+   "next": "h9c5492"
+  },
+  "h9c5492": {
+   "bg": "banquet",
+   "sp": "章母",
+   "who": "elder",
+   "expr": "shock",
+   "tx": "哎哟，我儿这气场，随我！",
+   "next": "h9c5493"
+  },
+  "h9c5493": {
+   "bg": "banquet",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "六碗汤整整齐齐。修罗场秒变食堂。",
+   "next": "c556",
+   "fx": "sparkle"
+  },
+  "h9c6331": {
+   "bg": "wedding",
+   "sp": "章韦碣",
+   "who": "zhang",
+   "expr": "cool",
+   "tx": "别抢。先求婚的人，先抱。排队。",
+   "next": "h9c6332"
+  },
+  "h9c6332": {
+   "bg": "wedding",
+   "sp": "苏小满",
+   "who": "su",
+   "expr": "love",
+   "tx": "我先我先！哥哥抱抱排队我第一！",
+   "next": "h9c6333",
+   "tone": "gap"
+  },
+  "h9c6333": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "全国直播：七位新娘排队求抱。弹幕疯了。",
+   "next": "c623",
+   "fx": "sparkle"
+  },
+  "g9fincold1": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "冷处理了一路，她们脑补了一路。婚礼细节，全按你选的来。",
+   "next": "g9fincold2",
+   "txByFlag": {
+    "flag": "wedding",
+    "map": {
+     "chinese": "冷处理了一路，她们脑补了一路。丝瓜汤管够，中式大办。",
+     "island": "冷处理了一路，她们脑补了一路。整座岛包下，海岛婚礼。",
+     "simple": "冷处理了一路，她们脑补了一路。简单领证，爱你老己。"
+    },
+    "voiceMap": {
+     "chinese": "g9fincold1_chinese",
+     "island": "g9fincold1_island",
+     "simple": "g9fincold1_simple"
+    }
+   }
+  },
+  "g9fincold2": {
+   "bg": "wedding",
+   "sp": "沈清晏",
+   "who": "shen",
+   "expr": "gap",
+   "tx": "你越冷，我越确定。这辈子就你了。",
+   "next": "g9fincold3",
+   "tone": "soft",
+   "fx": "hearts"
+  },
+  "g9fincold3": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "shock",
+   "tx": "章爷冷处理封神！我站岗都站出敬意！",
+   "next": "c656"
+  },
+  "g9fintease1": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "挑逗了一路，她们破防了一路。婚礼细节，全按你选的来。",
+   "next": "g9fintease2",
+   "txByFlag": {
+    "flag": "wedding",
+    "map": {
+     "chinese": "挑逗了一路，她们破防了一路。丝瓜汤管够，中式大办。",
+     "island": "挑逗了一路，她们破防了一路。整座岛包下，海岛婚礼。",
+     "simple": "挑逗了一路，她们破防了一路。简单领证，爱你老己。"
+    },
+    "voiceMap": {
+     "chinese": "g9fintease1_chinese",
+     "island": "g9fintease1_island",
+     "simple": "g9fintease1_simple"
+    }
+   }
+  },
+  "g9fintease2": {
+   "bg": "wedding",
+   "sp": "唐小棠",
+   "who": "tang",
+   "expr": "love",
+   "tx": "韦碣哥哥逗我十年！今天我先求婚！",
+   "next": "g9fintease3",
+   "tone": "gap",
+   "fx": "hearts"
+  },
+  "g9fintease3": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "shock",
+   "tx": "章爷挑逗封神！我大喇叭都喊哑了！",
+   "next": "c656"
+  },
+  "g9finflirt1": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "反撩了一路，她们反将了一路。婚礼细节，全按你选的来。",
+   "next": "g9finflirt2",
+   "txByFlag": {
+    "flag": "wedding",
+    "map": {
+     "chinese": "反撩了一路，她们反将了一路。丝瓜汤管够，中式大办。",
+     "island": "反撩了一路，她们反将了一路。整座岛包下，海岛婚礼。",
+     "simple": "反撩了一路，她们反将了一路。简单领证，爱你老己。"
+    },
+    "voiceMap": {
+     "chinese": "g9finflirt1_chinese",
+     "island": "g9finflirt1_island",
+     "simple": "g9finflirt1_simple"
+    }
+   }
+  },
+  "g9finflirt2": {
+   "bg": "wedding",
+   "sp": "顾令仪",
+   "who": "gu",
+   "expr": "gap",
+   "tx": "反撩我？婚礼条款，我写了三百页。",
+   "next": "g9finflirt3",
+   "tone": "flustered",
+   "fx": "hearts"
+  },
+  "g9finflirt3": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "shock",
+   "tx": "章爷反撩封神！我证婚词背了三天！",
+   "next": "c656"
+  },
+  "g9lu1": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "shock",
+   "tx": "破防值爆表！我陆天骄，彻底服了！",
+   "next": "g9lu2"
+  },
+  "g9lu2": {
+   "bg": "wedding",
+   "sp": "陆天骄",
+   "who": "lu",
+   "expr": "normal",
+   "tx": "以后谁敢抢章爷新娘，先过我这关！",
+   "next": "g9lu3"
+  },
+  "g9lu3": {
+   "bg": "wedding",
+   "sp": "",
+   "who": "none",
+   "expr": "normal",
+   "tx": "保安制服笔挺。他站成了婚礼的门神。",
+   "next": "c654"
   }
  },
  "start": "p01",

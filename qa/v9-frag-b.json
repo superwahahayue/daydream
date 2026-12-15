@@ -1,0 +1,1354 @@
+{
+  "c229": [
+    {
+      "style": "cold",
+      "target": "shen",
+      "memory": "她记住了：他喊停时，先去给她倒水",
+      "hint": "号牌背面留了字",
+      "stats": {
+        "favor": 14,
+        "xiuluo": 6
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "cool",
+          "tx": "我把号牌扣在桌上，转身去倒水。",
+          "fx": "sparkle",
+          "dm": [
+            "喊停了？",
+            "真不拍了"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "gap",
+          "tone": "flustered",
+          "tx": "她第一次离席，追到茶水间堵我。",
+          "fx": "hearts",
+          "dm": [
+            "女王破例了"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "号牌塞回我手里，背面写着回家吃饭。",
+          "fx": "hearts",
+          "dm": [
+            "她记住了"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "lin",
+      "memory": "她记住了：他说她的汤要现熬才行",
+      "hint": "围裙号先占上了",
+      "stats": {
+        "favor": 12,
+        "hot": 8
+      },
+      "nodes": [
+        {
+          "sp": "章韦碣",
+          "who": "zhang",
+          "expr": "cool",
+          "tx": "我举杯朝她晃晃：汤，要现熬的。",
+          "fx": "sparkle",
+          "dm": [
+            "开始挑逗了"
+          ]
+        },
+        {
+          "sp": "林晚晴",
+          "who": "lin",
+          "expr": "shy",
+          "tone": "flustered",
+          "tx": "她耳根一下红了，号牌都举反了。",
+          "fx": "hearts",
+          "dm": [
+            "晚晴破防"
+          ]
+        },
+        {
+          "sp": "林晚晴",
+          "who": "lin",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "她小声说：今晚就熬，你别想跑。",
+          "fx": "hearts",
+          "dm": [
+            "汤局定下了"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "su",
+      "memory": "她记住了：他把天价晚饭捐成了直播",
+      "hint": "捐款牌排第一",
+      "stats": {
+        "favor": 10,
+        "asset": 12
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "镜头全转过来，对准十五块盖浇饭。",
+          "fx": "shake",
+          "dm": [
+            "全场懵了"
+          ]
+        },
+        {
+          "sp": "苏小满",
+          "who": "su",
+          "expr": "shock",
+          "tone": "flustered",
+          "tx": "她反手开直播：家人们，捐款冲呀！",
+          "fx": "sparkle",
+          "dm": [
+            "小满反将一军"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "gap",
+          "tx": "捐款牌第一名，写着章韦碣的晚饭。",
+          "fx": "stamp",
+          "dm": [
+            "慈善名场面"
+          ]
+        }
+      ]
+    }
+  ],
+  "c249": [
+    {
+      "style": "tease",
+      "target": "lu",
+      "memory": "他记住了：一个亿，只换来三分品鉴",
+      "hint": "小本本记仇了",
+      "stats": {
+        "lu": 14,
+        "hot": 6
+      },
+      "nodes": [
+        {
+          "sp": "章韦碣",
+          "who": "zhang",
+          "expr": "cool",
+          "tx": "我掏出小本本，认真给他打了三分。",
+          "fx": "sparkle",
+          "dm": [
+            "严肃品鉴"
+          ]
+        },
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "cry",
+          "tx": "他抢过本子，越看脸色越发绿。",
+          "fx": "shake",
+          "dm": [
+            "陆少破防"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "gap",
+          "tx": "本子最后一页写着：下次带盖浇饭。",
+          "dm": [
+            "杀人诛心"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "cold",
+      "target": "lu",
+      "memory": "他记住了：他喊了三声，没人理他",
+      "hint": "凭证上写了勿扰",
+      "stats": {
+        "favor": 8,
+        "lu": 12
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "我真趴在桌上，呼吸均匀睡着了。",
+          "dm": [
+            "真睡了？"
+          ]
+        },
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "shock",
+          "tx": "他喊我三声，大小姐们齐齐比嘘。",
+          "fx": "shake",
+          "dm": [
+            "没人理他"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "gap",
+          "tone": "soft",
+          "tx": "她收走凭证，写上两个字：勿扰。",
+          "fx": "hearts",
+          "dm": [
+            "女王护睡"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "lu",
+      "memory": "他记住了：十五块，备注陆少专座",
+      "hint": "鸡腿都安排了",
+      "stats": {
+        "lu": 10,
+        "asset": 6
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "cool",
+          "tx": "我扫码付十五块，备注陆少专座。",
+          "fx": "sparkle",
+          "dm": [
+            "反手请客"
+          ]
+        },
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "shock",
+          "tx": "他盯着到账提醒，半天憋不出话。",
+          "dm": [
+            "被反将了"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "gap",
+          "tx": "店老板回消息：陆少那份加鸡腿。",
+          "fx": "hearts",
+          "dm": [
+            "老板会来事"
+          ]
+        }
+      ]
+    }
+  ],
+  "c264": [
+    {
+      "style": "flirt",
+      "target": "none",
+      "memory": "全场记住了：他把椅子排成了一排",
+      "hint": "座位表变团圆饭",
+      "stats": {
+        "favor": 12,
+        "xiuluo": 12
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "cool",
+          "tx": "我把左右椅子全拉开，排成一排。",
+          "fx": "sparkle",
+          "dm": [
+            "全都要！"
+          ]
+        },
+        {
+          "sp": "姜星遥",
+          "who": "jiang",
+          "expr": "gap",
+          "tone": "flustered",
+          "tx": "她抢坐中间，还嘴硬说只是顺路。",
+          "fx": "hearts",
+          "dm": [
+            "星遥抢C位"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "座位表被拍下，群名改成团圆饭。",
+          "fx": "hearts",
+          "dm": [
+            "修罗场变团圆"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "cold",
+      "target": "tang",
+      "memory": "她记住了：他装死时，她盖的外套",
+      "hint": "口袋多了座位号",
+      "stats": {
+        "favor": 13,
+        "xiuluo": 7
+      },
+      "nodes": [
+        {
+          "sp": "唐小棠",
+          "who": "tang",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "她把外套盖我脸上，小声说睡吧。",
+          "fx": "hearts",
+          "dm": [
+            "小棠好温柔"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "gap",
+          "tx": "左右两边，为谁坐哪又吵起来。",
+          "fx": "shake",
+          "dm": [
+            "装死也修罗"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "我醒来时，口袋多了七张座位号。",
+          "fx": "sparkle",
+          "dm": [
+            "全被预定了"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "gu",
+      "memory": "她记住了：抽签这事，她要取消",
+      "hint": "签背面写了长期",
+      "stats": {
+        "favor": 12,
+        "hot": 7
+      },
+      "nodes": [
+        {
+          "sp": "顾令仪",
+          "who": "gu",
+          "expr": "gap",
+          "tone": "soft",
+          "tx": "她把签筒换成合同筒，一本正经。",
+          "fx": "sparkle",
+          "dm": [
+            "合同筒来了"
+          ]
+        },
+        {
+          "sp": "顾令仪",
+          "who": "gu",
+          "expr": "shy",
+          "tone": "flustered",
+          "tx": "抽中之后，她耳尖红得藏不住。",
+          "fx": "hearts",
+          "dm": [
+            "令仪破防"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "签塞进我口袋，背面写着不用抽。",
+          "fx": "hearts",
+          "dm": [
+            "下次她坐"
+          ]
+        }
+      ]
+    }
+  ],
+  "g05": [
+    {
+      "style": "cold",
+      "target": "gu",
+      "memory": "她记住了：他转身下楼，买了冰水",
+      "hint": "拖鞋都穿反了",
+      "stats": {
+        "favor": 15,
+        "hot": 6
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "我转身下楼，买了两瓶冰水回来。",
+          "dm": [
+            "装不知道"
+          ]
+        },
+        {
+          "sp": "顾令仪",
+          "who": "gu",
+          "expr": "gap",
+          "tone": "flustered",
+          "tx": "她开门追出来，拖鞋都穿反了。",
+          "fx": "hearts",
+          "dm": [
+            "她破例追人"
+          ]
+        },
+        {
+          "sp": "顾令仪",
+          "who": "gu",
+          "expr": "shy",
+          "tone": "soft",
+          "tx": "她接过冰水：今晚的事，忘一半。",
+          "fx": "hearts",
+          "dm": [
+            "只忘一半"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "gu",
+      "memory": "她记住了：他品鉴得太认真了",
+      "hint": "不许品鉴第二遍",
+      "stats": {
+        "favor": 11,
+        "hot": 12
+      },
+      "nodes": [
+        {
+          "sp": "章韦碣",
+          "who": "zhang",
+          "expr": "cool",
+          "tx": "我点头：肩颈放松，手法很专业。",
+          "fx": "sparkle",
+          "dm": [
+            "严肃品鉴"
+          ]
+        },
+        {
+          "sp": "顾令仪",
+          "who": "gu",
+          "expr": "shy",
+          "tone": "flustered",
+          "tx": "她耳根红透，金丝眼镜又歪了。",
+          "fx": "hearts",
+          "dm": [
+            "令仪破防"
+          ]
+        },
+        {
+          "sp": "顾令仪",
+          "who": "gu",
+          "expr": "gap",
+          "tone": "flustered",
+          "tx": "她把按摩仪藏身后：不许看第二遍。",
+          "fx": "hearts",
+          "dm": [
+            "藏不住了"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "gu",
+      "memory": "她记住了：发誓的人，先脸红了",
+      "hint": "被堵在门口了",
+      "stats": {
+        "favor": 12,
+        "hot": 10,
+        "wall": 6
+      },
+      "nodes": [
+        {
+          "sp": "章韦碣",
+          "who": "zhang",
+          "expr": "normal",
+          "tx": "我举手发誓，嘴比保险柜还严。",
+          "fx": "sparkle",
+          "dm": [
+            "保密宣言"
+          ]
+        },
+        {
+          "sp": "顾令仪",
+          "who": "gu",
+          "expr": "gap",
+          "tone": "soft",
+          "tx": "她凑近检查：那你脸红什么？",
+          "fx": "hearts",
+          "dm": [
+            "被反将一军"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "我被堵在门口，反而先招了。",
+          "fx": "hearts",
+          "dm": [
+            "先招了"
+          ]
+        }
+      ]
+    }
+  ],
+  "s823": [
+    {
+      "style": "cold",
+      "target": "none",
+      "memory": "全场记住了：中间座，谁都不挨",
+      "hint": "左右号牌都留字",
+      "stats": {
+        "favor": 9,
+        "xiuluo": 11
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "cool",
+          "tx": "我把外套搭中间座，谁都不挨着。",
+          "fx": "sparkle",
+          "dm": [
+            "坐中间"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "gap",
+          "tx": "两边同时递水，杯子轻轻碰上。",
+          "fx": "shake",
+          "dm": [
+            "左右开弓"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "左右号牌都写着：坐我这边。",
+          "fx": "hearts",
+          "dm": [
+            "都被预定"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "gu",
+      "memory": "她记住了：附加条款被他看到了",
+      "hint": "长期条款曝光",
+      "stats": {
+        "favor": 12,
+        "hot": 8
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "我真低头看合同，看到最后一页。",
+          "dm": [
+            "真看合同"
+          ]
+        },
+        {
+          "sp": "顾令仪",
+          "who": "gu",
+          "expr": "shy",
+          "tone": "flustered",
+          "tx": "她一把抽走：附加条款不许看。",
+          "fx": "hearts",
+          "dm": [
+            "令仪破防"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "gap",
+          "tx": "附加条款写着：他坐我旁边，长期。",
+          "fx": "sparkle",
+          "dm": [
+            "长期条款"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "shen",
+      "memory": "她记住了：领带系成了蝴蝶结",
+      "hint": "全场都看得见",
+      "stats": {
+        "favor": 13,
+        "hot": 9
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "我仰头任她系，呼吸放得很慢。",
+          "fx": "hearts",
+          "dm": [
+            "任她系领带"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "gap",
+          "tone": "flustered",
+          "tx": "她手指一抖，领带系成蝴蝶结。",
+          "fx": "hearts",
+          "dm": [
+            "女王手抖"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "她不解开：就这样，全场都看得见。",
+          "fx": "hearts",
+          "dm": [
+            "宣示主权"
+          ]
+        }
+      ]
+    }
+  ],
+  "c321": [
+    {
+      "style": "cold",
+      "target": "lin",
+      "memory": "她记住了：他装睡时，她数了心跳",
+      "hint": "吵醒他赔汤",
+      "stats": {
+        "favor": 14,
+        "xiuluo": 5
+      },
+      "nodes": [
+        {
+          "sp": "林晚晴",
+          "who": "lin",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "她把外套盖我腿上，动作很轻。",
+          "fx": "hearts",
+          "dm": [
+            "晚晴护短"
+          ]
+        },
+        {
+          "sp": "林晚晴",
+          "who": "lin",
+          "expr": "angry",
+          "tone": "cold",
+          "tx": "她瞪黄毛：吵醒他，你赔汤。",
+          "fx": "shake",
+          "dm": [
+            "赔汤警告"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "gap",
+          "tx": "我装睡听见，她偷偷数我心跳。",
+          "fx": "hearts",
+          "dm": [
+            "数心跳了"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "shen",
+      "memory": "她记住了：他一言不发，气场两米八",
+      "hint": "吉他弦崩了",
+      "stats": {
+        "favor": 12,
+        "hot": 7
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "cool",
+          "tx": "全场安静三秒，酒杯都不敢响。",
+          "fx": "sparkle",
+          "dm": [
+            "气场全开"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "gap",
+          "tone": "cold",
+          "tx": "她站我身后，像女王护着短。",
+          "fx": "hearts",
+          "dm": [
+            "女王护短"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "黄毛脸涨红，吉他弦崩了一根。",
+          "fx": "shake",
+          "dm": [
+            "黄毛破防"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "jiang",
+      "memory": "她记住了：曼波要唱得比原唱甜",
+      "hint": "黄毛成伴奏了",
+      "stats": {
+        "favor": 11,
+        "hot": 9
+      },
+      "nodes": [
+        {
+          "sp": "姜星遥",
+          "who": "jiang",
+          "expr": "gap",
+          "tone": "flustered",
+          "tx": "她跟着曼波唱，甜得不像话。",
+          "fx": "hearts",
+          "dm": [
+            "星遥跟唱"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "shock",
+          "tx": "黄毛慌忙找调，越找越跑偏。",
+          "fx": "shake",
+          "dm": [
+            "调跑了"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "gap",
+          "tx": "全场喊安可，他成了伴奏小弟。",
+          "fx": "sparkle",
+          "dm": [
+            "伴奏小弟"
+          ]
+        }
+      ]
+    }
+  ],
+  "c350": [
+    {
+      "style": "cold",
+      "target": "su",
+      "memory": "她记住了：六个空杯，排成一排拍照",
+      "hint": "谁的最好喝",
+      "stats": {
+        "favor": 10,
+        "xiuluo": 12
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "cool",
+          "tx": "我把六个空杯排成一排，拍了照。",
+          "fx": "sparkle",
+          "dm": [
+            "六杯全干"
+          ]
+        },
+        {
+          "sp": "苏小满",
+          "who": "su",
+          "expr": "shock",
+          "tx": "她直播间礼物刷屏，标题都改了。",
+          "fx": "sparkle",
+          "dm": [
+            "直播爆了"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "gap",
+          "tx": "六个人同时问：谁的那杯最好喝？",
+          "fx": "hearts",
+          "dm": [
+            "送命题来了"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "lin",
+      "memory": "她记住了：可乐要她开的才甜",
+      "hint": "拉环套手指了",
+      "stats": {
+        "favor": 14,
+        "hot": 8
+      },
+      "nodes": [
+        {
+          "sp": "章韦碣",
+          "who": "zhang",
+          "expr": "normal",
+          "tx": "我把可乐递给她：你开的才甜。",
+          "fx": "hearts",
+          "dm": [
+            "只喝可乐"
+          ]
+        },
+        {
+          "sp": "林晚晴",
+          "who": "lin",
+          "expr": "shy",
+          "tone": "flustered",
+          "tx": "她耳根发红，开罐喷出小气泡。",
+          "fx": "hearts",
+          "dm": [
+            "晚晴破防"
+          ]
+        },
+        {
+          "sp": "林晚晴",
+          "who": "lin",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "她把拉环套我手指：先占个位。",
+          "fx": "hearts",
+          "dm": [
+            "占位成功"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "shen",
+      "memory": "她记住了：第七杯，她抢先喂了",
+      "hint": "喂酒排班表",
+      "stats": {
+        "favor": 12,
+        "hot": 11,
+        "xiuluo": 8
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "第七杯递来，我张嘴等着投喂。",
+          "fx": "hearts",
+          "dm": [
+            "躺平被喂"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "gap",
+          "tone": "soft",
+          "tx": "她抢先一步，酒杯贴到我唇边。",
+          "fx": "hearts",
+          "dm": [
+            "女王抢喂"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "gap",
+          "tx": "其他人记下顺序，今晚排班喂。",
+          "fx": "sparkle",
+          "dm": [
+            "排班表来了"
+          ]
+        }
+      ]
+    }
+  ],
+  "c3101": [
+    {
+      "style": "tease",
+      "target": "lu",
+      "memory": "他记住了：吹风机给了他追光",
+      "hint": "头发吹成鸡窝",
+      "stats": {
+        "lu": 13,
+        "hot": 5
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "cool",
+          "tx": "吹风机一插电，全场给他打追光。",
+          "fx": "sparkle",
+          "dm": [
+            "追光安排"
+          ]
+        },
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "cry",
+          "tx": "他头发吹成鸡窝，气势矮半截。",
+          "fx": "shake",
+          "dm": [
+            "鸡窝头"
+          ]
+        },
+        {
+          "sp": "唐小棠",
+          "who": "tang",
+          "expr": "love",
+          "tx": "她笑出声：电费记得自己交啊。",
+          "fx": "hearts",
+          "dm": [
+            "小棠补刀"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "lu",
+      "memory": "他记住了：好运来是他的退场曲",
+      "hint": "退场秀上热搜",
+      "stats": {
+        "lu": 14,
+        "asset": 5
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "cool",
+          "tx": "DJ真切了歌，大小姐们跟着拍手。",
+          "fx": "sparkle",
+          "dm": [
+            "好运来"
+          ]
+        },
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "cry",
+          "tx": "他踩着节拍，退也不是进也不是。",
+          "fx": "shake",
+          "dm": [
+            "进退两难"
+          ]
+        },
+        {
+          "sp": "苏小满",
+          "who": "su",
+          "expr": "shock",
+          "tx": "她直播标题：陆少好运退场秀。",
+          "fx": "sparkle",
+          "dm": [
+            "退场秀"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "lu",
+      "memory": "他记住了：两百块到账，响彻酒吧",
+      "hint": "纸巾擦泪了",
+      "stats": {
+        "lu": 12,
+        "asset": 7
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "cool",
+          "tx": "到账语音响彻酒吧：两百元。",
+          "fx": "sparkle",
+          "dm": [
+            "到账两百"
+          ]
+        },
+        {
+          "sp": "陆天骄",
+          "who": "lu",
+          "expr": "shock",
+          "tx": "他想退回，手抖点成了收款。",
+          "fx": "shake",
+          "dm": [
+            "手抖收款"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "gap",
+          "tx": "毛巾没买，他先买纸巾擦泪。",
+          "dm": [
+            "先擦泪"
+          ]
+        }
+      ]
+    }
+  ],
+  "c3113": [
+    {
+      "style": "flirt",
+      "target": "none",
+      "memory": "全场记住了：六抬大轿，保安敬礼",
+      "hint": "抬轿排班表",
+      "stats": {
+        "favor": 12,
+        "xiuluo": 12
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "六个人分工，抬得比轿子还稳。",
+          "fx": "hearts",
+          "dm": [
+            "六抬大轿"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "gap",
+          "tx": "门口保安敬礼：章总，您慢走。",
+          "fx": "sparkle",
+          "dm": [
+            "排面拉满"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "群里置顶：下次抬轿，轮流排班。",
+          "fx": "hearts",
+          "dm": [
+            "排班表"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "cold",
+      "target": "shen",
+      "memory": "她记住了：他走直线，越走越歪",
+      "hint": "高跟鞋脱了",
+      "stats": {
+        "favor": 15,
+        "hot": 7
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "我走直线给她们看，越走越歪。",
+          "dm": [
+            "逞强走直线"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "gap",
+          "tone": "soft",
+          "tx": "她脱了高跟鞋，陪我慢慢走。",
+          "fx": "hearts",
+          "dm": [
+            "女王破例"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "路灯下影子贴一起，她没躲开。",
+          "fx": "hearts",
+          "dm": [
+            "影子贴贴"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "xu",
+      "memory": "她记住了：他靠她肩上睡着了",
+      "hint": "姐姐扶够了吧",
+      "stats": {
+        "favor": 13,
+        "hot": 9,
+        "xiuluo": 9
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "许曼柔扶稳我，香水味很淡。",
+          "fx": "hearts",
+          "dm": [
+            "姐姐扶稳"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "angry",
+          "tone": "cold",
+          "tx": "她酸了：姐姐，你扶够了吧。",
+          "fx": "shake",
+          "dm": [
+            "清晏吃醋"
+          ]
+        },
+        {
+          "sp": "许曼柔",
+          "who": "xu",
+          "expr": "gap",
+          "tone": "soft",
+          "tx": "她笑：他靠我肩上，睡着了。",
+          "fx": "hearts",
+          "dm": [
+            "姐姐反将"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "none",
+      "memory": "全场记住了：扶人也要排班一周",
+      "hint": "排班表写满了",
+      "stats": {
+        "favor": 11,
+        "xiuluo": 11
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "normal",
+          "tx": "扶我的人换手，其他人立刻递水。",
+          "fx": "hearts",
+          "dm": [
+            "轮流扶"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "gap",
+          "tx": "没轮到的人，酸得排队跟拍。",
+          "fx": "shake",
+          "dm": [
+            "酸得跟拍"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "到家门口，排班表已写满一周。",
+          "fx": "hearts",
+          "dm": [
+            "一周排班"
+          ]
+        }
+      ]
+    }
+  ],
+  "s826": [
+    {
+      "style": "cold",
+      "target": "shen",
+      "memory": "她记住了：他喝可乐的样子最稳",
+      "hint": "她也换可乐了",
+      "stats": {
+        "favor": 14,
+        "xiuluo": 5
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "cool",
+          "tx": "我吸管没停，还给可乐加了冰。",
+          "dm": [
+            "继续喝可乐"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "gap",
+          "tone": "soft",
+          "tx": "她看我淡定，肩膀慢慢松下来。",
+          "fx": "hearts",
+          "dm": [
+            "她安心了"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "love",
+          "tone": "soft",
+          "tx": "她把酒换成可乐：跟你一样。",
+          "fx": "hearts",
+          "dm": [
+            "跟你一样"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "tease",
+      "target": "jiang",
+      "memory": "她记住了：只唱一句，他还要安可",
+      "hint": "话筒塞手里了",
+      "stats": {
+        "favor": 13,
+        "hot": 10
+      },
+      "nodes": [
+        {
+          "sp": "姜星遥",
+          "who": "jiang",
+          "expr": "gap",
+          "tone": "flustered",
+          "tx": "她贴耳唱一句，气息有点烫。",
+          "fx": "hearts",
+          "dm": [
+            "贴耳唱"
+          ]
+        },
+        {
+          "sp": "姜星遥",
+          "who": "jiang",
+          "expr": "shy",
+          "tone": "flustered",
+          "tx": "唱完她耳红：不许点第二首。",
+          "fx": "hearts",
+          "dm": [
+            "星遥破防"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "gap",
+          "tx": "我说安可，她把话筒塞我手里。",
+          "fx": "sparkle",
+          "dm": [
+            "安可成功"
+          ]
+        }
+      ]
+    },
+    {
+      "style": "flirt",
+      "target": "shen",
+      "memory": "她记住了：十指扣紧，举给全场看",
+      "hint": "掌心有了印子",
+      "stats": {
+        "favor": 14,
+        "hot": 11,
+        "wall": 5
+      },
+      "nodes": [
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "cool",
+          "tx": "我十指扣紧，举起来给全场看。",
+          "fx": "sparkle",
+          "dm": [
+            "宣示主权"
+          ]
+        },
+        {
+          "sp": "沈清晏",
+          "who": "shen",
+          "expr": "gap",
+          "tone": "flustered",
+          "tx": "她瞪我一眼，手却握得更紧。",
+          "fx": "hearts",
+          "dm": [
+            "口嫌体正直"
+          ]
+        },
+        {
+          "sp": "",
+          "who": "none",
+          "expr": "love",
+          "tx": "戒指没戴，掌心先有了印子。",
+          "fx": "hearts",
+          "dm": [
+            "掌心印子"
+          ]
+        }
+      ]
+    }
+  ]
+}

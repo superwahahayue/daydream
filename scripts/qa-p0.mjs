@@ -139,16 +139,18 @@ async function runViewport(tag, viewport, isMobile) {
       return { h: r.height, w: r.width, l: Math.round(r.left), t: Math.round(r.top), r: Math.round(r.right), b: Math.round(r.bottom), iw: innerWidth, ih: innerHeight, inView: r.left >= -1 && r.right <= innerWidth + 1 && r.top >= -1 && r.bottom <= innerHeight + 1,
         topIsBtn: el === b || b.contains(el), topCls: el ? (el.id || el.className) : null };
     }));
-    const geomOk = geom.length === cn.nexts.length && geom.every((g) => g.inView && g.topIsBtn && g.h >= 48);
+    // v9隐藏选项按累计计数过滤:以当前可见选项为准
+    const visNexts = await page.evaluate((id) => window.MEINV.resolveChoices(window.STORY.nodes[id]).map((c) => c.next), cn.id);
+    const geomOk = geom.length === visNexts.length && geom.every((g) => g.inView && g.topIsBtn && g.h >= 48);
     // 轮换点击不同选项，验证分支目标
-    const pick = i % cn.nexts.length;
+    const pick = i % visNexts.length;
     const box = await page.locator("#choices .choice-btn").nth(pick).boundingBox();
     await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
-    const landed = await page.waitForFunction((exp) => window.MEINV.state.nodeId === exp, cn.nexts[pick], { timeout: 5000 })
+    const landed = await page.waitForFunction((exp) => window.MEINV.state.nodeId === exp, visNexts[pick], { timeout: 5000 })
       .then(() => true).catch(() => false);
     if (geomOk && landed) traversed++;
     else ok(`${tag} 选择点 ${cn.id} 可见可点推进`, false,
-      `geom=${JSON.stringify(geom)} pick=${pick} expect=${cn.nexts[pick]} landed=${landed} node=${await page.evaluate(() => window.MEINV.state.nodeId)}`);
+      `geom=${JSON.stringify(geom)} pick=${pick} expect=${visNexts[pick]} landed=${landed} node=${await page.evaluate(() => window.MEINV.state.nodeId)}`);
   }
   ok(`${tag} 全部选择点遍历 (${choiceNodes.length}个)`, traversed === choiceNodes.length, `${traversed}/${choiceNodes.length}`);
   /* ---- 选择截图：选项最多的节点（终章8选） ---- */
