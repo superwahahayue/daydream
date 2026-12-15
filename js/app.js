@@ -1265,6 +1265,8 @@ if (node.bg === "onsen" && who === "xu") return expr;
 return BG_COSTUME[node.bg] || expr;
 }
 function renderChars(node) {
+/* v7 跨天串场（第X天旁白）：清上一集立绘，一集一人不残留同框 */
+if ((!node.who || node.who === "none") && /^第\d+天/.test(node.tx || "")) state.prevChar = null;
 $("stage").dataset.mode = (node.double && node.double.members)? "double": "single";
 const zoom = node.qte? " zoom": "";
 const L = $("slotLeft"), C = $("slotCenter"), R = $("slotRight");
@@ -1335,17 +1337,22 @@ state.cgClose = close;
 ov.onclick = close;
 setTimeout(close, state.reduced ? 1200 : 3200);
 }
+/* v7 聊天：私聊跟随每集当晚一段、群聊 m37 序章结尾一次，不连排。
+   到达聊天节点只把该段登记进收件箱 pending（不剧透未来段），可先回谁（攒了多段时）
+   或稍后读（pending 保留，HUD 收件箱随时补回，奖励只发一次）；回完/稍后读都沿
+   当前节点 next 继续主线。旧存档 pending 里已有的段照常显示补回。 */
 const INBOX_GROUP = ["m02", "m07", "m12", "m17", "m22", "m27", "m32", "m37"];
 function chatWhoOf(id) { const nd = NODES[id]; return nd && nd.chat && nd.chat.members ? nd.chat.members[0] : null; }
 function openChatNode(id, node, next) {
 stopSkip(true); clearAutoTimer(); // 自动/快进避开聊天
-if (INBOX_GROUP.includes(id) && !state.inbox.done[id]) {
-for (const mid of INBOX_GROUP) if (!state.inbox.done[mid] && !state.inbox.pending.includes(mid)) state.inbox.pending.push(mid);
-state.chatState = { mode: "inbox", returnNode: "o76" };
-save();
+if (INBOX_GROUP.includes(id)) {
+if (state.inbox.done[id]) { state.chatState = null; save(); next(); return; } // 已回过：直接推进
+if (!state.inbox.pending.includes(id)) state.inbox.pending.push(id);
+state.chatState = { mode: "inbox", nodeId: id, returnNode: node.next || id };
+save(); updateHUD();
 window.MeinvChat.openInbox(inboxItems(), (pickedId) => {
-if (!pickedId) { state.chatState = null; save(); goto("o76"); return; }
-playInboxChat(pickedId, () => { state.chatState = null; save(); goto("o76"); });
+if (!pickedId) { state.chatState = null; save(); updateHUD(); next(); return; } // 稍后读
+playInboxChat(pickedId, () => { state.chatState = null; save(); updateHUD(); next(); });
 });
 return;
 }
@@ -1355,7 +1362,7 @@ window.MeinvChat.open(node.chat, () => { state.chatState = null; save(); next();
 }
 function inboxItems() {
 const order = { shen: 0, tang: 1, lin: 2, gu: 3, jiang: 4, su: 5, xu: 6 };
-return INBOX_GROUP.filter((mid) => !state.inbox.done[mid]).map((mid) => {
+return INBOX_GROUP.filter((mid) => state.inbox.pending.includes(mid) && !state.inbox.done[mid]).map((mid) => {
 const nd = NODES[mid], who = chatWhoOf(mid);
 const group = !!(nd.chat && nd.chat.group);
 return { id: mid, who, group, title: group ? "群聊「躺平保卫战」" : charInfo(who).name,
@@ -1365,7 +1372,7 @@ sort: group ? 99 : (order[who] == null ? 50 : order[who]) };
 }
 function playInboxChat(mid, done) {
 const nd = NODES[mid];
-state.chatState = { mode: "inbox-chat", nodeId: mid, returnNode: "o76" };
+state.chatState = { mode: "inbox-chat", nodeId: mid, returnNode: state.nodeId };
 save();
 window.MeinvChat.open(nd.chat, () => {
 state.inbox.pending = state.inbox.pending.filter((x) => x !== mid);

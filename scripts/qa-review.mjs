@@ -59,10 +59,10 @@ ok("o30第一次拒绝三动作", o30labels.length === 3 && o30labels.join().inc
 await pc.evaluate(() => document.querySelectorAll("#choices .choice-btn")[0].click());
 await pc.waitForTimeout(700);
 ok("翻面拒绝进r01+flag", await pc.evaluate(() => MEINV.state.nodeId === "r01" && MEINV.state.flags.refusal === "flip"));
-/* 收件箱 */
+/* 收件箱 v7：私聊跟随每集当晚，只登记已到达段，不连排不剧透 */
 await pc.evaluate(() => MEINV.goto("m02")); await pc.waitForTimeout(900);
 const inboxInfo = await pc.evaluate(() => [...document.querySelectorAll(".inbox-row")].map((b) => b.dataset.chatId));
-ok("收件箱8段置顶沈清晏优先", inboxInfo.length === 8 && inboxInfo[0] === "m02", inboxInfo.join(","));
+ok("收件箱只含已到达的沈清晏一段", inboxInfo.length === 1 && inboxInfo[0] === "m02", inboxInfo.join(","));
 await pc.screenshot({ path: path.join(QA, "review-pc-inbox.png") });
 await pc.evaluate(() => document.querySelector('.inbox-row[data-chat-id="m02"]').click());
 await pc.waitForSelector(".chat-reply-btn", { timeout: 30000 });
@@ -71,10 +71,18 @@ await pc.evaluate(() => document.querySelector(".chat-reply-btn").click());
 await pc.waitForSelector(".chat-done-btn", { timeout: 30000 });
 const chatState = await pc.evaluate(() => ({ done: MEINV.state.inbox.done.m02, pending: MEINV.state.inbox.pending.length,
   first: MEINV.state.inbox.firstReplyWho, favor: MEINV.state.stats.favor }));
-ok("聊天回复记录+奖励+其余稍后读", !!(chatState.done && chatState.done.rewarded) && chatState.pending === 7 && chatState.first === "shen" && chatState.favor > favorBefore, JSON.stringify(chatState));
+ok("聊天回复记录+奖励+pending清空", !!(chatState.done && chatState.done.rewarded) && chatState.pending === 0 && chatState.first === "shen" && chatState.favor > favorBefore, JSON.stringify(chatState));
 await pc.evaluate(() => document.querySelector(".chat-done-btn").click());
 await pc.waitForTimeout(800);
-ok("回一条进主线o76", await pc.evaluate(() => MEINV.state.nodeId === "o76"));
+ok("回完进第2天o34", await pc.evaluate(() => MEINV.state.nodeId === "o34"));
+/* 稍后读：m07 不回，先推进，pending 保留可补回 */
+await pc.evaluate(() => MEINV.goto("m07")); await pc.waitForTimeout(900);
+await pc.evaluate(() => document.querySelector(".inbox-later").click());
+await pc.waitForTimeout(700);
+ok("稍后读进第3天o42+pending保留m07", await pc.evaluate(() => MEINV.state.nodeId === "o42" && MEINV.state.inbox.pending.join() === "m07"));
+await pc.evaluate(() => MEINV.openInboxLater()); await pc.waitForTimeout(700);
+ok("HUD收件箱补回列表含m07", await pc.evaluate(() => [...document.querySelectorAll(".inbox-row")].map((b) => b.dataset.chatId).join() === "m07"));
+await pc.evaluate(() => document.querySelector(".inbox-later").click()); await pc.waitForTimeout(500);
 /* 救场封顶 c156 */
 await pc.evaluate(() => { MEINV.state.stats.xiuluo = 250; MEINV.state.rescueUsed = 0; MEINV.updateHUD(); MEINV.goto("c156"); });
 await pc.waitForTimeout(1600);
@@ -153,10 +161,10 @@ await mob.click("#btnStart"); await mob.waitForTimeout(600);
 await mob.evaluate(() => { MEINV.setIntroCards(false); MEINV.goto("m02"); });
 await mob.waitForTimeout(900);
 await mob.screenshot({ path: path.join(QA, "review-mobile-inbox.png") });
-ok("手机收件箱8行可点", await mob.evaluate(() => document.querySelectorAll(".inbox-row").length === 8));
+ok("手机收件箱只含已到达1行可点", await mob.evaluate(() => document.querySelectorAll(".inbox-row").length === 1));
 await mob.evaluate(() => document.querySelector(".inbox-later").click());
 await mob.waitForTimeout(700);
-ok("手机稍后读进主线+收件箱待回", await mob.evaluate(() => MEINV.state.nodeId === "o76" && MEINV.state.inbox.pending.length === 8));
+ok("手机稍后读进第2天+收件箱待回1", await mob.evaluate(() => MEINV.state.nodeId === "o34" && MEINV.state.inbox.pending.length === 1));
 await mob.screenshot({ path: path.join(QA, "review-mobile-hud.png") });
 const keysFolded = await mob.evaluate(async () => {
   document.getElementById("btnMenu").click(); await new Promise((r) => setTimeout(r, 300));

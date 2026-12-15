@@ -308,7 +308,7 @@ function openInbox(items, onPick) {
   subEl.textContent = "先回谁，你说了算 · 其余稍后读";
   listEl.innerHTML = ""; replyEl.innerHTML = ""; replyEl.classList.add("hidden");
   root.classList.remove("hidden");
-  addSystem("七个新好友轮流发来消息。置顶/有记忆的排前面，回一条进主线，其余稍后读。");
+  addSystem("有新消息。先回谁，你说了算；其余稍后读，回完继续剧情。");
   const wrap = document.createElement("div"); wrap.className = "inbox-list";
   items.forEach((it) => {
     const b = document.createElement("button"); b.className = "inbox-row"; b.type = "button";
