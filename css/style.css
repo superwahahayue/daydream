@@ -1457,3 +1457,6 @@ body.reduced .ticker-track{animation:none}
   .p-strip.p-hero figcaption{font-size:12px;white-space:normal}
   .p-strip.p-hero figcaption i{font-size:8.5px}
 }
+
+/* v8收件箱灰锁 */
+.hud-btn.inbox-locked{opacity:.55;filter:grayscale(1)}

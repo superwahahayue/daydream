@@ -177,3 +177,16 @@ body.reduced .chat-row,body.reduced .chat-system{animation-duration:.001s}
 .inbox-pin,.inbox-mem{color:#fff;background:#d92323;border:2px solid #17130f}
 .inbox-dot{background:#d92323;border:2px solid #17130f}
 .inbox-group-av{background:#d92323;border:2.5px solid #17130f;border-radius:12px}
+
+/* v8收件箱锁定/联系人 */
+.inbox-contacts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.inbox-contact{display:flex;align-items:center;gap:8px;background:#fff;border:2.5px solid #17130f;border-radius:14px;padding:8px 10px;box-shadow:3px 3px 0 rgba(23,19,15,.8);font-weight:800}
+.inbox-contact.locked{opacity:.45;filter:grayscale(1);box-shadow:none}
+.inbox-contact .chat-avatar{width:34px;height:34px}
+.inbox-lock-av{width:34px;height:34px;border-radius:12px;background:#ddd;display:flex;align-items:center;justify-content:center;flex:none}
+.inbox-contact-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.inbox-contact-state{font-size:11px;color:#d92323;white-space:nowrap}
+.inbox-contact.locked .inbox-contact-state{color:#666}
+.inbox-contacts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.inbox-contact{min-width:0;padding:7px 8px;gap:6px}
+.inbox-contact-state{font-size:10px}

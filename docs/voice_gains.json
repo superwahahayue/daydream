@@ -29,21 +29,6 @@
     "tts_text": "韦杰！我来测心跳……天哪，他的心跳好稳。",
     "voice": "qvd_01406"
   },
-  "a03": {
-    "bytes": 27917,
-    "chars": 14,
-    "duration_s": 2.69,
-    "gain_db": 5.09,
-    "input_lufs": -21.64,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "林晚晴",
-    "speed": 118,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "他不吃压力的样子……夯爆了。",
-    "voice": "qvd_01406"
-  },
   "a04": {
     "bytes": 118637,
     "chars": 65,
@@ -118,36 +103,6 @@
     "tts_text": "直播间在线人数破百万。热搜第一：他把六份早餐全吃了。",
     "voice": "TruthTeller"
   },
-  "b04": {
-    "bytes": 35357,
-    "chars": 18,
-    "duration_s": 3.44,
-    "gain_db": 5.64,
-    "input_lufs": -22.19,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "沈清晏",
-    "speed": 118,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "不偏心任何人……这才是能成大事的人。",
-    "voice": "Karen"
-  },
-  "b05": {
-    "bytes": 38477,
-    "chars": 21,
-    "duration_s": 3.75,
-    "gain_db": 5.44,
-    "input_lufs": -21.99,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "撑死我了。五十亿，买不来一个健胃消食片吗。",
-    "voice": "miles"
-  },
   "c01": {
     "bytes": 26717,
     "chars": 13,
@@ -192,36 +147,6 @@
     "tone": null,
     "tts_text": "One day how kind sin yeah！",
     "voice": "melody"
-  },
-  "c04": {
-    "bytes": 55277,
-    "chars": 29,
-    "duration_s": 5.44,
-    "gain_db": 4.5,
-    "input_lufs": -21.05,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "姜星遥对着镜头空耳直译。外国粉丝当场入坑，海外热搜也爆了。",
-    "voice": "TruthTeller"
-  },
-  "c05": {
-    "bytes": 24077,
-    "chars": 11,
-    "duration_s": 2.31,
-    "gain_db": 5.22,
-    "input_lufs": -21.77,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "这咒语，比五十亿好使。",
-    "voice": "miles"
   },
   "c101": {
     "bytes": 53837,
@@ -282,21 +207,6 @@
     "tone": "cold",
     "tts_text": "相亲？……跟谁？几点？地址发我！",
     "voice": "Karen"
-  },
-  "c105": {
-    "bytes": 49757,
-    "chars": 25,
-    "duration_s": 4.89,
-    "gain_db": 5.11,
-    "input_lufs": -21.66,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "韦杰哥哥去相亲？！我不同意！暗恋十年的人要被抢了！",
-    "voice": "vdc_16748"
   },
   "c106": {
     "bytes": 29357,
@@ -433,21 +343,6 @@
     "tts_text": "她专挑最贵的点：澳洲龙虾、黑松露、八二年的拉菲。眼睛都不眨！",
     "voice": "TruthTeller"
   },
-  "c115": {
-    "bytes": 32237,
-    "chars": 18,
-    "duration_s": 3.14,
-    "gain_db": 4.36,
-    "input_lufs": -20.91,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "相亲对象",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "这一顿，够你两个月工资了吧？心疼吗？",
-    "voice": "rumi"
-  },
   "c116": {
     "bytes": 25757,
     "chars": 10,
@@ -568,21 +463,6 @@
     "tts_text": "看见没，这表，二十万。这车钥匙，保时捷。你这辈子都摸不着。",
     "voice": "Argue"
   },
-  "c124": {
-    "bytes": 47837,
-    "chars": 25,
-    "duration_s": 4.7,
-    "gain_db": 4.99,
-    "input_lufs": -21.54,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "相亲对象",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "干哥哥最厉害了。不像某些人，浑身上下凑不出一万块。",
-    "voice": "rumi"
-  },
   "c125": {
     "bytes": 51917,
     "chars": 26,
@@ -614,18 +494,17 @@
     "voice": "Karen"
   },
   "c127": {
-    "bytes": 52877,
-    "chars": 26,
-    "duration_s": 5.2,
-    "gain_db": 4.87,
+    "bytes": 33917,
+    "chars": 15,
+    "duration_s": 3.29,
+    "gain_db": 5.42,
     "input_lufs": -21.42,
-    "loudness_correction_db": -0.55,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "沈清晏，冷艳总裁，白西装黑裙，气场压得全场不敢喘气。",
+    "tts_text": "沈清晏白西装黑裙，气场压全场。",
     "voice": "TruthTeller"
   },
   "c128": {
@@ -729,21 +608,6 @@
     "tts_text": "许曼柔俯身替我理了理衣领，指腹有意无意擦过我喉结，笑得风情万种：“弟弟，姐姐耐性有限——你再这么勾人，今晚可就不是喝汤这么简单了。”点按心跳。",
     "voice": "TruthTeller"
   },
-  "c135": {
-    "bytes": 57197,
-    "chars": 26,
-    "duration_s": 5.62,
-    "gain_db": 5.14,
-    "input_lufs": -21.69,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "林晚晴",
-    "speed": 112,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "心跳这么快……是因为我吗？以后你的汤，只能喝我炖的。",
-    "voice": "qvd_01406"
-  },
   "c136": {
     "bytes": 36557,
     "chars": 22,
@@ -760,18 +624,17 @@
     "voice": "melody"
   },
   "c137": {
-    "bytes": 56477,
-    "chars": 29,
-    "duration_s": 5.56,
-    "gain_db": 5.22,
-    "input_lufs": -21.77,
-    "loudness_correction_db": -0.55,
+    "bytes": 36557,
+    "chars": 17,
+    "duration_s": 3.56,
+    "gain_db": 5.61,
+    "input_lufs": -21.61,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "姜星遥，顶流明星，粉金挑染。此刻躲在章韦杰身后，社恐发作。",
+    "tts_text": "姜星遥粉金挑染，躲我身后社恐发作。",
     "voice": "TruthTeller"
   },
   "c138": {
@@ -849,21 +712,6 @@
     "tts_text": "榜一大哥，牵手手。脸颊比心，贴贴！",
     "voice": "lumi"
   },
-  "c143": {
-    "bytes": 51197,
-    "chars": 26,
-    "duration_s": 5.02,
-    "gain_db": 5.13,
-    "input_lufs": -21.68,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "苏小满牵住他的手，脸颊贴过来比心。长按牵手，别松开。",
-    "voice": "TruthTeller"
-  },
   "c144": {
     "bytes": 65357,
     "chars": 28,
@@ -925,34 +773,18 @@
     "voice": "vdc_16748"
   },
   "c148": {
-    "bytes": 53837,
-    "chars": 32,
-    "duration_s": 5.29,
-    "gain_db": 5.83,
-    "input_lufs": -22.38,
-    "loudness_correction_db": -0.55,
+    "bytes": 42797,
+    "chars": 21,
+    "duration_s": 4.2,
+    "gain_db": 6.01,
+    "input_lufs": -22.01,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "唐小棠扑进他怀里，揉他的头发，虎牙都笑出来了。滑动屏幕，揉回去。",
+    "tts_text": "唐小棠扑怀揉头发，虎牙笑出来。滑动揉回去！",
     "voice": "TruthTeller"
-  },
-  "c149": {
-    "bytes": 40157,
-    "chars": 16,
-    "duration_s": 3.91,
-    "gain_db": 5.44,
-    "input_lufs": -21.99,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 118,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "暗恋你十年了。相亲？先过我这关！",
-    "voice": "vdc_16748"
   },
   "c150": {
     "bytes": 63917,
@@ -1000,18 +832,17 @@
     "voice": "vdc_6534"
   },
   "c153": {
-    "bytes": 58877,
-    "chars": 30,
-    "duration_s": 5.8,
-    "gain_db": 5.24,
-    "input_lufs": -21.79,
-    "loudness_correction_db": -0.55,
+    "bytes": 35597,
+    "chars": 17,
+    "duration_s": 3.47,
+    "gain_db": 6.38,
+    "input_lufs": -22.38,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "许曼柔凑近他耳边，声音成熟妩媚，带着慵懒。点按心跳，别露馅。",
+    "tts_text": "许曼柔凑耳边，婚戒闪光。点按心跳。",
     "voice": "TruthTeller"
   },
   "c154": {
@@ -1028,21 +859,6 @@
     "tone": null,
     "tts_text": "这、这都是什么人？！他不是月薪四千八吗？！",
     "voice": "rumi"
-  },
-  "c155": {
-    "bytes": 51677,
-    "chars": 26,
-    "duration_s": 5.07,
-    "gain_db": 6.29,
-    "input_lufs": -22.84,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "干哥哥",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "妹妹别慌。肯定是他花钱雇的演员！预制修罗场，懂不懂？",
-    "voice": "Argue"
   },
   "c156": {
     "bytes": 36797,
@@ -1224,36 +1040,6 @@
     "tts_text": "POS机：余额不足。余额不足。余额不足。",
     "voice": "paloma"
   },
-  "c168": {
-    "bytes": 48077,
-    "chars": 24,
-    "duration_s": 4.71,
-    "gain_db": 6.59,
-    "input_lufs": -23.14,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "干哥哥",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "不、不可能！我这卡里明明有……妹妹，你先借我点？",
-    "voice": "Argue"
-  },
-  "c169": {
-    "bytes": 35837,
-    "chars": 21,
-    "duration_s": 3.49,
-    "gain_db": 4.92,
-    "input_lufs": -21.47,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "相亲对象",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "借你？！你不是开保时捷的吗？！你的表呢？！",
-    "voice": "rumi"
-  },
   "c170": {
     "bytes": 54317,
     "chars": 26,
@@ -1269,36 +1055,6 @@
     "tts_text": "他的保时捷是租的，表是高仿。催款电话都打到我公司了。",
     "voice": "Karen"
   },
-  "c171": {
-    "bytes": 48317,
-    "chars": 23,
-    "duration_s": 4.74,
-    "gain_db": 5.15,
-    "input_lufs": -21.7,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "干哥哥",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "我、我……三十年河东，三十年河西，莫欺少年穷！",
-    "voice": "Argue"
-  },
-  "c172": {
-    "bytes": 49277,
-    "chars": 24,
-    "duration_s": 4.83,
-    "gain_db": 5.32,
-    "input_lufs": -21.87,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "干哥哥破防急哭，捂着脸跑了。大金链子在风中凌乱。",
-    "voice": "TruthTeller"
-  },
   "c173": {
     "bytes": 37757,
     "chars": 21,
@@ -1313,21 +1069,6 @@
     "tone": null,
     "tts_text": "经理，这顿算我的。另外，给那位女士叫辆车。",
     "voice": "miles"
-  },
-  "c174": {
-    "bytes": 31277,
-    "chars": 16,
-    "duration_s": 3.05,
-    "gain_db": 4.97,
-    "input_lufs": -21.52,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "相亲对象",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "韦杰……我当初，是不是看走眼了？",
-    "voice": "rumi"
   },
   "c175": {
     "bytes": 36557,
@@ -1373,36 +1114,6 @@
     "tone": "gap",
     "tts_text": "以后相亲，不许去。听见没有？……好不好嘛～？",
     "voice": "Karen"
-  },
-  "c178": {
-    "bytes": 70397,
-    "chars": 31,
-    "duration_s": 6.95,
-    "gain_db": 4.86,
-    "input_lufs": -21.41,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "许曼柔",
-    "speed": 102,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "弟弟今天拒绝人的样子，姐姐越看越上头。……改天来姐姐家修水管？",
-    "voice": "vdc_6534"
-  },
-  "c179": {
-    "bytes": 45437,
-    "chars": 27,
-    "duration_s": 4.44,
-    "gain_db": 4.74,
-    "input_lufs": -21.29,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "许曼柔说着，忽然轻轻干呕了一下，手不自觉地摸了摸小腹。",
-    "voice": "TruthTeller"
   },
   "c180": {
     "bytes": 68717,
@@ -1463,21 +1174,6 @@
     "tone": null,
     "tts_text": "我一顿晚饭，值一个亿？我自己都不知道。",
     "voice": "miles"
-  },
-  "c184": {
-    "bytes": 52637,
-    "chars": 28,
-    "duration_s": 5.17,
-    "gain_db": 5.09,
-    "input_lufs": -21.64,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "六位大小姐和许曼柔的眼神，同时亮了。明晚，注定是修罗场。",
-    "voice": "TruthTeller"
   },
   "c1a01": {
     "bytes": 43277,
@@ -1554,21 +1250,6 @@
     "tts_text": "AA？！跟我吃饭还要AA？你穷得理直气壮啊！",
     "voice": "rumi"
   },
-  "c1b03": {
-    "bytes": 41357,
-    "chars": 21,
-    "duration_s": 4.05,
-    "gain_db": 5.33,
-    "input_lufs": -21.88,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "她气得直翻白眼。章韦杰淡定喝水，不吃压力。",
-    "voice": "TruthTeller"
-  },
   "c1c01": {
     "bytes": 40157,
     "chars": 21,
@@ -1598,21 +1279,6 @@
     "tone": null,
     "tts_text": "白米饭？！你带我来这种餐厅吃白米饭？！",
     "voice": "rumi"
-  },
-  "c1c03": {
-    "bytes": 49517,
-    "chars": 25,
-    "duration_s": 4.87,
-    "gain_db": 4.83,
-    "input_lufs": -21.38,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "全餐厅都看过来。章韦杰扒饭扒得香喷喷，含人量爆表。",
-    "voice": "TruthTeller"
   },
   "c1d01": {
     "bytes": 65837,
@@ -1684,20 +1350,6 @@
     "tts_text": "我先。谁有意见？",
     "voice": "Karen"
   },
-  "c1e03": {
-    "bytes": 54077,
-    "chars": 28,
-    "duration_s": 5.32,
-    "gain_db": 5.62,
-    "input_lufs": -21.62,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "六个人瞬间安静，齐刷刷盯着沈清晏的座位。修罗场，升级了。",
-    "voice": "TruthTeller"
-  },
   "c1f01": {
     "bytes": 53597,
     "chars": 29,
@@ -1725,20 +1377,6 @@
     "tone": null,
     "tts_text": "七个人同时夹起虾，又同时看向彼此。空气里全是火药味和虾味。",
     "voice": "TruthTeller"
-  },
-  "c1f03": {
-    "bytes": 47117,
-    "chars": 27,
-    "duration_s": 4.62,
-    "gain_db": 6.18,
-    "input_lufs": -22.18,
-    "pan": null,
-    "sp": "姜星遥",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "他给我剥的虾最大！……咳，我是说，勉强合格。再剥一只！",
-    "voice": "melody"
   },
   "c1g01": {
     "bytes": 41357,
@@ -1815,21 +1453,6 @@
     "tts_text": "听见没有？……再靠近，我就发律师函了！",
     "voice": "isabella"
   },
-  "c1h03": {
-    "bytes": 41357,
-    "chars": 19,
-    "duration_s": 4.05,
-    "gain_db": 5.84,
-    "input_lufs": -22.39,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "预制深情，当场退货。她脸一阵红一阵白。",
-    "voice": "TruthTeller"
-  },
   "c1i01": {
     "bytes": 32237,
     "chars": 16,
@@ -1859,21 +1482,6 @@
     "tone": null,
     "tts_text": "家人们，他转身就走！不吃压力，夯爆了！",
     "voice": "lumi"
-  },
-  "c1i03": {
-    "bytes": 49757,
-    "chars": 25,
-    "duration_s": 4.9,
-    "gain_db": 4.38,
-    "input_lufs": -20.93,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "七个人浩浩荡荡跟上。相亲对象被晾在原地，风中凌乱。",
-    "voice": "TruthTeller"
   },
   "c201": {
     "bytes": 59597,
@@ -1905,21 +1513,6 @@
     "tts_text": "韦杰，帮我系一下领带。……不，是我帮你系。过来。",
     "voice": "Karen"
   },
-  "c203": {
-    "bytes": 64637,
-    "chars": 31,
-    "duration_s": 6.38,
-    "gain_db": 5.22,
-    "input_lufs": -21.77,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "沈清晏穿着礼服凑近，指尖绕过他的脖颈，呼吸洒在耳边。长按心跳。",
-    "voice": "TruthTeller"
-  },
   "c204": {
     "bytes": 55037,
     "chars": 28,
@@ -1950,21 +1543,6 @@
     "tts_text": "我、我才不是为了他穿礼服的！是品牌方要求的！",
     "voice": "melody"
   },
-  "c206": {
-    "bytes": 49037,
-    "chars": 27,
-    "duration_s": 4.82,
-    "gain_db": 4.16,
-    "input_lufs": -20.71,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "苏小满",
-    "speed": 130,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "家人们，今晚拍卖会直播！榜一大哥的晚饭名额，竞价走起！",
-    "voice": "lumi"
-  },
   "c207": {
     "bytes": 53837,
     "chars": 24,
@@ -1979,21 +1557,6 @@
     "tone": "cold",
     "tts_text": "拍卖规则我研究过了。今晚，谁都别想从我手里抢人。",
     "voice": "isabella"
-  },
-  "c208": {
-    "bytes": 49517,
-    "chars": 24,
-    "duration_s": 4.86,
-    "gain_db": 5.19,
-    "input_lufs": -21.74,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "我把十年零花钱都带来了！韦杰哥哥的晚饭，是我的！",
-    "voice": "vdc_16748"
   },
   "c209": {
     "bytes": 54797,
@@ -2041,78 +1604,31 @@
     "voice": "vdc_16748"
   },
   "c212": {
-    "bytes": 43277,
-    "chars": 21,
-    "duration_s": 4.23,
-    "gain_db": 5.87,
-    "input_lufs": -22.42,
-    "loudness_correction_db": -0.55,
+    "bytes": 31997,
+    "chars": 15,
+    "duration_s": 3.11,
+    "gain_db": 5.61,
+    "input_lufs": -21.61,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "唐小棠扑进他怀里揉头发。滑动屏幕，揉回去。",
+    "tts_text": "唐小棠扑怀揉头发。滑动揉回去！",
     "voice": "TruthTeller"
-  },
-  "c213": {
-    "bytes": 47597,
-    "chars": 24,
-    "duration_s": 4.66,
-    "gain_db": 4.43,
-    "input_lufs": -20.98,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "苏小满",
-    "speed": 118,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "榜一大哥，牵手手。……今晚谁拍下你，我都不松手。",
-    "voice": "lumi"
   },
   "c214": {
-    "bytes": 51197,
-    "chars": 26,
-    "duration_s": 5.02,
-    "gain_db": 6.1,
-    "input_lufs": -22.65,
-    "loudness_correction_db": -0.55,
+    "bytes": 34397,
+    "chars": 16,
+    "duration_s": 3.35,
+    "gain_db": 5.5,
+    "input_lufs": -21.5,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "苏小满牵住他的手，脸颊贴过来比心。长按牵手，别松开。",
-    "voice": "TruthTeller"
-  },
-  "c215": {
-    "bytes": 43997,
-    "chars": 27,
-    "duration_s": 4.32,
-    "gain_db": 5.65,
-    "input_lufs": -22.2,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "姜星遥",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": "flustered",
-    "tts_text": "人、人好多……出发前借你肩膀靠一下，充个电。不许拒绝！",
-    "voice": "melody"
-  },
-  "c216": {
-    "bytes": 54797,
-    "chars": 27,
-    "duration_s": 5.38,
-    "gain_db": 5.6,
-    "input_lufs": -22.15,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "姜星遥靠在他肩上装睡，睫毛轻轻颤。长按稳住，别吵醒她。",
+    "tts_text": "苏小满牵手贴脸比心。长按别松开！",
     "voice": "TruthTeller"
   },
   "c217": {
@@ -2250,21 +1766,6 @@
     "tts_text": "一千万！我、我就是不想输给她们！才不是想跟他吃饭！",
     "voice": "melody"
   },
-  "c226": {
-    "bytes": 38957,
-    "chars": 20,
-    "duration_s": 3.8,
-    "gain_db": 4.53,
-    "input_lufs": -21.08,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "苏小满",
-    "speed": 130,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "一千五百万！家人们刷起来，榜一大哥值得！",
-    "voice": "lumi"
-  },
   "c227": {
     "bytes": 48557,
     "chars": 20,
@@ -2325,21 +1826,6 @@
     "tts_text": "四千万！还有更高的吗？！这已经是本场最高价了！",
     "voice": "paloma"
   },
-  "c231": {
-    "bytes": 48797,
-    "chars": 25,
-    "duration_s": 4.8,
-    "gain_db": 5.37,
-    "input_lufs": -21.92,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "拍卖师",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "四千万一次！四千万两次！这顿晚饭，含金量还在上升！",
-    "voice": "paloma"
-  },
   "c232": {
     "bytes": 37037,
     "chars": 20,
@@ -2369,21 +1855,6 @@
     "tone": "gap",
     "tts_text": "盖浇饭我也陪你吃。……韦杰，你吃什么，我吃什么。",
     "voice": "Karen"
-  },
-  "c234": {
-    "bytes": 56957,
-    "chars": 29,
-    "duration_s": 5.59,
-    "gain_db": 4.85,
-    "input_lufs": -21.4,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "全场宾客目瞪口呆。一顿盖浇饭，拍出四千万。如何呢，又能怎？",
-    "voice": "TruthTeller"
   },
   "c235": {
     "bytes": 12797,
@@ -2474,36 +1945,6 @@
     "tone": "flustered",
     "tts_text": "八千万！我的绯闻男友是公司安排的，我心里只有……哼！",
     "voice": "melody"
-  },
-  "c241": {
-    "bytes": 37277,
-    "chars": 17,
-    "duration_s": 3.64,
-    "gain_db": 5.62,
-    "input_lufs": -22.17,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "苏小满",
-    "speed": 118,
-    "target_lufs": -16.0,
-    "tone": "gap",
-    "tts_text": "八千五百万。家人们，这波我必须赢。",
-    "voice": "qvd_03858"
-  },
-  "c242": {
-    "bytes": 25037,
-    "chars": 13,
-    "duration_s": 2.42,
-    "gain_db": 4.96,
-    "input_lufs": -21.51,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "九千万！我把嫁妆都押上了！",
-    "voice": "vdc_16748"
   },
   "c243": {
     "bytes": 42557,
@@ -2881,18 +2322,17 @@
     "voice": "melody"
   },
   "c268": {
-    "bytes": 55037,
-    "chars": 28,
-    "duration_s": 5.41,
-    "gain_db": 5.7,
-    "input_lufs": -22.25,
-    "loudness_correction_db": -0.55,
+    "bytes": 37517,
+    "chars": 18,
+    "duration_s": 3.65,
+    "gain_db": 5.84,
+    "input_lufs": -21.84,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "姜星遥靠在他肩上装睡，耳边小声嘟囔。长按稳住，别吵醒她。",
+    "tts_text": "姜星遥靠肩装睡，耳边嘟囔。长按稳住！",
     "voice": "TruthTeller"
   },
   "c269": {
@@ -2940,64 +2380,18 @@
     "tts_text": "榜一大哥，牵手。……贴贴，比心！",
     "voice": "qvd_03858"
   },
-  "c272": {
-    "bytes": 45437,
-    "chars": 22,
-    "duration_s": 4.46,
-    "gain_db": 5.0,
-    "input_lufs": -21.55,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 118,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "韦杰哥哥，抱抱！让我揉揉头发，今天你太帅了！",
-    "voice": "vdc_16748"
-  },
-  "c273": {
-    "bytes": 43517,
-    "chars": 21,
-    "duration_s": 4.26,
-    "gain_db": 5.75,
-    "input_lufs": -22.3,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "唐小棠扑过来揉他的头发。滑动屏幕，揉回去。",
-    "voice": "TruthTeller"
-  },
-  "c274": {
-    "bytes": 72077,
-    "chars": 33,
-    "duration_s": 7.11,
-    "gain_db": 5.36,
-    "input_lufs": -21.94,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "许曼柔",
-    "speed": 102,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "弟弟，姐姐敬你一杯。……今晚没拍到名额，但姐姐的人，早就是你的了。",
-    "voice": "vdc_6534"
-  },
   "c275": {
-    "bytes": 62957,
-    "chars": 34,
-    "duration_s": 6.2,
-    "gain_db": 5.31,
-    "input_lufs": -21.86,
-    "loudness_correction_db": -0.55,
+    "bytes": 35837,
+    "chars": 17,
+    "duration_s": 3.5,
+    "gain_db": 5.88,
+    "input_lufs": -21.88,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "许曼柔凑近耳边，声音成熟妩媚。婚戒不知何时，已经摘了下来。点按心跳。",
+    "tts_text": "许曼柔凑耳边，婚戒已摘。点按心跳。",
     "voice": "TruthTeller"
   },
   "c276": {
@@ -3045,21 +2439,6 @@
     "tts_text": "结算：资产曝光度+1，挖墙角进度+5。好感度+9999，热搜值暴涨。",
     "voice": "paloma"
   },
-  "c279": {
-    "bytes": 55517,
-    "chars": 28,
-    "duration_s": 5.46,
-    "gain_db": 5.26,
-    "input_lufs": -21.81,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "苏小满",
-    "speed": 130,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "家人们，热搜第一：他一顿晚饭拍了一个亿。含人量，拉满了！",
-    "voice": "lumi"
-  },
   "c280": {
     "bytes": 42317,
     "chars": 27,
@@ -3074,36 +2453,6 @@
     "tone": "flustered",
     "tts_text": "下周酒吧之夜，我、我也要去。微醺的时候……不许看别人！",
     "voice": "melody"
-  },
-  "c281": {
-    "bytes": 37517,
-    "chars": 20,
-    "duration_s": 3.66,
-    "gain_db": 6.05,
-    "input_lufs": -22.6,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "我五十亿身家，今晚差点交代在一顿晚饭上。",
-    "voice": "miles"
-  },
-  "c282": {
-    "bytes": 59597,
-    "chars": 30,
-    "duration_s": 5.87,
-    "gain_db": 4.96,
-    "input_lufs": -21.51,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "六位大小姐和许曼柔的眼神，同时亮了。酒吧之夜，注定更修罗场。",
-    "voice": "TruthTeller"
   },
   "c2a01": {
     "bytes": 33197,
@@ -3180,21 +2529,6 @@
     "tts_text": "他装死的样子也好可爱。……四千万，晚饭我陪他吃，汤我喂。",
     "voice": "qvd_01406"
   },
-  "c2b03": {
-    "bytes": 33437,
-    "chars": 16,
-    "duration_s": 3.26,
-    "gain_db": 5.51,
-    "input_lufs": -22.06,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "装死无效。竞价继续，含人量爆表。",
-    "voice": "TruthTeller"
-  },
   "c2c01": {
     "bytes": 26957,
     "chars": 13,
@@ -3224,21 +2558,6 @@
     "tone": null,
     "tts_text": "全场安静三秒。然后拍卖师跟着唱了起来，锤子都忘了落。",
     "voice": "TruthTeller"
-  },
-  "c2c03": {
-    "bytes": 43997,
-    "chars": 38,
-    "duration_s": 4.3,
-    "gain_db": 4.82,
-    "input_lufs": -21.37,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "姜星遥",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "One day how kind sin yeah！……四千万！我出四千万！",
-    "voice": "melody"
   },
   "c2d01": {
     "bytes": 45677,
@@ -3315,21 +2634,6 @@
     "tts_text": "你、你就这个反应？！一个亿啊！你不吃压力的吗？！",
     "voice": "Argue"
   },
-  "c2e03": {
-    "bytes": 36557,
-    "chars": 18,
-    "duration_s": 3.56,
-    "gain_db": 4.72,
-    "input_lufs": -21.27,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "不吃压力，夯爆了。陆天骄气得直哆嗦。",
-    "voice": "TruthTeller"
-  },
   "c2f01": {
     "bytes": 43037,
     "chars": 25,
@@ -3359,21 +2663,6 @@
     "tone": null,
     "tts_text": "家人们听见没！一个亿换盖浇饭，榜一大哥太会了！",
     "voice": "lumi"
-  },
-  "c2f03": {
-    "bytes": 34157,
-    "chars": 14,
-    "duration_s": 3.32,
-    "gain_db": 5.03,
-    "input_lufs": -21.58,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "全场笑疯。陆天骄的脸，绿了。",
-    "voice": "TruthTeller"
   },
   "c2g01": {
     "bytes": 38717,
@@ -3450,21 +2739,6 @@
     "tts_text": "那我坐他左边！暗恋十年的人，优先！",
     "voice": "vdc_16748"
   },
-  "c2h03": {
-    "bytes": 49757,
-    "chars": 24,
-    "duration_s": 4.9,
-    "gain_db": 4.46,
-    "input_lufs": -21.01,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "七个人石头剪刀布分座位。章韦杰装死装得心安理得。",
-    "voice": "TruthTeller"
-  },
   "c2i01": {
     "bytes": 35837,
     "chars": 17,
@@ -3494,21 +2768,6 @@
     "tone": "soft",
     "tts_text": "抽签？合同里可没这条。……不过，我抽到了。",
     "voice": "isabella"
-  },
-  "c2i03": {
-    "bytes": 37757,
-    "chars": 20,
-    "duration_s": 3.68,
-    "gain_db": 5.35,
-    "input_lufs": -21.9,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "顾令仪抽中头签，摘下眼镜，笑得像只狐狸。",
-    "voice": "TruthTeller"
   },
   "c301": {
     "bytes": 55997,
@@ -3804,21 +3063,6 @@
     "tts_text": "陆天骄湿淋淋地跑了。情敌破防值，蹭蹭上涨。",
     "voice": "TruthTeller"
   },
-  "c311": {
-    "bytes": 59837,
-    "chars": 30,
-    "duration_s": 5.9,
-    "gain_db": 4.53,
-    "input_lufs": -21.08,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "沈清晏俯身系领带，距离近得能数清睫毛。其他五人，眼神能杀人。",
-    "voice": "TruthTeller"
-  },
   "c3110": {
     "bytes": 36557,
     "chars": 19,
@@ -3969,21 +3213,6 @@
     "tts_text": "六位大小姐集体炸毛，一左一右把人抢了回来。",
     "voice": "TruthTeller"
   },
-  "c312": {
-    "bytes": 45437,
-    "chars": 25,
-    "duration_s": 4.46,
-    "gain_db": 5.15,
-    "input_lufs": -21.7,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "系统",
-    "speed": 135,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "检测到拒绝意图。魅力溢出：你越想躺平，她们越上头。",
-    "voice": "paloma"
-  },
   "c3120": {
     "bytes": 67037,
     "chars": 26,
@@ -3998,36 +3227,6 @@
     "tone": "soft",
     "tts_text": "韦杰，姐姐今晚没喝酒。……最近闻到酒味就想吐，奇怪。",
     "voice": "vdc_6534"
-  },
-  "c3121": {
-    "bytes": 45437,
-    "chars": 22,
-    "duration_s": 4.44,
-    "gain_db": 5.14,
-    "input_lufs": -21.69,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "许曼柔轻轻摸了摸小腹，眼神拉丝，又很快收回。",
-    "voice": "TruthTeller"
-  },
-  "c3122": {
-    "bytes": 47837,
-    "chars": 21,
-    "duration_s": 4.69,
-    "gain_db": 5.02,
-    "input_lufs": -21.57,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "林晚晴",
-    "speed": 118,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "许姐姐，不舒服要看医生。我帮你约个体检吧。",
-    "voice": "qvd_01406"
   },
   "c3123": {
     "bytes": 62717,
@@ -4089,21 +3288,6 @@
     "tts_text": "我的歌，只唱给你听。……公司安排的绯闻男友，我迟早直播官宣心有所属。",
     "voice": "melody"
   },
-  "c3127": {
-    "bytes": 52637,
-    "chars": 23,
-    "duration_s": 5.18,
-    "gain_db": 5.93,
-    "input_lufs": -22.48,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "顾令仪",
-    "speed": 110,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "今晚的合同，我存档了。……条款：你，归我们管。",
-    "voice": "isabella"
-  },
   "c3128": {
     "bytes": 65597,
     "chars": 35,
@@ -4118,21 +3302,6 @@
     "tone": null,
     "tts_text": "第三章结算：好感+9999，热搜爆了，资产曝光+1，挖墙角进度+5%。",
     "voice": "paloma"
-  },
-  "c3129": {
-    "bytes": 43757,
-    "chars": 25,
-    "duration_s": 4.28,
-    "gain_db": 6.42,
-    "input_lufs": -22.97,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "我只是去喝了杯可乐。怎么楼也曝光了，人也更爱我了。",
-    "voice": "miles"
   },
   "c313": {
     "bytes": 43757,
@@ -4208,21 +3377,6 @@
     "tone": "flustered",
     "tts_text": "小声点……人好多。我、我站韦杰后面。不是怕，是低调！",
     "voice": "melody"
-  },
-  "c317": {
-    "bytes": 43517,
-    "chars": 23,
-    "duration_s": 4.27,
-    "gain_db": 5.74,
-    "input_lufs": -22.29,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "星遥姐社恐发作啦～！没事，我护着你和韦杰哥哥！",
-    "voice": "vdc_16748"
   },
   "c318": {
     "bytes": 47837,
@@ -4614,21 +3768,6 @@
     "tts_text": "几百万而已。顺便提醒你，刚才的嘲讽已录像。诽谤、寻衅，合同第几条，自己看。",
     "voice": "isabella"
   },
-  "c344": {
-    "bytes": 37277,
-    "chars": 17,
-    "duration_s": 3.64,
-    "gain_db": 4.96,
-    "input_lufs": -21.51,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "顾令仪",
-    "speed": 116,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "我顾令仪打官司，没输过。你想试试？",
-    "voice": "isabella"
-  },
   "c345": {
     "bytes": 43037,
     "chars": 21,
@@ -4688,21 +3827,6 @@
     "tone": null,
     "tts_text": "算了。唱你的歌去吧，别假唱就行。",
     "voice": "miles"
-  },
-  "c349": {
-    "bytes": 54557,
-    "chars": 25,
-    "duration_s": 5.37,
-    "gain_db": 6.37,
-    "input_lufs": -22.92,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "林晚晴",
-    "speed": 112,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "韦杰，你太善良了。……来，先喝口温水，酒我帮你挡。",
-    "voice": "qvd_01406"
   },
   "c350": {
     "bytes": 36797,
@@ -4869,51 +3993,6 @@
     "tts_text": "……脸红了？真可爱。今晚，你是我的。",
     "voice": "Karen"
   },
-  "c361": {
-    "bytes": 41597,
-    "chars": 22,
-    "duration_s": 4.08,
-    "gain_db": 6.17,
-    "input_lufs": -22.72,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "姜星遥",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": "flustered",
-    "tts_text": "我、我困了。借肩膀靠一下。不许动，不许吵我！",
-    "voice": "melody"
-  },
-  "c362": {
-    "bytes": 63437,
-    "chars": 32,
-    "duration_s": 6.26,
-    "gain_db": 5.38,
-    "input_lufs": -21.93,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "姜星遥靠上肩头，装睡，睫毛轻颤，手却悄悄攥住他的袖口。长按稳住！",
-    "voice": "TruthTeller"
-  },
-  "c363": {
-    "bytes": 53837,
-    "chars": 27,
-    "duration_s": 5.3,
-    "gain_db": 6.19,
-    "input_lufs": -22.74,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "姜星遥",
-    "speed": 112,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "……别走。再靠一会儿。台上我是顶流，台下我只想黏着你。",
-    "voice": "melody"
-  },
   "c364": {
     "bytes": 58637,
     "chars": 27,
@@ -4945,18 +4024,17 @@
     "voice": "TruthTeller"
   },
   "c366": {
-    "bytes": 62237,
-    "chars": 27,
-    "duration_s": 6.12,
-    "gain_db": 6.16,
-    "input_lufs": -22.71,
-    "loudness_correction_db": -0.55,
+    "bytes": 41357,
+    "chars": 17,
+    "duration_s": 4.05,
+    "gain_db": 5.64,
+    "input_lufs": -21.64,
     "pan": null,
     "sp": "林晚晴",
     "speed": 112,
     "target_lufs": -16.0,
     "tone": "soft",
-    "tts_text": "心跳这么快。……是酒，还是我？以后，只能为我跳这么快。",
+    "tts_text": "林晚晴指尖擦嘴角停三秒。点按心跳。",
     "voice": "qvd_01406"
   },
   "c367": {
@@ -4975,18 +4053,17 @@
     "voice": "lumi"
   },
   "c368": {
-    "bytes": 50717,
-    "chars": 31,
-    "duration_s": 4.99,
-    "gain_db": 5.02,
-    "input_lufs": -21.57,
-    "loudness_correction_db": -0.55,
+    "bytes": 33917,
+    "chars": 17,
+    "duration_s": 3.29,
+    "gain_db": 5.19,
+    "input_lufs": -21.19,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "苏小满贴过来比心，甜妹音秒切御姐音：“下播了，我只对你撒娇。”",
+    "tts_text": "苏小满贴过来比心：下播只对你撒娇。",
     "voice": "TruthTeller"
   },
   "c369": {
@@ -5050,18 +4127,17 @@
     "voice": "TruthTeller"
   },
   "c373": {
-    "bytes": 70157,
-    "chars": 29,
-    "duration_s": 6.93,
-    "gain_db": 5.55,
-    "input_lufs": -22.1,
-    "loudness_correction_db": -0.55,
+    "bytes": 48557,
+    "chars": 21,
+    "duration_s": 4.76,
+    "gain_db": 6.21,
+    "input_lufs": -22.21,
     "pan": null,
     "sp": "唐小棠",
     "speed": 118,
     "target_lufs": -16.0,
     "tone": "soft",
-    "tts_text": "暗恋你十年了。今晚谁敢抢你，我跟谁拼命。……呜，别不要我。",
+    "tts_text": "暗恋十年。……今晚谁抢你我拼命。别不要我。",
     "voice": "vdc_16748"
   },
   "c374": {
@@ -5138,21 +4214,6 @@
     "tone": null,
     "tts_text": "许曼柔凑近耳边，成熟妩媚，婚戒在灯光下闪了一下。点按心跳。",
     "voice": "TruthTeller"
-  },
-  "c379": {
-    "bytes": 64157,
-    "chars": 26,
-    "duration_s": 6.33,
-    "gain_db": 5.08,
-    "input_lufs": -21.63,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "许曼柔",
-    "speed": 102,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "你越拒绝，姐姐越上头。……这汤，姐姐以后天天给你炖。",
-    "voice": "vdc_6534"
   },
   "c380": {
     "bytes": 41357,
@@ -5394,21 +4455,6 @@
     "tts_text": "哈哈哈！陆天骄你成落汤鸡啦～！韦杰哥哥快看！",
     "voice": "vdc_16748"
   },
-  "c396": {
-    "bytes": 41597,
-    "chars": 21,
-    "duration_s": 4.08,
-    "gain_db": 6.02,
-    "input_lufs": -22.57,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "陆天骄",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "笑什么！我上台唱歌！让你们见识真正的实力！",
-    "voice": "Argue"
-  },
   "c397": {
     "bytes": 57677,
     "chars": 32,
@@ -5514,36 +4560,6 @@
     "tts_text": "私人海岛，包场。谁敢打扰你，我让谁游回去。",
     "voice": "Karen"
   },
-  "c405": {
-    "bytes": 63917,
-    "chars": 27,
-    "duration_s": 6.3,
-    "gain_db": 5.73,
-    "input_lufs": -22.28,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "林晚晴",
-    "speed": 112,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "防晒、晕船药、醒酒汤，我都带了。……韦杰，你归我照顾。",
-    "voice": "qvd_01406"
-  },
-  "c406": {
-    "bytes": 44717,
-    "chars": 25,
-    "duration_s": 4.38,
-    "gain_db": 5.37,
-    "input_lufs": -21.92,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "姜星遥",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": "flustered",
-    "tts_text": "我、我带了墨镜和帽子。人多的地方，你站我前面挡着！",
-    "voice": "melody"
-  },
   "c407": {
     "bytes": 52877,
     "chars": 26,
@@ -5559,21 +4575,6 @@
     "tts_text": "家人们！海岛直播预告！泳装专场，含人量拉满，夯爆了！",
     "voice": "lumi"
   },
-  "c408": {
-    "bytes": 72077,
-    "chars": 31,
-    "duration_s": 7.12,
-    "gain_db": 5.17,
-    "input_lufs": -21.72,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "顾令仪",
-    "speed": 116,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "旅行合同拟好了。条款一：章韦杰不许被陌生人搭讪。违者，我起诉。",
-    "voice": "isabella"
-  },
   "c409": {
     "bytes": 58397,
     "chars": 27,
@@ -5588,21 +4589,6 @@
     "tone": "soft",
     "tts_text": "韦杰弟弟，姐姐也去。……我老公出差，姐姐一个人闷得慌。",
     "voice": "vdc_6534"
-  },
-  "c410": {
-    "bytes": 27437,
-    "chars": 14,
-    "duration_s": 2.66,
-    "gain_db": 4.6,
-    "input_lufs": -21.15,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "沈清晏",
-    "speed": 118,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "许姐姐，你消息还是这么灵通。",
-    "voice": "Karen"
   },
   "c4100": {
     "bytes": 34157,
@@ -5853,21 +4839,6 @@
     "tts_text": "陆天骄打着喷嚏被送走。情敌破防值，蹭蹭上涨。",
     "voice": "TruthTeller"
   },
-  "c4116": {
-    "bytes": 50717,
-    "chars": 24,
-    "duration_s": 4.99,
-    "gain_db": 5.4,
-    "input_lufs": -21.95,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "回到海岛别墅。月光洒进客厅，六位大小姐围着沙发。",
-    "voice": "TruthTeller"
-  },
   "c4117": {
     "bytes": 51197,
     "chars": 24,
@@ -5882,21 +4853,6 @@
     "tone": "soft",
     "tts_text": "海岛是你的，游艇是你的。……你这个人，也是我的。",
     "voice": "Karen"
-  },
-  "c4118": {
-    "bytes": 38957,
-    "chars": 17,
-    "duration_s": 3.8,
-    "gain_db": 5.92,
-    "input_lufs": -22.47,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "林晚晴",
-    "speed": 112,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "明天涂防晒，还是我来。不许找别人。",
-    "voice": "qvd_01406"
   },
   "c4119": {
     "bytes": 39677,
@@ -5913,36 +4869,6 @@
     "tts_text": "温泉的事……不许忘。我的歌，只唱给你。",
     "voice": "melody"
   },
-  "c412": {
-    "bytes": 52637,
-    "chars": 28,
-    "duration_s": 5.17,
-    "gain_db": 5.46,
-    "input_lufs": -22.01,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "系统",
-    "speed": 135,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "检测到拒绝意图。魅力溢出：你越想宅家，她们越想带你出门。",
-    "voice": "paloma"
-  },
-  "c4120": {
-    "bytes": 46637,
-    "chars": 23,
-    "duration_s": 4.56,
-    "gain_db": 5.25,
-    "input_lufs": -21.8,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "许曼柔",
-    "speed": 102,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "韦杰，姐姐今晚睡你隔壁。……阳台夜话，老规矩。",
-    "voice": "vdc_6534"
-  },
   "c4121": {
     "bytes": 70157,
     "chars": 35,
@@ -5957,21 +4883,6 @@
     "tone": null,
     "tts_text": "第四章结算：好感+9999，热搜爆了，资产曝光+1，挖墙角进度+5%。",
     "voice": "paloma"
-  },
-  "c4122": {
-    "bytes": 43757,
-    "chars": 24,
-    "duration_s": 4.28,
-    "gain_db": 6.69,
-    "input_lufs": -23.24,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "我只是来晒个太阳。怎么岛也曝光了，人也更爱我了。",
-    "voice": "miles"
   },
   "c4123": {
     "bytes": 46637,
@@ -6017,21 +4928,6 @@
     "tone": null,
     "tts_text": "碧海蓝天，白沙滩。六位大小姐泳装登场，阳光都自卑了。",
     "voice": "TruthTeller"
-  },
-  "c415": {
-    "bytes": 35597,
-    "chars": 20,
-    "duration_s": 3.46,
-    "gain_db": 4.8,
-    "input_lufs": -21.35,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "苏小满",
-    "speed": 130,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "家人们！！泳装专场开始！榜一大哥看过来！",
-    "voice": "lumi"
   },
   "c416": {
     "bytes": 32957,
@@ -6108,21 +5004,6 @@
     "tts_text": "林晚晴掌心温热，防晒霜一点点抹开。滑动屏幕，涂匀。",
     "voice": "TruthTeller"
   },
-  "c421": {
-    "bytes": 46397,
-    "chars": 22,
-    "duration_s": 4.55,
-    "gain_db": 5.95,
-    "input_lufs": -22.5,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "林晚晴",
-    "speed": 112,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "涂好了。……以后你的背，只能我碰。记住了吗？",
-    "voice": "qvd_01406"
-  },
   "c422": {
     "bytes": 32237,
     "chars": 19,
@@ -6139,18 +5020,17 @@
     "voice": "vdc_16748"
   },
   "c423": {
-    "bytes": 47357,
-    "chars": 24,
-    "duration_s": 4.65,
-    "gain_db": 4.87,
-    "input_lufs": -21.42,
-    "loudness_correction_db": -0.55,
+    "bytes": 33917,
+    "chars": 16,
+    "duration_s": 3.29,
+    "gain_db": 5.33,
+    "input_lufs": -21.33,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "唐小棠伸着胳膊，元气满满，眼睛亮晶晶。滑动涂匀！",
+    "tts_text": "唐小棠伸胳膊元气满满。滑动涂匀！",
     "voice": "TruthTeller"
   },
   "c424": {
@@ -6182,21 +5062,6 @@
     "tone": null,
     "tts_text": "顾律师，你脸红了。防晒没涂够？",
     "voice": "miles"
-  },
-  "c426": {
-    "bytes": 42077,
-    "chars": 20,
-    "duration_s": 4.12,
-    "gain_db": 5.34,
-    "input_lufs": -21.89,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "顾令仪",
-    "speed": 110,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "闭嘴。……过来，我帮你检查防晒涂匀没有。",
-    "voice": "isabella"
   },
   "c427": {
     "bytes": 49277,
@@ -6402,36 +5267,6 @@
     "tts_text": "不好意思，他晒伤了，需要休息。合影免谈。",
     "voice": "qvd_01406"
   },
-  "c441": {
-    "bytes": 25997,
-    "chars": 16,
-    "duration_s": 2.5,
-    "gain_db": 5.79,
-    "input_lufs": -22.34,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "姜星遥",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": "flustered",
-    "tts_text": "他、他是我的……我们的！不许拍！",
-    "voice": "melody"
-  },
-  "c442": {
-    "bytes": 62957,
-    "chars": 29,
-    "duration_s": 6.21,
-    "gain_db": 5.38,
-    "input_lufs": -21.93,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "许曼柔",
-    "speed": 102,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "小姑娘们，姐姐说句公道话——他啊，心里有人了。……好几个。",
-    "voice": "vdc_6534"
-  },
   "c443": {
     "bytes": 33917,
     "chars": 16,
@@ -6537,34 +5372,18 @@
     "tts_text": "章韦杰躺在沙滩椅上当裁判，眼睛一闭，严肃装死。",
     "voice": "TruthTeller"
   },
-  "c450": {
-    "bytes": 32237,
-    "chars": 19,
-    "duration_s": 3.14,
-    "gain_db": 4.4,
-    "input_lufs": -20.95,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "韦杰哥哥装死也这么帅！我赢啦～！扑抱！",
-    "voice": "vdc_16748"
-  },
   "c451": {
-    "bytes": 40877,
-    "chars": 23,
-    "duration_s": 3.99,
-    "gain_db": 5.5,
-    "input_lufs": -22.05,
-    "loudness_correction_db": -0.55,
+    "bytes": 35357,
+    "chars": 20,
+    "duration_s": 3.44,
+    "gain_db": 5.66,
+    "input_lufs": -21.66,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "唐小棠扑过来揉头发，沙子蹭了一脸。滑动揉回去！",
+    "tts_text": "唐小棠扑来揉头发，沙子蹭脸。滑动揉回去！",
     "voice": "TruthTeller"
   },
   "c452": {
@@ -6687,36 +5506,6 @@
     "tts_text": "你越拒绝，姐姐越上头。……最近总想吐，闻不了海鲜味，奇怪。",
     "voice": "vdc_6534"
   },
-  "c460": {
-    "bytes": 45437,
-    "chars": 22,
-    "duration_s": 4.44,
-    "gain_db": 4.65,
-    "input_lufs": -21.2,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "许曼柔轻轻摸了摸小腹，眼神拉丝，又笑着摇头。",
-    "voice": "TruthTeller"
-  },
-  "c461": {
-    "bytes": 35357,
-    "chars": 18,
-    "duration_s": 3.44,
-    "gain_db": 5.87,
-    "input_lufs": -22.42,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "林晚晴",
-    "speed": 118,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "许姐姐，又不舒服？回岛我给你把把脉。",
-    "voice": "qvd_01406"
-  },
   "c462": {
     "bytes": 45677,
     "chars": 18,
@@ -6763,18 +5552,17 @@
     "voice": "lumi"
   },
   "c465": {
-    "bytes": 44717,
-    "chars": 23,
-    "duration_s": 4.37,
-    "gain_db": 5.94,
-    "input_lufs": -22.49,
-    "loudness_correction_db": -0.55,
+    "bytes": 35357,
+    "chars": 18,
+    "duration_s": 3.45,
+    "gain_db": 6.82,
+    "input_lufs": -22.82,
     "pan": null,
     "sp": "顾令仪",
     "speed": 134,
     "target_lufs": -16.0,
     "tone": "flustered",
-    "tts_text": "温泉合同：不许偷看，不许……算了，你看我可以。",
+    "tts_text": "温泉合同不许偷看。算了，你看我可以。",
     "voice": "isabella"
   },
   "c466": {
@@ -6791,21 +5579,6 @@
     "tone": "soft",
     "tts_text": "韦杰，坐我旁边。水温我试过了，刚好。",
     "voice": "Karen"
-  },
-  "c467": {
-    "bytes": 36077,
-    "chars": 17,
-    "duration_s": 3.52,
-    "gain_db": 5.78,
-    "input_lufs": -22.33,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "温泉好舒服！韦杰哥哥，我给你捏肩！",
-    "voice": "vdc_16748"
   },
   "c468": {
     "bytes": 43277,
@@ -7002,36 +5775,6 @@
     "tts_text": "姐姐最近怕凉，就不下水了。……韦杰，姐姐在岸上等你。",
     "voice": "vdc_6534"
   },
-  "c481": {
-    "bytes": 27917,
-    "chars": 12,
-    "duration_s": 2.69,
-    "gain_db": 5.03,
-    "input_lufs": -21.58,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "沈清晏",
-    "speed": 118,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "许姐姐，你今天格外安静。",
-    "voice": "Karen"
-  },
-  "c482": {
-    "bytes": 44237,
-    "chars": 17,
-    "duration_s": 4.33,
-    "gain_db": 4.77,
-    "input_lufs": -21.32,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "许曼柔",
-    "speed": 102,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "安静点好。姐姐心里，装着大事呢～。",
-    "voice": "vdc_6534"
-  },
   "c483": {
     "bytes": 42077,
     "chars": 19,
@@ -7152,21 +5895,6 @@
     "tts_text": "章韦杰往沙滩上一躺，严肃装死。星星真好看！",
     "voice": "TruthTeller"
   },
-  "c491": {
-    "bytes": 38717,
-    "chars": 19,
-    "duration_s": 3.78,
-    "gain_db": 6.11,
-    "input_lufs": -22.66,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "林晚晴",
-    "speed": 118,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "装死也这么稳。心跳我测了，为我们跳的。",
-    "voice": "qvd_01406"
-  },
   "c492": {
     "bytes": 25997,
     "chars": 13,
@@ -7181,21 +5909,6 @@
     "tone": null,
     "tts_text": "哈基米南北绿豆，曼波曼波。",
     "voice": "miles"
-  },
-  "c493": {
-    "bytes": 35357,
-    "chars": 19,
-    "duration_s": 3.44,
-    "gain_db": 4.83,
-    "input_lufs": -21.38,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "全员跟着唱，外国游客在远处也跟着曼波。",
-    "voice": "TruthTeller"
   },
   "c494": {
     "bytes": 48317,
@@ -7227,21 +5940,6 @@
     "tts_text": "救命啊！我陆天骄的艇没油了！谁来救我！",
     "voice": "Argue"
   },
-  "c496": {
-    "bytes": 41357,
-    "chars": 19,
-    "duration_s": 4.05,
-    "gain_db": 5.64,
-    "input_lufs": -22.19,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "哈哈哈！陆天骄穿西装下海！还租艇没油！",
-    "voice": "vdc_16748"
-  },
   "c497": {
     "bytes": 55037,
     "chars": 28,
@@ -7256,21 +5954,6 @@
     "tone": null,
     "tts_text": "陆天骄西装湿透，抱着救生圈漂流，手机举得老高打电话求救。",
     "voice": "TruthTeller"
-  },
-  "c498": {
-    "bytes": 41357,
-    "chars": 20,
-    "duration_s": 4.05,
-    "gain_db": 5.18,
-    "input_lufs": -21.73,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "陆天骄",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "清晏！救我！我为你租的艇！我穿西装来的！",
-    "voice": "Argue"
   },
   "c499": {
     "bytes": 40397,
@@ -7362,21 +6045,6 @@
     "tts_text": "一句话，满桌亲戚的筷子全停了。这哪是汤，这是豪门入场券。",
     "voice": "TruthTeller"
   },
-  "c506": {
-    "bytes": 44237,
-    "chars": 20,
-    "duration_s": 4.34,
-    "gain_db": 4.51,
-    "input_lufs": -21.06,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "二舅妈",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "二舅妈嗑着瓜子，上下打量章韦杰的旧西装。",
-    "voice": "Karen"
-  },
   "c507": {
     "bytes": 63437,
     "chars": 31,
@@ -7391,21 +6059,6 @@
     "tone": null,
     "tts_text": "韦杰啊，听说你工资四千八？这年头，四千八连这桌菜的零头都不够。",
     "voice": "Karen"
-  },
-  "c508": {
-    "bytes": 31997,
-    "chars": 14,
-    "duration_s": 3.11,
-    "gain_db": 6.22,
-    "input_lufs": -22.77,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "表哥",
-    "speed": 124,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "表哥晃着车钥匙，笑得很大声。",
-    "voice": "Argue"
   },
   "c509": {
     "bytes": 68477,
@@ -7482,21 +6135,6 @@
     "tts_text": "沈清晏当众把婚约文件撕成两半，纸片落在陆天骄头上。",
     "voice": "TruthTeller"
   },
-  "c5103": {
-    "bytes": 48797,
-    "chars": 27,
-    "duration_s": 4.78,
-    "gain_db": 6.64,
-    "input_lufs": -23.19,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "陆天骄",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "他？！一个四千八的……等等，五十亿？！大屏上那是他？！",
-    "voice": "Argue"
-  },
   "c5104": {
     "bytes": 41357,
     "chars": 22,
@@ -7572,21 +6210,6 @@
     "tts_text": "他拒绝我一百次，我就追一百零一次。……这辈子，我赖上他了。",
     "voice": "melody"
   },
-  "c5109": {
-    "bytes": 71117,
-    "chars": 33,
-    "duration_s": 7.02,
-    "gain_db": 5.11,
-    "input_lufs": -21.66,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "热搜第一：姜星遥官宣。热搜第二：章韦杰到底是谁。热搜第三：丝瓜汤。",
-    "voice": "TruthTeller"
-  },
   "c511": {
     "bytes": 58157,
     "chars": 27,
@@ -7602,21 +6225,6 @@
     "tts_text": "都少说两句。韦杰，汤凉了，赶紧喝，喝完妈给你介绍对象。",
     "voice": "qvd_01406"
   },
-  "c5110": {
-    "bytes": 34397,
-    "chars": 19,
-    "duration_s": 3.34,
-    "gain_db": 4.51,
-    "input_lufs": -21.06,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "苏小满",
-    "speed": 130,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "家人们，我也官宣！榜一大哥，我也要嫁！",
-    "voice": "lumi"
-  },
   "c5111": {
     "bytes": 37757,
     "chars": 18,
@@ -7631,36 +6239,6 @@
     "tone": null,
     "tts_text": "我也要！青梅竹马，十年了，该转正了！",
     "voice": "vdc_16748"
-  },
-  "c5112": {
-    "bytes": 38477,
-    "chars": 17,
-    "duration_s": 3.76,
-    "gain_db": 5.27,
-    "input_lufs": -21.82,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "顾令仪",
-    "speed": 110,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "合同都拟好了。各位，排队签个字吧。",
-    "voice": "isabella"
-  },
-  "c5113": {
-    "bytes": 43517,
-    "chars": 22,
-    "duration_s": 4.26,
-    "gain_db": 5.37,
-    "input_lufs": -21.92,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "林晚晴",
-    "speed": 112,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "韦杰，躲不掉了哦～。……今晚，必须给个说法。",
-    "voice": "qvd_01406"
   },
   "c5114": {
     "bytes": 50957,
@@ -7722,21 +6300,6 @@
     "tts_text": "陆少，哭完记得把玫瑰带走。别浪费。",
     "voice": "miles"
   },
-  "c5118": {
-    "bytes": 47117,
-    "chars": 23,
-    "duration_s": 4.62,
-    "gain_db": 4.68,
-    "input_lufs": -21.23,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "陆天骄",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "三十年河东，三十年河西，莫欺少年穷——呜呜呜！",
-    "voice": "Argue"
-  },
   "c5119": {
     "bytes": 70877,
     "chars": 34,
@@ -7751,21 +6314,6 @@
     "tone": null,
     "tts_text": "陆天骄哭着跑出宴会厅，玫瑰花瓣撒了一路。曼柔前夫紧随其后，抱头痛哭。",
     "voice": "TruthTeller"
-  },
-  "c512": {
-    "bytes": 54077,
-    "chars": 32,
-    "duration_s": 5.32,
-    "gain_db": 5.55,
-    "input_lufs": -22.1,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "系统",
-    "speed": 135,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "叮！魅力溢出系统提示：越拒绝，好感涨得越离谱。今晚，修罗场预定。",
-    "voice": "paloma"
   },
   "c5120": {
     "bytes": 41357,
@@ -7796,36 +6344,6 @@
     "tone": null,
     "tts_text": "叮！第五章结算：五十亿全曝光，挖墙角拉满，退婚官宣齐活。终章预告——六人同时求婚，全国直播！",
     "voice": "paloma"
-  },
-  "c5122": {
-    "bytes": 36797,
-    "chars": 18,
-    "duration_s": 3.59,
-    "gain_db": 6.21,
-    "input_lufs": -22.76,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "我只是想躺平。怎么就躺成全国新郎了。",
-    "voice": "miles"
-  },
-  "c5123": {
-    "bytes": 70397,
-    "chars": 32,
-    "duration_s": 6.96,
-    "gain_db": 5.1,
-    "input_lufs": -21.65,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "窗外烟花升起。七位佳人同时看向他，目光灼灼。求婚之夜，即将到来。",
-    "voice": "TruthTeller"
   },
   "c513": {
     "bytes": 24077,
@@ -7884,20 +6402,6 @@
     "tts_text": "我反手给长辈们盛满三大碗：“尊老爱幼。各位，先干为敬。”",
     "voice": "miles"
   },
-  "c517": {
-    "bytes": 52877,
-    "chars": 25,
-    "duration_s": 5.19,
-    "gain_db": 5.72,
-    "input_lufs": -21.72,
-    "pan": null,
-    "sp": "章母",
-    "speed": 112,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "好小子，魔法打败魔法！喝！谁不喝谁就是不给妈面子！",
-    "voice": "qvd_01406"
-  },
   "c518": {
     "bytes": 52877,
     "chars": 31,
@@ -7911,20 +6415,6 @@
     "tone": null,
     "tts_text": "我打个响指：“叫米其林主厨来。把这锅汤估值五个亿，记我账上。”",
     "voice": "miles"
-  },
-  "c519": {
-    "bytes": 51677,
-    "chars": 26,
-    "duration_s": 5.08,
-    "gain_db": 4.94,
-    "input_lufs": -20.94,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "满桌亲戚倒吸凉气。丝瓜汤身价暴涨，章母笑得合不拢嘴。",
-    "voice": "TruthTeller"
   },
   "c520": {
     "bytes": 54317,
@@ -7972,18 +6462,17 @@
     "voice": "Karen"
   },
   "c523": {
-    "bytes": 65357,
-    "chars": 33,
-    "duration_s": 6.44,
-    "gain_db": 4.47,
-    "input_lufs": -21.02,
-    "loudness_correction_db": -0.55,
+    "bytes": 43997,
+    "chars": 19,
+    "duration_s": 4.32,
+    "gain_db": 5.23,
+    "input_lufs": -21.23,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "冷艳总裁当众俯身，指尖擦过他的喉结，系领带的动作慢得像在宣誓主权。",
+    "tts_text": "总裁俯身系领带，慢得像宣誓。长按心跳。",
     "voice": "TruthTeller"
   },
   "c524": {
@@ -8016,21 +6505,6 @@
     "tts_text": "阿姨，我是林晚晴，医生。……这碗丝瓜汤，我先替韦杰尝尝温度。",
     "voice": "qvd_01406"
   },
-  "c526": {
-    "bytes": 57437,
-    "chars": 28,
-    "duration_s": 5.65,
-    "gain_db": 4.69,
-    "input_lufs": -21.24,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "温柔医生舀起一勺，吹凉，递到他唇边，眼神温柔得能溺死人。",
-    "voice": "TruthTeller"
-  },
   "c527": {
     "bytes": 61757,
     "chars": 30,
@@ -8062,18 +6536,17 @@
     "voice": "melody"
   },
   "c529": {
-    "bytes": 58397,
-    "chars": 30,
-    "duration_s": 5.74,
-    "gain_db": 5.84,
-    "input_lufs": -22.39,
-    "loudness_correction_db": -0.55,
+    "bytes": 39677,
+    "chars": 19,
+    "duration_s": 3.87,
+    "gain_db": 5.77,
+    "input_lufs": -21.77,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "傲娇大明星拽着他的袖口，躲到他身后，小声嘀咕人好多、她社恐。",
+    "tts_text": "明星拽袖口躲身后：人好多我社恐。长按！",
     "voice": "TruthTeller"
   },
   "c530": {
@@ -8106,21 +6579,6 @@
     "tts_text": "阿姨好！我是苏小满，直播间的家人们都在看哦～！榜一大哥，牵手！",
     "voice": "lumi"
   },
-  "c532": {
-    "bytes": 55997,
-    "chars": 28,
-    "duration_s": 5.5,
-    "gain_db": 4.73,
-    "input_lufs": -21.28,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "甜妹主播十指相扣牵住他，脸颊贴过来比心，直播间瞬间沸腾。",
-    "voice": "TruthTeller"
-  },
   "c533": {
     "bytes": 57437,
     "chars": 29,
@@ -8152,18 +6610,17 @@
     "voice": "isabella"
   },
   "c535": {
-    "bytes": 55277,
-    "chars": 29,
-    "duration_s": 5.44,
-    "gain_db": 4.47,
-    "input_lufs": -21.02,
-    "loudness_correction_db": -0.55,
+    "bytes": 32957,
+    "chars": 16,
+    "duration_s": 3.2,
+    "gain_db": 5.47,
+    "input_lufs": -21.47,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "禁欲律师摘下金丝眼镜，壁咚在罗马柱边，呼吸近得能听见心跳。",
+    "tts_text": "律师摘眼镜壁咚罗马柱。点按心跳。",
     "voice": "TruthTeller"
   },
   "c536": {
@@ -8180,51 +6637,6 @@
     "tone": "soft",
     "tts_text": "看见我摘眼镜样子的，你是第一个。……合同终身有效，不许反悔。",
     "voice": "isabella"
-  },
-  "c537": {
-    "bytes": 53597,
-    "chars": 26,
-    "duration_s": 5.27,
-    "gain_db": 4.76,
-    "input_lufs": -21.31,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 118,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "阿姨！我是小棠，韦杰哥哥的青梅！抱抱！让我揉揉头发！",
-    "voice": "vdc_16748"
-  },
-  "c538": {
-    "bytes": 51677,
-    "chars": 27,
-    "duration_s": 5.08,
-    "gain_db": 5.37,
-    "input_lufs": -21.92,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "元气青梅扑进怀里揉乱他的头发，虎牙一露，护短气场全开。",
-    "voice": "TruthTeller"
-  },
-  "c539": {
-    "bytes": 62717,
-    "chars": 33,
-    "duration_s": 6.19,
-    "gain_db": 5.81,
-    "input_lufs": -22.36,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 114,
-    "target_lufs": -16.0,
-    "tone": "gap",
-    "tts_text": "谁敢说我韦杰哥哥四千八，我第一个不答应！他可是——哼，不告诉你们。",
-    "voice": "vdc_16748"
   },
   "c540": {
     "bytes": 53597,
@@ -8270,36 +6682,6 @@
     "tone": "soft",
     "tts_text": "妈，我喝。……我能照顾韦杰一辈子，体检报告我都包了。",
     "voice": "qvd_01406"
-  },
-  "c543": {
-    "bytes": 42077,
-    "chars": 23,
-    "duration_s": 4.11,
-    "gain_db": 5.14,
-    "input_lufs": -21.69,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "姜星遥",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": "flustered",
-    "tts_text": "妈！我、我也喝！我推了三场演唱会，就为这碗汤！",
-    "voice": "melody"
-  },
-  "c544": {
-    "bytes": 35837,
-    "chars": 17,
-    "duration_s": 3.49,
-    "gain_db": 4.66,
-    "input_lufs": -21.21,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "苏小满",
-    "speed": 130,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "妈！家人们作证，这碗汤我先干为敬！",
-    "voice": "lumi"
   },
   "c545": {
     "bytes": 44957,
@@ -8418,20 +6800,6 @@
     "tts_text": "我直接把锅端走：“别抢了，这汤归我。你们喝白开水，养生。”",
     "voice": "miles"
   },
-  "c553": {
-    "bytes": 48077,
-    "chars": 22,
-    "duration_s": 4.71,
-    "gain_db": 5.93,
-    "input_lufs": -21.93,
-    "pan": null,
-    "sp": "沈清晏",
-    "speed": 110,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "他拒绝我们……是为了让我们养生。他心里有我。",
-    "voice": "Karen"
-  },
   "c554": {
     "bytes": 48557,
     "chars": 27,
@@ -8445,20 +6813,6 @@
     "tone": null,
     "tts_text": "我一人分一把勺子：“限时十秒。谁喂到我嘴里，算谁赢。”",
     "voice": "miles"
-  },
-  "c555": {
-    "bytes": 45197,
-    "chars": 22,
-    "duration_s": 4.42,
-    "gain_db": 5.58,
-    "input_lufs": -21.58,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "十秒？！韦杰哥哥你别动！我的勺子已经起飞了！",
-    "voice": "vdc_16748"
   },
   "c556": {
     "bytes": 52637,
@@ -8550,21 +6904,6 @@
     "tts_text": "不装了。我摊牌了。五十亿，是我。",
     "voice": "miles"
   },
-  "c562": {
-    "bytes": 42317,
-    "chars": 21,
-    "duration_s": 4.14,
-    "gain_db": 5.16,
-    "input_lufs": -21.71,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "系统",
-    "speed": 135,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "叮！资产曝光度拉满！卧虎藏龙，今晚全曝光。",
-    "voice": "paloma"
-  },
   "c563": {
     "bytes": 48557,
     "chars": 25,
@@ -8579,21 +6918,6 @@
     "tone": null,
     "tts_text": "韦杰啊，二舅妈早就看出来了，你这孩子，打小就出息！",
     "voice": "Karen"
-  },
-  "c564": {
-    "bytes": 49757,
-    "chars": 24,
-    "duration_s": 4.89,
-    "gain_db": 5.84,
-    "input_lufs": -22.39,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "表哥",
-    "speed": 124,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "哥！亲哥！我那八十万的车，给您当玩具车都嫌寒碜！",
-    "voice": "Argue"
   },
   "c565": {
     "bytes": 57917,
@@ -8624,21 +6948,6 @@
     "tone": "soft",
     "tts_text": "阿姨放心。……五十亿也好，四千八也好，我要的都是他这个人。",
     "voice": "Karen"
-  },
-  "c567": {
-    "bytes": 42077,
-    "chars": 22,
-    "duration_s": 4.12,
-    "gain_db": 5.45,
-    "input_lufs": -22.0,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "林晚晴",
-    "speed": 112,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "我们早就知道了。……喜欢他，从来不是因为钱。",
-    "voice": "qvd_01406"
   },
   "c568": {
     "bytes": 25997,
@@ -9027,20 +7336,6 @@
     "tts_text": "我严肃掏出育儿书：“按书上说，现在全员静音。违者罚款，罚躺平。”",
     "voice": "miles"
   },
-  "c594": {
-    "bytes": 39917,
-    "chars": 15,
-    "duration_s": 3.9,
-    "gain_db": 5.35,
-    "input_lufs": -21.35,
-    "pan": null,
-    "sp": "顾令仪",
-    "speed": 110,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "条款生效。谁吵谁出局，我说的。",
-    "voice": "isabella"
-  },
   "c595": {
     "bytes": 54797,
     "chars": 30,
@@ -9054,20 +7349,6 @@
     "tone": null,
     "tts_text": "我看向六位大小姐：“恭喜各位，喜提干妈编制。份子钱，扫码。”",
     "voice": "miles"
-  },
-  "c596": {
-    "bytes": 49517,
-    "chars": 27,
-    "duration_s": 4.87,
-    "gain_db": 5.63,
-    "input_lufs": -21.63,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "六位大小姐同时掏手机扫码，抢干妈位抢出了拍卖会的气势。",
-    "voice": "TruthTeller"
   },
   "c597": {
     "bytes": 47837,
@@ -9234,21 +7515,6 @@
     "tts_text": "打不过就加入！章总，往后谁敢抢婚，我第一个上！",
     "voice": "Argue"
   },
-  "c609": {
-    "bytes": 43997,
-    "chars": 23,
-    "duration_s": 4.32,
-    "gain_db": 5.11,
-    "input_lufs": -21.66,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "弹幕笑疯：情敌变保安，这含人量，谁看了不迷糊。",
-    "voice": "TruthTeller"
-  },
   "c610": {
     "bytes": 53597,
     "chars": 25,
@@ -9310,18 +7576,17 @@
     "voice": "vdc_6534"
   },
   "c6103": {
-    "bytes": 69197,
-    "chars": 37,
-    "duration_s": 6.83,
-    "gain_db": 4.9,
-    "input_lufs": -21.45,
-    "loudness_correction_db": -0.55,
+    "bytes": 36797,
+    "chars": 18,
+    "duration_s": 3.59,
+    "gain_db": 5.74,
+    "input_lufs": -21.74,
     "pan": null,
     "sp": "",
     "speed": 132,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "婚后小剧场：宝宝出生，章母炖丝瓜汤庆祝，前夫在门外哭，保安陆天骄把他请走。",
+    "tts_text": "婚后小剧场：宝宝出生，章母炖汤庆祝。",
     "voice": "TruthTeller"
   },
   "c6104": {
@@ -11139,21 +9404,6 @@
     "tts_text": "章韦杰冷不丁梆梆两拳，打在沙发抱枕上。",
     "voice": "TruthTeller"
   },
-  "d02": {
-    "bytes": 31997,
-    "chars": 16,
-    "duration_s": 3.11,
-    "gain_db": 5.05,
-    "input_lufs": -21.6,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "他生气了！他是为了我们才生气的！",
-    "voice": "vdc_16748"
-  },
   "d03": {
     "bytes": 50477,
     "chars": 25,
@@ -11244,36 +9494,6 @@
     "tts_text": "他连自己都这么疼，疼起人来还得了。",
     "voice": "qvd_01406"
   },
-  "e04": {
-    "bytes": 35597,
-    "chars": 19,
-    "duration_s": 3.48,
-    "gain_db": 4.9,
-    "input_lufs": -21.45,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "陆天骄",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "他、他居然无视我？我陆少不要面子的吗！",
-    "voice": "Argue"
-  },
-  "e05": {
-    "bytes": 32957,
-    "chars": 16,
-    "duration_s": 3.2,
-    "gain_db": 4.84,
-    "input_lufs": -21.39,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "前女友",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "韦杰……我当初，是不是看走眼了？",
-    "voice": "rumi"
-  },
   "f01": {
     "bytes": 29357,
     "chars": 15,
@@ -11318,36 +9538,6 @@
     "tone": null,
     "tts_text": "全场寂静三秒。然后，六位大小姐集体心跳爆表。",
     "voice": "TruthTeller"
-  },
-  "f04": {
-    "bytes": 31517,
-    "chars": 16,
-    "duration_s": 3.06,
-    "gain_db": 5.68,
-    "input_lufs": -22.23,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "姜星遥",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "我发微博了。热搜第一，他承认了。",
-    "voice": "melody"
-  },
-  "f05": {
-    "bytes": 42077,
-    "chars": 21,
-    "duration_s": 4.11,
-    "gain_db": 5.53,
-    "input_lufs": -22.08,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "陆天骄",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "凭什么！我追了三年，他一句话就……我不服！",
-    "voice": "Argue"
   },
   "g01": {
     "bytes": 69677,
@@ -11469,21 +9659,6 @@
     "tts_text": "严肃品鉴一下。这个频率，确实是放松用的。",
     "voice": "miles"
   },
-  "g09": {
-    "bytes": 43757,
-    "chars": 23,
-    "duration_s": 4.29,
-    "gain_db": 5.78,
-    "input_lufs": -22.33,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "顾令仪",
-    "speed": 134,
-    "target_lufs": -16.0,
-    "tone": "flustered",
-    "tts_text": "你还品鉴？！……变态。可是，心跳为什么这么快！",
-    "voice": "isabella"
-  },
   "g10": {
     "bytes": 33437,
     "chars": 19,
@@ -11498,21 +9673,6 @@
     "tone": null,
     "tts_text": "放心，我嘴严。五十亿的秘密我都守得住。",
     "voice": "miles"
-  },
-  "g11": {
-    "bytes": 36797,
-    "chars": 17,
-    "duration_s": 3.58,
-    "gain_db": 5.07,
-    "input_lufs": -21.62,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "顾令仪",
-    "speed": 110,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "……那以后，我的秘密，都交给你守。",
-    "voice": "isabella"
   },
   "g12": {
     "bytes": 46397,
@@ -11572,123 +9732,6 @@
     "tts_text": "三年了。背锅、加班、扣绩效……我图啥？图他嗓门大？",
     "voice": "miles"
   },
-  "i03": {
-    "bytes": 48317,
-    "chars": 29,
-    "duration_s": 4.74,
-    "gain_db": 6.97,
-    "input_lufs": -22.97,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "银行卡里躺着五十亿，密码我都快忘了。今天他再惹我，我就……",
-    "voice": "miles"
-  },
-  "i04": {
-    "bytes": 27917,
-    "chars": 11,
-    "duration_s": 2.7,
-    "gain_db": 7.04,
-    "input_lufs": -23.56,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "门一推。晨会，开始了。",
-    "voice": "miles"
-  },
-  "k01": {
-    "bytes": 63677,
-    "chars": 29,
-    "duration_s": 6.27,
-    "gain_db": 5.72,
-    "input_lufs": -22.27,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "沈清晏",
-    "speed": 110,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "韦杰。……刚洗完澡，头发还没干。你帮我看看，合同最后一页。",
-    "voice": "Karen"
-  },
-  "k02": {
-    "bytes": 63197,
-    "chars": 30,
-    "duration_s": 6.23,
-    "gain_db": 5.3,
-    "input_lufs": -21.85,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "沈清晏穿着浴袍，湿发垂在肩上，越靠越近。差一点，就要亲上了。",
-    "voice": "TruthTeller"
-  },
-  "k03": {
-    "bytes": 23837,
-    "chars": 10,
-    "duration_s": 2.3,
-    "gain_db": 6.19,
-    "input_lufs": -22.74,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "姜星遥",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "停！沈清晏，你偷跑！",
-    "voice": "melody"
-  },
-  "k04": {
-    "bytes": 37757,
-    "chars": 21,
-    "duration_s": 3.67,
-    "gain_db": 5.56,
-    "input_lufs": -22.11,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "就是！要亲也是我先！……不对，谁都不许亲！",
-    "voice": "vdc_16748"
-  },
-  "k05": {
-    "bytes": 44957,
-    "chars": 26,
-    "duration_s": 4.41,
-    "gain_db": 5.9,
-    "input_lufs": -22.45,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "修罗场这就开始了？我五十亿的身家，今晚怕是保不住了。",
-    "voice": "miles"
-  },
-  "m01": {
-    "bytes": 42077,
-    "chars": 19,
-    "duration_s": 4.11,
-    "gain_db": 5.8,
-    "input_lufs": -21.8,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "当晚。手机震个不停。七人群聊，建好了。",
-    "voice": "TruthTeller"
-  },
   "o01": {
     "bytes": 48557,
     "chars": 24,
@@ -11745,20 +9788,6 @@
     "tts_text": "顶嘴？不想干就滚！外面排队的人，多的是！",
     "voice": "Argue"
   },
-  "o06": {
-    "bytes": 61757,
-    "chars": 32,
-    "duration_s": 6.08,
-    "gain_db": 5.56,
-    "input_lufs": -21.56,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "全办公室低头装死，键盘敲得火星四溅。这口锅又大又圆，还是预制的。",
-    "voice": "TruthTeller"
-  },
   "o07": {
     "bytes": 37757,
     "chars": 21,
@@ -11799,34 +9828,6 @@
     "target_lufs": -16.0,
     "tone": null,
     "tts_text": "你、你笑什么？！有话好好说，别这么笑！",
-    "voice": "Argue"
-  },
-  "o14": {
-    "bytes": 28157,
-    "chars": 14,
-    "duration_s": 2.71,
-    "gain_db": 7.05,
-    "input_lufs": -23.05,
-    "pan": null,
-    "sp": "老板",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "你、你反了！保安！保安呢？！",
-    "voice": "Argue"
-  },
-  "o17": {
-    "bytes": 31517,
-    "chars": 17,
-    "duration_s": 3.06,
-    "gain_db": 6.54,
-    "input_lufs": -22.54,
-    "pan": null,
-    "sp": "老板",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "你、你来真的？！你走了，活谁干？！",
     "voice": "Argue"
   },
   "o18": {
@@ -11899,20 +9900,6 @@
     "tts_text": "章、章总！！不，章爷！刚才那口锅是我自己背的！我给您加薪十倍——不，这老板椅您坐，我给您端茶！",
     "voice": "Argue"
   },
-  "o20": {
-    "bytes": 63197,
-    "chars": 35,
-    "duration_s": 6.23,
-    "gain_db": 4.86,
-    "input_lufs": -20.86,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "全办公室瞬间炸锅，刚才装忙的人全举着手机拍视频，齐声喊“章哥带我飞”。",
-    "voice": "TruthTeller"
-  },
   "o21": {
     "bytes": 37757,
     "chars": 18,
@@ -11927,20 +9914,6 @@
     "tts_text": "晚了。这班谁爱上谁上，爷回家睡觉了。",
     "voice": "miles"
   },
-  "o22": {
-    "bytes": 53597,
-    "chars": 31,
-    "duration_s": 5.26,
-    "gain_db": 5.81,
-    "input_lufs": -21.81,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "我转身就走，头也不回。身后老板还在喊加薪。目标只有一个：躺平！",
-    "voice": "TruthTeller"
-  },
   "o23": {
     "bytes": 54077,
     "chars": 28,
@@ -11954,20 +9927,6 @@
     "tone": null,
     "tts_text": "刚走出公司大门，一排黑车停住。为首的女人下车，全场安静。",
     "voice": "TruthTeller"
-  },
-  "o25": {
-    "bytes": 38957,
-    "chars": 17,
-    "duration_s": 3.79,
-    "gain_db": 6.03,
-    "input_lufs": -22.03,
-    "pan": null,
-    "sp": "老板",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "沈、沈总？！您收购我们？！那我……",
-    "voice": "Argue"
   },
   "o32": {
     "bytes": 50477,
@@ -12291,34 +10250,6 @@
     "tts_text": "我叫章韦杰。月薪四千八，账户五十亿。今天，我决定不装了。",
     "voice": "TruthTeller"
   },
-  "p02": {
-    "bytes": 69677,
-    "chars": 33,
-    "duration_s": 6.87,
-    "gain_db": 6.58,
-    "input_lufs": -23.19,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "三年了。月薪四千八，骑共享单车，穿九块九拼多多。装穷，我是专业的。",
-    "voice": "miles"
-  },
-  "p03": {
-    "bytes": 46637,
-    "chars": 28,
-    "duration_s": 4.57,
-    "gain_db": 7.05,
-    "input_lufs": -23.42,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "没人知道——我银行卡里躺着五十亿。密码，我都快忘干净了。",
-    "voice": "miles"
-  },
   "p04": {
     "bytes": 61037,
     "chars": 31,
@@ -12392,20 +10323,6 @@
     "tts_text": "……还是这个语气。韦杰，今晚你帮我吹头发，好不好嘛～？",
     "voice": "Karen"
   },
-  "p09": {
-    "bytes": 49037,
-    "chars": 25,
-    "duration_s": 4.8,
-    "gain_db": 6.72,
-    "input_lufs": -22.72,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "救命之恩，涌泉相报。沈总，你这泉，是不是太汹涌了？",
-    "voice": "miles"
-  },
   "p10": {
     "bytes": 47597,
     "chars": 20,
@@ -12421,17 +10338,17 @@
     "voice": "qvd_01406"
   },
   "p11": {
-    "bytes": 32957,
-    "chars": 15,
-    "duration_s": 3.2,
-    "gain_db": 7.21,
-    "input_lufs": -23.21,
+    "bytes": 25037,
+    "chars": 12,
+    "duration_s": 2.41,
+    "gain_db": 7.3,
+    "input_lufs": -23.63,
     "pan": null,
     "sp": "章韦碣",
     "speed": 122,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "我壮得像头牛。牛，都没我能躺。",
+    "tts_text": "牛都没我能躺。汤放下吧。",
     "voice": "miles"
   },
   "p12": {
@@ -12464,32 +10381,18 @@
     "voice": "melody"
   },
   "p14": {
-    "bytes": 32237,
-    "chars": 16,
-    "duration_s": 3.13,
-    "gain_db": 7.24,
-    "input_lufs": -23.42,
+    "bytes": 26237,
+    "chars": 12,
+    "duration_s": 2.54,
+    "gain_db": 7.34,
+    "input_lufs": -23.44,
     "pan": null,
     "sp": "章韦碣",
     "speed": 122,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "对台词可以。先说好，我只躺着对。",
+    "tts_text": "对台词可以。我只躺着对。",
     "voice": "miles"
-  },
-  "p15": {
-    "bytes": 43277,
-    "chars": 20,
-    "duration_s": 4.23,
-    "gain_db": 6.39,
-    "input_lufs": -22.39,
-    "pan": null,
-    "sp": "姜星遥",
-    "speed": 112,
-    "target_lufs": -16.0,
-    "tone": "gap",
-    "tts_text": "忘了？！……我怕黑。晚上陪我，不许拒绝。",
-    "voice": "melody"
   },
   "p16": {
     "bytes": 35117,
@@ -12506,34 +10409,18 @@
     "voice": "lumi"
   },
   "p17": {
-    "bytes": 20957,
-    "chars": 8,
-    "duration_s": 2.02,
-    "gain_db": 5.07,
-    "input_lufs": -21.62,
-    "loudness_correction_db": -0.55,
+    "bytes": 25277,
+    "chars": 11,
+    "duration_s": 2.44,
+    "gain_db": 6.18,
+    "input_lufs": -22.18,
     "pan": null,
     "sp": "章韦碣",
     "speed": 122,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "我那是……手滑。",
+    "tts_text": "我那是手滑。合作另谈。",
     "voice": "miles"
-  },
-  "p18": {
-    "bytes": 45197,
-    "chars": 25,
-    "duration_s": 4.42,
-    "gain_db": 4.8,
-    "input_lufs": -21.35,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "苏小满",
-    "speed": 118,
-    "target_lufs": -16.0,
-    "tone": "gap",
-    "tts_text": "刚才那局我带飞。……榜一大哥，人家只对你这样哦～。",
-    "voice": "qvd_03858"
   },
   "p19": {
     "bytes": 50717,
@@ -12550,34 +10437,18 @@
     "voice": "isabella"
   },
   "p20": {
-    "bytes": 16877,
-    "chars": 9,
-    "duration_s": 1.59,
-    "gain_db": 5.46,
-    "input_lufs": -22.01,
-    "loudness_correction_db": -0.55,
+    "bytes": 24797,
+    "chars": 11,
+    "duration_s": 2.38,
+    "gain_db": 6.78,
+    "input_lufs": -23.23,
     "pan": null,
     "sp": "章韦碣",
     "speed": 122,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "……你猜对了一半。",
+    "tts_text": "你猜对了一半。别查了。",
     "voice": "miles"
-  },
-  "p21": {
-    "bytes": 68237,
-    "chars": 34,
-    "duration_s": 6.73,
-    "gain_db": 5.35,
-    "input_lufs": -21.9,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "顾令仪",
-    "speed": 124,
-    "target_lufs": -16.0,
-    "tone": "gap",
-    "tts_text": "一半？有意思。……你、你刚才没看见我房间里的手办，对吧？不许说出去！",
-    "voice": "isabella"
   },
   "p22": {
     "bytes": 38237,
@@ -12594,34 +10465,18 @@
     "voice": "vdc_16748"
   },
   "p23": {
-    "bytes": 26237,
-    "chars": 13,
-    "duration_s": 2.54,
-    "gain_db": 5.15,
-    "input_lufs": -21.7,
-    "loudness_correction_db": -0.55,
+    "bytes": 24317,
+    "chars": 11,
+    "duration_s": 2.34,
+    "gain_db": 6.17,
+    "input_lufs": -22.17,
     "pan": null,
     "sp": "章韦碣",
     "speed": 122,
     "target_lufs": -16.0,
     "tone": null,
-    "tts_text": "我五岁说的话，你记到现在？",
+    "tts_text": "五岁的话，你记到现在？",
     "voice": "miles"
-  },
-  "p24": {
-    "bytes": 61757,
-    "chars": 32,
-    "duration_s": 6.08,
-    "gain_db": 5.61,
-    "input_lufs": -22.16,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 114,
-    "target_lufs": -16.0,
-    "tone": "gap",
-    "tts_text": "嗯！谁敢欺负你，我第一个不答应。……你要是不要我，我就哭给你看。",
-    "voice": "vdc_16748"
   },
   "p25": {
     "bytes": 26237,
@@ -12667,21 +10522,6 @@
     "tts_text": "第9天清晨。六份早餐，同时推到了我面前。修罗场，从早餐开始。",
     "voice": "TruthTeller"
   },
-  "p28": {
-    "bytes": 80237,
-    "chars": 46,
-    "duration_s": 7.93,
-    "gain_db": 4.77,
-    "input_lufs": -21.32,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "手搓三明治、丝瓜汤、剧组空运粥、粉丝同款包子、排队两小时的豆浆，还有一颗蛋黄是歪的爱心煎蛋。",
-    "voice": "TruthTeller"
-  },
   "p29": {
     "bytes": 25757,
     "chars": 12,
@@ -12712,21 +10552,6 @@
     "tts_text": "如何呢，又能怎。他肯定先吃我的。",
     "voice": "melody"
   },
-  "p31": {
-    "bytes": 44717,
-    "chars": 22,
-    "duration_s": 4.39,
-    "gain_db": 5.41,
-    "input_lufs": -21.96,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "韦杰哥哥，吃我的煎蛋！蛋黄歪了，但心是正的！",
-    "voice": "vdc_16748"
-  },
   "p32": {
     "bytes": 28397,
     "chars": 16,
@@ -12740,36 +10565,6 @@
     "target_lufs": -16.0,
     "tone": null,
     "tts_text": "这场面，我五十亿的身家都镇不住。",
-    "voice": "miles"
-  },
-  "p33": {
-    "bytes": 33197,
-    "chars": 18,
-    "duration_s": 3.23,
-    "gain_db": 4.84,
-    "input_lufs": -21.39,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "章韦杰吃撑了，倒在沙发上，一动不动。",
-    "voice": "TruthTeller"
-  },
-  "p34": {
-    "bytes": 26237,
-    "chars": 12,
-    "duration_s": 2.54,
-    "gain_db": 6.0,
-    "input_lufs": -23.04,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "在哪里跌倒，在哪里睡觉。",
     "voice": "miles"
   },
   "p35": {
@@ -12831,21 +10626,6 @@
     "tts_text": "我要验牌。他凭什么？清晏，你成功引起了我的注意。",
     "voice": "Argue"
   },
-  "p39": {
-    "bytes": 60557,
-    "chars": 31,
-    "duration_s": 5.95,
-    "gain_db": 6.43,
-    "input_lufs": -22.98,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "陆天骄",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "哦不，是他成功引起了我的注意。我陆天骄一生行事，何须向人解释。",
-    "voice": "Argue"
-  },
   "p40": {
     "bytes": 29597,
     "chars": 12,
@@ -12876,21 +10656,6 @@
     "tts_text": "这、这是限量款的标志！你们不懂！",
     "voice": "Argue"
   },
-  "p42": {
-    "bytes": 27677,
-    "chars": 15,
-    "duration_s": 2.68,
-    "gain_db": 4.22,
-    "input_lufs": -20.77,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "此人的躺平功力，恐怕在我之上。",
-    "voice": "TruthTeller"
-  },
   "p43": {
     "bytes": 27677,
     "chars": 15,
@@ -12906,21 +10671,6 @@
     "tts_text": "要不，你们先吵，我睡个回笼觉？",
     "voice": "miles"
   },
-  "p44": {
-    "bytes": 53117,
-    "chars": 30,
-    "duration_s": 5.23,
-    "gain_db": 4.87,
-    "input_lufs": -21.42,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "前女友站在门口，看着被六位大小姐包围的章韦杰，肠子都悔青了。",
-    "voice": "TruthTeller"
-  },
   "p45": {
     "bytes": 30557,
     "chars": 19,
@@ -12935,21 +10685,6 @@
     "tone": null,
     "tts_text": "我都五十亿了，你们还跟我谈工资四千八。",
     "voice": "miles"
-  },
-  "p46": {
-    "bytes": 31517,
-    "chars": 12,
-    "duration_s": 3.05,
-    "gain_db": 4.52,
-    "input_lufs": -21.07,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "顾令仪",
-    "speed": 116,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "等等。你刚才说，五十亿？",
-    "voice": "isabella"
   },
   "p47": {
     "bytes": 38717,
@@ -12981,21 +10716,6 @@
     "tts_text": "章韦杰，明天公司年会，你陪我去。",
     "voice": "Karen"
   },
-  "p49": {
-    "bytes": 23837,
-    "chars": 12,
-    "duration_s": 2.3,
-    "gain_db": 5.29,
-    "input_lufs": -21.84,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "姜星遥",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "不行，明天他陪我走红毯。",
-    "voice": "melody"
-  },
   "p50": {
     "bytes": 28637,
     "chars": 13,
@@ -13011,21 +10731,6 @@
     "tts_text": "他的身体……需要陪我复查。",
     "voice": "qvd_01406"
   },
-  "p51": {
-    "bytes": 26237,
-    "chars": 13,
-    "duration_s": 2.54,
-    "gain_db": 3.52,
-    "input_lufs": -20.07,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "苏小满",
-    "speed": 130,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "榜一大哥明天要来我直播间！",
-    "voice": "lumi"
-  },
   "p52": {
     "bytes": 29597,
     "chars": 12,
@@ -13040,21 +10745,6 @@
     "tone": null,
     "tts_text": "按合同排班，明天是我的。",
     "voice": "isabella"
-  },
-  "p53": {
-    "bytes": 30557,
-    "chars": 16,
-    "duration_s": 2.95,
-    "gain_db": 5.3,
-    "input_lufs": -21.85,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "你们都走开，他小时候就答应我了！",
-    "voice": "vdc_16748"
   },
   "p54": {
     "bytes": 25757,
@@ -13281,18 +10971,17 @@
     "voice": "lumi"
   },
   "q13": {
-    "bytes": 51677,
-    "chars": 24,
-    "duration_s": 5.07,
-    "gain_db": 5.69,
-    "input_lufs": -22.24,
-    "loudness_correction_db": -0.55,
+    "bytes": 47597,
+    "chars": 20,
+    "duration_s": 4.66,
+    "gain_db": 5.84,
+    "input_lufs": -21.84,
     "pan": null,
     "sp": "顾令仪",
-    "speed": 110,
+    "speed": 112,
     "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "合同第七条：你归我管。……别动，我摘眼镜给你看。",
+    "tone": "cold",
+    "tts_text": "合同第七条：加班听我的。别动，我摘眼镜。",
     "voice": "isabella"
   },
   "q14": {
@@ -13369,6 +11058,104 @@
     "tone": "soft",
     "tts_text": "暗恋你十年了。……以后谁欺负你，我跟谁拼命。",
     "voice": "vdc_16748"
+  },
+  "s801": {
+    "bytes": 44477,
+    "chars": 23,
+    "duration_s": 4.35,
+    "gain_db": 5.94,
+    "input_lufs": -21.94,
+    "pan": null,
+    "sp": "",
+    "speed": 132,
+    "target_lufs": -16.0,
+    "tone": null,
+    "tts_text": "辞职第一件事：清资产。五十亿躺着，也得有人管。",
+    "voice": "TruthTeller"
+  },
+  "s826": {
+    "bytes": 32957,
+    "chars": 16,
+    "duration_s": 3.2,
+    "gain_db": 6.0,
+    "input_lufs": -22.0,
+    "pan": null,
+    "sp": "章韦碣",
+    "speed": 122,
+    "target_lufs": -16.0,
+    "tone": null,
+    "tts_text": "陆天骄要进门了。先怎么稳住场面？",
+    "voice": "miles"
+  },
+  "s827": {
+    "bytes": 32237,
+    "chars": 15,
+    "duration_s": 3.13,
+    "gain_db": 6.33,
+    "input_lufs": -22.33,
+    "pan": null,
+    "sp": "姜星遥",
+    "speed": 126,
+    "target_lufs": -16.0,
+    "tone": null,
+    "tts_text": "再唱？只唱给你听，别人不许听。",
+    "voice": "melody"
+  },
+  "s828": {
+    "bytes": 37757,
+    "chars": 16,
+    "duration_s": 3.68,
+    "gain_db": 6.52,
+    "input_lufs": -22.52,
+    "pan": null,
+    "sp": "沈清晏",
+    "speed": 118,
+    "target_lufs": -16.0,
+    "tone": null,
+    "tts_text": "牵我的手？胆子大了。今晚别松开。",
+    "voice": "Karen"
+  },
+  "s829": {
+    "bytes": 29357,
+    "chars": 14,
+    "duration_s": 2.84,
+    "gain_db": 6.53,
+    "input_lufs": -22.53,
+    "pan": null,
+    "sp": "章韦碣",
+    "speed": 122,
+    "target_lufs": -16.0,
+    "tone": null,
+    "tts_text": "海岛考察。出发前先定个规矩？",
+    "voice": "miles"
+  },
+  "s830": {
+    "bytes": 33917,
+    "chars": 17,
+    "duration_s": 3.31,
+    "gain_db": 5.79,
+    "input_lufs": -21.79,
+    "pan": null,
+    "sp": "苏小满",
+    "speed": 130,
+    "target_lufs": -16.0,
+    "tone": null,
+    "tts_text": "过目？家人们，他主动了！直播预告！",
+    "voice": "lumi"
+  },
+  "s831": {
+    "bytes": 31277,
+    "chars": 13,
+    "duration_s": 3.03,
+    "gain_db": 5.81,
+    "input_lufs": -21.81,
+    "pan": null,
+    "sp": "林晚晴",
+    "speed": 118,
+    "target_lufs": -16.0,
+    "tone": null,
+    "tts_text": "防晒我涂。座位，我预订了。",
+    "voice": "qvd_01406"
   },
   "v201": {
     "bytes": 35837,
@@ -13468,20 +11255,6 @@
     "tts_text": "我转身就跑，奶茶都不要了。跑得比她粉丝还快。",
     "voice": "miles"
   },
-  "v304": {
-    "bytes": 48557,
-    "chars": 29,
-    "duration_s": 4.77,
-    "gain_db": 6.08,
-    "input_lufs": -22.08,
-    "pan": null,
-    "sp": "姜星遥",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": "flustered",
-    "tts_text": "经纪人，别拦我。活动可以推，他不行。今天他必须给我个说法！",
-    "voice": "melody"
-  },
   "v401": {
     "bytes": 38237,
     "chars": 20,
@@ -13523,20 +11296,6 @@
     "tone": null,
     "tts_text": "我压低帽子装路人。可惜，这身躺平气质藏不住。",
     "voice": "miles"
-  },
-  "v404": {
-    "bytes": 54317,
-    "chars": 27,
-    "duration_s": 5.35,
-    "gain_db": 5.69,
-    "input_lufs": -21.69,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "弹幕刷疯了：他越跑，她越爱。直播间人数，坐火箭往上窜。",
-    "voice": "TruthTeller"
   },
   "v501": {
     "bytes": 38477,
@@ -13636,20 +11395,6 @@
     "tts_text": "我现在只想躺平。真的，躺平的人不结婚。",
     "voice": "miles"
   },
-  "v604": {
-    "bytes": 55517,
-    "chars": 30,
-    "duration_s": 5.45,
-    "gain_db": 5.93,
-    "input_lufs": -21.93,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 114,
-    "target_lufs": -16.0,
-    "tone": "gap",
-    "tts_text": "煎饼我给你买，二十年的账我慢慢跟你算。……先加微信，不许跑！",
-    "voice": "vdc_16748"
-  },
   "v6a101": {
     "bytes": 82877,
     "chars": 55,
@@ -13662,34 +11407,6 @@
     "target_lufs": -16.0,
     "tone": null,
     "tts_text": "散场时我穿拖鞋去结账，势力眼经理拦住我：“先生，本店最低消费两万，您的拖鞋……不符合 dress code。”",
-    "voice": "TruthTeller"
-  },
-  "v6a102": {
-    "bytes": 75917,
-    "chars": 40,
-    "duration_s": 7.49,
-    "gain_db": 6.58,
-    "input_lufs": -23.39,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "我随手把黑金卡压在菜单下：“把这栋楼连同厨房一起包了。顺便，换个懂礼貌的经理。”",
-    "voice": "miles"
-  },
-  "v6a103": {
-    "bytes": 79517,
-    "chars": 42,
-    "duration_s": 7.87,
-    "gain_db": 5.47,
-    "input_lufs": -21.47,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "餐厅老板小跑出来九十度鞠躬，经理当场社死。沈清晏踩着高跟鞋进门，挽住我手臂宣示主权。",
     "voice": "TruthTeller"
   },
   "v6a104": {
@@ -13719,20 +11436,6 @@
     "tone": null,
     "tts_text": "叮！迪化解读成功：极简饮食=深情测试。好感+9999，弹幕：这波在大气层！",
     "voice": "paloma"
-  },
-  "v6a106": {
-    "bytes": 54077,
-    "chars": 30,
-    "duration_s": 5.31,
-    "gain_db": 4.78,
-    "input_lufs": -21.3,
-    "pan": null,
-    "sp": "苏小满",
-    "speed": 130,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "家人们！总裁捧着咸菜碗的样子，我直播间都看哭了！榜一大哥牛！",
-    "voice": "lumi"
   },
   "v6a107": {
     "bytes": 107357,
@@ -13790,34 +11493,6 @@
     "tts_text": "……这可是你说的。反悔的话，我就把整条街买下来，只卖拉面。",
     "voice": "Karen"
   },
-  "v6a111": {
-    "bytes": 38957,
-    "chars": 21,
-    "duration_s": 3.8,
-    "gain_db": 5.96,
-    "input_lufs": -21.96,
-    "pan": null,
-    "sp": "唐小棠",
-    "speed": 128,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "韦杰哥哥！拉面摊约会不带我！我要加两个蛋！",
-    "voice": "vdc_16748"
-  },
-  "v6a201": {
-    "bytes": 81437,
-    "chars": 50,
-    "duration_s": 8.05,
-    "gain_db": 5.25,
-    "input_lufs": -21.25,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "散场通道里，我拎着塑料袋啃瓜子。陆天骄堵住我：“哪来的民工混进VIP厅？你连举牌保证金都交不起吧！”",
-    "voice": "TruthTeller"
-  },
   "v6a202": {
     "bytes": 67997,
     "chars": 45,
@@ -13831,48 +11506,6 @@
     "tone": null,
     "tts_text": "我眼皮都没抬，按亮手机：“刚那栋拍卖行，五分钟前已经改姓章了。你刚才坐的椅子，也是我的。”",
     "voice": "miles"
-  },
-  "v6a203": {
-    "bytes": 63677,
-    "chars": 29,
-    "duration_s": 6.27,
-    "gain_db": 5.87,
-    "input_lufs": -21.87,
-    "pan": null,
-    "sp": "顾令仪",
-    "speed": 112,
-    "target_lufs": -16.0,
-    "tone": "cold",
-    "tts_text": "产权变更公证在此。陆先生，请归还椅子，并赔偿瓜子壳清理费。",
-    "voice": "isabella"
-  },
-  "v6a204": {
-    "bytes": 68957,
-    "chars": 35,
-    "duration_s": 6.81,
-    "gain_db": 6.66,
-    "input_lufs": -22.66,
-    "pan": null,
-    "sp": "陆天骄",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "拍卖行都姓章了？！我花一个亿拍晚饭，你坐最后一排啃瓜子……这合理吗？！",
-    "voice": "Argue"
-  },
-  "v6a205": {
-    "bytes": 70157,
-    "chars": 39,
-    "duration_s": 6.93,
-    "gain_db": 5.43,
-    "input_lufs": -21.43,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "刚才一亿估值的晚饭主角，蹲在VIP席角落拆了一盒十二块的拼好饭，吃得津津有味。",
-    "voice": "TruthTeller"
   },
   "v6a206": {
     "bytes": 62717,
@@ -13972,20 +11605,6 @@
     "tts_text": "散场前我点了一扎十八块的柠檬水，隔壁桌富二代围观。陆天骄买断全场酒水：“喝不起神龙套就滚去大厅站着！”",
     "voice": "TruthTeller"
   },
-  "v6a302": {
-    "bytes": 87677,
-    "chars": 47,
-    "duration_s": 8.67,
-    "gain_db": 6.57,
-    "input_lufs": -22.57,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "我掏出手机打了个电话。三分钟后，酒厂董事长亲自视频连线问候，音响循环播放《好运来》送陆少退场。",
-    "voice": "miles"
-  },
   "v6a303": {
     "bytes": 47837,
     "chars": 26,
@@ -14013,34 +11632,6 @@
     "tone": null,
     "tts_text": "家人们！陆少社死画面已上热搜第一！榜一大哥的柠檬水，含人量拉满！",
     "voice": "lumi"
-  },
-  "v6a305": {
-    "bytes": 78797,
-    "chars": 38,
-    "duration_s": 7.79,
-    "gain_db": 7.02,
-    "input_lufs": -23.02,
-    "pan": null,
-    "sp": "陆天骄",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "查税？撤资？做空？！一夜之间我从富二代变负资产……章韦杰，你的女人太可怕了！",
-    "voice": "Argue"
-  },
-  "v6a306": {
-    "bytes": 68957,
-    "chars": 37,
-    "duration_s": 6.8,
-    "gain_db": 6.75,
-    "input_lufs": -22.75,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "六杯顶级特调递到嘴边，我摆手：“酒精伤肝。明天还要早起抢菜市场特价鸡蛋。”",
-    "voice": "miles"
   },
   "v6a307": {
     "bytes": 61517,
@@ -14112,20 +11703,6 @@
     "tts_text": "我放慢车速：“好靠就多靠会儿。江风免费，鸡蛋明天抢。”她把脸埋得更深了。",
     "voice": "miles"
   },
-  "v6a401": {
-    "bytes": 84797,
-    "chars": 49,
-    "duration_s": 8.38,
-    "gain_db": 5.43,
-    "input_lufs": -21.43,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "私人海岛码头，我穿花裤衩蹭免费摆渡船，被游艇管家拦住：“这是私人海域，买不起游艇就去公共海滩挤。”",
-    "voice": "TruthTeller"
-  },
   "v6a402": {
     "bytes": 88877,
     "chars": 53,
@@ -14139,20 +11716,6 @@
     "tone": null,
     "tts_text": "我摸了摸鼻子：“哦，那我昨天顺手买下的这整座岛，是不是该收你点停泊费？”直升机降落，岛主证书拍在管家脸上。",
     "voice": "miles"
-  },
-  "v6a403": {
-    "bytes": 69677,
-    "chars": 36,
-    "duration_s": 6.87,
-    "gain_db": 5.74,
-    "input_lufs": -21.74,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "管家当场腿软道歉。七位女主换上泳装一字排开走向我，全场游客手机拍到发烫。",
-    "voice": "TruthTeller"
   },
   "v6a404": {
     "bytes": 53357,
@@ -14195,20 +11758,6 @@
     "tone": "soft",
     "tts_text": "他在我们面前毫无防备……这是把命都交给我们了。",
     "voice": "qvd_01406"
-  },
-  "v6a407": {
-    "bytes": 78797,
-    "chars": 40,
-    "duration_s": 7.78,
-    "gain_db": 5.99,
-    "input_lufs": -21.99,
-    "pan": null,
-    "sp": "系统",
-    "speed": 135,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "叮！迪化解读成功：盖报纸睡觉=终极信任。七人开启守夜排班争夺战，好感+9999！",
-    "voice": "paloma"
   },
   "v6a408": {
     "bytes": 69677,
@@ -14322,20 +11871,6 @@
     "tts_text": "好。充完电了。走，姐姐进场给你撑腰。",
     "voice": "vdc_6534"
   },
-  "v6a511": {
-    "bytes": 61037,
-    "chars": 40,
-    "duration_s": 6.02,
-    "gain_db": 4.23,
-    "input_lufs": -20.23,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "散场时势力眼亲戚阴阳怪气：“我们家门第高，不是随便什么月薪四千八的人能高攀的。”",
-    "voice": "TruthTeller"
-  },
   "v6a512": {
     "bytes": 91517,
     "chars": 56,
@@ -14349,20 +11884,6 @@
     "tone": null,
     "tts_text": "我掏出手机调出集团控股股东名单，第一行赫然是我的名字，占股51%：“不用攀。下周董事会，我搬个板凳坐主位就行。”",
     "voice": "miles"
-  },
-  "v6a513": {
-    "bytes": 50237,
-    "chars": 23,
-    "duration_s": 4.92,
-    "gain_db": 6.59,
-    "input_lufs": -22.59,
-    "pan": null,
-    "sp": "许曼柔",
-    "speed": 110,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "伯父，该改口叫老板了。我的男人，你们高攀不起。",
-    "voice": "vdc_6534"
   },
   "v6a514": {
     "bytes": 84077,
@@ -14391,34 +11912,6 @@
     "tone": null,
     "tts_text": "叮！迪化解读成功：算账拒绝=格局碾压。长辈当场失语，好感+9999！",
     "voice": "paloma"
-  },
-  "v6a516": {
-    "bytes": 53357,
-    "chars": 27,
-    "duration_s": 5.25,
-    "gain_db": 6.19,
-    "input_lufs": -22.19,
-    "pan": null,
-    "sp": "陆天骄",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "都让让！章总格局太大了！谁敢拦章总，先过我陆天骄这关！",
-    "voice": "Argue"
-  },
-  "v6a517": {
-    "bytes": 65597,
-    "chars": 29,
-    "duration_s": 6.48,
-    "gain_db": 4.77,
-    "input_lufs": -20.77,
-    "pan": null,
-    "sp": "顾令仪",
-    "speed": 112,
-    "target_lufs": -16.0,
-    "tone": "cold",
-    "tts_text": "保安陆天骄，站岗姿势标准。建议纳入正式编制，月薪四千八起。",
-    "voice": "isabella"
   },
   "v6a601": {
     "bytes": 74957,
@@ -14602,20 +12095,6 @@
     "tts_text": "姐姐，我这人，不回消息的。你别在我身上费心了。",
     "voice": "miles"
   },
-  "v704": {
-    "bytes": 58397,
-    "chars": 32,
-    "duration_s": 5.74,
-    "gain_db": 6.4,
-    "input_lufs": -22.4,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "她把汤塞我怀里，转身回家。婚戒在灯下闪了一下——这姐姐，有故事。",
-    "voice": "TruthTeller"
-  },
   "w01": {
     "bytes": 66557,
     "chars": 36,
@@ -14736,21 +12215,6 @@
     "tts_text": "选我？……秘密守得住的人，果然靠谱。",
     "voice": "isabella"
   },
-  "w09": {
-    "bytes": 37757,
-    "chars": 16,
-    "duration_s": 3.69,
-    "gain_db": 5.36,
-    "input_lufs": -21.91,
-    "loudness_correction_db": -0.55,
-    "pan": "pan=stereo|c0=1.0*c0|c1=0.35*c0",
-    "sp": "沈清晏",
-    "speed": 110,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "哼。韦杰，明天年会，你还是我的。",
-    "voice": "Karen"
-  },
   "w10": {
     "bytes": 35597,
     "chars": 18,
@@ -14780,21 +12244,6 @@
     "tone": "soft",
     "tts_text": "全都要？……胆子真是肥嘟嘟的。不过，我喜欢。",
     "voice": "Karen"
-  },
-  "w12": {
-    "bytes": 41117,
-    "chars": 16,
-    "duration_s": 4.01,
-    "gain_db": 4.39,
-    "input_lufs": -20.94,
-    "loudness_correction_db": -0.55,
-    "pan": "pan=stereo|c0=0.35*c0|c1=1.0*c0",
-    "sp": "顾令仪",
-    "speed": 110,
-    "target_lufs": -16.0,
-    "tone": "soft",
-    "tts_text": "那就说好了。冰山双姝，今晚归你。",
-    "voice": "isabella"
   },
   "w13": {
     "bytes": 41597,
@@ -14839,20 +12288,6 @@
     "tone": "soft",
     "tts_text": "韦杰弟弟，姐姐炖了汤。……我老家常年出差，家里冷清。一个人住，总得有人疼你。",
     "voice": "vdc_6534"
-  },
-  "x03": {
-    "bytes": 55997,
-    "chars": 28,
-    "duration_s": 5.5,
-    "gain_db": 5.7,
-    "input_lufs": -21.7,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "婚戒闪着光。老公只给钱，不给陪伴。六位大小姐，如临大敌。",
-    "voice": "TruthTeller"
   },
   "x04": {
     "bytes": 33197,
@@ -14973,21 +12408,6 @@
     "tts_text": "他一年回来两次，回来也只谈生意。……韦杰，你说姐姐这婚，结得有什么意思？",
     "voice": "vdc_6534"
   },
-  "y02": {
-    "bytes": 48557,
-    "chars": 26,
-    "duration_s": 4.77,
-    "gain_db": 5.97,
-    "input_lufs": -22.52,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "章韦碣",
-    "speed": 122,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "姐姐，我可不敢挖墙角。我五十亿身家，怕被你老公追杀。",
-    "voice": "miles"
-  },
   "y03": {
     "bytes": 57197,
     "chars": 27,
@@ -15017,36 +12437,6 @@
     "tone": null,
     "tts_text": "许姐姐，收敛点。还有，我和陆天骄的家族联姻，我迟早当众退掉。",
     "voice": "Karen"
-  },
-  "y05": {
-    "bytes": 49997,
-    "chars": 31,
-    "duration_s": 4.91,
-    "gain_db": 5.27,
-    "input_lufs": -21.82,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "姜星遥",
-    "speed": 126,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "公司给我安排的绯闻男友，我也不要了。下次直播，我官宣心有所属。",
-    "voice": "melody"
-  },
-  "y06": {
-    "bytes": 57197,
-    "chars": 29,
-    "duration_s": 5.62,
-    "gain_db": 4.83,
-    "input_lufs": -21.38,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "",
-    "speed": 132,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "章韦杰全程躺平。墙角，自己一面面倒了过来。挖墙角进度上升！",
-    "voice": "TruthTeller"
   },
   "z01": {
     "bytes": 41837,
@@ -15183,21 +12573,6 @@
     "tts_text": "我装死。你们吵完叫我。",
     "voice": "miles"
   },
-  "z10": {
-    "bytes": 37037,
-    "chars": 19,
-    "duration_s": 3.61,
-    "gain_db": 4.94,
-    "input_lufs": -21.49,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "林晚晴",
-    "speed": 118,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "他不吃压力的样子……连当爸爸都这么稳。",
-    "voice": "qvd_01406"
-  },
   "z11": {
     "bytes": 24317,
     "chars": 13,
@@ -15212,21 +12587,6 @@
     "tone": null,
     "tts_text": "哈基米南北绿豆，曼波曼波。",
     "voice": "miles"
-  },
-  "z12": {
-    "bytes": 54077,
-    "chars": 27,
-    "duration_s": 5.31,
-    "gain_db": 4.45,
-    "input_lufs": -21.0,
-    "loudness_correction_db": -0.55,
-    "pan": null,
-    "sp": "苏小满",
-    "speed": 130,
-    "target_lufs": -16.0,
-    "tone": null,
-    "tts_text": "等一下！这根是我直播道具！测的是可乐！两道杠是可乐的！",
-    "voice": "lumi"
   },
   "z13": {
     "bytes": 44477,

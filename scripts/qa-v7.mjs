@@ -27,11 +27,11 @@ const errors = [];
 const PERSONAS = [
   { id: "爽文玩家", viewport: { width: 1920, height: 1080 }, mobile: false,
     pick: (labels) => { const i = labels.findIndex((l) => /辞职信|回怼|不加|不拍|不签|下线|免了|算数/.test(l)); return i >= 0 ? i : 0; },
-    chatLabel: "拒绝", laterFirst: 0 },
+    chatLabel: "冷处理", laterFirst: 0 },
   { id: "恋爱玩家", viewport: { width: 390, height: 844 }, mobile: true,
     pick: (labels) => Math.min(1, labels.length - 1), chatLabel: "反撩", laterFirst: 0 },
   { id: "挑剔玩家", viewport: { width: 390, height: 844 }, mobile: true,
-    pick: (labels) => labels.length - 1, chatLabel: "敷衍", laterFirst: 3 },
+    pick: (labels) => labels.length - 1, chatLabel: "挑逗", laterFirst: 3 },
 ];
 
 async function playPrologue(cfg) {

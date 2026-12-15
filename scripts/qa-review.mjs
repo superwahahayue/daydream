@@ -55,7 +55,7 @@ await pc.waitForTimeout(700);
 ok("老板辞职信flag", await pc.evaluate(() => MEINV.state.flags.boss === "resign" && MEINV.state.nodeId === "o15"));
 await pc.evaluate(() => MEINV.goto("o30")); await pc.waitForTimeout(1600);
 const o30labels = await pc.evaluate(() => [...document.querySelectorAll("#choices .choice-btn")].map((b) => b.textContent));
-ok("o30第一次拒绝三动作", o30labels.length === 3 && o30labels.join().includes("翻面") && o30labels.join().includes("躺平小人"), o30labels.join("|"));
+ok("o30第一次拒绝三动作", o30labels.length === 3 && o30labels.join().includes("扣桌上") && o30labels.join().includes("躺平小人"), o30labels.join("|"));
 await pc.evaluate(() => document.querySelectorAll("#choices .choice-btn")[0].click());
 await pc.waitForTimeout(700);
 ok("翻面拒绝进r01+flag", await pc.evaluate(() => MEINV.state.nodeId === "r01" && MEINV.state.flags.refusal === "flip"));
@@ -74,12 +74,12 @@ const chatState = await pc.evaluate(() => ({ done: MEINV.state.inbox.done.m02, p
 ok("聊天回复记录+奖励+pending清空", !!(chatState.done && chatState.done.rewarded) && chatState.pending === 0 && chatState.first === "shen" && chatState.favor > favorBefore, JSON.stringify(chatState));
 await pc.evaluate(() => document.querySelector(".chat-done-btn").click());
 await pc.waitForTimeout(800);
-ok("回完进第2天o34", await pc.evaluate(() => MEINV.state.nodeId === "o34"));
+ok("回完进收购交割s802", await pc.evaluate(() => MEINV.state.nodeId === "s802"));
 /* 稍后读：m07 不回，先推进，pending 保留可补回 */
 await pc.evaluate(() => MEINV.goto("m07")); await pc.waitForTimeout(900);
 await pc.evaluate(() => document.querySelector(".inbox-later").click());
 await pc.waitForTimeout(700);
-ok("稍后读进第3天o42+pending保留m07", await pc.evaluate(() => MEINV.state.nodeId === "o42" && MEINV.state.inbox.pending.join() === "m07"));
+ok("稍后读进躺平创业s803+pending保留m07", await pc.evaluate(() => MEINV.state.nodeId === "s803" && MEINV.state.inbox.pending.join() === "m07"));
 await pc.evaluate(() => MEINV.openInboxLater()); await pc.waitForTimeout(700);
 ok("HUD收件箱补回列表含m07", await pc.evaluate(() => [...document.querySelectorAll(".inbox-row")].map((b) => b.dataset.chatId).join() === "m07"));
 await pc.evaluate(() => document.querySelector(".inbox-later").click()); await pc.waitForTimeout(500);
@@ -91,7 +91,7 @@ const rescueInfo = await pc.evaluate(() => ({ labels: [...document.querySelector
 ok("修罗场250=救场x2余50/100+c156救场选项", rescueInfo.avail === 2 && rescueInfo.hud === "50/100" && rescueInfo.labels.some((l) => l.includes("救场") && l.includes("沈清晏")), JSON.stringify(rescueInfo));
 await pc.evaluate(() => [...document.querySelectorAll("#choices .choice-btn")].find((b) => b.textContent.includes("救场")).click());
 await pc.waitForTimeout(700);
-ok("救场消耗1次进r03b", await pc.evaluate(() => MEINV.state.nodeId === "r03b" && MEINV.rescueAvailable() === 1));
+ok("救场消耗1次进c157", await pc.evaluate(() => MEINV.state.nodeId === "c157" && MEINV.rescueAvailable() === 1));
 /* 回调文本 */
 const callbacks = await pc.evaluate(async () => {
   const out = {};
@@ -164,7 +164,7 @@ await mob.screenshot({ path: path.join(QA, "review-mobile-inbox.png") });
 ok("手机收件箱只含已到达1行可点", await mob.evaluate(() => document.querySelectorAll(".inbox-row").length === 1));
 await mob.evaluate(() => document.querySelector(".inbox-later").click());
 await mob.waitForTimeout(700);
-ok("手机稍后读进第2天+收件箱待回1", await mob.evaluate(() => MEINV.state.nodeId === "o34" && MEINV.state.inbox.pending.length === 1));
+ok("手机稍后读进收购交割+收件箱待回1", await mob.evaluate(() => MEINV.state.nodeId === "s802" && MEINV.state.inbox.pending.length === 1));
 await mob.screenshot({ path: path.join(QA, "review-mobile-hud.png") });
 const keysFolded = await mob.evaluate(async () => {
   document.getElementById("btnMenu").click(); await new Promise((r) => setTimeout(r, 300));

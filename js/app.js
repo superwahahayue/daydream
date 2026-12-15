@@ -14,7 +14,7 @@ const CHAPTERS = [
 { id: "c301", no: "三", short: "第三章", title: "第三章《酒吧之夜》"},
 { id: "c401", no: "四", short: "第四章", title: "第四章《旅游艳遇》"},
 { id: "c501", no: "五", short: "第五章", title: "第五章《豪门晚宴》"},
-{ id: "c601", no: "终", short: "终章", title: "终章《六人求婚》"},
+{ id: "c601", no: "终", short: "终章", title: "终章《七人同时求婚》"},
 ];
 const ENDINGS = [
 { id: "shen", title: "沈清晏结局"}, { id: "lin", title: "林晚晴结局"},
@@ -54,11 +54,45 @@ typing: false, fullText: "", qte: null, cgOpen: false, cgClose: null, choicesOpe
 reduced: false, skipping: false, read: new Set(), currentWasRead: false,
 chapter: null, chapterIdx: 0, chapterStart: "p01", ending: null, overlay: null,
 touch: null, chatOpen: false, introOpen: false, touchCounts: {},
-flags: {}, inbox: { pending: [], done: {}, firstReplyWho: null, firstReplyNode: null },
+flags: {}, inbox: { pending: [], done: {}, firstReplyWho: null, firstReplyNode: null, contacts: [], groupUnlocked: false },
 chatState: null, touchRewarded: [], rescueUsed: 0, sceneSeq: 0,
 };
 function rescueEarned() { return Math.floor(Math.max(0, state.stats.xiuluo || 0) / 100); }
 function rescueAvailable() { return Math.max(0, rescueEarned() - (state.rescueUsed || 0)); }
+/* v8收件箱锁定:认识并加微信(chat节点到达)后逐步解锁联系人,群聊建群后出现;旧存档按pending/done/章节/read推断 */
+const CONTACT_ORDER = ["shen","lin","jiang","su","gu","tang","xu"];
+function emptyInbox() { return { pending: [], done: {}, firstReplyWho: null, firstReplyNode: null, contacts: [], groupUnlocked: false }; }
+function normalizeInbox(inbox, chapterIdx, readSet) {
+const ib = Object.assign(emptyInbox(), inbox || {});
+ib.pending = Array.isArray(ib.pending) ? ib.pending.filter((x) => NODES[x]) : [];
+ib.done = ib.done && typeof ib.done === "object" ? ib.done : {};
+ib.contacts = Array.isArray(ib.contacts) ? ib.contacts.filter((x) => CONTACT_ORDER.includes(x)) : [];
+const seen = new Set([...ib.pending, ...Object.keys(ib.done)]);
+for (const mid of seen) { const nd = NODES[mid];
+  if (nd && nd.chat && nd.chat.members) for (const m of nd.chat.members) if (!ib.contacts.includes(m)) ib.contacts.push(m);
+  if (nd && nd.chat && nd.chat.group) ib.groupUnlocked = true; }
+if (readSet) for (const mid of ["m02","m07","m12","m17","m22","m27","m32","m37"]) if (readSet.has(mid)) {
+  const nd = NODES[mid]; if (nd && nd.chat) { for (const m of nd.chat.members || []) if (!ib.contacts.includes(m)) ib.contacts.push(m);
+  if (nd.chat.group) ib.groupUnlocked = true; } }
+if ((chapterIdx || 0) >= 1) { ib.contacts = [...CONTACT_ORDER]; ib.groupUnlocked = true; }
+ib.contacts = CONTACT_ORDER.filter((x) => ib.contacts.includes(x));
+return ib;
+}
+function unlockChatContacts(id, node) {
+state.inbox = normalizeInbox(state.inbox, state.chapterIdx, null);
+const members = (node && node.chat && node.chat.members) || [];
+let added = [];
+for (const m of members) if (CONTACT_ORDER.includes(m) && !state.inbox.contacts.includes(m)) { state.inbox.contacts.push(m); added.push(m); }
+state.inbox.contacts = CONTACT_ORDER.filter((x) => state.inbox.contacts.includes(x));
+if (node && node.chat && node.chat.group && !state.inbox.groupUnlocked) { state.inbox.groupUnlocked = true; added.push("group"); }
+if (added.length) toast(added.includes("group") ? "💬 群聊「躺平保卫战」已创建" : "💬 已添加微信：" + added.map((x) => charInfo(x).name).join("、"));
+return added;
+}
+function inboxMeta() {
+state.inbox = normalizeInbox(state.inbox, state.chapterIdx, null);
+return { contacts: CONTACT_ORDER.map((who) => ({ who, name: charInfo(who).name, unlocked: state.inbox.contacts.includes(who) })),
+  groupUnlocked: !!state.inbox.groupUnlocked };
+}
 function overloadActive() { return state.stats.favor >= 30000 || (state.rescueUsed || 0) >= 2; }
 function flagText(spec, fallback) {
 if (!spec) return fallback;
@@ -608,7 +642,12 @@ if (goalEl) goalEl.textContent = CHAPTER_GOALS[CHAPTERS[currentChapterIdx()].id]
 const curEl = $("hudCurrent");
 if (curEl) { const nd = NODES[state.nodeId]; curEl.textContent = nd && nd.sp ? nd.sp : "旁白"; }
 const inboxBtn = $("btnInbox");
-if (inboxBtn) { const pend = (state.inbox.pending || []).length; inboxBtn.textContent = pend ? "收件箱·" + pend : "收件箱"; inboxBtn.classList.toggle("has-pending", pend > 0); }
+if (inboxBtn) { const pend = (state.inbox.pending || []).length;
+  const locked = !(state.inbox.contacts || []).length;
+  inboxBtn.textContent = locked ? "🔒收件箱" : (pend ? "收件箱·" + pend : "收件箱");
+  inboxBtn.classList.toggle("has-pending", pend > 0);
+  inboxBtn.classList.toggle("inbox-locked", locked);
+  inboxBtn.setAttribute("aria-label", locked ? "收件箱已锁定，还没加任何人微信" : "聊天收件箱"); }
 const full = state.chapter || CHAPTERS[currentChapterIdx()].title;
 $("hudChapter").textContent = chapterShortLabel();
 $("hudChapter").title = full;
@@ -1164,13 +1203,13 @@ document.addEventListener("pointerup", () => { clearTimeout(holdTimer); start = 
         node.card{who,title,sub} -> 女主登场卡（立绘滑入）；node.card{img/cg} -> 全屏 CG（旧逻辑）
    点击继续 / 跳过按钮 / Esc 跳过；MEINV.introCards=false 可关自动章节卡（QA 用）。 */
 const CHAPTER_GOALS = {
-p01: "目标：严肃躺平，拒绝六位大小姐——然后被爱包围",
+p01: "目标：辞职躺平创业，收购交割开局",
 c101: "目标：相亲修罗场全身而退（退不掉）",
 c201: "目标：拍卖会一个亿，低调到底",
 c301: "目标：酒吧之夜，守住清白（守不住）",
 c401: "目标：海岛之约，泳装与心跳",
 c501: "目标：豪门晚宴，身份曝光危机",
-c601: "目标：六人求婚——选一个，还是全都要",
+c601: "目标：七人求婚——选一个，还是全都要",
 };
 let introDoneCb = null, introTypeTimer = null;
 function showIntro(spec, done) {
@@ -1345,6 +1384,7 @@ const INBOX_GROUP = ["m02", "m07", "m12", "m17", "m22", "m27", "m32", "m37"];
 function chatWhoOf(id) { const nd = NODES[id]; return nd && nd.chat && nd.chat.members ? nd.chat.members[0] : null; }
 function openChatNode(id, node, next) {
 stopSkip(true); clearAutoTimer(); // 自动/快进避开聊天
+unlockChatContacts(id, node);
 if (INBOX_GROUP.includes(id)) {
 if (state.inbox.done[id]) { state.chatState = null; save(); next(); return; } // 已回过：直接推进
 if (!state.inbox.pending.includes(id)) state.inbox.pending.push(id);
@@ -1353,7 +1393,7 @@ save(); updateHUD();
 window.MeinvChat.openInbox(inboxItems(), (pickedId) => {
 if (!pickedId) { state.chatState = null; save(); updateHUD(); next(); return; } // 稍后读
 playInboxChat(pickedId, () => { state.chatState = null; save(); updateHUD(); next(); });
-});
+}, inboxMeta());
 return;
 }
 state.chatState = { mode: "single", nodeId: id };
@@ -1382,14 +1422,15 @@ save(); updateHUD(); done();
 }
 function openInboxLater() {
 if (!window.MeinvChat) return;
+state.inbox = normalizeInbox(state.inbox, state.chapterIdx, null);
+if (!state.inbox.contacts.length) { toast("🔒 还没加任何人微信，认识她之后再来"); return; }
 const items = inboxItems();
-if (!items.length) { toast("📭 收件箱已清空，都回完了"); return; }
 stopSkip(true); clearAutoTimer();
 window.MeinvChat.openInbox(items, (pickedId) => {
 if (!pickedId) return;
 const backNode = state.nodeId;
 playInboxChat(pickedId, () => { state.chatState = null; save(); if (backNode && NODES[backNode]) enter(backNode, false); });
-});
+}, inboxMeta());
 }
 function enter(id, fresh) {
 const node = NODES[id]; if (!node) return;
@@ -1859,7 +1900,7 @@ if (!NODES[id]) { toast("📖 " + (idx >= 0 ? CHAPTERS[idx].title : id) + " 数�
 enterStage();
 state.stats = emptyStats(); state.backlog = []; state.prevChar = null; state.finished = false;
 state.flags = {}; state.touchRewarded = []; state.rescueUsed = 0; state.chatState = null; state.touchCounts = {};
-if (id === "p01") state.inbox = { pending: [], done: {}, firstReplyWho: null, firstReplyNode: null };
+state.inbox = id === "p01" ? emptyInbox() : normalizeInbox(state.inbox, idx, null);
 applyStats._earned = 0;
 state.ending = null; state.chapter = null; // 让 enter 触发章节大标题
 state.chapterIdx = idx >= 0 ? idx : 0; state.chapterStart = id;
@@ -1875,7 +1916,7 @@ state.backlog = restore.backlog || [];
 state.prevChar = restore.prevChar || null;
 state.read = new Set(restore.read || []);
 state.flags = restore.flags || {};
-state.inbox = restore.inbox || { pending: [], done: {}, firstReplyWho: null, firstReplyNode: null };
+state.inbox = normalizeInbox(restore.inbox, typeof restore.chapterIdx === "number" ? restore.chapterIdx : chapterIdxFor(restore.nodeId, NODES[restore.nodeId]), state.read);
 state.chatState = restore.chatState || null;
 state.touchRewarded = restore.touchRewarded || [];
 state.rescueUsed = restore.rescueUsed || 0;
@@ -2003,7 +2044,7 @@ if (p) { if (!s) { state.muted =!!p.muted;} if (typeof p.reduced === "boolean") 
 } catch (e) {}
 if (s) { state.muted =!!s.muted;
 state.read = new Set(s.read || []);
-state.flags = s.flags || {}; state.inbox = s.inbox || state.inbox;
+state.flags = s.flags || {}; state.inbox = normalizeInbox(s.inbox, typeof s.chapterIdx === "number" ? s.chapterIdx : 0, state.read);
 state.rescueUsed = s.rescueUsed || 0;
 state.chapter = s.chapter || null; state.ending = s.ending || null;
 const sIdx = typeof s.chapterIdx === "number" ? s.chapterIdx : chapterIdxFor(s.nodeId, NODES[s.nodeId]);
@@ -2022,4 +2063,4 @@ toggleAuto, setAuto, isAuto: () => autoPlaying, setHideUI, openLightbox, closeLi
 charCandidates, costumeExpr, playVoice, playVoiceFile, playPop, applyStats, voiceStats, fxStats,
 showChoices, resolveChoices, save, loadSave, touchReact, updateHUD, openInboxLater, rescueAvailable, showSysTip, touchStats, touchSpecOf, endTouch, showIntro, closeIntro,
 setIntroCards: (v) => { window.MEINV_INTRO_CARDS = !!v; },
-overloadActive, TOUCH_LINES2, version: "zwj-v6-story-rework"};
+overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "zwj-v8-rework"};

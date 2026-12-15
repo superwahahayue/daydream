@@ -298,17 +298,39 @@ function close(silent) { // 跳转打断时静默关闭，不回调推进
   if (window.MEINV) MEINV.state.chatOpen = false;
 }
 
-function openInbox(items, onPick) {
+function openInbox(items, onPick, meta) {
   build();
   current = { group: false, members: [], title: "收件箱" };
   onDoneCb = null; currentOpts = {};
   stats.opened++;
   if (window.MEINV) MEINV.state.chatOpen = true;
   titleEl.textContent = "收件箱（" + items.length + "）";
-  subEl.textContent = "先回谁，你说了算 · 其余稍后读";
+  subEl.textContent = items.length ? "先回谁，你说了算 · 其余稍后读" : "已加微信的联系人";
   listEl.innerHTML = ""; replyEl.innerHTML = ""; replyEl.classList.add("hidden");
   root.classList.remove("hidden");
-  addSystem("有新消息。先回谁，你说了算；其余稍后读，回完继续剧情。");
+  addSystem(items.length ? "有新消息。先回谁，你说了算；其余稍后读。" : "暂无未读。认识新朋友并加微信后，联系人会出现在这里。");
+  if (meta && meta.contacts) {
+    const cw = document.createElement("div"); cw.className = "inbox-contacts";
+    meta.contacts.forEach((c) => {
+      const d = document.createElement("div");
+      d.className = "inbox-contact" + (c.unlocked ? "" : " locked");
+      d.dataset.who = c.who; d.dataset.unlocked = c.unlocked ? "1" : "0";
+      d.innerHTML = (c.unlocked ? avatar(c.who) : '<span class="inbox-lock-av">🔒</span>') +
+        '<span class="inbox-contact-name"></span><span class="inbox-contact-state"></span>';
+      d.querySelector(".inbox-contact-name").textContent = c.unlocked ? c.name : "？？？";
+      d.querySelector(".inbox-contact-state").textContent = c.unlocked ? "已加微信" : "还没认识";
+      cw.appendChild(d);
+    });
+    const g = document.createElement("div");
+    g.className = "inbox-contact group" + (meta.groupUnlocked ? "" : " locked");
+    g.dataset.who = "group"; g.dataset.unlocked = meta.groupUnlocked ? "1" : "0";
+    g.innerHTML = (meta.groupUnlocked ? '<span class="inbox-group-av">群</span>' : '<span class="inbox-lock-av">🔒</span>') +
+      '<span class="inbox-contact-name"></span><span class="inbox-contact-state"></span>';
+    g.querySelector(".inbox-contact-name").textContent = meta.groupUnlocked ? "群聊「躺平保卫战」" : "？？？";
+    g.querySelector(".inbox-contact-state").textContent = meta.groupUnlocked ? "已建群" : "建群后出现";
+    cw.appendChild(g);
+    listEl.appendChild(cw);
+  }
   const wrap = document.createElement("div"); wrap.className = "inbox-list";
   items.forEach((it) => {
     const b = document.createElement("button"); b.className = "inbox-row"; b.type = "button";
@@ -326,7 +348,7 @@ function openInbox(items, onPick) {
   });
   const later = document.createElement("button");
   later.className = "chat-reply-btn inbox-later"; later.type = "button";
-  later.innerHTML = '<span class="cr-label">稍后读</span><span class="cr-tx">先推进剧情，收件箱随时可打开补回 ▸</span>';
+  later.innerHTML = '<span class="cr-label">' + (items.length ? "稍后读" : "返回剧情") + '</span><span class="cr-tx">先推进剧情，收件箱随时可打开补回 ▸</span>';
   later.onclick = () => { root.classList.add("hidden"); if (window.MEINV) MEINV.state.chatOpen = false; current = null; onPick(null); };
   listEl.appendChild(wrap); listEl.appendChild(later);
   requestAnimationFrame(() => { listEl.scrollTop = 0; });
