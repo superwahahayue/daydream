@@ -64,7 +64,7 @@ async function runViewport(tag, viewport, isMobile) {
       vw: innerWidth, vh: innerHeight,
     };
   });
-  ok(`${tag} 首页拼贴+新标题`, title.poster.startsWith("7/") && title.poster.includes("ZWJ"), title.poster);
+  ok(`${tag} 首页拼贴+新标题`, title.poster.startsWith("8/") && title.poster.includes("ZWJ"), title.poster);
   ok(`${tag} 成人版固定标识(无清水开关)`, title.adult === true);
   ok(`${tag} 七女主chips`, title.chips === 7, `chips=${title.chips}`);
   ok(`${tag} 标题/按钮不溢出`, [title.h1, title.start, title.chapters].every((b) => b && b.l >= -1 && b.r <= title.vw + 1 && b.t >= -1 && b.b <= title.vh + 1),
