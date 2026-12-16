@@ -1,0 +1,145 @@
+name: Build and Deploy Daydream
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-daydream-production
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check project type
+        id: project
+        run: |
+          if [ -f "package.json" ]; then
+            echo "mode=node" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=static" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Validate static site & story data
+        if: steps.project.outputs.mode == 'static'
+        run: |
+          test -f index.html
+          for f in js/*.js; do
+            [ -f "$f" ] && node --check "$f"
+          done
+          if [ -f "scripts/validate.py" ]; then
+            python3 scripts/validate.py
+          fi
+
+      - name: Build project (Node.js mode)
+        if: steps.project.outputs.mode == 'node'
+        run: |
+          if [ -f "pnpm-lock.yaml" ]; then
+            corepack enable && pnpm install --frozen-lockfile && pnpm run build
+          elif [ -f "yarn.lock" ]; then
+            corepack enable && yarn install --frozen-lockfile && yarn build
+          elif [ -f "package-lock.json" ]; then
+            npm ci && npm run build
+          else
+            npm install && npm run build
+          fi
+
+      - name: Package release archive
+        run: |
+          rm -rf _release release.tar.gz
+          mkdir -p _release
+
+          if [ "${{ steps.project.outputs.mode }}" = "node" ]; then
+            if [ -d "dist" ]; then BUILD_DIR="dist"
+            elif [ -d "build" ]; then BUILD_DIR="build"
+            elif [ -d "out" ]; then BUILD_DIR="out"
+            else echo "::error::No dist/build/out found"; exit 1
+            fi
+            cp -a "${BUILD_DIR}/." _release/
+          else
+            rsync -a \
+              --exclude='.git' --exclude='.github' --exclude='.gitignore' \
+              --exclude='README.md' --exclude='ci' --exclude='docs' \
+              --exclude='qa' --exclude='scripts' \
+              --exclude='_release' --exclude='release.tar.gz' \
+              ./ _release/
+          fi
+
+          test -f "_release/index.html"
+          LC_ALL=C.UTF-8 tar --format=posix -czf release.tar.gz -C _release .
+
+      - name: Check SSH deploy secrets
+        id: ssh_check
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+        run: |
+          if [ -n "$SSH_HOST" ] && [ -n "$SSH_USER" ] && [ -n "$SSH_PRIVATE_KEY" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::GitHub SSH secrets not configured; relying on server-side daydream-autodeploy.timer (30s polling)."
+          fi
+
+      - name: Deploy release to server via SSH
+        if: steps.ssh_check.outputs.configured == 'true'
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_PORT: ${{ secrets.SSH_PORT }}
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          PORT="${SSH_PORT:-22}"
+          TARGET_PATH="${DEPLOY_PATH:-/var/www/daydream}"
+          RELEASE_ID="$(date -u +%Y%m%d-%H%M%S)-${GITHUB_SHA::7}"
+          REMOTE_TAR="/tmp/daydream-${RELEASE_ID}.tar.gz"
+
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+
+          scp -P "${PORT}" -i ~/.ssh/deploy_key -o StrictHostKeyChecking=accept-new -o BatchMode=yes \
+            release.tar.gz "${SSH_USER}@${SSH_HOST}:${REMOTE_TAR}"
+
+          ssh -i ~/.ssh/deploy_key -p "${PORT}" -o StrictHostKeyChecking=accept-new -o BatchMode=yes \
+            "${SSH_USER}@${SSH_HOST}" bash -s -- "${TARGET_PATH}" "${RELEASE_ID}" "${REMOTE_TAR}" "${GITHUB_SHA}" << 'ENDSSH'
+            set -euo pipefail
+            TARGET_PATH="$1"; RELEASE_ID="$2"; REMOTE_TAR="$3"; COMMIT_SHA="$4"
+            RELEASE_DIR="${TARGET_PATH}/releases/${RELEASE_ID}"
+            mkdir -p "${RELEASE_DIR}"
+            LC_ALL=C.UTF-8 tar -xzf "${REMOTE_TAR}" -C "${RELEASE_DIR}"
+            rm -f "${REMOTE_TAR}"
+            test -f "${RELEASE_DIR}/index.html"
+            find "${RELEASE_DIR}" -type d -exec chmod 755 {} +
+            find "${RELEASE_DIR}" -type f -exec chmod 644 {} +
+            if [ -d "${TARGET_PATH}/current" ] && [ ! -L "${TARGET_PATH}/current" ]; then rm -rf "${TARGET_PATH}/current"; fi
+            ln -sfn "${RELEASE_DIR}" "${TARGET_PATH}/current.next"
+            mv -Tf "${TARGET_PATH}/current.next" "${TARGET_PATH}/current"
+            echo "${COMMIT_SHA}" > "${TARGET_PATH}/.deployed_sha"
+            cd "${TARGET_PATH}/releases" && ls -1dt */ 2>/dev/null | tail -n +4 | xargs -r rm -rf
+          ENDSSH
+
+      - name: Cleanup SSH key
+        if: always()
+        run: rm -f ~/.ssh/deploy_key
+
+      - name: Verify live HTTPS deployment
+        run: |
+          sleep 2
+          HTTP_CODE=$(curl -sS -o /dev/null -w "%{http_code}" https://daydream.superwahaha.xyz/)
+          echo "HTTP ${HTTP_CODE}"
+          [ "${HTTP_CODE}" = "200" ]
