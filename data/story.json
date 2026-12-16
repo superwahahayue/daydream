@@ -2245,8 +2245,8 @@
       "from": "shen",
       "tx": "（语音）明天。九点。别迟到。",
       "type": "voice",
-      "voice": "c198",
-      "dur": 4
+      "voice": "c198v1",
+      "dur": 3
      },
      {
       "reply": {
@@ -4598,15 +4598,15 @@
       "from": "tang",
       "tx": "（语音）章韦碣！！八千六！！",
       "type": "voice",
-      "voice": "c285",
-      "dur": 3
+      "voice": "c285v1",
+      "dur": 2
      },
      {
       "from": "tang",
       "tx": "（语音）镇店老茶你也敢刷！你是不是傻！",
       "type": "voice",
       "voice": "c285v2",
-      "dur": 5
+      "dur": 3
      },
      {
       "from": "tang",
@@ -4623,7 +4623,7 @@
       "tx": "（语音）明天来店里！我给你泡最好的！",
       "type": "voice",
       "voice": "c285v3",
-      "dur": 4
+      "dur": 3
      },
      {
       "reply": {
@@ -4638,7 +4638,7 @@
            "tx": "（语音）装睡？我看见你在线了！",
            "type": "voice",
            "voice": "c285v4",
-           "dur": 3
+           "dur": 2
           }
          ]
         },
@@ -4669,7 +4669,7 @@
            "tx": "（语音）来就来！谁怕谁！",
            "type": "voice",
            "voice": "c285v5",
-           "dur": 3
+           "dur": 2
           },
           {
            "from": "tang",
@@ -6920,7 +6920,8 @@
       "from": "lin",
       "tx": "十一点前睡。喝水，别熬。",
       "type": "voice",
-      "voice": "c3148"
+      "voice": "c3148v1",
+      "dur": 3
      },
      {
       "from": "lin",
@@ -8963,7 +8964,8 @@
       "from": "lin",
       "tx": "打完早睡。先喝水。",
       "type": "voice",
-      "voice": "c569"
+      "voice": "c569v1",
+      "dur": 3
      },
      {
       "reply": {
@@ -11054,7 +11056,8 @@
       "from": "lin",
       "tx": "熬夜伤肝，你那胃更得养。",
       "type": "voice",
-      "voice": "c6176"
+      "voice": "c6176v1",
+      "dur": 3
      },
      {
       "reply": {
@@ -11073,7 +11076,8 @@
            "from": "lin",
            "tx": "你睡吧，我盯着你睡。",
            "type": "voice",
-           "voice": "c6176v2"
+           "voice": "c6176v2",
+           "dur": 2
           }
          ]
         },
@@ -11108,7 +11112,8 @@
            "from": "lin",
            "tx": "挂了，再说要脸红了。",
            "type": "voice",
-           "voice": "c6176v3"
+           "voice": "c6176v3",
+           "dur": 2
           }
          ]
         }
@@ -12934,7 +12939,8 @@
       "from": "shen",
       "tx": "……不是想见你，是缺个拎菜的。",
       "type": "voice",
-      "voice": "c816"
+      "voice": "c816v1",
+      "dur": 3
      },
      {
       "reply": {
@@ -12953,7 +12959,8 @@
            "from": "shen",
            "tx": "早点睡，明天见。",
            "type": "voice",
-           "voice": "c816v2"
+           "voice": "c816v2",
+           "dur": 2
           }
          ]
         },
@@ -12988,7 +12995,8 @@
            "from": "shen",
            "tx": "……六点，不许迟到。",
            "type": "voice",
-           "voice": "c816v3"
+           "voice": "c816v3",
+           "dur": 2
           }
          ]
         }
@@ -13742,7 +13750,8 @@
       "from": "xu",
       "tx": "不来也没事，我就是问问……",
       "type": "voice",
-      "voice": "c895"
+      "voice": "c895v1",
+      "dur": 3
      },
      {
       "reply": {
@@ -13761,7 +13770,8 @@
            "from": "xu",
            "tx": "晚安，小章……",
            "type": "voice",
-           "voice": "c895v2"
+           "voice": "c895v2",
+           "dur": 1
           }
          ]
         },
@@ -13796,7 +13806,8 @@
            "from": "xu",
            "tx": "明早见，别迟到……",
            "type": "voice",
-           "voice": "c895v3"
+           "voice": "c895v3",
+           "dur": 2
           }
          ]
         }
@@ -14692,7 +14703,8 @@
       "from": "gu",
       "tx": "……第二条，今晚例外。",
       "type": "voice",
-      "voice": "c914"
+      "voice": "c914v1",
+      "dur": 2
      },
      {
       "reply": {
@@ -14740,7 +14752,8 @@
            "from": "shen",
            "tx": "……我听着。",
            "type": "voice",
-           "voice": "c914v2"
+           "voice": "c914v2",
+           "dur": 1
           },
           {
            "from": "lin",
@@ -16386,7 +16399,7 @@
       "tx": "（语音）双排还来不来？就一局。",
       "type": "voice",
       "voice": "v13su1",
-      "dur": 4
+      "dur": 2
      },
      {
       "reply": {
@@ -16466,7 +16479,7 @@
       "tx": "（语音）巡演第一站……你来不来，随便你。",
       "type": "voice",
       "voice": "v13jiang1",
-      "dur": 5
+      "dur": 3
      },
      {
       "reply": {

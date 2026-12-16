@@ -1,0 +1,2932 @@
+{
+ "nodes": 1663,
+ "voice_files": 1684,
+ "missing": [],
+ "orphan_count": 21,
+ "orphan_sample": [
+  "c198v1",
+  "c285v1",
+  "c285v2",
+  "c285v3",
+  "c285v4",
+  "c285v5",
+  "c3148v1",
+  "c569v1",
+  "c6176v1",
+  "c6176v2",
+  "c6176v3",
+  "c816v1",
+  "c816v2",
+  "c816v3",
+  "c895v1",
+  "c895v2",
+  "c895v3",
+  "c914v1",
+  "c914v2",
+  "v13jiang1",
+  "v13su1"
+ ],
+ "chat_voice_refs": [
+  {
+   "node": "c198",
+   "from": "shen",
+   "voice": "c198v1",
+   "dur": 3,
+   "tx": "（语音）明天。九点。别迟到。",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 2.63
+  },
+  {
+   "node": "c285",
+   "from": "tang",
+   "voice": "c285v1",
+   "dur": 2,
+   "tx": "（语音）章韦碣！！八千六！！",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 2.11
+  },
+  {
+   "node": "c285",
+   "from": "tang",
+   "voice": "c285v2",
+   "dur": 3,
+   "tx": "（语音）镇店老茶你也敢刷！你是不是傻！",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 2.77
+  },
+  {
+   "node": "c285",
+   "from": "tang",
+   "voice": "c285v3",
+   "dur": 3,
+   "tx": "（语音）明天来店里！我给你泡最好的！",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 2.7
+  },
+  {
+   "node": "c285",
+   "from": "tang",
+   "voice": "c285v4",
+   "dur": 2,
+   "tx": "（语音）装睡？我看见你在线了！",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 2.49
+  },
+  {
+   "node": "c285",
+   "from": "tang",
+   "voice": "c285v5",
+   "dur": 2,
+   "tx": "（语音）来就来！谁怕谁！",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 1.99
+  },
+  {
+   "node": "c3148",
+   "from": "lin",
+   "voice": "c3148v1",
+   "dur": 3,
+   "tx": "十一点前睡。喝水，别熬。",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 3.09
+  },
+  {
+   "node": "c569",
+   "from": "lin",
+   "voice": "c569v1",
+   "dur": 3,
+   "tx": "打完早睡。先喝水。",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 2.66
+  },
+  {
+   "node": "c6176",
+   "from": "lin",
+   "voice": "c6176v1",
+   "dur": 3,
+   "tx": "熬夜伤肝，你那胃更得养。",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 2.8
+  },
+  {
+   "node": "c6176",
+   "from": "lin",
+   "voice": "c6176v2",
+   "dur": 2,
+   "tx": "你睡吧，我盯着你睡。",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 2.29
+  },
+  {
+   "node": "c6176",
+   "from": "lin",
+   "voice": "c6176v3",
+   "dur": 2,
+   "tx": "挂了，再说要脸红了。",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 2.42
+  },
+  {
+   "node": "c816",
+   "from": "shen",
+   "voice": "c816v1",
+   "dur": 3,
+   "tx": "……不是想见你，是缺个拎菜的。",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 3.25
+  },
+  {
+   "node": "c816",
+   "from": "shen",
+   "voice": "c816v2",
+   "dur": 2,
+   "tx": "早点睡，明天见。",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 1.85
+  },
+  {
+   "node": "c816",
+   "from": "shen",
+   "voice": "c816v3",
+   "dur": 2,
+   "tx": "……六点，不许迟到。",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 2.25
+  },
+  {
+   "node": "c895",
+   "from": "xu",
+   "voice": "c895v1",
+   "dur": 3,
+   "tx": "不来也没事，我就是问问……",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 2.68
+  },
+  {
+   "node": "c895",
+   "from": "xu",
+   "voice": "c895v2",
+   "dur": 1,
+   "tx": "晚安，小章……",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 1.47
+  },
+  {
+   "node": "c895",
+   "from": "xu",
+   "voice": "c895v3",
+   "dur": 2,
+   "tx": "明早见，别迟到……",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 1.76
+  },
+  {
+   "node": "c914",
+   "from": "gu",
+   "voice": "c914v1",
+   "dur": 2,
+   "tx": "……第二条，今晚例外。",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 2.5
+  },
+  {
+   "node": "c914",
+   "from": "shen",
+   "voice": "c914v2",
+   "dur": 1,
+   "tx": "……我听着。",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 1.13
+  },
+  {
+   "node": "v13chat_su",
+   "from": "su",
+   "voice": "v13su1",
+   "dur": 2,
+   "tx": "（语音）双排还来不来？就一局。",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 2.39
+  },
+  {
+   "node": "v13chat_jiang",
+   "from": "jiang",
+   "voice": "v13jiang1",
+   "dur": 3,
+   "tx": "（语音）巡演第一站……你来不来，随便你。",
+   "file_exists": true,
+   "voice_node_tx": null,
+   "voice_node_sp": null,
+   "actual_dur": 2.65
+  }
+ ],
+ "v12_copied": {
+  "p01": "p01",
+  "p02": "p02",
+  "p03": "p03",
+  "p04": "p04",
+  "p05": "p05",
+  "p06": "p06",
+  "p07": "p07",
+  "p08": "p08",
+  "p09": "p09",
+  "p10": "p10",
+  "p11": "p11",
+  "p12": "p12",
+  "p14": "p14",
+  "p15": "p15",
+  "p16": "p17",
+  "p17": "p18",
+  "p18": "p19",
+  "p13": "p13",
+  "p26": "p23",
+  "p27": "p24",
+  "p28": "p25",
+  "p29": "p26",
+  "p30": "p27",
+  "p31": "p28",
+  "p32": "p29",
+  "p33": "p30",
+  "p34": "p31",
+  "p35": "p32",
+  "p36": "p33",
+  "p40": "p36",
+  "p53": "p47",
+  "p37": "p34",
+  "p54": "p46",
+  "p55": "p48",
+  "p66": "p49",
+  "p67": "p50",
+  "p68": "p51",
+  "p69": "p52",
+  "p70": "p53",
+  "p71": "p54",
+  "p72": "p55",
+  "p73": "p56",
+  "p74": "p57",
+  "p75": "p58",
+  "p80": "p71",
+  "p89": "p69",
+  "p76": "p59",
+  "p90": "p69",
+  "p91": "p70",
+  "p92": "p72",
+  "p93": "p73",
+  "p94": "p74",
+  "p97": "p75",
+  "p98": "p76",
+  "p99": "p77",
+  "p100": "p78",
+  "p101": "p79",
+  "p102": "p80",
+  "p103": "p81",
+  "p104": "p82",
+  "p105": "p83",
+  "p106": "p84",
+  "p107": "p88",
+  "p108": "p89",
+  "p109": "p91",
+  "p110": "p92",
+  "p111": "p93",
+  "p112": "p94",
+  "p113": "p105",
+  "p114": "p106",
+  "p115": "p108",
+  "p116": "p110",
+  "p117": "p111",
+  "p118": "p112",
+  "p119": "p113",
+  "p120": "p114",
+  "p121": "p115",
+  "p122": "p116",
+  "p123": "p117",
+  "p124": "p118",
+  "p125": "p120",
+  "p126": "p121",
+  "c102": "c102",
+  "c103": "c103",
+  "c104": "c104",
+  "c105": "c105",
+  "c106": "c106",
+  "c110": "c108",
+  "c111": "c109",
+  "c112": "c110",
+  "c113": "c111",
+  "c114": "c112",
+  "c117": "c115",
+  "c125": "c122",
+  "c115": "c113",
+  "c126": "c123",
+  "c128": "c125",
+  "c130": "c127",
+  "c131": "c128",
+  "c132": "c129",
+  "c134": "c131",
+  "c136": "c132",
+  "c138": "c152",
+  "c140": "c154",
+  "c141": "c155",
+  "c142": "c156",
+  "c143": "c157",
+  "c144": "c158",
+  "c150": "c1118",
+  "c151": "c1119",
+  "c156": "c161",
+  "c157": "c162",
+  "c158": "c163",
+  "c159": "c164",
+  "c160": "c165",
+  "c161": "c166",
+  "c162": "c167",
+  "c1126": "c1153",
+  "c1158": "c1102",
+  "c1159": "c1103",
+  "c1160": "c1104",
+  "c1161": "c1105",
+  "c1163": "c1108",
+  "c1164": "c1109",
+  "c1165": "c1110",
+  "c1166": "c179",
+  "c1168": "c181",
+  "c1170": "c183",
+  "c1171": "c184",
+  "c1172": "c185",
+  "c1173": "c186",
+  "c1174": "c187",
+  "c1176": "c189",
+  "c1177": "c190",
+  "c1182": "c136",
+  "c1184": "c138",
+  "c1202": "c176",
+  "c1203": "c177",
+  "c1204": "c178",
+  "c1207": "c1124",
+  "c1208": "c1140",
+  "c1209": "c1125",
+  "c1210": "c1126",
+  "c1215": "c1127",
+  "c1216": "c1128",
+  "c1213": "c1129",
+  "c1229": "c1142",
+  "c1230": "c1143",
+  "c1234": "c1155",
+  "c1235": "c1156",
+  "c1236": "c1157",
+  "c1237": "c1158",
+  "c1239": "c1160",
+  "c1240": "c1161",
+  "c1241": "c1162",
+  "c1243": "c1164",
+  "c1244": "c1165",
+  "c1245": "c1169",
+  "c1246": "c1170",
+  "c1247": "c1171",
+  "c207": "c216",
+  "c208": "c217",
+  "c209": "c218",
+  "c213": "c212",
+  "c214": "c227",
+  "c215": "c226",
+  "c216": "c220",
+  "c217": "c219",
+  "c222": "c223",
+  "c223": "c224",
+  "c224": "c222",
+  "c225": "c225",
+  "c227": "c280",
+  "c228": "c281",
+  "c229": "c282",
+  "c230": "c283",
+  "c231": "c284",
+  "c232": "c285",
+  "c233": "c204",
+  "c234": "c205",
+  "c235": "c206",
+  "c236": "c207",
+  "c238": "c208",
+  "c240": "c228",
+  "c241": "c229",
+  "c242": "c230",
+  "c243": "c231",
+  "c244": "c232",
+  "c245": "c233",
+  "c246": "c234",
+  "c247": "c235",
+  "c248": "c236",
+  "c249": "c237",
+  "c251": "c239",
+  "c252": "c240",
+  "c253": "c241",
+  "c254": "c242",
+  "c255": "c243",
+  "c256": "c244",
+  "c250": "c238",
+  "c261": "c248",
+  "c262": "c249",
+  "c263": "c250",
+  "c264": "c251",
+  "c265": "c252",
+  "c268": "c263",
+  "c269": "c264",
+  "c270": "c265",
+  "c271": "c266",
+  "c272": "c267",
+  "c273": "c268",
+  "c274": "c269",
+  "c275": "c270",
+  "c276": "c271",
+  "c277": "c272",
+  "c278": "c273",
+  "c279": "c274",
+  "c280": "c275",
+  "c281": "c276",
+  "c287": "c289",
+  "c288": "c290",
+  "c289": "c291",
+  "c290": "c292",
+  "c291": "c293",
+  "c2116": "c2109",
+  "c2117": "c2110",
+  "c2118": "c2111",
+  "c2119": "c2112",
+  "c2120": "c2113",
+  "c2147": "c2168",
+  "c2148": "c2169",
+  "c2149": "c2170",
+  "c410": "c422",
+  "c477": "c4131",
+  "c480": "c4134",
+  "c485": "c4141",
+  "c623": "c516",
+  "c632": "c522",
+  "c634": "c524",
+  "c636": "c525",
+  "c637": "c526",
+  "c638": "c527",
+  "c640": "c528",
+  "c641": "c529",
+  "c967": "c890",
+  "c9gcold1": "c8gcold1",
+  "c9gcold2": "c8gcold2",
+  "c9gcold3": "c8gcold3",
+  "c9gtease1": "c8gtease1",
+  "c9gtease2": "c8gtease2",
+  "c9gtease3": "c8gtease3",
+  "c9gflirt1": "c8gflirt1",
+  "c9gflirt2": "c8gflirt2",
+  "c9gflirt3": "c8gflirt3",
+  "c9gate": "c8gate"
+ },
+ "stale_tx_vs_last_record": [
+  {
+   "id": "p16",
+   "batch": "v11",
+   "recorded_tx": "拍醒你，够不够？",
+   "current_tx": "4800，还配背锅？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p17",
+   "batch": "v11",
+   "recorded_tx": "4800，还配背锅？",
+   "current_tx": "你什么意思？",
+   "sp": "老板"
+  },
+  {
+   "id": "p18",
+   "batch": "v11",
+   "recorded_tx": "你什么意思？",
+   "current_tx": "意思就是，不干了。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p26",
+   "batch": "v11",
+   "recorded_tx": "这、这是P的图吧？",
+   "current_tx": "顺便，看看我的余额。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p27",
+   "batch": "v11",
+   "recorded_tx": "银行短信，念给你听？",
+   "current_tx": "投屏亮起：余额 5,000,000,000 元。",
+   "sp": ""
+  },
+  {
+   "id": "p28",
+   "batch": "v11",
+   "recorded_tx": "到账提醒一条接一条弹出。",
+   "current_tx": "会议室，死一样的安静。",
+   "sp": ""
+  },
+  {
+   "id": "p29",
+   "batch": "v11",
+   "recorded_tx": "刚才点名的人，腿先软了。",
+   "current_tx": "这、这是P的图吧？",
+   "sp": "老板"
+  },
+  {
+   "id": "p30",
+   "batch": "v11",
+   "recorded_tx": "韦碣哥，先坐下说。",
+   "current_tx": "银行短信，念给你听？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p31",
+   "batch": "v11",
+   "recorded_tx": "刚才还叫我背锅的。",
+   "current_tx": "到账提醒一条接一条弹出。",
+   "sp": ""
+  },
+  {
+   "id": "p32",
+   "batch": "v11",
+   "recorded_tx": "升职！工资翻十倍！",
+   "current_tx": "刚才点名的人，腿先软了。",
+   "sp": ""
+  },
+  {
+   "id": "p33",
+   "batch": "v11",
+   "recorded_tx": "四万八，侮辱谁呢？",
+   "current_tx": "韦碣哥，先坐下说。",
+   "sp": "老板"
+  },
+  {
+   "id": "p34",
+   "batch": "v11",
+   "recorded_tx": "辞职台词，怎么说最爽？",
+   "current_tx": "刚才还叫我背锅的。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p35",
+   "batch": "v11",
+   "recorded_tx": "工牌还你，人我带走。",
+   "current_tx": "升职！工资翻十倍！",
+   "sp": "老板"
+  },
+  {
+   "id": "p36",
+   "batch": "v11",
+   "recorded_tx": "韦碣哥，别冲动啊！",
+   "current_tx": "四万八，侮辱谁呢？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p40",
+   "batch": "v11",
+   "recorded_tx": "庆祝我，脱离苦海。",
+   "current_tx": "韦碣哥，别冲动啊！",
+   "sp": "老板"
+  },
+  {
+   "id": "p53",
+   "batch": "v11",
+   "recorded_tx": "少装，我拎啤酒过去。",
+   "current_tx": "辞职生效。自由到账。",
+   "sp": ""
+  },
+  {
+   "id": "p37",
+   "batch": "v11",
+   "recorded_tx": "冲动三年了，够了。",
+   "current_tx": "辞职台词，怎么说最爽？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p54",
+   "batch": "v11",
+   "recorded_tx": "半小时后，门被拍得山响。",
+   "current_tx": "他走出大楼，阳光正好。",
+   "sp": ""
+  },
+  {
+   "id": "p55",
+   "batch": "v11",
+   "recorded_tx": "啤酒泡面，先吃饱再哭。",
+   "current_tx": "先睡三天，再说别的。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p66",
+   "batch": "v11",
+   "recorded_tx": "泡面加个蛋，奢侈吗？",
+   "current_tx": "喂！听说你辞职了？",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p67",
+   "batch": "v11",
+   "recorded_tx": "蛋我请，管够！",
+   "current_tx": "消息比我本人还快。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p68",
+   "batch": "v11",
+   "recorded_tx": "行，明天我请你大的。",
+   "current_tx": "失业别硬撑，我懂。",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p69",
+   "batch": "v11",
+   "recorded_tx": "五十亿？你藏了三年？",
+   "current_tx": "大炮，我真有钱。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p70",
+   "batch": "v11",
+   "recorded_tx": "小声点，我想躺平。",
+   "current_tx": "少装，我拎啤酒过去。",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p71",
+   "batch": "v11",
+   "recorded_tx": "我兄弟，是个神。",
+   "current_tx": "半小时后，门被拍得山响。",
+   "sp": ""
+  },
+  {
+   "id": "p72",
+   "batch": "v11",
+   "recorded_tx": "火锅翻滚，毛肚自由了。",
+   "current_tx": "啤酒泡面，先吃饱再哭。",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p73",
+   "batch": "v11",
+   "recorded_tx": "以前加班到半夜啊。",
+   "current_tx": "谁哭了？我笑还来不及。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p74",
+   "batch": "v11",
+   "recorded_tx": "以后，半夜只有游戏。",
+   "current_tx": "房租我先给你垫上。",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p75",
+   "batch": "v11",
+   "recorded_tx": "回家开黑，连胜到凌晨。",
+   "current_tx": "你这兄弟，没白交。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p80",
+   "batch": "v11",
+   "recorded_tx": "刚下单，明天到货。",
+   "current_tx": "我兄弟，是个神。",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p89",
+   "batch": "v11",
+   "recorded_tx": "4800的人，也敢辞职？",
+   "current_tx": "五十亿？你藏了三年？",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p76",
+   "batch": "v11",
+   "recorded_tx": "你躺平，我带你飞。",
+   "current_tx": "死党以为你失业，怎么摊牌？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p90",
+   "batch": "v11",
+   "recorded_tx": "几个同事，还点了赞。",
+   "current_tx": "五十亿？你藏了三年？",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p91",
+   "batch": "v11",
+   "recorded_tx": "他还敢嘲讽你？",
+   "current_tx": "小声点，我想躺平。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p92",
+   "batch": "v11",
+   "recorded_tx": "让他再多蹦一天。",
+   "current_tx": "火锅翻滚，毛肚自由了。",
+   "sp": ""
+  },
+  {
+   "id": "p93",
+   "batch": "v11",
+   "recorded_tx": "你有后手？说来听听。",
+   "current_tx": "以前加班到半夜啊。",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p94",
+   "batch": "v11",
+   "recorded_tx": "躺平之前，先清资产。",
+   "current_tx": "以后，半夜只有游戏。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p97",
+   "batch": "v11",
+   "recorded_tx": "股份占比，比想象中高。",
+   "current_tx": "回家开黑，连胜到凌晨。",
+   "sp": ""
+  },
+  {
+   "id": "p98",
+   "batch": "v11",
+   "recorded_tx": "你还是股东？！",
+   "current_tx": "你躺平，我带你飞。",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p99",
+   "batch": "v11",
+   "recorded_tx": "房产基金，列了三页。",
+   "current_tx": "你先别送人头就行。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p100",
+   "batch": "v11",
+   "recorded_tx": "三页？你管这叫躺平？",
+   "current_tx": "五连胜。快乐翻倍。",
+   "sp": ""
+  },
+  {
+   "id": "p101",
+   "batch": "v11",
+   "recorded_tx": "躺着数，才不累。",
+   "current_tx": "这按摩椅，啥时候买的？",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p102",
+   "batch": "v11",
+   "recorded_tx": "公司就叫，躺平资本。",
+   "current_tx": "刚下单，明天到货。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p103",
+   "batch": "v11",
+   "recorded_tx": "主营业务是睡觉？",
+   "current_tx": "这叫失业生活？",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p104",
+   "batch": "v11",
+   "recorded_tx": "对，睡醒再赚钱。",
+   "current_tx": "酒店套房订好了，周末去。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p105",
+   "batch": "v11",
+   "recorded_tx": "资产清单，越查越厚。",
+   "current_tx": "五星？两间房？",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p106",
+   "batch": "v11",
+   "recorded_tx": "这清单，比我命还长。",
+   "current_tx": "兄弟局，必须排面。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p107",
+   "batch": "v11",
+   "recorded_tx": "慢慢看，不着急。",
+   "current_tx": "朋友圈弹出一条阴阳怪气。",
+   "sp": ""
+  },
+  {
+   "id": "p110",
+   "batch": "v11",
+   "recorded_tx": "先从前公司，查起。",
+   "current_tx": "让他再多蹦一天。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p111",
+   "batch": "v11",
+   "recorded_tx": "你要回去报仇？",
+   "current_tx": "你有后手？说来听听。",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p112",
+   "batch": "v11",
+   "recorded_tx": "不报仇，清账而已。",
+   "current_tx": "躺平之前，先清资产。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p113",
+   "batch": "v11",
+   "recorded_tx": "深夜，手机突然震动。",
+   "current_tx": "资产清单，越查越厚。",
+   "sp": ""
+  },
+  {
+   "id": "p114",
+   "batch": "v11",
+   "recorded_tx": "谁半夜发短信？",
+   "current_tx": "这清单，比我命还长。",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p115",
+   "batch": "v11",
+   "recorded_tx": "短信：收购方沈清晏，明日交割。",
+   "current_tx": "股份、房产、基金，全在。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p116",
+   "batch": "v11",
+   "recorded_tx": "收购我前公司的人？",
+   "current_tx": "先从前公司，查起。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p117",
+   "batch": "v11",
+   "recorded_tx": "新老板要来了啊。",
+   "current_tx": "你要回去报仇？",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "p118",
+   "batch": "v11",
+   "recorded_tx": "有意思，明天去看看。",
+   "current_tx": "不报仇，清账而已。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p119",
+   "batch": "v11",
+   "recorded_tx": "明日交割，准时到场。",
+   "current_tx": "深夜，手机突然震动。",
+   "sp": ""
+  },
+  {
+   "id": "p120",
+   "batch": "v11",
+   "recorded_tx": "先睡个懒觉，再说。",
+   "current_tx": "谁半夜发短信？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "p121",
+   "batch": "v11",
+   "recorded_tx": "他关灯躺平，故事才刚开始。",
+   "current_tx": "短信：收购方沈清晏，明日交割。",
+   "sp": ""
+  },
+  {
+   "id": "c110",
+   "batch": "v11",
+   "recorded_tx": "她未婚夫，陆天骄。",
+   "current_tx": "4800的人，也配谈判？",
+   "sp": "陆天骄"
+  },
+  {
+   "id": "c111",
+   "batch": "v11",
+   "recorded_tx": "还不是。别乱说。",
+   "current_tx": "你又是谁？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c112",
+   "batch": "v11",
+   "recorded_tx": "一句话，未婚夫当场没面子。",
+   "current_tx": "她未婚夫，陆天骄。",
+   "sp": "陆天骄"
+  },
+  {
+   "id": "c113",
+   "batch": "v11",
+   "recorded_tx": "陆天骄拱火，怎么回？",
+   "current_tx": "还不是。别乱说。",
+   "sp": "沈清晏"
+  },
+  {
+   "id": "c114",
+   "batch": "v11",
+   "recorded_tx": "沈总，里面谈吧。",
+   "current_tx": "一句话，未婚夫当场没面子。",
+   "sp": ""
+  },
+  {
+   "id": "c117",
+   "batch": "v11",
+   "recorded_tx": "未婚夫，还带还不是？",
+   "current_tx": "你敢无视我？",
+   "sp": "陆天骄"
+  },
+  {
+   "id": "c125",
+   "batch": "v11",
+   "recorded_tx": "三年竞业，也太狠了。",
+   "current_tx": "你们当我不存在？",
+   "sp": "陆天骄"
+  },
+  {
+   "id": "c115",
+   "batch": "v11",
+   "recorded_tx": "你敢无视我？",
+   "current_tx": "陆天骄拱火，怎么回？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c126",
+   "batch": "v11",
+   "recorded_tx": "可以谈，说条件。",
+   "current_tx": "会议室，合同堆成小山。",
+   "sp": ""
+  },
+  {
+   "id": "c128",
+   "batch": "v11",
+   "recorded_tx": "这条，是个坑吧？",
+   "current_tx": "三年竞业，也太狠了。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c130",
+   "batch": "v11",
+   "recorded_tx": "你看出来了？",
+   "current_tx": "他懂什么合同？",
+   "sp": "陆天骄"
+  },
+  {
+   "id": "c131",
+   "batch": "v11",
+   "recorded_tx": "前公司老套路了。",
+   "current_tx": "这条，是个坑吧？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c132",
+   "batch": "v11",
+   "recorded_tx": "合同当场，重新修订。",
+   "current_tx": "她抬眼，第一次认真看他。",
+   "sp": ""
+  },
+  {
+   "id": "c134",
+   "batch": "v11",
+   "recorded_tx": "啊？什么车祸？",
+   "current_tx": "前公司老套路了。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c136",
+   "batch": "v11",
+   "recorded_tx": "认错人了，我大众脸。",
+   "current_tx": "合同当场，重新修订。",
+   "sp": ""
+  },
+  {
+   "id": "c138",
+   "batch": "v11",
+   "recorded_tx": "我这嗓子，批发款的。",
+   "current_tx": "我是顾问，价钱另算。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c140",
+   "batch": "v11",
+   "recorded_tx": "她认出恩人，怎么装？",
+   "current_tx": "他这是坐地起价！",
+   "sp": "陆天骄"
+  },
+  {
+   "id": "c141",
+   "batch": "v11",
+   "recorded_tx": "沈总，谈合同吧。",
+   "current_tx": "要不你来核账？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c142",
+   "batch": "v11",
+   "recorded_tx": "好，先谈合同。",
+   "current_tx": "我、我还有事。",
+   "sp": "陆天骄"
+  },
+  {
+   "id": "c143",
+   "batch": "v11",
+   "recorded_tx": "她在本子上，记了一笔。",
+   "current_tx": "陆天骄，你先出去。",
+   "sp": "沈清晏"
+  },
+  {
+   "id": "c144",
+   "batch": "v11",
+   "recorded_tx": "救人那种事，我常做。",
+   "current_tx": "你就这么护着他？",
+   "sp": "陆天骄"
+  },
+  {
+   "id": "c150",
+   "batch": "v11",
+   "recorded_tx": "交割周，正式开始。",
+   "current_tx": "顺路而已。",
+   "sp": "沈清晏"
+  },
+  {
+   "id": "c151",
+   "batch": "v11",
+   "recorded_tx": "这一周，陪我核账。",
+   "current_tx": "豆浆，喝一口？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c156",
+   "batch": "v11",
+   "recorded_tx": "我、我还有事。",
+   "current_tx": "这里，少了三百万。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c157",
+   "batch": "v11",
+   "recorded_tx": "陆天骄，你先出去。",
+   "current_tx": "查，一查到底。",
+   "sp": "沈清晏"
+  },
+  {
+   "id": "c158",
+   "batch": "v11",
+   "recorded_tx": "你就这么护着他？",
+   "current_tx": "误会！都是误会啊！",
+   "sp": "老板"
+  },
+  {
+   "id": "c159",
+   "batch": "v11",
+   "recorded_tx": "公事公办，别闹。",
+   "current_tx": "我背的锅，账都在这。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c160",
+   "batch": "v11",
+   "recorded_tx": "账目里，藏着大漏洞。",
+   "current_tx": "向章先生，道歉。",
+   "sp": "沈清晏"
+  },
+  {
+   "id": "c161",
+   "batch": "v11",
+   "recorded_tx": "这里，少了三百万。",
+   "current_tx": "章哥，我对不起你！",
+   "sp": "老板"
+  },
+  {
+   "id": "c162",
+   "batch": "v11",
+   "recorded_tx": "查，一查到底。",
+   "current_tx": "听见了，退下吧。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c1126",
+   "batch": "v11",
+   "recorded_tx": "家族需要，你懂的。",
+   "current_tx": "你到底，是谁？",
+   "sp": "沈清晏"
+  },
+  {
+   "id": "c1159",
+   "batch": "v11",
+   "recorded_tx": "没人见过我这样。",
+   "current_tx": "五十亿，需要行业？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c1166",
+   "batch": "v11",
+   "recorded_tx": "好奇，早已悄悄变了味。",
+   "current_tx": "散场时，她对着单车发呆。",
+   "sp": ""
+  },
+  {
+   "id": "c1168",
+   "batch": "v11",
+   "recorded_tx": "慢慢查，不急。",
+   "current_tx": "扫码啊，沈总。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c1170",
+   "batch": "v11",
+   "recorded_tx": "看心情，也看你。",
+   "current_tx": "上来，我教你骑。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c1171",
+   "batch": "v11",
+   "recorded_tx": "她记住他了，这才刚开始。",
+   "current_tx": "裙子，不太方便。",
+   "sp": "沈清晏"
+  },
+  {
+   "id": "c207",
+   "batch": "v11",
+   "recorded_tx": "……地址发我。",
+   "current_tx": "章韦碣？真是你啊！",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c208",
+   "batch": "v11",
+   "recorded_tx": "沙发说，它批准了。",
+   "current_tx": "小棠，好久不见。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c209",
+   "batch": "v11",
+   "recorded_tx": "手机震了，沈清晏的短信。",
+   "current_tx": "八年了，你一点没变。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c213",
+   "batch": "v11",
+   "recorded_tx": "穿帅点，别穿拖鞋！",
+   "current_tx": "那叫……童年阴影。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c214",
+   "batch": "v11",
+   "recorded_tx": "我这叫松弛感穿搭。",
+   "current_tx": "谁让你偷吃我的糖。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c215",
+   "batch": "v11",
+   "recorded_tx": "老街口，茶香飘出半条巷。",
+   "current_tx": "你练字，我挨罚站。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c216",
+   "batch": "v11",
+   "recorded_tx": "章韦碣？真是你啊！",
+   "current_tx": "少贫，脸都红了。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c217",
+   "batch": "v11",
+   "recorded_tx": "小棠，好久不见。",
+   "current_tx": "你变了，更好看了。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c222",
+   "batch": "v11",
+   "recorded_tx": "这是我攒钱开的茶馆。",
+   "current_tx": "招牌字，是你写的？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c223",
+   "batch": "v11",
+   "recorded_tx": "招牌字，是你写的？",
+   "current_tx": "嗯，写了整整三天。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c224",
+   "batch": "v11",
+   "recorded_tx": "嗯，写了整整三天。",
+   "current_tx": "这是我攒钱开的茶馆。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c227",
+   "batch": "v11",
+   "recorded_tx": "谁让你偷吃我的糖。",
+   "current_tx": "茶香清冽，回甘绵长。",
+   "sp": ""
+  },
+  {
+   "id": "c228",
+   "batch": "v11",
+   "recorded_tx": "哟，这不是章韦碣吗？",
+   "current_tx": "好喝，像小时候的味道。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c229",
+   "batch": "v11",
+   "recorded_tx": "一般，年薪八十个。",
+   "current_tx": "你还记得那个味道？",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c230",
+   "batch": "v11",
+   "recorded_tx": "听说你辞职了？月薪四千八？",
+   "current_tx": "你偷茶被罚站那次。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c231",
+   "batch": "v11",
+   "recorded_tx": "没工作还来聚会，装什么？",
+   "current_tx": "我陪你站的，忘了？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c232",
+   "batch": "v11",
+   "recorded_tx": "赵天豪，说话放尊重点。",
+   "current_tx": "没忘……一直没忘。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c233",
+   "batch": "v11",
+   "recorded_tx": "关心就闭嘴，茶凉了。",
+   "current_tx": "老章！今晚同学聚会！",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "c234",
+   "batch": "v11",
+   "recorded_tx": "她真以为我落魄了。",
+   "current_tx": "不去，沙发离不开我。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c235",
+   "batch": "v11",
+   "recorded_tx": "韦碣，没事，慢慢找工作。",
+   "current_tx": "唐小棠组织的，你真不去？",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "c236",
+   "batch": "v11",
+   "recorded_tx": "茶馆缺人，你随时来。",
+   "current_tx": "……地址发我。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c238",
+   "batch": "v11",
+   "recorded_tx": "赵天豪还在阴阳怪气，你怎么回？",
+   "current_tx": "沙发说，它批准了。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c240",
+   "batch": "v11",
+   "recorded_tx": "你……你装什么淡定？",
+   "current_tx": "哟，这不是章韦碣吗？",
+   "sp": "赵天豪"
+  },
+  {
+   "id": "c241",
+   "batch": "v11",
+   "recorded_tx": "还是你沉得住气。",
+   "current_tx": "一般，年薪八十个。",
+   "sp": "赵天豪"
+  },
+  {
+   "id": "c242",
+   "batch": "v11",
+   "recorded_tx": "四千八的快乐，你不懂。",
+   "current_tx": "听说你辞职了？月薪四千八？",
+   "sp": "赵天豪"
+  },
+  {
+   "id": "c243",
+   "batch": "v11",
+   "recorded_tx": "哈哈哈，杀人诛心！",
+   "current_tx": "没工作还来聚会，装什么？",
+   "sp": "赵天豪"
+  },
+  {
+   "id": "c244",
+   "batch": "v11",
+   "recorded_tx": "你这张嘴，还是损。",
+   "current_tx": "赵天豪，说话放尊重点。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c245",
+   "batch": "v11",
+   "recorded_tx": "我来，只为见小棠。",
+   "current_tx": "关心就闭嘴，茶凉了。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c246",
+   "batch": "v11",
+   "recorded_tx": "你、你瞎说什么呢！",
+   "current_tx": "她真以为我落魄了。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c247",
+   "batch": "v11",
+   "recorded_tx": "哼，穷还学人撩妹。",
+   "current_tx": "韦碣，没事，慢慢找工作。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c248",
+   "batch": "v11",
+   "recorded_tx": "来，敬章总一杯白的！",
+   "current_tx": "茶馆缺人，你随时来。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c249",
+   "batch": "v11",
+   "recorded_tx": "不喝，就是不给面子。",
+   "current_tx": "包吃包住吗，老板？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c251",
+   "batch": "v11",
+   "recorded_tx": "这杯我替他喝。",
+   "current_tx": "茶不错，再来一杯。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c252",
+   "batch": "v11",
+   "recorded_tx": "小棠，放下。",
+   "current_tx": "你……你装什么淡定？",
+   "sp": "赵天豪"
+  },
+  {
+   "id": "c253",
+   "batch": "v11",
+   "recorded_tx": "唐小棠要替你挡酒，你怎么办？",
+   "current_tx": "还是你沉得住气。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c254",
+   "batch": "v11",
+   "recorded_tx": "以茶代酒，养生局。",
+   "current_tx": "四千八的快乐，你不懂。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c255",
+   "batch": "v11",
+   "recorded_tx": "你这是耍赖啊！",
+   "current_tx": "哈哈哈，杀人诛心！",
+   "sp": "陈大炮"
+  },
+  {
+   "id": "c256",
+   "batch": "v11",
+   "recorded_tx": "聪明，还是老样子。",
+   "current_tx": "你这张嘴，还是损。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c250",
+   "batch": "v11",
+   "recorded_tx": "够了，聚会不是灌酒局。",
+   "current_tx": "赵天豪还在阴阳怪气，你怎么回？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c261",
+   "batch": "v11",
+   "recorded_tx": "他一口闷完，面不改色。",
+   "current_tx": "来，敬章总一杯白的！",
+   "sp": "赵天豪"
+  },
+  {
+   "id": "c262",
+   "batch": "v11",
+   "recorded_tx": "谁、谁是你女人啊……",
+   "current_tx": "不喝，就是不给面子。",
+   "sp": "赵天豪"
+  },
+  {
+   "id": "c263",
+   "batch": "v11",
+   "recorded_tx": "酒过三巡，账单来了。",
+   "current_tx": "够了，聚会不是灌酒局。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c264",
+   "batch": "v11",
+   "recorded_tx": "这顿我请，谁也别抢。",
+   "current_tx": "这杯我替他喝。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c265",
+   "batch": "v11",
+   "recorded_tx": "服务员递上账单：八千六。",
+   "current_tx": "小棠，放下。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c268",
+   "batch": "v11",
+   "recorded_tx": "那……大家 AA 吧？",
+   "current_tx": "酒过三巡，账单来了。",
+   "sp": ""
+  },
+  {
+   "id": "c269",
+   "batch": "v11",
+   "recorded_tx": "记我账上，刷卡。",
+   "current_tx": "这顿我请，谁也别抢。",
+   "sp": "赵天豪"
+  },
+  {
+   "id": "c270",
+   "batch": "v11",
+   "recorded_tx": "滴——付款成功，八千六。",
+   "current_tx": "服务员递上账单：八千六。",
+   "sp": ""
+  },
+  {
+   "id": "c271",
+   "batch": "v11",
+   "recorded_tx": "你不是月薪四千八吗？！",
+   "current_tx": "八、八千六？茶这么贵？",
+   "sp": "赵天豪"
+  },
+  {
+   "id": "c272",
+   "batch": "v11",
+   "recorded_tx": "花呗分期，快乐无价。",
+   "current_tx": "你们点的是镇店老茶。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c273",
+   "batch": "v11",
+   "recorded_tx": "韦碣，你疯啦？",
+   "current_tx": "那……大家 AA 吧？",
+   "sp": "赵天豪"
+  },
+  {
+   "id": "c274",
+   "batch": "v11",
+   "recorded_tx": "你的店，不能让你亏。",
+   "current_tx": "记我账上，刷卡。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c275",
+   "batch": "v11",
+   "recorded_tx": "转我一杯茶就行。",
+   "current_tx": "滴——付款成功，八千六。",
+   "sp": ""
+  },
+  {
+   "id": "c276",
+   "batch": "v11",
+   "recorded_tx": "我、我去个洗手间。",
+   "current_tx": "你不是月薪四千八吗？！",
+   "sp": "赵天豪"
+  },
+  {
+   "id": "c277",
+   "batch": "v11",
+   "recorded_tx": "当晚，唐小棠发来微信。",
+   "current_tx": "花呗分期，快乐无价。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c278",
+   "batch": "v11",
+   "recorded_tx": "第二天，他准时来讨债。",
+   "current_tx": "韦碣，你疯啦？",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c279",
+   "batch": "v11",
+   "recorded_tx": "喏，新茶，第一杯给你。",
+   "current_tx": "你的店，不能让你亏。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c280",
+   "batch": "v11",
+   "recorded_tx": "茶香清冽，回甘绵长。",
+   "current_tx": "转我一杯茶就行。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c281",
+   "batch": "v11",
+   "recorded_tx": "好喝，像小时候的味道。",
+   "current_tx": "我、我去个洗手间。",
+   "sp": "赵天豪"
+  },
+  {
+   "id": "c287",
+   "batch": "v11",
+   "recorded_tx": "陈大炮，吃你的包子。",
+   "current_tx": "这家糖水，我从小吃到大。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c288",
+   "batch": "v11",
+   "recorded_tx": "午后，老街逛吃小分队。",
+   "current_tx": "老板，两碗，多加芋圆。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c289",
+   "batch": "v11",
+   "recorded_tx": "这家糖水，我从小吃到大。",
+   "current_tx": "你还记得我爱吃芋圆？",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c290",
+   "batch": "v11",
+   "recorded_tx": "老板，两碗，多加芋圆。",
+   "current_tx": "你的事，我都记得。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c291",
+   "batch": "v11",
+   "recorded_tx": "你还记得我爱吃芋圆？",
+   "current_tx": "少来，吃你的糖水。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c2116",
+   "batch": "v11",
+   "recorded_tx": "走这么急，怕我啊？",
+   "current_tx": "傍晚，茶馆打烊前。",
+   "sp": ""
+  },
+  {
+   "id": "c2117",
+   "batch": "v11",
+   "recorded_tx": "她望着门口，站了很久。",
+   "current_tx": "还记得我们的约定吗？",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c2118",
+   "batch": "v11",
+   "recorded_tx": "留我喝茶，还是留我过夜？",
+   "current_tx": "长大开店，你当老板。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c2119",
+   "batch": "v11",
+   "recorded_tx": "喝茶！想什么呢你！",
+   "current_tx": "你当……免费打工的。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c2120",
+   "batch": "v11",
+   "recorded_tx": "脸红了，答案有了。",
+   "current_tx": "不许反悔，听见没？",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c2147",
+   "batch": "v11",
+   "recorded_tx": "附赠你？倒贴都不要！",
+   "current_tx": "老街的灯，一盏盏亮起。",
+   "sp": ""
+  },
+  {
+   "id": "c2148",
+   "batch": "v11",
+   "recorded_tx": "嘴上不要，合同签了。",
+   "current_tx": "明天见，章韦碣。",
+   "sp": "唐小棠"
+  },
+  {
+   "id": "c2149",
+   "batch": "v11",
+   "recorded_tx": "这条老街，送你守着。",
+   "current_tx": "明天见，小棠。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c410",
+   "batch": "v11",
+   "recorded_tx": "裤衩我多。走，去律所。",
+   "current_tx": "章先生，请坐。只谈案子。",
+   "sp": "顾令仪"
+  },
+  {
+   "id": "c477",
+   "batch": "v11",
+   "recorded_tx": "叮！顾令仪已添加你为好友。",
+   "current_tx": "心理战。条款没禁止。",
+   "sp": "顾令仪"
+  },
+  {
+   "id": "c480",
+   "batch": "v11",
+   "recorded_tx": "挺好。不用猜，不用哄。",
+   "current_tx": "一块？！你耍我呢？！",
+   "sp": "陆天骄"
+  },
+  {
+   "id": "c485",
+   "batch": "v11",
+   "recorded_tx": "吧唧？什么吧唧？",
+   "current_tx": "一个亿？！你哪来的钱？！",
+   "sp": "陆天骄"
+  },
+  {
+   "id": "c623",
+   "batch": "v11",
+   "recorded_tx": "八十万？！你月薪才四千八！",
+   "current_tx": "姜星遥，顶流歌手，巡演在即。",
+   "sp": ""
+  },
+  {
+   "id": "c632",
+   "batch": "v11",
+   "recorded_tx": "我就是看不顺眼，顺手而已。",
+   "current_tx": "披上，帽子太显眼了。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c634",
+   "batch": "v11",
+   "recorded_tx": "别哭了，镜头还开着呢。",
+   "current_tx": "她把外套裹得严严实实。",
+   "sp": ""
+  },
+  {
+   "id": "c636",
+   "batch": "v11",
+   "recorded_tx": "弹幕说榜一高冷，人设稳了。",
+   "current_tx": "借座收费，一首歌起。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c637",
+   "batch": "v11",
+   "recorded_tx": "再哭妆花了，粉丝全跑光。",
+   "current_tx": "你抢劫啊，章韦碣！",
+   "sp": "姜星遥"
+  },
+  {
+   "id": "c638",
+   "batch": "v11",
+   "recorded_tx": "讨厌！你就会气我是不是？",
+   "current_tx": "你居然知道我名字？",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c640",
+   "batch": "v11",
+   "recorded_tx": "礼物只刷给你，别人没有。",
+   "current_tx": "坐近点，帘子挡得住。",
+   "sp": "章韦碣"
+  },
+  {
+   "id": "c641",
+   "batch": "v11",
+   "recorded_tx": "你别乱说，直播间全听见了！",
+   "current_tx": "你、你别靠太近！",
+   "sp": "姜星遥"
+  }
+ ],
+ "sp_mismatch_vs_last_record": [
+  {
+   "id": "p17",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "老板"
+  },
+  {
+   "id": "p18",
+   "batch": "v11",
+   "recorded_sp": "老板",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "p26",
+   "batch": "v11",
+   "recorded_sp": "老板",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "p27",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": ""
+  },
+  {
+   "id": "p29",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "老板"
+  },
+  {
+   "id": "p30",
+   "batch": "v11",
+   "recorded_sp": "老板",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "p31",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": ""
+  },
+  {
+   "id": "p32",
+   "batch": "v11",
+   "recorded_sp": "老板",
+   "current_sp": ""
+  },
+  {
+   "id": "p33",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "老板"
+  },
+  {
+   "id": "p35",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "老板"
+  },
+  {
+   "id": "p36",
+   "batch": "v11",
+   "recorded_sp": "老板",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "p40",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "老板"
+  },
+  {
+   "id": "p53",
+   "batch": "v11",
+   "recorded_sp": "陈大炮",
+   "current_sp": ""
+  },
+  {
+   "id": "p55",
+   "batch": "v11",
+   "recorded_sp": "陈大炮",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "p66",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "陈大炮"
+  },
+  {
+   "id": "p67",
+   "batch": "v11",
+   "recorded_sp": "陈大炮",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "p68",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "陈大炮"
+  },
+  {
+   "id": "p69",
+   "batch": "v11",
+   "recorded_sp": "陈大炮",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "p70",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "陈大炮"
+  },
+  {
+   "id": "p71",
+   "batch": "v11",
+   "recorded_sp": "陈大炮",
+   "current_sp": ""
+  },
+  {
+   "id": "p72",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "陈大炮"
+  },
+  {
+   "id": "p73",
+   "batch": "v11",
+   "recorded_sp": "陈大炮",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "p74",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "陈大炮"
+  },
+  {
+   "id": "p75",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "p80",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "陈大炮"
+  },
+  {
+   "id": "p89",
+   "batch": "v11",
+   "recorded_sp": "老板",
+   "current_sp": "陈大炮"
+  },
+  {
+   "id": "p76",
+   "batch": "v11",
+   "recorded_sp": "陈大炮",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "p90",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "陈大炮"
+  },
+  {
+   "id": "p91",
+   "batch": "v11",
+   "recorded_sp": "陈大炮",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "p92",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": ""
+  },
+  {
+   "id": "p99",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "p100",
+   "batch": "v11",
+   "recorded_sp": "陈大炮",
+   "current_sp": ""
+  },
+  {
+   "id": "p101",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "陈大炮"
+  },
+  {
+   "id": "p105",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "陈大炮"
+  },
+  {
+   "id": "p106",
+   "batch": "v11",
+   "recorded_sp": "陈大炮",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "p107",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": ""
+  },
+  {
+   "id": "p114",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "陈大炮"
+  },
+  {
+   "id": "p115",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c111",
+   "batch": "v11",
+   "recorded_sp": "沈清晏",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c112",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "陆天骄"
+  },
+  {
+   "id": "c113",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "沈清晏"
+  },
+  {
+   "id": "c114",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": ""
+  },
+  {
+   "id": "c117",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "陆天骄"
+  },
+  {
+   "id": "c125",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "陆天骄"
+  },
+  {
+   "id": "c115",
+   "batch": "v11",
+   "recorded_sp": "陆天骄",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c126",
+   "batch": "v11",
+   "recorded_sp": "沈清晏",
+   "current_sp": ""
+  },
+  {
+   "id": "c130",
+   "batch": "v11",
+   "recorded_sp": "沈清晏",
+   "current_sp": "陆天骄"
+  },
+  {
+   "id": "c136",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": ""
+  },
+  {
+   "id": "c140",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "陆天骄"
+  },
+  {
+   "id": "c142",
+   "batch": "v11",
+   "recorded_sp": "沈清晏",
+   "current_sp": "陆天骄"
+  },
+  {
+   "id": "c143",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "沈清晏"
+  },
+  {
+   "id": "c144",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "陆天骄"
+  },
+  {
+   "id": "c150",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "沈清晏"
+  },
+  {
+   "id": "c151",
+   "batch": "v11",
+   "recorded_sp": "沈清晏",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c156",
+   "batch": "v11",
+   "recorded_sp": "陆天骄",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c158",
+   "batch": "v11",
+   "recorded_sp": "陆天骄",
+   "current_sp": "老板"
+  },
+  {
+   "id": "c159",
+   "batch": "v11",
+   "recorded_sp": "沈清晏",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c160",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "沈清晏"
+  },
+  {
+   "id": "c161",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "老板"
+  },
+  {
+   "id": "c162",
+   "batch": "v11",
+   "recorded_sp": "沈清晏",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c1126",
+   "batch": "v11",
+   "recorded_sp": "陆天骄",
+   "current_sp": "沈清晏"
+  },
+  {
+   "id": "c1159",
+   "batch": "v11",
+   "recorded_sp": "沈清晏",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c1171",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "沈清晏"
+  },
+  {
+   "id": "c207",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c209",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c213",
+   "batch": "v11",
+   "recorded_sp": "陈大炮",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c214",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c215",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c222",
+   "batch": "v11",
+   "recorded_sp": "唐小棠",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c223",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c227",
+   "batch": "v11",
+   "recorded_sp": "唐小棠",
+   "current_sp": ""
+  },
+  {
+   "id": "c228",
+   "batch": "v11",
+   "recorded_sp": "赵天豪",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c229",
+   "batch": "v11",
+   "recorded_sp": "赵天豪",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c230",
+   "batch": "v11",
+   "recorded_sp": "赵天豪",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c231",
+   "batch": "v11",
+   "recorded_sp": "赵天豪",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c233",
+   "batch": "v11",
+   "recorded_sp": "唐小棠",
+   "current_sp": "陈大炮"
+  },
+  {
+   "id": "c235",
+   "batch": "v11",
+   "recorded_sp": "唐小棠",
+   "current_sp": "陈大炮"
+  },
+  {
+   "id": "c236",
+   "batch": "v11",
+   "recorded_sp": "唐小棠",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c241",
+   "batch": "v11",
+   "recorded_sp": "唐小棠",
+   "current_sp": "赵天豪"
+  },
+  {
+   "id": "c242",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "赵天豪"
+  },
+  {
+   "id": "c243",
+   "batch": "v11",
+   "recorded_sp": "陈大炮",
+   "current_sp": "赵天豪"
+  },
+  {
+   "id": "c245",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c246",
+   "batch": "v11",
+   "recorded_sp": "唐小棠",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c247",
+   "batch": "v11",
+   "recorded_sp": "赵天豪",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c248",
+   "batch": "v11",
+   "recorded_sp": "赵天豪",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c249",
+   "batch": "v11",
+   "recorded_sp": "赵天豪",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c251",
+   "batch": "v11",
+   "recorded_sp": "唐小棠",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c252",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "赵天豪"
+  },
+  {
+   "id": "c253",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c255",
+   "batch": "v11",
+   "recorded_sp": "赵天豪",
+   "current_sp": "陈大炮"
+  },
+  {
+   "id": "c250",
+   "batch": "v11",
+   "recorded_sp": "唐小棠",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c261",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "赵天豪"
+  },
+  {
+   "id": "c262",
+   "batch": "v11",
+   "recorded_sp": "唐小棠",
+   "current_sp": "赵天豪"
+  },
+  {
+   "id": "c263",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c264",
+   "batch": "v11",
+   "recorded_sp": "赵天豪",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c265",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c268",
+   "batch": "v11",
+   "recorded_sp": "赵天豪",
+   "current_sp": ""
+  },
+  {
+   "id": "c269",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "赵天豪"
+  },
+  {
+   "id": "c272",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c273",
+   "batch": "v11",
+   "recorded_sp": "唐小棠",
+   "current_sp": "赵天豪"
+  },
+  {
+   "id": "c275",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": ""
+  },
+  {
+   "id": "c277",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c278",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c279",
+   "batch": "v11",
+   "recorded_sp": "唐小棠",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c280",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c281",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "赵天豪"
+  },
+  {
+   "id": "c288",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c2116",
+   "batch": "v11",
+   "recorded_sp": "唐小棠",
+   "current_sp": ""
+  },
+  {
+   "id": "c2117",
+   "batch": "v11",
+   "recorded_sp": "",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c2120",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c2147",
+   "batch": "v11",
+   "recorded_sp": "唐小棠",
+   "current_sp": ""
+  },
+  {
+   "id": "c2148",
+   "batch": "v11",
+   "recorded_sp": "陈大炮",
+   "current_sp": "唐小棠"
+  },
+  {
+   "id": "c410",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "顾令仪"
+  },
+  {
+   "id": "c477",
+   "batch": "v11",
+   "recorded_sp": "系统",
+   "current_sp": "顾令仪"
+  },
+  {
+   "id": "c480",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "陆天骄"
+  },
+  {
+   "id": "c485",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "陆天骄"
+  },
+  {
+   "id": "c623",
+   "batch": "v11",
+   "recorded_sp": "死党",
+   "current_sp": ""
+  },
+  {
+   "id": "c634",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": ""
+  },
+  {
+   "id": "c636",
+   "batch": "v11",
+   "recorded_sp": "死党",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c637",
+   "batch": "v11",
+   "recorded_sp": "章韦碣",
+   "current_sp": "姜星遥"
+  },
+  {
+   "id": "c638",
+   "batch": "v11",
+   "recorded_sp": "苏小满",
+   "current_sp": "章韦碣"
+  },
+  {
+   "id": "c641",
+   "batch": "v11",
+   "recorded_sp": "苏小满",
+   "current_sp": "姜星遥"
+  },
+  {
+   "id": "c8126",
+   "batch": "v12",
+   "recorded_sp": "赵天豪",
+   "current_sp": "船员"
+  }
+ ],
+ "tone_mismatch_vs_last_record": [
+  {
+   "id": "c111",
+   "batch": "v11",
+   "recorded_tone": "cold",
+   "current_tone": null
+  },
+  {
+   "id": "c113",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "cold"
+  },
+  {
+   "id": "c126",
+   "batch": "v11",
+   "recorded_tone": "cold",
+   "current_tone": null
+  },
+  {
+   "id": "c130",
+   "batch": "v11",
+   "recorded_tone": "cold",
+   "current_tone": null
+  },
+  {
+   "id": "c142",
+   "batch": "v11",
+   "recorded_tone": "cold",
+   "current_tone": null
+  },
+  {
+   "id": "c143",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "cold"
+  },
+  {
+   "id": "c150",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "flustered"
+  },
+  {
+   "id": "c151",
+   "batch": "v11",
+   "recorded_tone": "cold",
+   "current_tone": null
+  },
+  {
+   "id": "c159",
+   "batch": "v11",
+   "recorded_tone": "cold",
+   "current_tone": null
+  },
+  {
+   "id": "c160",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "cold"
+  },
+  {
+   "id": "c162",
+   "batch": "v11",
+   "recorded_tone": "cold",
+   "current_tone": null
+  },
+  {
+   "id": "c1126",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "soft"
+  },
+  {
+   "id": "c1159",
+   "batch": "v11",
+   "recorded_tone": "gap",
+   "current_tone": null
+  },
+  {
+   "id": "c1171",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "flustered"
+  },
+  {
+   "id": "c209",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "soft"
+  },
+  {
+   "id": "c216",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "flustered"
+  },
+  {
+   "id": "c223",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "soft"
+  },
+  {
+   "id": "c229",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "soft"
+  },
+  {
+   "id": "c232",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "soft"
+  },
+  {
+   "id": "c247",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "soft"
+  },
+  {
+   "id": "c248",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "soft"
+  },
+  {
+   "id": "c253",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "soft"
+  },
+  {
+   "id": "c256",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "soft"
+  },
+  {
+   "id": "c289",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "soft"
+  },
+  {
+   "id": "c291",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "flustered"
+  },
+  {
+   "id": "c2117",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "soft"
+  },
+  {
+   "id": "c2119",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "soft"
+  },
+  {
+   "id": "c2120",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "soft"
+  },
+  {
+   "id": "c2148",
+   "batch": "v11",
+   "recorded_tone": null,
+   "current_tone": "soft"
+  },
+  {
+   "id": "c480",
+   "batch": "v11",
+   "recorded_tone": "cold",
+   "current_tone": "flustered"
+  },
+  {
+   "id": "c623",
+   "batch": "v11",
+   "recorded_tone": "破音",
+   "current_tone": null
+  },
+  {
+   "id": "c632",
+   "batch": "v11",
+   "recorded_tone": "淡定",
+   "current_tone": null
+  },
+  {
+   "id": "c634",
+   "batch": "v11",
+   "recorded_tone": "冷静",
+   "current_tone": null
+  },
+  {
+   "id": "c636",
+   "batch": "v11",
+   "recorded_tone": "看戏",
+   "current_tone": null
+  },
+  {
+   "id": "c637",
+   "batch": "v11",
+   "recorded_tone": "调侃",
+   "current_tone": null
+  },
+  {
+   "id": "c638",
+   "batch": "v11",
+   "recorded_tone": "撒娇式生气",
+   "current_tone": null
+  },
+  {
+   "id": "c640",
+   "batch": "v11",
+   "recorded_tone": "低声",
+   "current_tone": null
+  },
+  {
+   "id": "c641",
+   "batch": "v11",
+   "recorded_tone": "脸红",
+   "current_tone": null
+  }
+ ],
+ "no_todo_record_count": 41,
+ "no_todo_record_sample": [
+  "p122",
+  "p123",
+  "p124",
+  "p125",
+  "p126",
+  "c1172",
+  "c1173",
+  "c1174",
+  "c1176",
+  "c1177",
+  "c1182",
+  "c1184",
+  "c1202",
+  "c1203",
+  "c1204",
+  "c1207",
+  "c1208",
+  "c1209",
+  "c1210",
+  "c1215",
+  "c1216",
+  "c1213",
+  "c1229",
+  "c1230",
+  "c1234",
+  "c1235",
+  "c1239",
+  "c1240",
+  "c1241",
+  "c1243",
+  "c1244",
+  "c1245",
+  "c1246",
+  "c9gcold2",
+  "c9gcold3",
+  "c9gtease1",
+  "c9gtease2",
+  "c9gtease3",
+  "c9gflirt1",
+  "c9gflirt2"
+ ],
+ "gains_stale_no_todo": [],
+ "gains_entries": 577,
+ "sp_fallback_to_narrator": {},
+ "sp_fallback_nodes": [],
+ "duplicate_audio_groups": [],
+ "total_duration_s": 3829.1,
+ "cps_outliers_fast": [],
+ "cps_outliers_slow": [
+  {
+   "id": "c1190",
+   "sp": "沈清晏",
+   "tx": "……好。",
+   "chars": 1,
+   "dur": 0.74,
+   "cps": 1.35
+  },
+  {
+   "id": "c346",
+   "sp": "林晚晴",
+   "tx": "……行。章、韦、碣。",
+   "chars": 4,
+   "dur": 2.37,
+   "cps": 1.69
+  },
+  {
+   "id": "c165",
+   "sp": "章韦碣",
+   "tx": "你？下厨？",
+   "chars": 3,
+   "dur": 1.72,
+   "cps": 1.74
+  },
+  {
+   "id": "c319",
+   "sp": "家属",
+   "tx": "咳——咳咳！",
+   "chars": 3,
+   "dur": 1.7,
+   "cps": 1.76
+  },
+  {
+   "id": "c1224",
+   "sp": "沈清晏",
+   "tx": "……走。",
+   "chars": 1,
+   "dur": 0.56,
+   "cps": 1.77
+  },
+  {
+   "id": "c1131",
+   "sp": "沈清晏",
+   "tx": "……加蛋了吗？",
+   "chars": 4,
+   "dur": 2.2,
+   "cps": 1.82
+  },
+  {
+   "id": "c1112",
+   "sp": "沈伯父",
+   "tx": "清晏，这位是？",
+   "chars": 5,
+   "dur": 2.68,
+   "cps": 1.87
+  },
+  {
+   "id": "c1133",
+   "sp": "沈伯父",
+   "tx": "清晏，这位是？",
+   "chars": 5,
+   "dur": 2.52,
+   "cps": 1.98
+  },
+  {
+   "id": "c505",
+   "sp": "沈清晏",
+   "tx": "闲的。别笑。",
+   "chars": 4,
+   "dur": 1.92,
+   "cps": 2.08
+  },
+  {
+   "id": "c688",
+   "sp": "章韦碣",
+   "tx": "姓周，念周。",
+   "chars": 4,
+   "dur": 1.92,
+   "cps": 2.09
+  },
+  {
+   "id": "c1235",
+   "sp": "沈清晏",
+   "tx": "我没带伞。",
+   "chars": 4,
+   "dur": 1.9,
+   "cps": 2.1
+  },
+  {
+   "id": "c3120",
+   "sp": "林晚晴",
+   "tx": "章韦碣。……谢谢。",
+   "chars": 5,
+   "dur": 2.34,
+   "cps": 2.14
+  },
+  {
+   "id": "c9gflirt3",
+   "sp": "章韦碣",
+   "tx": "……行，你来。",
+   "chars": 3,
+   "dur": 1.39,
+   "cps": 2.15
+  },
+  {
+   "id": "c2113",
+   "sp": "唐小棠",
+   "tx": "哦……女的吧？",
+   "chars": 4,
+   "dur": 1.85,
+   "cps": 2.17
+  },
+  {
+   "id": "c956",
+   "sp": "林晚晴",
+   "tx": "喝慢点，烫。",
+   "chars": 4,
+   "dur": 1.85,
+   "cps": 2.17
+  },
+  {
+   "id": "c152",
+   "sp": "沈清晏",
+   "tx": "……甜的，还行。",
+   "chars": 4,
+   "dur": 1.83,
+   "cps": 2.18
+  }
+ ],
+ "zero_or_missing_dur": [],
+ "file_mtime_by_hour": {
+  "12-15 22": 343,
+  "12-15 23": 830,
+  "12-16 02": 103,
+  "12-16 03": 1,
+  "12-16 14": 386
+ }
+}

@@ -6,7 +6,7 @@
      steps: [
        { from:"su", type:"text", tx:"榜一大哥！" },
        { from:"su", type:"sticker", tx:"🥺💗" },
-       { from:"su", type:"voice", voice:"c142", dur:4 },        // voice=配音节点id或路径
+       { from:"su", type:"voice", voice:"v13su1", dur:2 },        // voice=配音节点id或路径
        { from:"su", type:"image", img:"assets/char/su_bar.png", tx:"自拍" },
        { from:"su", type:"recall", tx:"其实我昨晚梦到你了" },   // 先上屏再撤回
        { from:"sys", type:"system", tx:"对方正在输入…" },
@@ -150,7 +150,7 @@ function playVoiceBubble(el) {
   el.classList.add("playing");
   heartsAt(el, 3);
   if (window.MEINV && MEINV.playVoiceFile) MEINV.playVoiceFile(id);
-  else { const a = new Audio("assets/voice/" + id + ".mp3"); a.play().catch(() => {}); }
+  else { const a = new Audio("assets/voice/" + id + ".mp3?v=16"); a.play().catch(() => {}); }
   const dur = parseInt((el.querySelector(".vb-dur") || {}).textContent, 10) || 3;
   setTimeout(() => el.classList.remove("playing"), dur * 1000 + 400);
 }
@@ -359,7 +359,7 @@ const DEMO = {
     steps: [
       { from: "su", type: "text", tx: "榜一大哥！！下播第一件事就是找你🥺" },
       { from: "su", type: "sticker", tx: "🥺💗" },
-      { from: "su", type: "voice", voice: "c142", dur: 4 },
+      { from: "su", type: "voice", voice: "v13su1", dur: 2 },
       { from: "su", type: "image", img: "assets/char/su_bar.png", tx: "今晚的自拍，只发你一个人" },
       { from: "su", type: "recall", tx: "其实我昨晚梦到你了，梦里你牵我手了" },
       { reply: { options: [
@@ -370,7 +370,7 @@ const DEMO = {
           { from: "su", type: "text", tx: "一个嗯字！高冷！家人们谁懂啊，他越敷衍我越上头！" } ] },
         { label: "反撩", tx: "自拍不错。真人更好看。", favor: 999, after: [
           { from: "su", type: "text", tx: "！！！大哥你撩我！心跳爆表了，今晚直播间要炸了💗" },
-          { from: "su", type: "voice", voice: "c142", dur: 4 } ] },
+          { from: "su", type: "voice", voice: "v13su1", dur: 2 } ] },
       ] } },
       { from: "su", type: "text", tx: "对了，明天我生日直播，你必须来。榜一专座，给你留的。" },
       { reply: { options: [
@@ -392,7 +392,7 @@ const DEMO = {
       { from: "gu", type: "text", tx: "合同第七条：他归我管。各位，请排队。" },
       { from: "tang", type: "text", tx: "韦碣哥哥小时候说过娶我的！你们都让开！" },
       { from: "xu", type: "text", tx: "小坏蛋，姐姐这儿有夜宵。@章韦碣 来不来？" },
-      { from: "shen", type: "voice", voice: "c129", dur: 5 },
+      { from: "shen", type: "voice", voice: "c816v2", dur: 2 },
       { reply: { options: [
         { label: "拒绝全场", tx: "都别抢，我严肃躺平。", favor: 999, after: [
           { from: "jiang", type: "text", tx: "躺平？！那我躺你旁边！" },

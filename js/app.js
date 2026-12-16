@@ -285,7 +285,7 @@ const voiceBlobCache = new Map(); // file -> {url, bytes}，Map 顺序即 LRU
 let voiceCacheBytes = 0;
 const voiceInflight = new Map(), voiceQueue = [];
 let voiceFetching = 0;
-function voiceUrl(file, bust) { return "assets/voice/" + file + ".mp3" + (bust ? "?r=" + bust : ""); }
+function voiceUrl(file, bust) { return "assets/voice/" + file + ".mp3?v=16" + (bust ? "&r=" + bust : ""); } // v16版本参数防CDN旧缓存
 function evictVoiceCache() {
 while (voiceBlobCache.size > VOICE_CACHE_MAX || voiceCacheBytes > VOICE_CACHE_BYTES) {
 let evicted = false;
@@ -954,7 +954,7 @@ let touchVoiceDucked = false;
 function playTouchVoice(who, zone, stage) {
 if (state.muted) return;
 try {
-touchVoiceEl.src = "assets/touch-voice/touch_" + who + "_" + (stage >= 2 ? "break" : zone) + ".mp3";
+touchVoiceEl.src = "assets/touch-voice/touch_" + who + "_" + (stage >= 2 ? "break" : zone) + ".mp3?v=16";
 touchVoiceEl.volume = 0.95;
 if (!touchVoiceDucked) { touchVoiceDucked = true; voiceEl.volume = 0.22; }
 touchVoiceEl.onended = touchVoiceEl.onerror = () => { voiceEl.volume = 1; touchVoiceDucked = false; };
@@ -2082,4 +2082,4 @@ toggleAuto, setAuto, isAuto: () => autoPlaying, setHideUI, openLightbox, closeLi
 charCandidates, costumeExpr, playVoice, playVoiceFile, playPop, applyStats, voiceStats, fxStats,
 showChoices, resolveChoices, resolveNext, condMet, save, loadSave, touchReact, updateHUD, openInboxLater, rescueAvailable, showSysTip, touchStats, touchSpecOf, endTouch, showIntro, closeIntro,
 setIntroCards: (v) => { window.MEINV_INTRO_CARDS = !!v; },
-overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "jiege-v15-rename"};
+overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "jiege-v16-voicefix"};
