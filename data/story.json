@@ -1,6 +1,6 @@
 {
  "title": "我叫ZWJ",
- "chapter": "全本（十集事件分集）v13",
+ "chapter": "全本（十集事件分集）v14",
  "start": "p01",
  "characters": {
   "auctioneer": {
@@ -1285,7 +1285,7 @@
    "chapterCard": {
     "title": "第二集《交割周》",
     "sub": "收购交割 · 恩人慢慢查",
-    "goal": "陪沈清晏核完这一周的账"
+    "goal": "核完交割的账，查清恩人旧事"
    },
    "sp": "",
    "next": "c102",
@@ -3748,11 +3748,11 @@
   },
   "c1247": {
    "who": "none",
-   "tx": "她记住他了，这才刚开始。",
+   "tx": "她合上合同，脚步慢了半拍。",
    "bg": "living",
    "expr": "normal",
    "sp": "",
-   "next": "c201"
+   "next": "v14g1"
   },
   "c201": {
    "who": "sys",
@@ -3762,7 +3762,7 @@
    "chapterCard": {
     "title": "第三集《老街的茶》",
     "sub": "青梅重逢 · 茶香日常",
-    "goal": "陪唐小棠守住老街茶馆"
+    "goal": "守住老街茶馆，租金谈下来"
    },
    "sp": "",
    "next": "c202",
@@ -5380,11 +5380,11 @@
    "bg": "door_night",
    "expr": "normal",
    "sp": "",
-   "next": "c2151"
+   "next": "v14o1"
   },
   "c2151": {
    "who": "none",
-   "tx": "茶香里，她多看了他一眼。",
+   "tx": "茶香里，她把杯子推近了一点。",
    "bg": "door_night",
    "expr": "normal",
    "sp": "",
@@ -5400,7 +5400,7 @@
    "chapterCard": {
     "title": "第四集《一碗丝瓜汤》",
     "sub": "先有这碗汤，再说三天前",
-    "goal": "陪她熬过夜班，把乌龙说清"
+    "goal": "熬过夜班，把报告乌龙说清"
    },
    "sp": "",
    "next": "c302",
@@ -7066,7 +7066,7 @@
    "bg": "door_night",
    "expr": "shock",
    "tone": "cold",
-   "next": "c401"
+   "next": "v14g2"
   },
   "c401": {
    "who": "none",
@@ -7704,8 +7704,8 @@
    "next": "c464"
   },
   "c464": {
-   "who": "lu",
-   "sp": "陆天骄",
+   "who": "none",
+   "sp": "",
    "tx": "全场安静，锤子悬在半空。",
    "bg": "auction",
    "expr": "smug",
@@ -8261,7 +8261,7 @@
    "expr": "normal",
    "tone": "soft",
    "sp": "",
-   "next": "c4115"
+   "next": "v14o3"
   },
   "c4115": {
    "who": "zhang",
@@ -9406,7 +9406,7 @@
    "bg": "living",
    "expr": "cool",
    "tone": "gap",
-   "next": "c5103"
+   "next": "v14f1"
   },
   "c5103": {
    "who": "sys",
@@ -9416,7 +9416,7 @@
    "fx": "sparkle",
    "tone": "soft",
    "sp": "",
-   "next": "c601"
+   "next": "v14g3"
   },
   "c601": {
    "who": "sys",
@@ -9424,13 +9424,13 @@
    "bg": "living",
    "expr": "normal",
    "chapterCard": {
-    "title": "第七集《误入卡座》",
+    "title": "第七集《今晚去哪》",
     "sub": "名流的夜，躺平的人",
     "goal": "去哪玩，认识谁，今晚见分晓"
    },
    "sp": "",
    "next": "c602",
-   "chapter": "第七集《误入卡座》"
+   "chapter": "第七集《今晚去哪》"
   },
   "c602": {
    "who": "buddy",
@@ -9486,7 +9486,7 @@
    "bg": "living",
    "expr": "normal",
    "sp": "",
-   "next": "c609"
+   "next": "v14r0"
   },
   "c610": {
    "who": "buddy",
@@ -10889,7 +10889,7 @@
   },
   "c6166": {
    "who": "sys",
-   "tx": "旧人够用，日子照样逆天。",
+   "tx": "旧人都在，日子照样有滋味。",
    "bg": "living",
    "expr": "normal",
    "fx": "sparkle",
@@ -11305,7 +11305,7 @@
   "c6196": {
    "who": "shen",
    "sp": "沈清晏",
-   "tx": "六点，迟到扣豆浆。",
+   "tx": "六点，迟到你请早餐。",
    "bg": "living",
    "expr": "cool",
    "next": "c6197"
@@ -11451,13 +11451,13 @@
    "bg": "office",
    "expr": "normal",
    "chapterCard": {
-    "title": "第八集《榜一掉马》",
+    "title": "第八集《晚宴与后台》",
     "sub": "品牌晚宴与演唱会后台",
     "goal": "把合作谈成，把人看清"
    },
    "sp": "",
    "next": "c702",
-   "chapter": "第八集《榜一掉马》"
+   "chapter": "第八集《晚宴与后台》"
   },
   "c702": {
    "who": "sys",
@@ -12700,7 +12700,7 @@
   },
   "c7141": {
    "who": "sys",
-   "tx": "问题留着，答案慢慢来。",
+   "tx": "问题留着，明天再答。",
    "bg": "living",
    "expr": "normal",
    "sp": "",
@@ -12775,7 +12775,7 @@
    "bg": "living",
    "expr": "normal",
    "sp": "",
-   "next": "c801"
+   "next": "v14g4"
   },
   "c801": {
    "who": "sys",
@@ -12783,13 +12783,13 @@
    "bg": "living",
    "expr": "normal",
    "chapterCard": {
-    "title": "第九集《海岛来信》",
+    "title": "第九集《远方来信》",
     "sub": "私人海岛，或游艇高尔夫",
-    "goal": "慢慢来的人，慢慢认识"
+    "goal": "去远方，或留在名流局"
    },
    "sp": "",
    "next": "c802",
-   "chapter": "第九集《海岛来信》"
+   "chapter": "第九集《远方来信》"
   },
   "c802": {
    "who": "buddy",
@@ -12826,7 +12826,7 @@
   "c806": {
    "who": "shen",
    "sp": "沈清晏",
-   "tx": "省下的，够买你一碗豆浆。",
+   "tx": "省下的，够请你吃早餐。",
    "bg": "living",
    "expr": "shy",
    "next": "c807"
@@ -13026,7 +13026,7 @@
   "c821": {
    "who": "zhang",
    "sp": "章韦碣",
-   "tx": "八块省得漂亮，豆浆我请。",
+   "tx": "八块省得漂亮，早餐我请。",
    "bg": "living",
    "expr": "cool",
    "next": "c822"
@@ -13034,7 +13034,7 @@
   "c822": {
    "who": "shen",
    "sp": "沈清晏",
-   "tx": "不用，省下的就是豆浆钱。",
+   "tx": "不用，省下的就是早餐钱。",
    "bg": "living",
    "expr": "shy",
    "next": "c823"
@@ -13895,7 +13895,7 @@
   "c8106": {
    "who": "shen",
    "sp": "沈清晏",
-   "tx": "能省则省，豆浆钱就有了。",
+   "tx": "能省则省，早餐钱就有了。",
    "bg": "beach",
    "expr": "cool",
    "next": "c8107"
@@ -14291,7 +14291,7 @@
     {
      "label": "去私人海岛住民宿",
      "next": "c831",
-     "hint": "慢热",
+     "hint": "慢热 · 会认识新的人",
      "memory": "ep9_island",
      "stats": {
       "hot": 1
@@ -14306,7 +14306,7 @@
     {
      "label": "去游艇高尔夫名流局",
      "next": "c8101",
-     "hint": "上流",
+     "hint": "上流 · 错过海岛那个人",
      "memory": "ep9_yacht",
      "stats": {
       "hot": 2
@@ -14439,7 +14439,7 @@
   },
   "c8165": {
    "who": "sys",
-   "tx": "慢慢来的人，要开口了。",
+   "tx": "她打了又删，最后只发了个句号。",
    "bg": "living",
    "expr": "normal",
    "sp": "",
@@ -14493,11 +14493,11 @@
   },
   "c8166": {
    "who": "sys",
-   "tx": "慢慢来的人，今晚要给答案。",
+   "tx": "明晚的晚宴，谁都不想缺席。",
    "bg": "living",
    "expr": "normal",
    "sp": "",
-   "next": "c8167"
+   "next": "v14x0"
   },
   "c8167": {
    "who": "buddy",
@@ -14863,7 +14863,7 @@
   "c928": {
    "who": "shen",
    "sp": "沈清晏",
-   "tx": "收购你，一辈子，敢签吗。",
+   "tx": "收购你，一辈子。……这句话，我练了很久，敢签吗。",
    "bg": "banquet",
    "expr": "shy",
    "next": "c929"
@@ -14887,7 +14887,7 @@
   "c931": {
    "who": "lin",
    "sp": "林晚晴",
-   "tx": "回家吃饭，一辈子，行吗。",
+   "tx": "回家吃饭，一辈子。汤我熬，你只管回来，行吗。",
    "bg": "banquet",
    "expr": "cry",
    "next": "c932"
@@ -14895,7 +14895,7 @@
   "c932": {
    "who": "tang",
    "sp": "唐小棠",
-   "tx": "茶泡一辈子，你敢喝吗。",
+   "tx": "茶泡一辈子，你敢喝吗？老街的店，缺个陪我守的人。",
    "bg": "banquet",
    "expr": "shy",
    "next": "c933"
@@ -14961,7 +14961,7 @@
   "c937": {
    "who": "zhang",
    "sp": "章韦碣",
-   "tx": "慢慢来，一个个说。",
+   "tx": "别急，一个个说，我都听。",
    "bg": "banquet",
    "expr": "cool",
    "next": "c938"
@@ -15095,7 +15095,7 @@
   "c949": {
    "who": "shen",
    "sp": "沈清晏",
-   "tx": "豆浆凉了，我再去买。",
+   "tx": "豆浆凉了。……我再去买。",
    "bg": "banquet",
    "expr": "normal",
    "next": "c950"
@@ -15198,7 +15198,7 @@
   },
   "c963": {
    "who": "sys",
-   "tx": "慢慢来的人，要选了。",
+   "tx": "全场安静，等他开口。",
    "bg": "banquet",
    "expr": "normal",
    "sp": "",
@@ -15269,7 +15269,7 @@
   "c966": {
    "who": "zhang",
    "sp": "章韦碣",
-   "tx": "慢慢来的人，今晚给答案。",
+   "tx": "今晚，我给一个答案。",
    "bg": "banquet",
    "expr": "cool",
    "next": "c9gate"
@@ -15341,7 +15341,7 @@
   "c976": {
    "who": "zhang",
    "sp": "章韦碣",
-   "tx": "拎菜我专业，豆浆你买。",
+   "tx": "拎菜我专业，早餐你买。",
    "bg": "wedding",
    "expr": "smug",
    "next": "c977"
@@ -15362,7 +15362,7 @@
   },
   "c978": {
    "who": "sys",
-   "tx": "慢慢来的人，住进了女王的家。",
+   "tx": "女王的家，灯亮了一整夜。",
    "bg": "wedding",
    "expr": "normal",
    "sp": "",
@@ -15403,7 +15403,7 @@
   "c983": {
    "who": "shen",
    "sp": "沈清晏",
-   "tx": "豆浆我包了。你们慢慢过。",
+   "tx": "……豆浆我包了。先让我缓缓。",
    "bg": "wedding",
    "expr": "cry",
    "next": "c984"
@@ -15456,7 +15456,7 @@
   },
   "c989": {
    "who": "sys",
-   "tx": "慢慢来的人，喝上了热汤。",
+   "tx": "热汤上桌，围裙还没解。",
    "bg": "wedding",
    "expr": "normal",
    "sp": "",
@@ -15497,7 +15497,7 @@
   "c994": {
    "who": "shen",
    "sp": "沈清晏",
-   "tx": "豆浆我包了。老街我常来。",
+   "tx": "豆浆我包了。老街，我常来坐坐。",
    "bg": "wedding",
    "expr": "cry",
    "next": "c995"
@@ -15550,7 +15550,7 @@
   },
   "c9100": {
    "who": "sys",
-   "tx": "慢慢来的人，守住了老街的茶。",
+   "tx": "老街的茶，守住了。",
    "bg": "wedding",
    "expr": "normal",
    "sp": "",
@@ -15591,7 +15591,7 @@
   "c9105": {
    "who": "shen",
    "sp": "沈清晏",
-   "tx": "豆浆寄到海岛，砍价成功。",
+   "tx": "海岛的早餐，我请。砍价成功。",
    "bg": "wedding",
    "expr": "cry",
    "next": "c9106"
@@ -15644,7 +15644,7 @@
   },
   "c9111": {
    "who": "sys",
-   "tx": "慢慢来的人，等来了新生命。",
+   "tx": "茉莉小筑，有了新盼头。",
    "bg": "wedding",
    "expr": "normal",
    "sp": "",
@@ -15685,7 +15685,7 @@
   "c9116": {
    "who": "shen",
    "sp": "沈清晏",
-   "tx": "庆功的豆浆，我请。",
+   "tx": "庆功宴我订好了，不许缺席。",
    "bg": "wedding",
    "expr": "cry",
    "next": "c9117"
@@ -15738,7 +15738,7 @@
   },
   "c9122": {
    "who": "sys",
-   "tx": "慢慢来的人，等回了歌声。",
+   "tx": "歌声回来那天，他在接机口。",
    "bg": "wedding",
    "expr": "normal",
    "sp": "",
@@ -15803,7 +15803,7 @@
   "c9130": {
    "who": "zhang",
    "sp": "章韦碣",
-   "tx": "先把工作室做大。别的，慢慢来。",
+   "tx": "先把工作室做大。别的，以后再说。",
    "bg": "wedding",
    "expr": "smug",
    "next": "c9131"
@@ -15832,7 +15832,7 @@
   },
   "c9133": {
    "who": "sys",
-   "tx": "慢慢来的人，官宣了合作。",
+   "tx": "工作室官宣，弹幕刷了整夜。",
    "bg": "wedding",
    "expr": "normal",
    "sp": "",
@@ -15873,7 +15873,7 @@
   "c9138": {
    "who": "shen",
    "sp": "沈清晏",
-   "tx": "豆浆我包了。合伙愉快。",
+   "tx": "早餐我包了。合伙愉快。",
    "bg": "wedding",
    "expr": "cry",
    "next": "c9139"
@@ -15926,7 +15926,7 @@
   },
   "c9144": {
    "who": "sys",
-   "tx": "慢慢来的人，签了终身条文。",
+   "tx": "终身条文，签了。",
    "bg": "wedding",
    "expr": "normal",
    "sp": "",
@@ -15935,7 +15935,7 @@
   "c9145": {
    "who": "zhang",
    "sp": "章韦碣",
-   "tx": "慢慢来的人，不想辜负谁。",
+   "tx": "不想辜负谁，就一起过日子。",
    "bg": "wedding",
    "expr": "cool",
    "next": "c9146"
@@ -15999,7 +15999,7 @@
   "c9153": {
    "who": "zhang",
    "sp": "章韦碣",
-   "tx": "豆浆，茶，汤，茉莉，都有。",
+   "tx": "豆浆，茶，汤，茉莉，都在桌上。",
    "bg": "wedding",
    "expr": "normal",
    "next": "c9154"
@@ -16037,7 +16037,7 @@
   "c967": {
    "who": "zhang",
    "sp": "章韦碣",
-   "tx": "慢慢来的人，今晚要给一个答案了。",
+   "tx": "想好了。今晚，给一个答案。",
    "bg": "wedding",
    "expr": "cool",
    "choices": [
@@ -16512,6 +16512,774 @@
      }
     ]
    }
+  },
+  "v14g1": {
+   "who": "sys",
+   "sp": "",
+   "tx": "交割周结束，手机安静了两天。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g1c1",
+   "routes": [
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_cold"
+     },
+     "next": "v14g1c1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_tease"
+     },
+     "next": "v14g1t1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_flirt"
+     },
+     "next": "v14g1f1"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "c201"
+    }
+   ]
+  },
+  "v14g1c1": {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "文件发你了。没别的事。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "v14g1c2"
+  },
+  "v14g1c2": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "想约个早餐，字打了又删。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g1c3"
+  },
+  "v14g1c3": {
+   "who": "none",
+   "sp": "",
+   "tx": "第二天豆浆摊前，没人等他。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "c201"
+  },
+  "v14g1t1": {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "你逗人的本事，收一收。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "v14g1t2"
+  },
+  "v14g1t2": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "收了，怕你无聊。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g1t3"
+  },
+  "v14g1t3": {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "……明早六点，老地方。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "c201"
+  },
+  "v14g1f1": {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "你那句我养你，我记账了。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "v14g1f2"
+  },
+  "v14g1f2": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "三块钱，记一辈子？",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g1f3"
+  },
+  "v14g1f3": {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "利息另算。明早见。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "c201"
+  },
+  "v14g2": {
+   "who": "sys",
+   "sp": "",
+   "tx": "竞业案的事，先放一放。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g2c1",
+   "routes": [
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_cold"
+     },
+     "next": "v14g2c1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_tease"
+     },
+     "next": "v14g2t1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_flirt"
+     },
+     "next": "v14g2f1"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "c401"
+    }
+   ]
+  },
+  "v14g2c1": {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "夜班忙，先不聊了。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "v14g2c2"
+  },
+  "v14g2c2": {
+   "who": "none",
+   "sp": "",
+   "tx": "保温桶空着还回来，洗得很干净。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g2c3"
+  },
+  "v14g2c3": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "冷着冷着，冷的是自己。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "c401"
+  },
+  "v14g2t1": {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "你逗我，我可记仇。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "v14g2t2"
+  },
+  "v14g2t2": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "记吧，汤我还喝。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g2t3"
+  },
+  "v14g2t3": {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "下次夜班，你来送。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "c401"
+  },
+  "v14g2f1": {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "查岗式送我，你认真的？",
+   "bg": "living",
+   "expr": "shy",
+   "next": "v14g2f2"
+  },
+  "v14g2f2": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "认真的，养生先行。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g2f3"
+  },
+  "v14g2f3": {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "那……我等你下班。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "c401"
+  },
+  "v14g3": {
+   "who": "sys",
+   "sp": "",
+   "tx": "邀约一条接一条，手机发烫。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g3c1",
+   "routes": [
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_cold"
+     },
+     "next": "v14g3c1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_tease"
+     },
+     "next": "v14g3t1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_flirt"
+     },
+     "next": "v14g3f1"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "c601"
+    }
+   ]
+  },
+  "v14g3c1": {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "你最近回消息，好慢啊。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "v14g3c2"
+  },
+  "v14g3c2": {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "早点睡。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "v14g3c3"
+  },
+  "v14g3c3": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "原来冷过头，人会退半步。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "c601"
+  },
+  "v14g3t1": {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "逗我上瘾了是吧？",
+   "bg": "living",
+   "expr": "shy",
+   "next": "v14g3t2"
+  },
+  "v14g3t2": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "茶馆的茶，越逗越香。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g3t3"
+  },
+  "v14g3t3": {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "贫嘴。明天来扶招牌。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "c601"
+  },
+  "v14g3f1": {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "邀约这么多，你选哪个？",
+   "bg": "living",
+   "expr": "shy",
+   "next": "v14g3f2"
+  },
+  "v14g3f2": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "选离家近的那个。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g3f3"
+  },
+  "v14g3f3": {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "那就是我这边。记住了。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "c601"
+  },
+  "v14g4": {
+   "who": "sys",
+   "sp": "",
+   "tx": "旅行定不下来，群里先静了。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g4c1",
+   "routes": [
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_cold"
+     },
+     "next": "v14g4c1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_tease"
+     },
+     "next": "v14g4t1"
+    },
+    {
+     "if": {
+      "dominant": [
+       "style_cold",
+       "style_tease",
+       "style_flirt"
+      ],
+      "eq": "style_flirt"
+     },
+     "next": "v14g4f1"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "c801"
+    }
+   ]
+  },
+  "v14g4c1": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "哥，你冷过头了。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g4c2"
+  },
+  "v14g4c2": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "人家不追了，你慌不慌？",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g4c3"
+  },
+  "v14g4c3": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "慌。这次换我主动。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "c801"
+  },
+  "v14g4t1": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "哥，你逗谁谁上头。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g4t2"
+  },
+  "v14g4t2": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "低调，我不炫耀这个。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g4t3"
+  },
+  "v14g4t3": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "你这叫躺平？我叫躺枪。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "c801"
+  },
+  "v14g4f1": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "哥，反撩过头了吧？",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g4f2"
+  },
+  "v14g4f2": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "过头了，就收不住。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14g4f3"
+  },
+  "v14g4f3": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "行，伴郎我先预订。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "c801"
+  },
+  "v14f1": {
+   "who": "sys",
+   "sp": "",
+   "tx": "刷手机，直播片段跳出来。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14f2"
+  },
+  "v14f2": {
+   "who": "su",
+   "sp": "苏小满",
+   "tx": "家人们，今天不卖货，唱歌！",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14f3"
+  },
+  "v14f3": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "声音挺甜。划过去了。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14f4"
+  },
+  "v14f4": {
+   "who": "sys",
+   "sp": "",
+   "tx": "商场大屏，巡演海报换了新。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14f5"
+  },
+  "v14f5": {
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "如何呢，又能怎。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14f6"
+  },
+  "v14f6": {
+   "who": "sys",
+   "sp": "",
+   "tx": "民宿广告里，海岛的茉莉开了。",
+   "bg": "beach",
+   "expr": "normal",
+   "next": "v14f7"
+  },
+  "v14f7": {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "老街铺面，我先签了隔壁！",
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "v14f8"
+  },
+  "v14f8": {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "租金我抬三成，你跟不跟？",
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "v14f9"
+  },
+  "v14f9": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "跟。多付三个月，记你账上。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "v14f10"
+  },
+  "v14f10": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "哥，这局他真赢了。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "v14f11"
+  },
+  "v14f11": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "赢一局而已。日子长着呢。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "c5103"
+  },
+  "v14x0": {
+   "who": "sys",
+   "sp": "",
+   "tx": "晚宴前一晚，手机亮了一下。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14x1",
+   "routes": [
+    {
+     "if": {
+      "flag": "met_xu"
+     },
+     "next": "v14x1"
+    },
+    {
+     "if": {
+      "flag": "met_jiang"
+     },
+     "next": "v14j1"
+    },
+    {
+     "if": {
+      "flag": "met_su"
+     },
+     "next": "v14s1"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "c8167"
+    }
+   ]
+  },
+  "v14x1": {
+   "who": "xu",
+   "sp": "许曼柔",
+   "tx": "茉莉开了，拍给你看。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "v14x2"
+  },
+  "v14x2": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "好看。明天带一枝来？",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14x3"
+  },
+  "v14x3": {
+   "who": "xu",
+   "sp": "许曼柔",
+   "tx": "嗯。别迟到，小章。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "c8167"
+  },
+  "v14j1": {
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "巡演间隙，明晚我到。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "v14j2"
+  },
+  "v14j2": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "接机牌写小点，放心。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14j3"
+  },
+  "v14j3": {
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "哼。写大点也行。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "c8167"
+  },
+  "v14s1": {
+   "who": "su",
+   "sp": "苏小满",
+   "tx": "明晚不直播，陪你吃饭。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "v14s2"
+  },
+  "v14s2": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "家人们知道了，不炸？",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14s3"
+  },
+  "v14s3": {
+   "who": "su",
+   "sp": "苏小满",
+   "tx": "炸就炸，这波我站你。",
+   "bg": "living",
+   "expr": "shy",
+   "next": "c8167"
+  },
+  "v14r0": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "哥，上次说去哪来着？",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v14r1",
+   "routes": [
+    {
+     "if": {
+      "flag": "go_bar"
+     },
+     "next": "v14r1"
+    },
+    {
+     "if": {
+      "flag": "go_art"
+     },
+     "next": "v14r2"
+    },
+    {
+     "if": {
+      "flag": "stay_home"
+     },
+     "next": "v14r3"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "c609"
+    }
+   ]
+  },
+  "v14r1": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "酒吧。包厢我订好了，今晚见分晓。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "c609"
+  },
+  "v14r2": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "艺术展。白天没看懂，晚上接着看。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "c609"
+  },
+  "v14r3": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "宅家。游戏开黑，谁都别想拉我出门。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "c609"
+  },
+  "v14o1": {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "交割尾款到了。还有，恩人的事，我还在查。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "v14o2"
+  },
+  "v14o2": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "查到了，记得请我喝茶。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "c2151"
+  },
+  "v14o3": {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "胃药吃了吗？拍卖行空调冷，记得添衣。",
+   "bg": "auction",
+   "expr": "shy",
+   "next": "v14o4"
+  },
+  "v14o4": {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "茶馆租金谈下来了！回来请你喝新茶！",
+   "bg": "auction",
+   "expr": "normal",
+   "next": "c4115"
   }
  }
 }

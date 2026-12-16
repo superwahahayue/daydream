@@ -14,9 +14,9 @@ const CHAPTERS = [
 { id: "c301", no: "四", short: "第四集", title: "第四集《一碗丝瓜汤》"},
 { id: "c401", no: "五", short: "第五集", title: "第五集《拍卖行里没有爱情》"},
 { id: "c501", no: "六", short: "第六集", title: "第六集《躺平创业》"},
-{ id: "c601", no: "七", short: "第七集", title: "第七集《误入卡座》"},
-{ id: "c701", no: "八", short: "第八集", title: "第八集《榜一掉马》"},
-{ id: "c801", no: "九", short: "第九集", title: "第九集《海岛来信》"},
+{ id: "c601", no: "七", short: "第七集", title: "第七集《今晚去哪》"},
+{ id: "c701", no: "八", short: "第八集", title: "第八集《晚宴与后台》"},
+{ id: "c801", no: "九", short: "第九集", title: "第九集《远方来信》"},
 { id: "c901", no: "终", short: "终集", title: "终集《慢慢来的人》"},
 ];
 const ENDINGS = [
@@ -2082,4 +2082,4 @@ toggleAuto, setAuto, isAuto: () => autoPlaying, setHideUI, openLightbox, closeLi
 charCandidates, costumeExpr, playVoice, playVoiceFile, playPop, applyStats, voiceStats, fxStats,
 showChoices, resolveChoices, resolveNext, condMet, save, loadSave, touchReact, updateHUD, openInboxLater, rescueAvailable, showSysTip, touchStats, touchSpecOf, endTouch, showIntro, closeIntro,
 setIntroCards: (v) => { window.MEINV_INTRO_CARDS = !!v; },
-overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "zwj-v12-organic"};
+overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "zwj-v14-100team"};

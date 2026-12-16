@@ -1,0 +1,467 @@
+{
+ "group": "视觉+音频+QA",
+ "version": "zwj-v14-100team",
+ "note": "AI模拟复测非真人；同20人id81-100",
+ "persons": [
+  {
+   "id": 81,
+   "role": "视觉/UI",
+   "score": 7.3,
+   "dims": {
+    "视觉": 7,
+    "手机": 7,
+    "配音": 7,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P1",
+     "tag": "首页拼贴裁切",
+     "detail": "v14-mob-title.png实测仍是8条窄拼贴：除主角外女主多为半脸，姓名可辨但身份小字仍几乎不可读，v14未改拼贴裁切"
+    },
+    {
+     "severity": "P2",
+     "tag": "章节卡风格",
+     "detail": "v14-pc-ep7card.png《今晚去哪》集名已路线中立、卡面完整，但PC仍是居中奶油卡+两侧大面积红/米留白，非全屏章节幕"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "role": "视觉/UI",
+   "score": 6.7,
+   "dims": {
+    "视觉": 6,
+    "手机": 7,
+    "配音": 7,
+    "性能": 6
+   },
+   "issues": [
+    {
+     "severity": "P0",
+     "tag": "立绘占位同脸",
+     "detail": "v14未补*_cool/smug/shock/cry/love差分，cool372/smug248等高频情绪仍回退日常脸；qa-v14 11/11不覆盖表情呈现"
+    },
+    {
+     "severity": "P1",
+     "tag": "PNG/JPG双轨",
+     "detail": "15张透明PNG contain与其余JPG cover卡片双轨未变，换装/差分切换仍跳变"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "role": "视觉/UI",
+   "score": 7.6,
+   "dims": {
+    "视觉": 8,
+    "手机": 8,
+    "配音": 7,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P2",
+     "tag": "首页信息密度",
+     "detail": "v14-mob-title.png拼贴姓名、月薪4800、警告条、标语、红条、tagline、ticker仍层层叠加；好处是390无横向溢出已由qa-v14断言"
+    },
+    {
+     "severity": "P2",
+     "tag": "成人标识像按钮",
+     "detail": "成人版·全员成年仍是按钮组下方胶囊样式，截图中仍像可点按钮而非纯标识"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "role": "视觉/UI",
+   "score": 7.0,
+   "dims": {
+    "视觉": 7,
+    "手机": 6,
+    "配音": 7,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P1",
+     "tag": "聊天空屏遮挡",
+     "detail": "v14新增v14-mob-cold-gate.png手机实机图，但无聊天页新截图，toast压时间胶囊/大半屏空白是否改善无证据"
+    },
+    {
+     "severity": "P1",
+     "tag": "触摸目标偏小",
+     "detail": "≤370px hud-btn 37px、对话工具42px仍低于44px舒适线，v14未改触控尺寸"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "role": "视觉/UI",
+   "score": 7.0,
+   "dims": {
+    "视觉": 7,
+    "手机": 7,
+    "配音": 6,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P1",
+     "tag": "配角同脸复用",
+     "detail": "boss.jpg与chairman.jpg同哈希未变，老板/董事长仍同脸"
+    },
+    {
+     "severity": "P2",
+     "tag": "背景复用",
+     "detail": "节点增至1655但背景仍11种量级、onsen未启用，场景新鲜度问题未动"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "role": "视觉/UI",
+   "score": 7.4,
+   "dims": {
+    "视觉": 8,
+    "手机": 7,
+    "配音": 7,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P1",
+     "tag": "CSS层叠债",
+     "detail": "style.css仍1658行多轮重定义，v14未做样式清理，后续改动回潮风险不变"
+    },
+    {
+     "severity": "P1",
+     "tag": "结算预告过期",
+     "detail": "index.html endingPreview仍是相亲修罗场/拍卖会一个亿/七人同时求婚旧六章，与十集CHAPTERS及新集名完全脱节，v14漏改"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "role": "视觉/UI",
+   "score": 6.9,
+   "dims": {
+    "视觉": 7,
+    "手机": 6,
+    "配音": 7,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P1",
+     "tag": "终章八选拥挤",
+     "detail": "手机双列13px八选未改；qa-v14测了终集前日常分流但未截图八选屏，拥挤无改善证据"
+    },
+    {
+     "severity": "P2",
+     "tag": "禁止缩放",
+     "detail": "viewport maximum-scale=1,user-scalable=no未变，低视力无障碍余量仍不足"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "role": "视觉/UI",
+   "score": 7.6,
+   "dims": {
+    "视觉": 8,
+    "手机": 8,
+    "配音": 7,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P2",
+     "tag": "CG留边",
+     "detail": "CG contain竖屏黑边与背景cover两种画幅语言未变，v14四张截图均非CG屏"
+    },
+    {
+     "severity": "P2",
+     "tag": "触摸反馈过载",
+     "detail": "pointerdown涟漪+爱心+pop叠加未收敛，连点推进视觉噪声仍在"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "role": "视觉/UI",
+   "score": 6.9,
+   "dims": {
+    "视觉": 6,
+    "手机": 7,
+    "配音": 7,
+    "性能": 6
+   },
+   "issues": [
+    {
+     "severity": "P1",
+     "tag": "章节卡风格",
+     "detail": "集名路线中立（今晚去哪/晚宴与后台/远方来信）+ep7卡截图证明开场不剧透路线，是本组明确加分；但章节/登场/旁白仍共用同一奶油卡模板"
+    },
+    {
+     "severity": "P2",
+     "tag": "首页拼贴裁切",
+     "detail": "poster-collage PC右44%/手机顶37dvh、object-position固定未变，v14双端标题图仍有贴边裁脸"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "role": "视觉/UI",
+   "score": 7.1,
+   "dims": {
+    "视觉": 7,
+    "手机": 8,
+    "配音": 6,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P2",
+     "tag": "HUD信息取舍",
+     "detail": "手机隐藏hud-current、目标26vw未变，修罗场/挖墙角/含人量999%梗数值层级仍偏闹"
+    },
+    {
+     "severity": "P1",
+     "tag": "立绘占位同脸",
+     "detail": "双人模式memberExpr非常规一律love且无差分回退日常脸，亲密段表情与台词仍脱钩"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "role": "配音/音频",
+   "score": 7.2,
+   "dims": {
+    "视觉": 7,
+    "手机": 7,
+    "配音": 7,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P1",
+     "tag": "配音语速",
+     "detail": "94条改词配音已重录（qa/v14-voice-todo.json正好94条），文音一致性修复；但旁白132/女主110-130语速档未变，短句仍偏赶"
+    },
+    {
+     "severity": "P2",
+     "tag": "触摸配音更快",
+     "detail": "触摸音flustered再×1.25（约165-167）未调整，破防句清晰度风险仍在"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "role": "配音/音频",
+   "score": 6.7,
+   "dims": {
+    "视觉": 7,
+    "手机": 7,
+    "配音": 6,
+    "性能": 6
+   },
+   "issues": [
+    {
+     "severity": "P1",
+     "tag": "tone覆盖不全",
+     "detail": "94条重录含cold等tone节点、c464说话人修正为none，局部对齐；但278个tone节点无速度档的系统问题未解"
+    },
+    {
+     "severity": "P1",
+     "tag": "TTS无情绪参数",
+     "detail": "tts仍只有voice/speed，抑扬靠标点加工，冷/软/破防演技上限不变"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "role": "配音/音频",
+   "score": 7.0,
+   "dims": {
+    "视觉": 7,
+    "手机": 6,
+    "配音": 7,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P1",
+     "tag": "配角共用旁白声",
+     "detail": "c464说话人修正是单点修复；14位配角58节点回退旁白TruthTeller声线未系统补录"
+    },
+    {
+     "severity": "P2",
+     "tag": "BGM单曲循环",
+     "detail": "仍只循环main.mp3一首，十集无场景音乐区分"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "role": "配音/音频",
+   "score": 7.4,
+   "dims": {
+    "视觉": 7,
+    "手机": 8,
+    "配音": 7,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P2",
+     "tag": "音量不可分调",
+     "detail": "仍只有静音开关，BGM0.35/duck0.12固定，玩家不能分调"
+    },
+    {
+     "severity": "P2",
+     "tag": "响度一致性靠脚本",
+     "detail": "94条新录与v13的128条、旧库存三批混存，仍无逐文件LUFS复检报告，需抽听"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "role": "配音/音频",
+   "score": 7.0,
+   "dims": {
+    "视觉": 6,
+    "手机": 7,
+    "配音": 7,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P1",
+     "tag": "配音文件膨胀",
+     "detail": "94条为同名覆盖重录未再膨胀是好事，但voice约2819文件/80M、1225个非节点文件未清理"
+    },
+    {
+     "severity": "P2",
+     "tag": "起播兜底仍有空窗",
+     "detail": "预取8+LRU28+重试+看门狗不变，弱网未命中仍可能先字后声"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "role": "QA/性能",
+   "score": 6.7,
+   "dims": {
+    "视觉": 7,
+    "手机": 7,
+    "配音": 6,
+    "性能": 6
+   },
+   "issues": [
+    {
+     "severity": "P1",
+     "tag": "加载体积",
+     "detail": "assets约101M、首屏JS/CSS与拼贴图体积未减，qa-p0 29/29为功能通过非弱网首开达标"
+    },
+    {
+     "severity": "P1",
+     "tag": "预取重复下载",
+     "detail": "playVoice直连与preloadAhead fetch同文件双下载路径未改"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "role": "QA/性能",
+   "score": 7.4,
+   "dims": {
+    "视觉": 7,
+    "手机": 8,
+    "配音": 7,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P0",
+     "tag": "validate不查资产",
+     "detail": "qa-v14 11/11新增节点1655/集名/后果门/梗降频断言是进步，但validate仍不查每节点voice/char/bg/cg文件存在性"
+    },
+    {
+     "severity": "P2",
+     "tag": "validate警告常驻",
+     "detail": "epilogue/c967/年龄标注等常驻警告未清，仍可能掩盖新问题"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "role": "QA/性能",
+   "score": 7.0,
+   "dims": {
+    "视觉": 7,
+    "手机": 6,
+    "配音": 7,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P1",
+     "tag": "qa-p0覆盖边界",
+     "detail": "qa-v14已用390+1440双视口且手机带hasTouch/isMobile、qa-p0 29/29，覆盖较v13进步；仍无CPU降速/弱网抖动/真机音频解锁"
+    },
+    {
+     "severity": "P1",
+     "tag": "配音延迟无断言",
+     "detail": "voiceStats仍只内存记录，qa-v14/qa-p0均不断言起播延迟与哑句率，94条重录无延迟回归证据"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "role": "QA/性能",
+   "score": 6.9,
+   "dims": {
+    "视觉": 6,
+    "手机": 7,
+    "配音": 6,
+    "性能": 6
+   },
+   "issues": [
+    {
+     "severity": "P1",
+     "tag": "v14截图仍偏少",
+     "detail": "由v13三张390图增至v14四张双端图（mob/pc标题+冷处理门+ep7卡），证据明显变好；但仍无对话/选项/结局/图鉴/CG新图"
+    },
+    {
+     "severity": "P2",
+     "tag": "断言偏弱",
+     "detail": "qa-v14 11/11断言具体（分流落点精确）较qa-v13宽松或条件进步，但goto直达仍绕过真实推进路径"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "role": "QA/性能",
+   "score": 7.1,
+   "dims": {
+    "视觉": 7,
+    "手机": 7,
+    "配音": 7,
+    "性能": 7
+   },
+   "issues": [
+    {
+     "severity": "P2",
+     "tag": "动画常驻开销",
+     "detail": "多组infinite动画+will-change未减，低端机长时合成/耗电压力不变"
+    },
+    {
+     "severity": "P1",
+     "tag": "缓存更新风险",
+     "detail": "version标记zwj-v14-100team可辨识构建是进步，但静态资源仍无哈希文件名/service worker，新旧混版风险未根除"
+    }
+   ]
+  }
+ ]
+}
