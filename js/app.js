@@ -1,5 +1,5 @@
 "use strict";
-/* 《我叫ZWJ》全本引擎（序章+六章）— 纯静态，素材缺失自动占位兜底
+/* 《杰哥不要啊》全本引擎（序章+六章）— 纯静态，素材缺失自动占位兜底
    章节首节点 p01/c101/c201/c301/c401/c501/c601；节点可带 chapter / ending{id,title,sub,cg}；
    终章末节点 next="END"。新章节数据未合并时章节入口显示「即将开放」，合并后自动生效。 */
 const STORY = window.STORY || { nodes: {}, characters: {}, start: "p01"};
@@ -2082,4 +2082,4 @@ toggleAuto, setAuto, isAuto: () => autoPlaying, setHideUI, openLightbox, closeLi
 charCandidates, costumeExpr, playVoice, playVoiceFile, playPop, applyStats, voiceStats, fxStats,
 showChoices, resolveChoices, resolveNext, condMet, save, loadSave, touchReact, updateHUD, openInboxLater, rescueAvailable, showSysTip, touchStats, touchSpecOf, endTouch, showIntro, closeIntro,
 setIntroCards: (v) => { window.MEINV_INTRO_CARDS = !!v; },
-overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "zwj-v14-100team"};
+overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "jiege-v15-rename"};

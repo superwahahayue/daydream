@@ -1,5 +1,5 @@
 "use strict";
-/* 《我叫ZWJ》微信聊天系统（独立模块）
+/* 《杰哥不要啊》微信聊天系统（独立模块）
    数据驱动，节点字段 node.chat 触发，结束回主线：
    node.chat = {
      title: "苏小满", group: false, members: ["su"],
