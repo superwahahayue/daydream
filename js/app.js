@@ -32,7 +32,7 @@ auctioneer: { name: "拍卖师", color: "#553c9a"}, chairman: { name: "董事长
 boss: { name: "老板", color: "#4a5568"},
 singer: { name: "歌手", color: "#d53f8c"}, tourist: { name: "游客", color: "#dd6b20"},
 husband: { name: "丈夫", color: "#718096"}, elder: { name: "长辈", color: "#975a16"},
-sys: { name: "系统", color: "#b83280"}, buddy: { name: "陈大炮", color: "#2f855a"}, mate: { name: "赵天豪", color: "#975a16"},
+sys: { name: "系统", color: "#b83280"}, buddy: { name: "陈大炮", color: "#2f855a"}, mate: { name: "赵天豪", color: "#975a16"}, fist: { name: "王美玲", color: "#9333ea"},
 };
 function charInfo(key) { return CHARS[key] || CHAR_FALLBACK[key] || { name: key, color: "#8e2a5c"};}
 
@@ -285,7 +285,7 @@ const voiceBlobCache = new Map(); // file -> {url, bytes}，Map 顺序即 LRU
 let voiceCacheBytes = 0;
 const voiceInflight = new Map(), voiceQueue = [];
 let voiceFetching = 0;
-function voiceUrl(file, bust) { return "assets/voice/" + file + ".mp3?v=16" + (bust ? "&r=" + bust : ""); } // v16版本参数防CDN旧缓存
+function voiceUrl(file, bust) { return "assets/voice/" + file + ".mp3?v=17" + (bust ? "&r=" + bust : ""); } // v16版本参数防CDN旧缓存
 function evictVoiceCache() {
 while (voiceBlobCache.size > VOICE_CACHE_MAX || voiceCacheBytes > VOICE_CACHE_BYTES) {
 let evicted = false;
@@ -551,7 +551,7 @@ const CHAR_JPG = new Set(["auctioneer", "boss", "bro", "buddy", "mate", "chairma
 "jiang_gap", "jiang_swim", "jiang_wedding", "lin", "lin_dress", "lin_gap", "lin_swim",
 "lin_wedding", "lu", "shen", "shen_bar", "shen_dress", "shen_gap", "shen_swim", "shen_wedding",
 "singer", "su", "su_bar", "su_dress", "su_gap", "su_swim", "su_wedding", "tang", "tang_dress",
-"tang_gap", "tang_swim", "tang_wedding", "tourist", "xu", "xu_dress", "xu_gap", "xu_pregnant",
+"tang_gap", "tang_swim", "tang_wedding", "tourist", "fist", "xu", "xu_dress", "xu_gap", "xu_pregnant",
 "xu_swim", "xu_wedding", "zhang", "zhang_cool", "zhang_wedding"]);
 function charStemUrls(stem) {
 const urls = [];
@@ -954,7 +954,7 @@ let touchVoiceDucked = false;
 function playTouchVoice(who, zone, stage) {
 if (state.muted) return;
 try {
-touchVoiceEl.src = "assets/touch-voice/touch_" + who + "_" + (stage >= 2 ? "break" : zone) + ".mp3?v=16";
+touchVoiceEl.src = "assets/touch-voice/touch_" + who + "_" + (stage >= 2 ? "break" : zone) + ".mp3?v=17";
 touchVoiceEl.volume = 0.95;
 if (!touchVoiceDucked) { touchVoiceDucked = true; voiceEl.volume = 0.22; }
 touchVoiceEl.onended = touchVoiceEl.onerror = () => { voiceEl.volume = 1; touchVoiceDucked = false; };
@@ -2082,4 +2082,4 @@ toggleAuto, setAuto, isAuto: () => autoPlaying, setHideUI, openLightbox, closeLi
 charCandidates, costumeExpr, playVoice, playVoiceFile, playPop, applyStats, voiceStats, fxStats,
 showChoices, resolveChoices, resolveNext, condMet, save, loadSave, touchReact, updateHUD, openInboxLater, rescueAvailable, showSysTip, touchStats, touchSpecOf, endTouch, showIntro, closeIntro,
 setIntroCards: (v) => { window.MEINV_INTRO_CARDS = !!v; },
-overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "jiege-v16-voicefix"};
+overloadActive, normalizeInbox, unlockChatContacts, inboxMeta, TOUCH_LINES2, version: "jiege-v17-fist"};

@@ -21,7 +21,7 @@ WHO = {"zhang", "shen", "lin", "jiang", "su", "gu", "tang", "lu", "ex", "xu", "n
        # 六章新增
        "gold", "bro", "auctioneer", "chairman", "singer", "tourist", "husband", "elder",
        # 序章重构：老板（与拍卖行董事长 chairman 分开，立绘复用 chairman 图为 boss.jpg）
-       "boss", "buddy", "mate"}
+       "boss", "buddy", "mate", "fist"}
 EXPR = {"normal", "love", "shy", "angry", "shock", "smug", "cry", "cool", "gap",
         # 六章新增：礼服/泳装/酒吧/婚纱/孕期
         "dress", "swim", "bar", "wedding", "pregnant"}

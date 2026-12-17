@@ -1,6 +1,6 @@
 {
  "title": "杰哥不要啊",
- "chapter": "全本（十集事件分集）v14",
+ "chapter": "全本（十集事件分集）v17",
  "start": "p01",
  "characters": {
   "auctioneer": {
@@ -102,6 +102,11 @@
    "age": 26,
    "color": "#2b6cb0",
    "name": "章韦碣"
+  },
+  "fist": {
+   "age": 29,
+   "color": "#9333ea",
+   "name": "王美玲"
   }
  },
  "nodes": {
@@ -16934,7 +16939,7 @@
      "if": {
       "default": true
      },
-     "next": "c801"
+     "next": "v1701"
     }
    ]
   },
@@ -16960,7 +16965,7 @@
    "tx": "慌。这次换我主动。",
    "bg": "living",
    "expr": "normal",
-   "next": "c801"
+   "next": "v1701"
   },
   "v14g4t1": {
    "who": "buddy",
@@ -16984,7 +16989,7 @@
    "tx": "你这叫躺平？我叫躺枪。",
    "bg": "living",
    "expr": "normal",
-   "next": "c801"
+   "next": "v1701"
   },
   "v14g4f1": {
    "who": "buddy",
@@ -17008,7 +17013,7 @@
    "tx": "行，伴郎我先预订。",
    "bg": "living",
    "expr": "normal",
-   "next": "c801"
+   "next": "v1701"
   },
   "v14f1": {
    "who": "sys",
@@ -17293,6 +17298,890 @@
    "bg": "auction",
    "expr": "normal",
    "next": "c4115"
+  },
+  "v1701": {
+   "who": "none",
+   "sp": "",
+   "tx": "旅行定下来前，先下楼买杯咖啡。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "v1702"
+  },
+  "v1702": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "（电话里）哥，两杯冰美式，少冰！",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1703"
+  },
+  "v1703": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "知道了。你先把袜子穿上。",
+   "bg": "living",
+   "expr": "cool",
+   "next": "v1704"
+  },
+  "v1704": {
+   "who": "none",
+   "sp": "",
+   "tx": "咖啡馆排队，前面还有两个人。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "v1705"
+  },
+  "v1705": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "家人们，今天探店，顺便聊聊下头男。",
+   "bg": "restaurant",
+   "expr": "smug",
+   "next": "v1706"
+  },
+  "v1706": {
+   "who": "none",
+   "sp": "",
+   "tx": "她举着手机，从侧面挤到队首。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "v1707"
+  },
+  "v1707": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "美女，队尾在后面。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "v1708"
+  },
+  "v1708": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "你推我干嘛？",
+   "bg": "restaurant",
+   "expr": "angry",
+   "next": "v1709",
+   "tone": "flustered"
+  },
+  "v1709": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我离你一米。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "v1710"
+  },
+  "v1710": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "家人们谁懂啊，他还瞪我！",
+   "bg": "restaurant",
+   "expr": "angry",
+   "next": "v1711",
+   "tone": "flustered"
+  },
+  "v1711": {
+   "who": "none",
+   "sp": "",
+   "tx": "店员探头。后面排队的人，默默举起手机。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "v1712"
+  },
+  "v1712": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "男的插队还理直气壮，典中典。",
+   "bg": "restaurant",
+   "expr": "smug",
+   "next": "v1713"
+  },
+  "v1713": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "镜头转一下，队在我后面。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "v1714"
+  },
+  "v1714": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "抛开事实不谈，你态度就有问题！",
+   "bg": "restaurant",
+   "expr": "angry",
+   "next": "v1715",
+   "tone": "flustered"
+  },
+  "v1715": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "哥，我在直播间看见你了！",
+   "bg": "living",
+   "expr": "shock",
+   "next": "v1716"
+  },
+  "v1716": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "镜头怼脸，怎么处理？",
+   "bg": "restaurant",
+   "expr": "cool",
+   "choices": [
+    {
+     "label": "买完咖啡，走人",
+     "next": "v1717",
+     "hint": "冷处理",
+     "memory": "fist_cold1",
+     "stats": {
+      "hot": 2
+     },
+     "add": {
+      "style_cold": 1
+     },
+     "set": {
+      "fist_cold": 1
+     }
+    },
+    {
+     "label": "当众把队形讲清",
+     "next": "v1721",
+     "hint": "正面刚",
+     "memory": "fist_fight1",
+     "stats": {
+      "hot": 3
+     },
+     "add": {
+      "style_tease": 1
+     },
+     "set": {
+      "fist_fight": 1
+     }
+    },
+    {
+     "label": "对镜头比个耶",
+     "next": "v1725",
+     "hint": "反向整活",
+     "memory": "fist_meme1",
+     "stats": {
+      "hot": 3
+     },
+     "add": {
+      "style_flirt": 1
+     },
+     "set": {
+      "fist_meme": 1
+     }
+    }
+   ]
+  },
+  "v1717": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "两杯冰美式，少冰。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "v1718"
+  },
+  "v1718": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "他心虚了！他不敢看镜头！",
+   "bg": "restaurant",
+   "expr": "smug",
+   "next": "v1719"
+  },
+  "v1719": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "谢谢。借过。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "v1720"
+  },
+  "v1720": {
+   "who": "none",
+   "sp": "",
+   "tx": "他拎着咖啡走了。她对着背影，讲了三分钟。",
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "v1729"
+  },
+  "v1721": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "我排第三，她刚进来。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "v1722"
+  },
+  "v1722": {
+   "who": "sys",
+   "sp": "网友",
+   "tx": "弹幕：好像是这么回事？",
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "v1723"
+  },
+  "v1723": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "孝子别洗了！他急了他急了！",
+   "bg": "restaurant",
+   "expr": "angry",
+   "next": "v1724",
+   "tone": "flustered"
+  },
+  "v1724": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "急的是插队的人。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "v1729"
+  },
+  "v1725": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "（比耶）家人们，咖啡少冰。",
+   "bg": "restaurant",
+   "expr": "smug",
+   "next": "v1726"
+  },
+  "v1726": {
+   "who": "sys",
+   "sp": "网友",
+   "tx": "弹幕：哈哈哈哈这哥们谁？",
+   "bg": "restaurant",
+   "expr": "normal",
+   "next": "v1727"
+  },
+  "v1727": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "你蹭我流量？破防了吧！",
+   "bg": "restaurant",
+   "expr": "angry",
+   "next": "v1728",
+   "tone": "flustered"
+  },
+  "v1728": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "蹭到了。谢谢老板。",
+   "bg": "restaurant",
+   "expr": "cool",
+   "next": "v1729"
+  },
+  "v1729": {
+   "who": "none",
+   "sp": "",
+   "tx": "当晚八点，一条视频冲上同城热搜。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1730",
+   "fx": "shock"
+  },
+  "v1730": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "哥！你被挂了！",
+   "bg": "living",
+   "expr": "shock",
+   "next": "v1731"
+  },
+  "v1731": {
+   "who": "none",
+   "sp": "",
+   "tx": "标题：《咖啡馆下头男，推搡女生还嘴硬》",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1732"
+  },
+  "v1732": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "推搡？视频剪得挺有想象力。",
+   "bg": "living",
+   "expr": "cool",
+   "next": "v1733"
+  },
+  "v1733": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "小作文我写好了，集美们评评理。",
+   "bg": "living",
+   "expr": "cry",
+   "next": "v1734",
+   "tone": "soft"
+  },
+  "v1734": {
+   "who": "sys",
+   "sp": "网友",
+   "tx": "评论：退退退！这种男的挂他！",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1735"
+  },
+  "v1735": {
+   "who": "sys",
+   "sp": "网友",
+   "tx": "评论：前排，心疼姐姐。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1736"
+  },
+  "v1736": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "哥，私信都爆了，全是骂你的。",
+   "bg": "living",
+   "expr": "shock",
+   "next": "v1737"
+  },
+  "v1737": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "先吃饭。手机一条接一条。",
+   "bg": "living",
+   "expr": "cool",
+   "next": "v1738"
+  },
+  "v1738": {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "热搜我看了。公关在压。",
+   "bg": "office",
+   "expr": "cool",
+   "next": "v1739",
+   "tone": "cold"
+  },
+  "v1739": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "不用压。清者自清。",
+   "bg": "living",
+   "expr": "cool",
+   "next": "v1740"
+  },
+  "v1740": {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "清者自清，是给没钱的人说的。",
+   "bg": "office",
+   "expr": "cool",
+   "next": "v1741",
+   "tone": "cold"
+  },
+  "v1741": {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "视频已存证。律师函拟好了。",
+   "bg": "office",
+   "expr": "cool",
+   "next": "v1742",
+   "tone": "cold"
+  },
+  "v1742": {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "第一条：删帖。第二条：道歉。",
+   "bg": "office",
+   "expr": "cool",
+   "next": "v1743",
+   "tone": "cold"
+  },
+  "v1743": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "顾律师，你比我还急。",
+   "bg": "living",
+   "expr": "smug",
+   "next": "v1744"
+  },
+  "v1744": {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "只谈生意。你的名誉，是资产。",
+   "bg": "office",
+   "expr": "cool",
+   "next": "v1745",
+   "tone": "cold"
+  },
+  "v1745": {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "我下场了！评论区对喷三百楼！",
+   "bg": "living",
+   "expr": "angry",
+   "next": "v1746",
+   "tone": "flustered"
+  },
+  "v1746": {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "她剪掉排队那段！我去找原视频！",
+   "bg": "living",
+   "expr": "smug",
+   "next": "v1747"
+  },
+  "v1747": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "小棠，喝口茶，别上头。",
+   "bg": "living",
+   "expr": "cool",
+   "next": "v1748"
+  },
+  "v1748": {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "少看手机。血压会上去。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1749",
+   "tone": "soft"
+  },
+  "v1749": {
+   "who": "lin",
+   "sp": "林晚晴",
+   "tx": "汤熬好了。明天送去，不给网暴的人。",
+   "bg": "living",
+   "expr": "smug",
+   "next": "v1750",
+   "tone": "soft"
+  },
+  "v1750": {
+   "who": "none",
+   "sp": "",
+   "tx": "手机又震了一下。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1751",
+   "routes": [
+    {
+     "if": {
+      "flag": "met_jiang"
+     },
+     "next": "v1751"
+    },
+    {
+     "if": {
+      "flag": "met_su"
+     },
+     "next": "v1754"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "v1757"
+    }
+   ]
+  },
+  "v1751": {
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "如何呢，又能怎。",
+   "bg": "living",
+   "expr": "cool",
+   "next": "v1752"
+  },
+  "v1752": {
+   "who": "jiang",
+   "sp": "姜星遥",
+   "tx": "我转发了。配文：排队是美德。",
+   "bg": "living",
+   "expr": "smug",
+   "next": "v1753"
+  },
+  "v1753": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "你粉丝比她多十倍。",
+   "bg": "living",
+   "expr": "cool",
+   "next": "v1754",
+   "routes": [
+    {
+     "if": {
+      "flag": "met_su"
+     },
+     "next": "v1754"
+    },
+    {
+     "if": {
+      "default": true
+     },
+     "next": "v1757"
+    }
+   ]
+  },
+  "v1754": {
+   "who": "su",
+   "sp": "苏小满",
+   "tx": "家人们，今天不卖货，澄清个事。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1755"
+  },
+  "v1755": {
+   "who": "su",
+   "sp": "苏小满",
+   "tx": "这哥们我认识，插队？他懒得插。",
+   "bg": "living",
+   "expr": "smug",
+   "next": "v1756"
+  },
+  "v1756": {
+   "who": "sys",
+   "sp": "网友",
+   "tx": "弹幕：榜一哥风评被害哈哈哈",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1757"
+  },
+  "v1757": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "哥，她开直播了，在线十万！",
+   "bg": "living",
+   "expr": "shock",
+   "next": "v1758"
+  },
+  "v1758": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "今晚直播间，咱们把话说清！",
+   "bg": "living",
+   "expr": "smug",
+   "next": "v1759"
+  },
+  "v1759": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "怎么接这波流量？",
+   "bg": "living",
+   "expr": "cool",
+   "choices": [
+    {
+     "label": "关手机，等证据",
+     "next": "v1760",
+     "hint": "冷处理",
+     "memory": "fist_cold2",
+     "stats": {
+      "hot": 2
+     },
+     "add": {
+      "style_cold": 1
+     },
+     "set": {
+      "fist_strategy": "cold"
+     }
+    },
+    {
+     "label": "连麦，当面对线",
+     "next": "v1765",
+     "hint": "正面刚",
+     "memory": "fist_fight2",
+     "stats": {
+      "hot": 4
+     },
+     "add": {
+      "style_tease": 1
+     },
+     "set": {
+      "fist_strategy": "fight"
+     }
+    },
+    {
+     "label": "开直播，卖咖啡豆",
+     "next": "v1770",
+     "hint": "反向整活",
+     "memory": "fist_meme2",
+     "stats": {
+      "hot": 4
+     },
+     "add": {
+      "style_flirt": 1
+     },
+     "set": {
+      "fist_strategy": "meme"
+     }
+    }
+   ]
+  },
+  "v1760": {
+   "who": "none",
+   "sp": "",
+   "tx": "他关了手机，陪大炮打了两局游戏。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1761"
+  },
+  "v1761": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "他躲了！这就是心虚！",
+   "bg": "living",
+   "expr": "smug",
+   "next": "v1762"
+  },
+  "v1762": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "哥，热搜第三了，你还睡得着？",
+   "bg": "living",
+   "expr": "shock",
+   "next": "v1763"
+  },
+  "v1763": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "睡得着。监控比嘴靠谱。",
+   "bg": "living",
+   "expr": "cool",
+   "next": "v1764"
+  },
+  "v1764": {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "咖啡馆监控，拿到了。",
+   "bg": "office",
+   "expr": "cool",
+   "next": "v1775",
+   "tone": "cold"
+  },
+  "v1765": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "连麦吧。队形，一次说清。",
+   "bg": "living",
+   "expr": "cool",
+   "next": "v1766"
+  },
+  "v1766": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "连就连！谁怕谁啊！",
+   "bg": "living",
+   "expr": "angry",
+   "next": "v1767",
+   "tone": "flustered"
+  },
+  "v1767": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "你就说，你推没推我？",
+   "bg": "living",
+   "expr": "angry",
+   "next": "v1768",
+   "tone": "flustered"
+  },
+  "v1768": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "谈事实。监控在路上。",
+   "bg": "living",
+   "expr": "cool",
+   "next": "v1769"
+  },
+  "v1769": {
+   "who": "sys",
+   "sp": "网友",
+   "tx": "弹幕：她下播了？？？",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1775"
+  },
+  "v1770": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "家人们，咖啡馆的豆子，上链接。",
+   "bg": "living",
+   "expr": "smug",
+   "next": "v1771"
+  },
+  "v1771": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "哥！在线人数破五万了！",
+   "bg": "living",
+   "expr": "shock",
+   "next": "v1772"
+  },
+  "v1772": {
+   "who": "sys",
+   "sp": "网友",
+   "tx": "弹幕：下单了，支持排队哥！",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1773"
+  },
+  "v1773": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "他蹭我热度带货！集美们冲他！",
+   "bg": "living",
+   "expr": "angry",
+   "next": "v1774",
+   "tone": "flustered"
+  },
+  "v1774": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "冲进直播间也行，记得排队。",
+   "bg": "living",
+   "expr": "cool",
+   "next": "v1775"
+  },
+  "v1775": {
+   "who": "none",
+   "sp": "",
+   "tx": "第二天中午，唐小棠找到的原视频发了出来。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1776",
+   "fx": "sparkle",
+   "txByFlag": {
+    "flag": "fist_strategy",
+    "map": {
+     "cold": "第二天中午，沈清晏调的监控发了出来。",
+     "fight": "第二天中午，连麦录屏被逐帧扒了出来。",
+     "meme": "第二天中午，带货直播间人数碾压了她。"
+    },
+    "default": "第二天中午，唐小棠找到的原视频发了出来。",
+    "voiceMap": {
+     "cold": "v1775_cold",
+     "fight": "v1775_fight",
+     "meme": "v1775_meme"
+    }
+   }
+  },
+  "v1776": {
+   "who": "sys",
+   "sp": "网友",
+   "tx": "评论：她插队还倒打一耙？",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1777"
+  },
+  "v1777": {
+   "who": "sys",
+   "sp": "网友",
+   "tx": "评论：剪辑鬼才，退退退的是她吧。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1778"
+  },
+  "v1778": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "哥！她以前碰瓷过三家店！",
+   "bg": "living",
+   "expr": "shock",
+   "next": "v1779"
+  },
+  "v1779": {
+   "who": "none",
+   "sp": "",
+   "tx": "MCN剧本流出：挑对立，恰烂钱，一条八万。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1780"
+  },
+  "v1780": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "合同签了三年……我不敢不发。",
+   "bg": "living",
+   "expr": "cry",
+   "next": "v1781",
+   "tone": "soft"
+  },
+  "v1781": {
+   "who": "gu",
+   "sp": "顾令仪",
+   "tx": "律师函第二条，道歉置顶七天。",
+   "bg": "office",
+   "expr": "cool",
+   "next": "v1782",
+   "tone": "cold"
+  },
+  "v1782": {
+   "who": "fist",
+   "sp": "王美玲",
+   "tx": "（直播里）对不起……我删帖，我道歉。",
+   "bg": "living",
+   "expr": "cry",
+   "next": "v1783",
+   "tone": "soft"
+  },
+  "v1783": {
+   "who": "none",
+   "sp": "",
+   "tx": "品牌解约，掉粉四十万，账号限流七天。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1784"
+  },
+  "v1784": {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "这波热度，我陆天骄也要蹭！",
+   "bg": "banquet",
+   "expr": "smug",
+   "next": "v1785"
+  },
+  "v1785": {
+   "who": "sys",
+   "sp": "网友",
+   "tx": "评论：这谁？保安服挺合身。",
+   "bg": "living",
+   "expr": "normal",
+   "next": "v1786"
+  },
+  "v1786": {
+   "who": "lu",
+   "sp": "陆天骄",
+   "tx": "……我先撤了。",
+   "bg": "banquet",
+   "expr": "shock",
+   "next": "v1787"
+  },
+  "v1787": {
+   "who": "tang",
+   "sp": "唐小棠",
+   "tx": "赢了！茶馆今晚我请客！",
+   "bg": "restaurant",
+   "expr": "smug",
+   "next": "v1788"
+  },
+  "v1788": {
+   "who": "shen",
+   "sp": "沈清晏",
+   "tx": "热搜撤了。咖啡，记我账上。",
+   "bg": "office",
+   "expr": "cool",
+   "next": "v1789",
+   "tone": "cold"
+  },
+  "v1789": {
+   "who": "zhang",
+   "sp": "章韦碣",
+   "tx": "排队买的，格外香。",
+   "bg": "living",
+   "expr": "cool",
+   "next": "v1790"
+  },
+  "v1790": {
+   "who": "buddy",
+   "sp": "陈大炮",
+   "tx": "哥，旅行去哪，明天真得定了！",
+   "bg": "living",
+   "expr": "normal",
+   "next": "c801"
   }
  }
 }
